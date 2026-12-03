@@ -79,6 +79,42 @@ describe('DP-300 answer text', () => {
 
     expect(validateDeckParity(english, french, 'dp300')).not.toEqual([])
   })
+
+  const englishOptions = [
+    { key: 'A', label: 'SQL Server on an Azure virtual machine, which gives the team control of the guest operating system' },
+    { key: 'B', label: 'Azure SQL Database, a fully managed database service for cloud-native applications' },
+    { key: 'C', label: 'Azure SQL Managed Instance, which provides near-full SQL Server compatibility with instance-level features' },
+  ]
+  const frenchOptions = [
+    { key: 'A', label: 'SQL Server sur une machine virtuelle Azure, qui donne à l’équipe le contrôle du système d’exploitation invité' },
+    { key: 'B', label: 'Azure SQL Database, un service de base de données entièrement géré pour les applications cloud natives' },
+    { key: 'C', label: 'Azure SQL Managed Instance, qui offre une large compatibilité avec SQL Server et des fonctions au niveau instance' },
+  ]
+
+  function createTranslatedPair(frenchOrder: number[]) {
+    const english = createDeck()
+    english.questions[0].options = englishOptions
+    english.questions[0].correctOption = 'B'
+    english.questions[0].correctLabel = englishOptions[1].label
+    const french = structuredClone(english)
+    french.questions[0].options = frenchOrder.map((index, position) => ({ key: englishOptions[position].key, label: frenchOptions[index].label }))
+    french.questions[0].correctLabel = french.questions[0].options[1].label
+    return { english, french }
+  }
+
+  it('rejects French options reordered away from the English answer key', () => {
+    const { english, french } = createTranslatedPair([1, 0, 2])
+
+    expect(validateDeckParity(english, french, 'dp300')).toEqual([
+      expect.stringContaining('French options appear to translate English options B,A,C'),
+    ])
+  })
+
+  it('accepts French options kept in English order', () => {
+    const { english, french } = createTranslatedPair([0, 1, 2])
+
+    expect(validateDeckParity(english, french, 'dp300')).toEqual([])
+  })
 })
 
 describe('challenge pool support', () => {

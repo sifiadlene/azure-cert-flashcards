@@ -61,7 +61,7 @@
   },
   "questions": [
     {
-      "id": "dp300-4751d725578b",
+      "id": "dp300-bb0f6c83b725",
       "examSlug": "dp300",
       "domain": "PlanImplement",
       "topic": "OfferingSelection",
@@ -70,7 +70,7 @@
         "PlanImplement",
         "OfferingSelection"
       ],
-      "promptHtml": "A company needs a managed relational database for a new application, with minimal patching and compatibility for common SQL Server features. Which offering should you recommend?",
+      "promptHtml": "A company needs managed relational databases for several new applications that must share compute through an elastic pool, with minimal patching and compatibility for common SQL Server features. Which offering should you recommend?",
       "options": [
         {
           "key": "A",
@@ -87,7 +87,7 @@
       ],
       "correctOption": "B",
       "correctLabel": "Azure SQL Database, a fully managed database service for cloud-native applications",
-      "rationaleHtml": "Azure SQL Database fits an application that needs a managed relational database without operating system or instance administration.",
+      "rationaleHtml": "Azure SQL Database supports elastic pools that share compute across databases and requires no operating system or instance administration; Managed Instance and SQL Server on Azure VMs do not offer elastic pools.",
       "extraHtml": "Choose the service against required compatibility and operational responsibility: Azure SQL Database is database-scoped PaaS, Managed Instance offers broad instance compatibility, and SQL Server on Azure VMs provides the greatest control. Reference: <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/database/sql-database-paas-overview\">Microsoft Learn</a>"
     },
     {
@@ -451,7 +451,7 @@
       "extraHtml": "TDE encrypts database files but the database engine can read the data. Always Encrypted separates key access from the engine, and secure enclave capability depends on supported service, driver, and operation requirements. Reference: <a href=\"https://learn.microsoft.com/en-us/sql/relational-databases/security/encryption/always-encrypted-database-engine\">Microsoft Learn</a>"
     },
     {
-      "id": "dp300-3fa17cc932d6",
+      "id": "dp300-5f0ec135e083",
       "examSlug": "dp300",
       "domain": "Secure",
       "topic": "PrivateConnectivity",
@@ -472,12 +472,12 @@
         },
         {
           "key": "C",
-          "label": "Create a private endpoint for Azure SQL and configure name resolution and network access for the connected private network"
+          "label": "Create a private endpoint for Azure SQL, configure name resolution for the connected private network, and disable public network access"
         }
       ],
       "correctOption": "C",
-      "correctLabel": "Create a private endpoint for Azure SQL and configure name resolution and network access for the connected private network",
-      "rationaleHtml": "Private Link exposes the service through a private endpoint; correct DNS and network configuration are part of the end-to-end design.",
+      "correctLabel": "Create a private endpoint for Azure SQL, configure name resolution for the connected private network, and disable public network access",
+      "rationaleHtml": "Private Link exposes the service through a private endpoint, but the public endpoint remains reachable until public network access is disabled; correct DNS configuration is also part of the end-to-end design.",
       "extraHtml": "Private endpoints and service endpoints are different network integration choices. For public access, configure narrowly scoped server- and database-level firewall rules; neither network option replaces database authentication or authorization. Require encrypted TLS connections for data in transit. Reference: <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/database/private-endpoint-overview\">Microsoft Learn</a>"
     },
     {

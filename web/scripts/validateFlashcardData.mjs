@@ -213,6 +213,42 @@ function sameValues(left, right) {
   return JSON.stringify(left) === JSON.stringify(right)
 }
 
+// Accent-stripped 5-character stems approximate terms shared across EN/FR (product names, acronyms, cognates).
+function optionStems(label) {
+  const words = label.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().match(/[a-z0-9]+/g) ?? []
+  return new Set(words
+    .filter((word) => word.length >= 4 || /\d/.test(word) || ['sql', 'vm', 'arm', 'dns', 'job'].includes(word))
+    .map((word) => word.slice(0, 5)))
+}
+
+function permutations(values) {
+  return values.length <= 1
+    ? [values]
+    : values.flatMap((value, index) => permutations([...values.slice(0, index), ...values.slice(index + 1)]).map((rest) => [value, ...rest]))
+}
+
+// Returns the English keys the French options appear to translate, or null when they align with their own keys.
+export function findReorderedTranslation(english, french) {
+  const count = english.options?.length ?? 0
+  if (!count || french.options?.length !== count) {
+    return null
+  }
+  const frenchStems = french.options.map(({ label }) => optionStems(label))
+  const englishStems = english.options.map(({ label }) => optionStems(label))
+  const score = (mapping) => mapping.reduce((total, englishIndex, frenchIndex) => (
+    total + [...frenchStems[frenchIndex]].filter((stem) => englishStems[englishIndex].has(stem)).length
+  ), 0)
+  const identity = [...Array(count).keys()]
+  let best = { mapping: identity, score: score(identity) }
+  for (const mapping of permutations(identity)) {
+    const mappingScore = score(mapping)
+    if (mappingScore > best.score) {
+      best = { mapping, score: mappingScore }
+    }
+  }
+  return best.mapping === identity ? null : best.mapping.map((index) => english.options[index].key)
+}
+
 export function validateDeckParity(englishDeck, frenchDeck, slug = englishDeck?.exam?.slug ?? 'unknown') {
   const errors = []
   const englishQuestions = Array.isArray(englishDeck?.questions) ? englishDeck.questions : []
@@ -271,6 +307,10 @@ export function validateDeckParity(englishDeck, frenchDeck, slug = englishDeck?.
       const frenchCorrectLabel = french.options?.find(({ key }) => key === french.correctOption)?.label
       expectEqual(errors, `${label} English correct answer text`, english.correctLabel, englishCorrectLabel)
       expectEqual(errors, `${label} French correct answer text`, french.correctLabel, frenchCorrectLabel)
+      const reorderedKeys = findReorderedTranslation(english, french)
+      if (reorderedKeys) {
+        errors.push(`${label}: French options appear to translate English options ${reorderedKeys.join(',')}; keep translations in English A/B/C order`)
+      }
     }
     if (!sameValues(french.tags, english.tags)) {
       errors.push(`${label}: tags do not match`)

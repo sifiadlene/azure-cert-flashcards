@@ -28,7 +28,7 @@ The primary domain counts are within the published ranges. The generated deck us
 
 | Official objective(s) | Card evidence |
 |---|---|
-| Recommend a database offering based on specific requirements | `PlanImplement/OfferingSelection` — `dp300-4751d725578b` |
+| Recommend a database offering based on specific requirements | `PlanImplement/OfferingSelection` — `dp300-bb0f6c83b725` |
 | Choose an automated deployment method | `PlanImplement/AutomatedDeployment` — `dp300-28ece5271ed0` |
 | Identify use cases for Azure Arc-enabled SQL services; identify use cases for Azure SQL Database in Microsoft Fabric | `PlanImplement/ArcAndFabricUseCases` — `dp300-7a0c825cd28a` |
 | Plan for table partitioning; recommend a database sharding solution; configure table partitioning | `PlanImplement/PartitioningAndSharding` — `dp300-34047f8340ed` |
@@ -46,7 +46,7 @@ The primary domain counts are within the published ranges. The generated deck us
 | Troubleshoot authentication and authorization; manage authentication and authorization by using T-SQL | `Secure/TsqlAuthorizationTroubleshooting` — `dp300-36acb196dffc` |
 | Implement TDE and object-level encryption; protect data in transit | `Secure/TdeAndObjectEncryption` — `dp300-790e2635f889` |
 | Implement Always Encrypted and Always Encrypted with secure enclaves | `Secure/AlwaysEncrypted` — `dp300-fe87a33665f1` |
-| Configure private links and service endpoints | `Secure/PrivateConnectivity` — `dp300-3fa17cc932d6` |
+| Configure private links and service endpoints | `Secure/PrivateConnectivity` — `dp300-5f0ec135e083` |
 | Configure server- and database-level firewall rules | `Secure/FirewallRules` — `dp300-5864ae838dd2` |
 | Apply data classification; configure server/database audits; implement change data tracking, dynamic data masking, Azure SQL ledger, and row-level security | `Secure/ClassificationAndAuditing` — `dp300-9a8494fbdbfd`; `Secure/ComplianceControls` — `dp300-87828cf20586` |
 
