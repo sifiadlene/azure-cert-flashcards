@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import {
+  findTranslationOrderWarnings,
   summarizeChallengePools,
   validateDeckParity,
 } from './validateFlashcardData.mjs'
@@ -69,15 +70,62 @@ describe('generated deck parity', () => {
 })
 
 describe('DP-300 answer text', () => {
+  function createDp300Deck() {
+    const deck = createDeck()
+    deck.questions.forEach((question, index) => {
+      question.correctOption = ['A', 'B', 'C'][index % 3]
+      question.options = question.options.map(({ key }) => ({
+        key,
+        label: key === question.correctOption ? `Answer ${key}` : `Other answer ${key}`,
+      }))
+      question.correctLabel = `Answer ${question.correctOption}`
+    })
+    return deck
+  }
+
+  it('accepts a balanced deck', () => {
+    const english = createDp300Deck()
+
+    expect(validateDeckParity(english, structuredClone(english), 'dp300')).toEqual([])
+  })
+
   it.each([
     ['English', (deck: ReturnType<typeof createDeck>) => { deck.questions[0].correctLabel = 'Wrong answer' }],
     ['French', (deck: ReturnType<typeof createDeck>) => { deck.questions[0].options[0].label = 'Wrong answer' }],
   ])('rejects a mismatched %s correct answer label', (_label, mutate) => {
-    const english = createDeck()
+    const english = createDp300Deck()
     const french = structuredClone(english)
     mutate(_label === 'English' ? english : french)
 
     expect(validateDeckParity(english, french, 'dp300')).not.toEqual([])
+  })
+
+  it('rejects a French deck where the correct option is usually longest', () => {
+    const english = createDp300Deck()
+    const french = structuredClone(english)
+    french.questions.forEach((question) => {
+      question.options.forEach((option) => {
+        if (option.key === question.correctOption) {
+          option.label = `${option.label} avec beaucoup plus de détails`
+        }
+      })
+      question.correctLabel = question.options.find(({ key }) => key === question.correctOption)!.label
+    })
+
+    expect(validateDeckParity(english, french, 'dp300')).toContainEqual(expect.stringContaining('dp300 French: correct option is longest in 20/20'))
+  })
+
+  it('rejects one answer position dominating a domain', () => {
+    const english = createDp300Deck()
+    english.questions.slice(0, 7).forEach((question) => {
+      question.correctOption = 'A'
+      question.options = question.options.map(({ key }) => ({ key, label: key === 'A' ? 'Answer A' : `Other answer ${key}` }))
+      question.correctLabel = 'Answer A'
+    })
+
+    expect(validateDeckParity(english, structuredClone(english), 'dp300')).toContainEqual(
+      expect.stringContaining('domain SmallDomain: correct answer is A in 7/7 cards'),
+    )
   })
 
   const englishOptions = [
@@ -91,29 +139,37 @@ describe('DP-300 answer text', () => {
     { key: 'C', label: 'Azure SQL Managed Instance, qui offre une large compatibilité avec SQL Server et des fonctions au niveau instance' },
   ]
 
-  function createTranslatedPair(frenchOrder: number[]) {
-    const english = createDeck()
-    english.questions[0].options = englishOptions
-    english.questions[0].correctOption = 'B'
-    english.questions[0].correctLabel = englishOptions[1].label
-    const french = structuredClone(english)
-    french.questions[0].options = frenchOrder.map((index, position) => ({ key: englishOptions[position].key, label: frenchOptions[index].label }))
-    french.questions[0].correctLabel = french.questions[0].options[1].label
-    return { english, french }
+  function createTranslatedPair(english: typeof englishOptions, french: typeof frenchOptions, frenchOrder: number[]) {
+    const englishDeck = createDeck()
+    englishDeck.questions[0].options = english
+    const frenchDeck = structuredClone(englishDeck)
+    frenchDeck.questions[0].options = frenchOrder.map((index, position) => ({ key: english[position].key, label: french[index].label }))
+    return { englishDeck, frenchDeck }
   }
 
-  it('rejects French options reordered away from the English answer key', () => {
-    const { english, french } = createTranslatedPair([1, 0, 2])
+  it('warns, without failing parity, when French options look reordered', () => {
+    const { englishDeck, frenchDeck } = createTranslatedPair(englishOptions, frenchOptions, [1, 0, 2])
 
-    expect(validateDeckParity(english, french, 'dp300')).toEqual([
-      expect.stringContaining('French options appear to translate English options B,A,C'),
+    expect(findTranslationOrderWarnings(englishDeck, frenchDeck, 'dp300')).toEqual([
+      expect.stringContaining('may translate English options B,A,C'),
     ])
   })
 
-  it('accepts French options kept in English order', () => {
-    const { english, french } = createTranslatedPair([0, 1, 2])
+  it('does not warn for French options kept in English order', () => {
+    const { englishDeck, frenchDeck } = createTranslatedPair(englishOptions, frenchOptions, [0, 1, 2])
 
-    expect(validateDeckParity(english, french, 'dp300')).toEqual([])
+    expect(findTranslationOrderWarnings(englishDeck, frenchDeck, 'dp300')).toEqual([])
+  })
+
+  it('does not fail parity for correctly ordered synonyms that share misleading stems', () => {
+    const { englishDeck, frenchDeck } = createTranslatedPair(
+      [{ key: 'A', label: 'Take a full backup' }, { key: 'B', label: 'Perform a complete restore' }, { key: 'C', label: 'Enable TDE' }],
+      [{ key: 'A', label: 'Effectuer une sauvegarde complète' }, { key: 'B', label: 'Effectuer une restauration' }, { key: 'C', label: 'Activer TDE' }],
+      [0, 1, 2],
+    )
+
+    expect(validateDeckParity(englishDeck, frenchDeck, 'exam')).toEqual([])
+    expect(findTranslationOrderWarnings(englishDeck, frenchDeck, 'dp300')).not.toEqual([])
   })
 })
 

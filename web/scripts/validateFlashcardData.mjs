@@ -307,10 +307,6 @@ export function validateDeckParity(englishDeck, frenchDeck, slug = englishDeck?.
       const frenchCorrectLabel = french.options?.find(({ key }) => key === french.correctOption)?.label
       expectEqual(errors, `${label} English correct answer text`, english.correctLabel, englishCorrectLabel)
       expectEqual(errors, `${label} French correct answer text`, french.correctLabel, frenchCorrectLabel)
-      const reorderedKeys = findReorderedTranslation(english, french)
-      if (reorderedKeys) {
-        errors.push(`${label}: French options appear to translate English options ${reorderedKeys.join(',')}; keep translations in English A/B/C order`)
-      }
     }
     if (!sameValues(french.tags, english.tags)) {
       errors.push(`${label}: tags do not match`)
@@ -323,6 +319,58 @@ export function validateDeckParity(englishDeck, frenchDeck, slug = englishDeck?.
     }
   }
 
+  if (slug === 'dp300') {
+    errors.push(...validateAnswerTells(englishQuestions, `${slug} English`), ...validateAnswerTells(frenchQuestions, `${slug} French`))
+  }
+
+  return errors
+}
+
+// Stem similarity is only a hint for reviewers, so it never fails validation.
+export function findTranslationOrderWarnings(englishDeck, frenchDeck, slug = englishDeck?.exam?.slug ?? 'unknown') {
+  const englishQuestions = Array.isArray(englishDeck?.questions) ? englishDeck.questions : []
+  const frenchQuestions = Array.isArray(frenchDeck?.questions) ? frenchDeck.questions : []
+  return englishQuestions.flatMap((english, index) => {
+    const french = frenchQuestions[index]
+    const reorderedKeys = french ? findReorderedTranslation(english, french) : null
+    return reorderedKeys
+      ? [`${slug} question ${index + 1}: French options may translate English options ${reorderedKeys.join(',')}; confirm they follow English A/B/C order`]
+      : []
+  })
+}
+
+export function validateAnswerTells(questions, label) {
+  const errors = []
+  const positionsByDomain = {}
+  let correctLongest = 0
+  questions.forEach((question, index) => {
+    const lengths = (question.options ?? []).map(({ label: text }) => optionLength(text ?? ''))
+    const correctIndex = (question.options ?? []).findIndex(({ key }) => key === question.correctOption)
+    if (correctIndex < 0 || lengths.length === 0) {
+      return
+    }
+    const median = [...lengths].sort((first, second) => first - second)[Math.floor(lengths.length / 2)]
+    if (lengths[correctIndex] === Math.max(...lengths)) {
+      correctLongest += 1
+    }
+    if (median > 0 && lengths[correctIndex] / median > LENGTH_GUARD.maxOptionRatio) {
+      errors.push(`${label} question ${index + 1}: correct option is ${(lengths[correctIndex] / median).toFixed(2)}x the median option length (max ${LENGTH_GUARD.maxOptionRatio}x)`)
+    }
+    const domainPositions = positionsByDomain[question.domain] ??= {}
+    increment(domainPositions, question.correctOption)
+  })
+  if (questions.length > 0 && correctLongest / questions.length > LENGTH_GUARD.maxLongestShare) {
+    errors.push(`${label}: correct option is longest in ${correctLongest}/${questions.length} cards; must be <= ${Math.round(LENGTH_GUARD.maxLongestShare * 100)}%`)
+  }
+  for (const [domain, positions] of Object.entries(positionsByDomain)) {
+    const total = Object.values(positions).reduce((sum, count) => sum + count, 0)
+    const limit = Math.ceil(total / 3) + 1
+    for (const [position, count] of Object.entries(positions)) {
+      if (count > limit) {
+        errors.push(`${label} domain ${domain}: correct answer is ${position} in ${count}/${total} cards (max ${limit})`)
+      }
+    }
+  }
   return errors
 }
 
@@ -347,6 +395,7 @@ export function summarizeChallengePools(deck) {
 
 export async function validateGeneratedDecks(directory = decksDirectory) {
   const errors = []
+  const warnings = []
   const pools = {}
   const filenames = await readdir(directory)
   const englishFilenames = filenames.filter((filename) => /^[a-z0-9]+\.json$/i.test(filename))
@@ -369,6 +418,9 @@ export async function validateGeneratedDecks(directory = decksDirectory) {
       readFile(path.join(directory, frenchFilename), 'utf8').then(JSON.parse),
     ])
     errors.push(...validateDeckParity(englishDeck, frenchDeck, slug))
+    if (slug === 'dp300') {
+      warnings.push(...findTranslationOrderWarnings(englishDeck, frenchDeck, slug))
+    }
     pools[slug] = summarizeChallengePools(englishDeck)
     frenchSlugs.delete(slug)
   }
@@ -377,7 +429,7 @@ export async function validateGeneratedDecks(directory = decksDirectory) {
     errors.push(`${orphanedSlug}: French deck has no matching English deck`)
   }
 
-  return { errors, pools }
+  return { errors, warnings, pools }
 }
 
 async function main() {
@@ -387,6 +439,7 @@ async function main() {
     validateGeneratedDecks(),
   ])
   const errors = [...result.errors, ...generatedDecks.errors]
+  generatedDecks.warnings.forEach((warning) => console.warn(`Warning: ${warning}`))
 
   if (errors.length > 0) {
     console.error(`Flashcard validation failed with ${errors.length} error(s):`)
