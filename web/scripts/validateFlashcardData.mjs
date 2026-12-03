@@ -266,6 +266,12 @@ export function validateDeckParity(englishDeck, frenchDeck, slug = englishDeck?.
     expectEqual(errors, `${label} domain`, french.domain, english.domain)
     expectEqual(errors, `${label} topic`, french.topic, english.topic)
     expectEqual(errors, `${label} correct option`, french.correctOption, english.correctOption)
+    if (slug === 'dp300') {
+      const englishCorrectLabel = english.options?.find(({ key }) => key === english.correctOption)?.label
+      const frenchCorrectLabel = french.options?.find(({ key }) => key === french.correctOption)?.label
+      expectEqual(errors, `${label} English correct answer text`, english.correctLabel, englishCorrectLabel)
+      expectEqual(errors, `${label} French correct answer text`, french.correctLabel, frenchCorrectLabel)
+    }
     if (!sameValues(french.tags, english.tags)) {
       errors.push(`${label}: tags do not match`)
     }

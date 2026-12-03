@@ -202,6 +202,114 @@
           "The 2026-10-30 official revision and its predecessor do not provide a verified objective-level diff; historical sentence-level objectives remain unavailable."
         ]
       }
+    },
+    {
+      "code": "DP-300",
+      "guideUrl": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-300",
+      "guideUpdatedOn": "2026-10-30",
+      "deckVersion": "2026-12-03",
+      "reviewedOn": "2026-12-03",
+      "status": "gaps",
+      "reviewEvidence": {
+        "guideRevision": "No numeric revision identifier is displayed; the guide says skills are measured as of 2026-10-27.",
+        "objectivesEffectiveOn": "2026-10-27",
+        "objectiveState": "current",
+        "upcomingObjectivesEvidence": "No upcoming skills set or future effective date was displayed on the guide page during the 2026-12-03 review.",
+        "retirementOrReplacementNoticeCheck": "No DP-300 retirement or exam-replacement notice was found on the certification page or in Microsoft's retired-certification page search on 2026-12-03.",
+        "practiceAssessmentNotice": "The certification page says the legacy Learn practice assessment is no longer updated and recommends the newer assessment experience; this is not an exam-retirement notice.",
+        "publishedDomainWeights": {
+          "Plan and implement data platform resources": "15–20%",
+          "Implement a secure environment": "20–25%",
+          "Monitor, configure, and optimize database resources": "20–25%",
+          "Configure and manage automation of tasks": "15–20%",
+          "Plan and configure a high availability and disaster recovery (HA/DR) environment": "20–25%"
+        },
+        "verifiedChangeLog": [
+          "Implement a secure environment → Implement a secure environment: No change.",
+          "Implement security for data at rest and data in transit → the same functional group: Minor."
+        ],
+        "objectiveAssessmentDocument": ".copilot-tracking/reviews/2026-12-03/dp-300-study-guide-review.md",
+        "deckCoverageNote": "42 cards map to the five current domains. Primary-domain shares are 19.0%, 21.4%, 21.4%, 16.7%, and 21.4%, each within its published weight range.",
+        "deckCoverage": [
+          {
+            "domain": "Plan and implement data platform resources",
+            "cardCount": 8,
+            "topicTags": [
+              "OfferingSelection",
+              "AutomatedDeployment",
+              "ArcAndFabricUseCases",
+              "PartitioningAndSharding",
+              "PlatformDeploymentAndPatching",
+              "ScaleAndCompression",
+              "MigrationStrategy",
+              "MigrationBetweenServices"
+            ]
+          },
+          {
+            "domain": "Implement a secure environment",
+            "cardCount": 9,
+            "topicTags": [
+              "EntraAuthentication",
+              "PrincipalsAndPermissions",
+              "TsqlAuthorizationTroubleshooting",
+              "TdeAndObjectEncryption",
+              "AlwaysEncrypted",
+              "PrivateConnectivity",
+              "ComplianceControls",
+              "ClassificationAndAuditing",
+              "FirewallRules"
+            ]
+          },
+          {
+            "domain": "Monitor, configure, and optimize database resources",
+            "cardCount": 9,
+            "topicTags": [
+              "BaselineAndMetrics",
+              "WatcherAndEvents",
+              "QueryStoreAndInsights",
+              "BlockingAndDmv",
+              "QueryPlanAndIndexes",
+              "MaintenanceAndIntegrity",
+              "AutomaticTuningAndIqP",
+              "ResourceGovernor",
+              "ScalingAndConfiguration"
+            ]
+          },
+          {
+            "domain": "Configure and manage automation of tasks",
+            "cardCount": 7,
+            "topicTags": [
+              "AgentJobsAndSchedules",
+              "JobAlertsTroubleshooting",
+              "ArmBicepDeployment",
+              "PowerShellAndCli",
+              "DeploymentTroubleshooting",
+              "ElasticJobsAndTasks",
+              "DatabaseTaskMonitoring"
+            ]
+          },
+          {
+            "domain": "Plan and configure a high availability and disaster recovery (HA/DR) environment",
+            "cardCount": 9,
+            "topicTags": [
+              "StrategyAndTesting",
+              "BackupRestoreStrategy",
+              "PointInTimeAndRetention",
+              "TsqlAndCloudBackup",
+              "GeoReplicationAndFailoverGroups",
+              "AvailabilityGroups",
+              "FciAndLogShipping",
+              "MonitoringAndTroubleshooting",
+              "NativeBackupRestoreTsql"
+            ]
+          }
+        ],
+        "evidenceGaps": [
+          "The 42 cards provide scenario-level coverage mapped to every listed objective, but do not exercise every platform-specific prerequisite, T-SQL syntax path, deployment configuration, or operational runbook; the mapping is not proof of exhaustive task proficiency.",
+          "The guide publishes no numeric revision or upcoming objective set, and only the two listed change-log rows were visible during review.",
+          "The French deck was translated manually because tools/translate-decks.mjs could not run without Azure Translator credentials; structural parity passed, but the wording still merits human language review."
+        ]
+      }
     }
   ]
 }

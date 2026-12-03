@@ -11,8 +11,13 @@ function createDeck() {
     domain: index < 7 ? 'SmallDomain' : 'LargeDomain',
     topic: index < 7 ? 'SmallTopic' : 'LargeTopic',
     tags: ['EXAM', index < 7 ? 'SmallDomain' : 'LargeDomain'],
-    options: [{ key: 'A' }, { key: 'B' }, { key: 'C' }],
+    options: [
+      { key: 'A', label: 'Answer A' },
+      { key: 'B', label: 'Answer B' },
+      { key: 'C', label: 'Answer C' },
+    ],
     correctOption: 'A',
+    correctLabel: 'Answer A',
   }))
 
   return {
@@ -60,6 +65,19 @@ describe('generated deck parity', () => {
     mutate(french)
 
     expect(validateDeckParity(english, french, 'exam')).not.toEqual([])
+  })
+})
+
+describe('DP-300 answer text', () => {
+  it.each([
+    ['English', (deck: ReturnType<typeof createDeck>) => { deck.questions[0].correctLabel = 'Wrong answer' }],
+    ['French', (deck: ReturnType<typeof createDeck>) => { deck.questions[0].options[0].label = 'Wrong answer' }],
+  ])('rejects a mismatched %s correct answer label', (_label, mutate) => {
+    const english = createDeck()
+    const french = structuredClone(english)
+    mutate(_label === 'English' ? english : french)
+
+    expect(validateDeckParity(english, french, 'dp300')).not.toEqual([])
   })
 })
 

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-09-18T14:53:42.760Z",
+  "generatedAt": "2026-12-03T16:46:04.649Z",
   "exams": [
     {
       "slug": "ab100",
@@ -1106,6 +1106,66 @@
         "VirtualNetworks",
         "ZRS",
         "ZeroTrust"
+      ]
+    },
+    {
+      "slug": "dp300",
+      "code": "DP-300",
+      "title": "Administering Microsoft Azure SQL Solutions",
+      "sourceFile": "dp300_flashcards_2026-12-03.csv",
+      "deckVersion": "2026-12-03",
+      "updatedOn": "2026-12-03",
+      "questionCount": 42,
+      "domains": [
+        "Automation",
+        "HADR",
+        "MonitorOptimize",
+        "PlanImplement",
+        "Secure"
+      ],
+      "topics": [
+        "AgentJobsAndSchedules",
+        "AlwaysEncrypted",
+        "ArcAndFabricUseCases",
+        "ArmBicepDeployment",
+        "AutomatedDeployment",
+        "AutomaticTuningAndIqP",
+        "AvailabilityGroups",
+        "BackupRestoreStrategy",
+        "BaselineAndMetrics",
+        "BlockingAndDmv",
+        "ClassificationAndAuditing",
+        "ComplianceControls",
+        "DatabaseTaskMonitoring",
+        "DeploymentTroubleshooting",
+        "ElasticJobsAndTasks",
+        "EntraAuthentication",
+        "FciAndLogShipping",
+        "FirewallRules",
+        "GeoReplicationAndFailoverGroups",
+        "JobAlertsTroubleshooting",
+        "MaintenanceAndIntegrity",
+        "MigrationBetweenServices",
+        "MigrationStrategy",
+        "MonitoringAndTroubleshooting",
+        "NativeBackupRestoreTsql",
+        "OfferingSelection",
+        "PartitioningAndSharding",
+        "PlatformDeploymentAndPatching",
+        "PointInTimeAndRetention",
+        "PowerShellAndCli",
+        "PrincipalsAndPermissions",
+        "PrivateConnectivity",
+        "QueryPlanAndIndexes",
+        "QueryStoreAndInsights",
+        "ResourceGovernor",
+        "ScaleAndCompression",
+        "ScalingAndConfiguration",
+        "StrategyAndTesting",
+        "TdeAndObjectEncryption",
+        "TsqlAndCloudBackup",
+        "TsqlAuthorizationTroubleshooting",
+        "WatcherAndEvents"
       ]
     },
     {

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "retrievedAt": "2026-11-16T19:23:33.333Z",
+  "retrievedAt": "2026-12-03T16:27:43.167Z",
   "exams": [
     {
       "code": "AB-100",
@@ -248,6 +248,25 @@
       "objectives": [],
       "objectiveEvidence": [
         "Skills measured",
+        "Skills at a glance"
+      ]
+    },
+    {
+      "code": "DP-300",
+      "title": "Administering Microsoft Azure SQL Solutions",
+      "guideUrl": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-300",
+      "pageUpdatedOn": "2026-10-30",
+      "metadataUpdatedAt": "2026-12-03T16:27:43.167Z",
+      "pageUpdateEvidence": "Last updated on 10/30/2026",
+      "objectives": [
+        "Plan and implement data platform resources (15–20%)",
+        "Implement a secure environment (20–25%)",
+        "Monitor, configure, and optimize database resources (20–25%)",
+        "Configure and manage automation of tasks (15–20%)",
+        "Plan and configure a high availability and disaster recovery (HA/DR) environment (20–25%)"
+      ],
+      "objectiveEvidence": [
+        "Skills measured as of October 27, 2026",
         "Skills at a glance"
       ]
     },
