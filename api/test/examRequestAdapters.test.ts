@@ -1,7 +1,7 @@
 import { generateKeyPairSync } from 'node:crypto'
 import { describe, expect, it, vi } from 'vitest'
 import { trustedClientAddress } from '../src/adapters/clientAddress'
-import { GitHubAppIssues } from '../src/adapters/githubIssues'
+import { GitHubAppIssues, renderExamRequestBody } from '../src/adapters/githubIssues'
 import { CloudflareTurnstileVerifier } from '../src/adapters/turnstileVerifier'
 import { TurnstileRejectedError, TurnstileUnavailableError } from '../src/domain/examRequests'
 
@@ -135,10 +135,36 @@ describe('GitHubAppIssues', () => {
     const payload = JSON.parse(String(mockedFetch.mock.calls[1]?.[1]?.body)) as Record<string, unknown>
     expect(payload).toEqual({
       title: 'Request exam: AB-730',
-      body: 'Please add flashcards for **AB-730 — AI Business Professional**.\n\nMicrosoft Learn source: https://learn.microsoft.com/source\n\n<!-- exam-request-marker:stable-marker -->',
+      body: renderExamRequestBody({
+        code: 'AB-730', title: 'AI Business Professional', sourceUrl: 'https://learn.microsoft.com/source', marker: 'stable-marker',
+      }, 'sifiadlene/azure-cert-flashcards'),
       labels: ['exam-request'],
       assignees: ['sifiadlene'],
     })
+  })
+
+  it('renders a detailed request body with derived exam paths and the marker last', () => {
+    const practiceUrl = 'https://learn.microsoft.com/en-us/credentials/certifications/azure-database-administrator-associate/practice/assessment?assessment-type=practice&assessmentId=19'
+    const body = renderExamRequestBody({
+      code: 'DP-300', title: 'Administering Microsoft Azure SQL Solutions', sourceUrl: practiceUrl, marker: 'stable-marker',
+    }, 'owner/repo')
+    expect(body).toMatch(/^Please add flashcards for \*\*DP-300 — Administering Microsoft Azure SQL Solutions\*\*\./)
+    expect(body).toContain('[Certification page](https://learn.microsoft.com/en-us/credentials/certifications/azure-database-administrator-associate)')
+    expect(body).toContain(`[Practice assessment](${practiceUrl})`)
+    expect(body).toContain('https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-300#skills-measured')
+    expect(body).toContain('`flashcards/dp300_flashcards_<YYYY-MM-DD>.csv`')
+    expect(body).toContain('`web/public/data/decks/dp300-fr.json`')
+    expect(body).toContain('https://github.com/owner/repo/blob/main/.github/agents/flashcards_generator.agent.md')
+    expect(body.endsWith('\n\n<!-- exam-request-marker:stable-marker -->')).toBe(true)
+  })
+
+  it('falls back to the practice assessments index when the catalog source is not a Learn assessment', () => {
+    const body = renderExamRequestBody({
+      code: 'DP-800', title: 'Example', sourceUrl: 'https://aiskillsnavigator.microsoft.com/credentials/cert-abc', marker: 'm',
+    }, 'owner/repo')
+    expect(body).toContain('[Certification page](https://aiskillsnavigator.microsoft.com/credentials/cert-abc)')
+    expect(body).toContain('Practice assessment: not listed in the catalog')
+    expect(body).toContain('https://learn.microsoft.com/en-us/credentials/certifications/practice-assessments-for-microsoft-certifications')
   })
 
   it('lists open repository issues by marker with pagination and excludes pull requests', async () => {
