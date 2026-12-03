@@ -154,7 +154,7 @@ function getProgressScore(progress?: ExamProgress) {
 }
 
 function taxonomyLabel(
-  t: (key: string, options?: { defaultValue?: string }) => string,
+  t: (key: string, options: { defaultValue: string }) => string,
   kind: 'domains' | 'topics',
   value: string,
 ) {
