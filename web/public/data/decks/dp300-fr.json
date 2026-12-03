@@ -268,7 +268,7 @@
       "correctOption": "B",
       "correctLabel": "Évaluer le volume, le taux de changement, les dépendances et la tolérance d’arrêt, puis choisir et tester une méthode de migration en ligne",
       "rationaleHtml": "Les exigences de migration et la tolérance d’arrêt déterminent si une méthode en ligne convient ; évaluez et testez le parcours avant la bascule.",
-      "extraHtml": "Une migration en ligne réduit l’interruption, mais exige des prérequis et une bascule. Hors ligne, arrêtez les écritures, migrez et validez la cible, puis redirigez les clients pendant l’arrêt planifié.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/data-migration/\">Microsoft\">Microsoft Learn</a>"
+      "extraHtml": "Une migration en ligne réduit l’interruption, mais exige des prérequis et une bascule. Hors ligne, arrêtez les écritures, migrez et validez la cible, puis redirigez les clients pendant l’arrêt planifié.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/data-migration/\">Microsoft Learn</a>"
     },
     {
       "id": "dp300-4500df0fed3c",
@@ -418,7 +418,7 @@
       "correctOption": "B",
       "correctLabel": "Utiliser le chiffrement transparent des données pour les fichiers et une conception de chiffrement au niveau objet pour la colonne",
       "rationaleHtml": "Le chiffrement transparent protège les fichiers de base au repos ; le chiffrement au niveau objet répond à des besoins ciblés.",
-      "extraHtml": "TDE et le chiffrement au niveau objet protègent des portées différentes au repos. Utilisez TLS pour les données en transit ; TDE ne chiffre pas le transport.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/database/transparent-data-encryption-tde-overview\">Microsoft\">Microsoft Learn</a>"
+      "extraHtml": "TDE et le chiffrement au niveau objet protègent des portées différentes au repos. Utilisez TLS pour les données en transit ; TDE ne chiffre pas le transport.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/database/transparent-data-encryption-tde-overview\">Microsoft Learn</a>"
     },
     {
       "id": "dp300-fe87a33665f1",
@@ -1288,7 +1288,7 @@
       "correctOption": "B",
       "correctLabel": "Ajouter une règle de pare-feu au niveau de la base cible pour l’adresse IP approuvée et ne pas ajouter cette règle aux autres bases",
       "rationaleHtml": "Une règle au niveau base limite l’adresse IP autorisée à la base cible plutôt qu’à tout le serveur logique.",
-      "extraHtml": "Les règles serveur s’appliquent aux bases du serveur logique ; les règles de base peuvent limiter l’accès à une seule base. Le pare-feu ne remplace pas l’authentification et les connexions doivent être chiffrées.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/database/firewall-configure\">Microsoft\">Microsoft Learn</a>"
+      "extraHtml": "Les règles serveur s’appliquent aux bases du serveur logique ; les règles de base peuvent limiter l’accès à une seule base. Le pare-feu ne remplace pas l’authentification et les connexions doivent être chiffrées.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/database/firewall-configure\">Microsoft Learn</a>"
     },
     {
       "id": "dp300-c554999a44e7",
@@ -1318,7 +1318,7 @@
       "correctOption": "A",
       "correctLabel": "Restaurer la sauvegarde complète, puis les sauvegardes différentielles et journaux applicables dans l’ordre, avec NORECOVERY jusqu’à la dernière restauration",
       "rationaleHtml": "Une restauration à un instant donné exige d’appliquer la chaîne de sauvegarde compatible dans l’ordre avant de terminer la récupération.",
-      "extraHtml": "Conservez la chaîne complète, différentielle et des journaux ; laissez la base en restauration entre les étapes puis récupérez-la au point choisi. Testez et validez la procédure.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/sql/relational-databases/backup-restore/restore-and-recovery-overview-sql-server\">Microsoft\">Microsoft Learn</a>"
+      "extraHtml": "Conservez la chaîne complète, différentielle et des journaux ; laissez la base en restauration entre les étapes puis récupérez-la au point choisi. Testez et validez la procédure.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/sql/relational-databases/backup-restore/restore-and-recovery-overview-sql-server\">Microsoft Learn</a>"
     }
   ]
 }
