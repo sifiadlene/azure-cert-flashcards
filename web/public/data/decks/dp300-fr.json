@@ -91,7 +91,7 @@
       "extraHtml": "Choisissez le service selon la compatibilité nécessaire et la responsabilité opérationnelle : Azure SQL Database est une offre PaaS au niveau base, Managed Instance fournit davantage de compatibilité au niveau instance et SQL Server sur VM offre le plus de contrôle.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/database/sql-database-paas-overview\">Microsoft Learn</a>"
     },
     {
-      "id": "dp300-28ece5271ed0",
+      "id": "dp300-d82ca078e8c8",
       "examSlug": "dp300",
       "domain": "PlanImplement",
       "topic": "AutomatedDeployment",
@@ -104,7 +104,7 @@
       "options": [
         {
           "key": "A",
-          "label": "Créer chaque serveur dans le portail et reproduire ensuite ses paramètres à partir de captures d’écran, considérées comme une spécification de déploiement reproductible"
+          "label": "Créer chaque serveur dans le portail et conserver des captures d’écran des paramètres comme référence pour les environnements suivants"
         },
         {
           "key": "B",
@@ -181,7 +181,7 @@
       "extraHtml": "Le partitionnement facilite la gestion des grandes tables et leur maintenance, sans créer plusieurs bases. Le sharding est une méthode de montée en charge horizontale qui exige un routage adapté.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/database/partitioned-tables-overview\">Microsoft Learn</a>"
     },
     {
-      "id": "dp300-d281438d27ca",
+      "id": "dp300-fd604b6eaf06",
       "examSlug": "dp300",
       "domain": "PlanImplement",
       "topic": "PlatformDeploymentAndPatching",
@@ -194,11 +194,11 @@
       "options": [
         {
           "key": "A",
-          "label": "Placer toutes les charges sur Azure SQL Database et utiliser les règles de pare-feu de base pour appliquer les correctifs du système invité, en supposant que les pare-feu appliquent aussi les correctifs invités et supposer que les pare-feu appliquent aussi les correctifs invités"
+          "label": "Placer toutes les charges sur Azure SQL Database et utiliser les règles de pare-feu pour appliquer les correctifs du système invité"
         },
         {
           "key": "B",
-          "label": "Choisir une offre SQL selon chaque charge, utiliser une VM Azure pour l’application dépendante du système d’exploitation et établir un processus de correctifs adapté"
+          "label": "Utiliser une VM SQL pour l’application qui exige l’accès au système, puis planifier les correctifs IaaS et hybrides."
         },
         {
           "key": "C",
@@ -206,7 +206,7 @@
         }
       ],
       "correctOption": "B",
-      "correctLabel": "Choisir une offre SQL selon chaque charge, utiliser une VM Azure pour l’application dépendante du système d’exploitation et établir un processus de correctifs adapté",
+      "correctLabel": "Utiliser une VM SQL pour l’application qui exige l’accès au système, puis planifier les correctifs IaaS et hybrides.",
       "rationaleHtml": "Choisissez une plateforme selon les besoins de chaque charge et planifiez les correctifs pour les instances IaaS et hybrides.",
       "extraHtml": "Azure SQL Database et Managed Instance sont des services gérés avec des limites de compatibilité différentes. SQL Server sur VM convient lorsque le contrôle du système invité est nécessaire.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/virtual-machines/windows/sql-server-on-azure-vm-iaas-what-is-overview\">Microsoft Learn</a>"
     },
@@ -301,7 +301,7 @@
       "extraHtml": "Le déplacement entre services Azure SQL exige un parcours pris en charge et une validation de la cible. La copie ne supprime pas les contrôles de compatibilité, de connectivité ou de bascule.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/managed-instance/database-copy-move-how-to\">Microsoft Learn</a>"
     },
     {
-      "id": "dp300-6811f0451022",
+      "id": "dp300-39489bf4f49e",
       "examSlug": "dp300",
       "domain": "Secure",
       "topic": "EntraAuthentication",
@@ -314,11 +314,11 @@
       "options": [
         {
           "key": "A",
-          "label": "Configurer Microsoft Entra lorsque cela est pris en charge et configurer le parcours d’authentification adapté aux VM SQL ou à Managed Instance"
+          "label": "Configurer Microsoft Entra lorsque c’est pris en charge et suivre le parcours adapté aux VM SQL ou à Managed Instance."
         },
         {
           "key": "B",
-          "label": "Utiliser un identifiant SQL partagé par tout le personnel et désactiver Microsoft Entra sur tous les services, puis réutiliser ce compte pour les applications et les administrateurs"
+          "label": "Utiliser un identifiant SQL partagé par tout le personnel et désactiver Microsoft Entra sur tous les services de base de données"
         },
         {
           "key": "C",
@@ -326,12 +326,12 @@
         }
       ],
       "correctOption": "A",
-      "correctLabel": "Configurer Microsoft Entra lorsque cela est pris en charge et configurer le parcours d’authentification adapté aux VM SQL ou à Managed Instance",
+      "correctLabel": "Configurer Microsoft Entra lorsque c’est pris en charge et suivre le parcours adapté aux VM SQL ou à Managed Instance.",
       "rationaleHtml": "Microsoft Entra est pris en charge dans ces environnements, mais la configuration dépend du service et du type de déploiement.",
       "extraHtml": "Configurez l’authentification à chaque frontière de service. Un pare-feu limite la connectivité, mais n’authentifie pas les utilisateurs de la base.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/database/authentication-aad-overview\">Microsoft Learn</a>"
     },
     {
-      "id": "dp300-8de1392ce521",
+      "id": "dp300-bd81140b8a70",
       "examSlug": "dp300",
       "domain": "Secure",
       "topic": "PrincipalsAndPermissions",
@@ -344,7 +344,7 @@
       "options": [
         {
           "key": "A",
-          "label": "Ajouter l’analyste au rôle d’administrateur serveur pour éviter d’accorder des permissions sur les objets et considérer que l’administrateur serveur constitue le moindre privilège"
+          "label": "Ajouter l’analyste au rôle d’administrateur serveur pour lui permettre d’accéder à la base sans accorder de permissions séparées sur les objets"
         },
         {
           "key": "B",
@@ -352,11 +352,11 @@
         },
         {
           "key": "C",
-          "label": "Créer un utilisateur de base à partir de son identité Microsoft Entra et accorder uniquement les permissions nécessaires sur la base et les objets"
+          "label": "Créer un utilisateur de base lié à l’identité Microsoft Entra et accorder les permissions nécessaires sur la base et les objets."
         }
       ],
       "correctOption": "C",
-      "correctLabel": "Créer un utilisateur de base à partir de son identité Microsoft Entra et accorder uniquement les permissions nécessaires sur la base et les objets",
+      "correctLabel": "Créer un utilisateur de base lié à l’identité Microsoft Entra et accorder les permissions nécessaires sur la base et les objets.",
       "rationaleHtml": "Créez un principal de base lié à l’identité et accordez uniquement les permissions nécessaires aux tâches de l’analyste.",
       "extraHtml": "Les principaux représentent des identités dans la base. Les permissions de base et d’objet peuvent être configurées graphiquement ou avec T-SQL ; le moindre privilège évite une autorité inutile.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/database/authentication-aad-configure\">Microsoft Learn</a>"
     },
@@ -391,7 +391,7 @@
       "extraHtml": "Une connexion réussie ne donne pas accès à tous les objets. Examinez l’identité, les rôles et les permissions avant de modifier les contrôles réseau ou d’élargir les droits.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/sql/relational-databases/security/permissions-database-engine\">Microsoft Learn</a>"
     },
     {
-      "id": "dp300-790e2635f889",
+      "id": "dp300-bb4376ac3689",
       "examSlug": "dp300",
       "domain": "Secure",
       "topic": "TdeAndObjectEncryption",
@@ -404,11 +404,11 @@
       "options": [
         {
           "key": "A",
-          "label": "Utiliser le masquage dynamique pour les deux besoins, car il chiffrerait les fichiers et protégerait les clés de colonne alors qu’il ne masque que l’affichage"
+          "label": "Utiliser le masquage dynamique pour chiffrer les fichiers de base de données et les valeurs de la colonne sélectionnée"
         },
         {
           "key": "B",
-          "label": "Utiliser le chiffrement transparent des données pour les fichiers et une conception de chiffrement au niveau objet pour la colonne"
+          "label": "Utiliser TDE pour les fichiers de base de données et un chiffrement au niveau objet pour la colonne sensible."
         },
         {
           "key": "C",
@@ -416,7 +416,7 @@
         }
       ],
       "correctOption": "B",
-      "correctLabel": "Utiliser le chiffrement transparent des données pour les fichiers et une conception de chiffrement au niveau objet pour la colonne",
+      "correctLabel": "Utiliser TDE pour les fichiers de base de données et un chiffrement au niveau objet pour la colonne sensible.",
       "rationaleHtml": "Le chiffrement transparent protège les fichiers de base au repos ; le chiffrement au niveau objet répond à des besoins ciblés.",
       "extraHtml": "TDE et le chiffrement au niveau objet protègent des portées différentes au repos. Utilisez TLS pour les données en transit ; TDE ne chiffre pas le transport.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/database/transparent-data-encryption-tde-overview\">Microsoft Learn</a>"
     },
@@ -511,7 +511,7 @@
       "extraHtml": "Le masquage modifie les valeurs retournées, la sécurité au niveau des lignes filtre les enregistrements et Ledger fournit un historique vérifiable. Choisissez chaque contrôle selon son rôle.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/database/security-overview\">Microsoft Learn</a>"
     },
     {
-      "id": "dp300-09445dd25782",
+      "id": "dp300-4bece3b5277a",
       "examSlug": "dp300",
       "domain": "MonitorOptimize",
       "topic": "BaselineAndMetrics",
@@ -528,7 +528,7 @@
         },
         {
           "key": "B",
-          "label": "Comparer un seul pic de processeur au maximum du serveur et traiter chaque différence comme une régression"
+          "label": "Comparer un pic de processeur au maximum du serveur et utiliser cette valeur pour établir la référence de performances"
         },
         {
           "key": "C",
@@ -541,7 +541,7 @@
       "extraHtml": "Utilisez les métriques du service, les informations sur les requêtes et la télémétrie adaptés à l’environnement. Interprétez-les selon la charge et la période observées.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/database/monitoring-tuning-index\">Microsoft Learn</a>"
     },
     {
-      "id": "dp300-9752e9bcbb4d",
+      "id": "dp300-da36992e2c3b",
       "examSlug": "dp300",
       "domain": "MonitorOptimize",
       "topic": "WatcherAndEvents",
@@ -562,7 +562,7 @@
         },
         {
           "key": "C",
-          "label": "Utiliser l’historique SQL Server Agent pour surveiller Azure SQL Database et chaque événement du moteur"
+          "label": "Utiliser l’historique SQL Server Agent comme vue partagée des performances d’Azure SQL Database et des événements du moteur"
         }
       ],
       "correctOption": "B",
@@ -601,7 +601,7 @@
       "extraHtml": "Query Store permet de comparer plans et comportements dans le temps. Validez le problème signalé avant d’appliquer un changement.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/database/query-store-usage\">Microsoft Learn</a>"
     },
     {
-      "id": "dp300-d7d54d7db6c6",
+      "id": "dp300-1449ef59f466",
       "examSlug": "dp300",
       "domain": "MonitorOptimize",
       "topic": "BlockingAndDmv",
@@ -618,15 +618,15 @@
         },
         {
           "key": "B",
-          "label": "Augmenter immédiatement le stockage, car toute session bloquée indique un manque de capacité"
+          "label": "Augmenter le stockage lorsque des sessions bloquées surviennent en même temps qu’une utilisation élevée du stockage"
         },
         {
           "key": "C",
-          "label": "Examiner les vues de gestion dynamique pertinentes et identifier la chaîne de blocage avant de choisir une correction"
+          "label": "Tracer la chaîne de blocage dans les DMV pertinents avant de choisir une action corrective."
         }
       ],
       "correctOption": "C",
-      "correctLabel": "Examiner les vues de gestion dynamique pertinentes et identifier la chaîne de blocage avant de choisir une correction",
+      "correctLabel": "Tracer la chaîne de blocage dans les DMV pertinents avant de choisir une action corrective.",
       "rationaleHtml": "Les vues de gestion dynamique exposent les sessions et requêtes nécessaires pour repérer les bloqueurs et les sessions bloquées.",
       "extraHtml": "Corrigez la cause du blocage, par exemple la portée d’une transaction ou le comportement d’une charge ; ne supposez pas automatiquement un manque de stockage.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/sql/relational-databases/system-dynamic-management-views/system-dynamic-management-views\">Microsoft Learn</a>"
     },
@@ -751,7 +751,7 @@
       "extraHtml": "La disponibilité et les capacités dépendent de l’édition et du déploiement SQL Server. Ce contrôle ne remplace ni la montée en capacité ni le réglage des requêtes.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/sql/relational-databases/resource-governor/resource-governor\">Microsoft Learn</a>"
     },
     {
-      "id": "dp300-5ef8d390205a",
+      "id": "dp300-3e594de5f30f",
       "examSlug": "dp300",
       "domain": "MonitorOptimize",
       "topic": "ScalingAndConfiguration",
@@ -764,7 +764,7 @@
       "options": [
         {
           "key": "A",
-          "label": "Appliquer tous les changements serveur à la fois et éviter les tests pour préserver les plans existants"
+          "label": "Appliquer les changements de configuration serveur simultanément pour réduire les cycles de déploiement, puis comparer le comportement de la charge"
         },
         {
           "key": "B",
@@ -1051,7 +1051,7 @@
       "extraHtml": "Les capacités et fenêtres de rétention varient selon l’offre Azure SQL. Vérifiez la période prise en charge et le parcours de restauration.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/database/long-term-retention-overview\">Microsoft Learn</a>"
     },
     {
-      "id": "dp300-499eed3ca663",
+      "id": "dp300-8e20ace89bbc",
       "examSlug": "dp300",
       "domain": "HADR",
       "topic": "TsqlAndCloudBackup",
@@ -1068,7 +1068,7 @@
         },
         {
           "key": "B",
-          "label": "Utiliser des commandes de sauvegarde et restauration prises en charge, configurer l’accès au stockage cloud et vérifier les résultats"
+          "label": "Utiliser des commandes T-SQL prises en charge avec l’accès cloud configuré, puis vérifier les résultats."
         },
         {
           "key": "C",
@@ -1076,7 +1076,7 @@
         }
       ],
       "correctOption": "B",
-      "correctLabel": "Utiliser des commandes de sauvegarde et restauration prises en charge, configurer l’accès au stockage cloud et vérifier les résultats",
+      "correctLabel": "Utiliser des commandes T-SQL prises en charge avec l’accès cloud configuré, puis vérifier les résultats.",
       "rationaleHtml": "SQL Server prend en charge les sauvegardes et restaurations vers le stockage cloud lorsque la destination et les identifiants sont configurés.",
       "extraHtml": "Les opérations T-SQL doivent respecter la chaîne de sauvegarde et la configuration d’accès. Protégez les identifiants et restreignez l’accès aux sauvegardes.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/sql/relational-databases/backup-restore/sql-server-backup-to-url\">Microsoft Learn</a>"
     },

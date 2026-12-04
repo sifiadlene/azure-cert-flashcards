@@ -238,6 +238,26 @@
       ]
     },
     {
+      "code": "DP-300",
+      "title": "Administering Microsoft Azure SQL Solutions",
+      "guideUrl": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-300",
+      "pageUpdatedOn": "2026-10-30",
+      "pageUpdatedAt": "2026-10-30T21:22:00.000Z",
+      "metadataUpdatedAt": "2026-11-30T22:40:00Z",
+      "pageUpdateEvidence": "Last updated on 2026-10-30",
+      "objectives": [
+        {
+          "date": "2026-10-27",
+          "precision": "day",
+          "evidence": "Skills measured as of October 27, 2026"
+        }
+      ],
+      "objectiveEvidence": [
+        "Skills measured as of October 27, 2026",
+        "Skills at a glance"
+      ]
+    },
+    {
       "code": "DP-700",
       "title": "Implementing Data Engineering Solutions Using Microsoft Fabric",
       "guideUrl": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-700",
@@ -248,25 +268,6 @@
       "objectives": [],
       "objectiveEvidence": [
         "Skills measured",
-        "Skills at a glance"
-      ]
-    },
-    {
-      "code": "DP-300",
-      "title": "Administering Microsoft Azure SQL Solutions",
-      "guideUrl": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-300",
-      "pageUpdatedOn": "2026-10-30",
-      "metadataUpdatedAt": "2026-12-03T16:27:43.167Z",
-      "pageUpdateEvidence": "Last updated on 10/30/2026",
-      "objectives": [
-        "Plan and implement data platform resources (15–20%)",
-        "Implement a secure environment (20–25%)",
-        "Monitor, configure, and optimize database resources (20–25%)",
-        "Configure and manage automation of tasks (15–20%)",
-        "Plan and configure a high availability and disaster recovery (HA/DR) environment (20–25%)"
-      ],
-      "objectiveEvidence": [
-        "Skills measured as of October 27, 2026",
         "Skills at a glance"
       ]
     },

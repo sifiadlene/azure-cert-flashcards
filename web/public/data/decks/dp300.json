@@ -91,7 +91,7 @@
       "extraHtml": "Choose the service against required compatibility and operational responsibility: Azure SQL Database is database-scoped PaaS, Managed Instance offers broad instance compatibility, and SQL Server on Azure VMs provides the greatest control. Reference: <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/database/sql-database-paas-overview\">Microsoft Learn</a>"
     },
     {
-      "id": "dp300-28ece5271ed0",
+      "id": "dp300-d82ca078e8c8",
       "examSlug": "dp300",
       "domain": "PlanImplement",
       "topic": "AutomatedDeployment",
@@ -104,7 +104,7 @@
       "options": [
         {
           "key": "A",
-          "label": "Create each server in the portal and rely on screenshots to reproduce its settings later, while treating screenshots as a repeatable deployment specification"
+          "label": "Create each server in the portal and use captured settings as the configuration record for later environments"
         },
         {
           "key": "B",
@@ -181,7 +181,7 @@
       "extraHtml": "Partitioning can improve manageability for large tables and support partition-level maintenance, but it does not create multiple databases. Sharding is a horizontal scale-out pattern and requires the application or a data-dependent routing layer to direct requests. Reference: <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/database/partitioned-tables-overview\">Microsoft Learn</a>"
     },
     {
-      "id": "dp300-d281438d27ca",
+      "id": "dp300-fd604b6eaf06",
       "examSlug": "dp300",
       "domain": "PlanImplement",
       "topic": "PlatformDeploymentAndPatching",
@@ -194,11 +194,11 @@
       "options": [
         {
           "key": "A",
-          "label": "Place every workload on Azure SQL Database and use database firewall rules to apply guest operating-system patches, while treating firewall rules as the mechanism for patching a guest OS"
+          "label": "Place every workload on Azure SQL Database and use firewall rules to manage operating-system patch settings"
         },
         {
           "key": "B",
-          "label": "Select each SQL offering by workload requirements, use an Azure VM for the OS-dependent application, and establish a supported patch process"
+          "label": "Use a SQL VM for the app that needs OS access, then plan patching for IaaS and hybrid workloads."
         },
         {
           "key": "C",
@@ -206,7 +206,7 @@
         }
       ],
       "correctOption": "B",
-      "correctLabel": "Select each SQL offering by workload requirements, use an Azure VM for the OS-dependent application, and establish a supported patch process",
+      "correctLabel": "Use a SQL VM for the app that needs OS access, then plan patching for IaaS and hybrid workloads.",
       "rationaleHtml": "Choose a platform per workload, and plan patching for SQL Server instances that remain in IaaS or hybrid environments.",
       "extraHtml": "Azure SQL Database and Managed Instance are managed services with different compatibility boundaries; SQL Server on an Azure VM is appropriate when guest OS control is required. Patch planning should be deliberate for IaaS and hybrid deployments. Reference: <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/virtual-machines/windows/sql-server-on-azure-vm-iaas-what-is-overview\">Microsoft Learn</a>"
     },
@@ -301,7 +301,7 @@
       "extraHtml": "Migration between Azure SQL services still requires a supported workflow and target validation. Database copy or move capabilities do not eliminate connectivity, compatibility, or cutover checks. Reference: <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/managed-instance/database-copy-move-how-to\">Microsoft Learn</a>"
     },
     {
-      "id": "dp300-6811f0451022",
+      "id": "dp300-39489bf4f49e",
       "examSlug": "dp300",
       "domain": "Secure",
       "topic": "EntraAuthentication",
@@ -314,11 +314,11 @@
       "options": [
         {
           "key": "A",
-          "label": "Configure Microsoft Entra authentication where supported and configure the appropriate SQL VM or Managed Instance authentication path"
+          "label": "Configure Microsoft Entra where supported; use the approved SQL VM or Managed Instance authentication path."
         },
         {
           "key": "B",
-          "label": "Use one SQL login shared by every employee and disable Microsoft Entra authentication on all database services, while sharing one password despite the need to identify each user's access"
+          "label": "Use one SQL login shared by every employee and disable Microsoft Entra authentication on all database services"
         },
         {
           "key": "C",
@@ -326,12 +326,12 @@
         }
       ],
       "correctOption": "A",
-      "correctLabel": "Configure Microsoft Entra authentication where supported and configure the appropriate SQL VM or Managed Instance authentication path",
+      "correctLabel": "Configure Microsoft Entra where supported; use the approved SQL VM or Managed Instance authentication path.",
       "rationaleHtml": "Microsoft Entra authentication is supported across the named database environments, but the configuration differs by service and deployment type.",
       "extraHtml": "Authentication must be configured for each service and deployment boundary; a network firewall limits connectivity but does not authenticate database users. Use individual identities and a supported authentication mechanism. Reference: <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/database/authentication-aad-overview\">Microsoft Learn</a>"
     },
     {
-      "id": "dp300-8de1392ce521",
+      "id": "dp300-bd81140b8a70",
       "examSlug": "dp300",
       "domain": "Secure",
       "topic": "PrincipalsAndPermissions",
@@ -344,7 +344,7 @@
       "options": [
         {
           "key": "A",
-          "label": "Add the analyst to the server administrator role so database access works without object grants, even though server-wide administration exceeds the analyst's database task"
+          "label": "Add the analyst to the server administrator role to grant database access without separate object grants"
         },
         {
           "key": "B",
@@ -352,11 +352,11 @@
         },
         {
           "key": "C",
-          "label": "Create a database user from the analyst's Microsoft Entra identity and grant only the required database and object permissions"
+          "label": "Create an Entra-backed database user and grant only the required database and object permissions."
         }
       ],
       "correctOption": "C",
-      "correctLabel": "Create a database user from the analyst's Microsoft Entra identity and grant only the required database and object permissions",
+      "correctLabel": "Create an Entra-backed database user and grant only the required database and object permissions.",
       "rationaleHtml": "Create an identity-backed database principal and grant only the permissions needed for the analyst's tasks.",
       "extraHtml": "Security principals represent identities in the database. Database- and object-level permissions can be configured with graphical tools or T-SQL; least privilege avoids unnecessary server-level authority. Reference: <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/database/authentication-aad-configure\">Microsoft Learn</a>"
     },
@@ -391,7 +391,7 @@
       "extraHtml": "A successful connection does not imply authorization to every object. Troubleshoot identity, principal membership, database role membership, and object-level grants before changing network controls or broadening access. Reference: <a href=\"https://learn.microsoft.com/en-us/sql/relational-databases/security/permissions-database-engine\">Microsoft Learn</a>"
     },
     {
-      "id": "dp300-790e2635f889",
+      "id": "dp300-bb4376ac3689",
       "examSlug": "dp300",
       "domain": "Secure",
       "topic": "TdeAndObjectEncryption",
@@ -404,11 +404,11 @@
       "options": [
         {
           "key": "A",
-          "label": "Use dynamic data masking for both requirements because it encrypts database files and protects column keys, while assuming a presentation mask encrypts database files at rest"
+          "label": "Use dynamic data masking for both requirements to protect database files and selected column values"
         },
         {
           "key": "B",
-          "label": "Use transparent data encryption for database files and an appropriate object-level encryption design for the sensitive column"
+          "label": "Use TDE for database files and object-level encryption for the sensitive column."
         },
         {
           "key": "C",
@@ -416,7 +416,7 @@
         }
       ],
       "correctOption": "B",
-      "correctLabel": "Use transparent data encryption for database files and an appropriate object-level encryption design for the sensitive column",
+      "correctLabel": "Use TDE for database files and object-level encryption for the sensitive column.",
       "rationaleHtml": "TDE protects data at rest at the database-file level; object-level encryption addresses specific values or objects according to the design.",
       "extraHtml": "TDE and object-level encryption solve different data-at-rest requirements. Use TLS to protect data in transit; TDE does not provide transport encryption. Dynamic data masking changes query presentation and is not encryption; firewall rules control network access. Reference: <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/database/transparent-data-encryption-tde-overview\">Microsoft Learn</a>"
     },
@@ -511,7 +511,7 @@
       "extraHtml": "Choose each control by its purpose: masking changes returned values, row-level security filters rows, ledger supports tamper-evident history, and change tracking identifies data changes. Reference: <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/database/security-overview\">Microsoft Learn</a>"
     },
     {
-      "id": "dp300-09445dd25782",
+      "id": "dp300-4bece3b5277a",
       "examSlug": "dp300",
       "domain": "MonitorOptimize",
       "topic": "BaselineAndMetrics",
@@ -528,7 +528,7 @@
         },
         {
           "key": "B",
-          "label": "Compare one peak CPU sample with the server's maximum and treat every difference as a regression, even though one peak sample does not represent normal workload behavior"
+          "label": "Compare a peak CPU sample with the server's maximum and use that value as the performance baseline"
         },
         {
           "key": "C",
@@ -541,7 +541,7 @@
       "extraHtml": "Use service metrics, query-level information, and operational telemetry suited to the environment. Interpret metrics with workload patterns and time windows rather than relying on one isolated sample. Reference: <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/database/monitoring-tuning-index\">Microsoft Learn</a>"
     },
     {
-      "id": "dp300-9752e9bcbb4d",
+      "id": "dp300-da36992e2c3b",
       "examSlug": "dp300",
       "domain": "MonitorOptimize",
       "topic": "WatcherAndEvents",
@@ -562,7 +562,7 @@
         },
         {
           "key": "C",
-          "label": "Use SQL Server Agent history for both Azure SQL Database monitoring and every engine event, even though SQL Agent history is not a universal Azure SQL event monitor"
+          "label": "Use SQL Server Agent history as a shared view of Azure SQL Database performance and engine events"
         }
       ],
       "correctOption": "B",
@@ -601,7 +601,7 @@
       "extraHtml": "Query Store helps compare query plans and runtime behavior over time. Intelligent Insights complements other monitoring; validate the reported issue before applying a change. Reference: <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/database/query-store-usage\">Microsoft Learn</a>"
     },
     {
-      "id": "dp300-d7d54d7db6c6",
+      "id": "dp300-1449ef59f466",
       "examSlug": "dp300",
       "domain": "MonitorOptimize",
       "topic": "BlockingAndDmv",
@@ -618,15 +618,15 @@
         },
         {
           "key": "B",
-          "label": "Increase storage capacity immediately because every blocked session indicates a storage shortage, despite having no evidence that storage capacity caused the blocking chain"
+          "label": "Increase storage capacity when blocked sessions occur alongside high storage utilization"
         },
         {
           "key": "C",
-          "label": "Inspect relevant dynamic management views and identify the blocking chain before choosing a corrective action"
+          "label": "Trace the blocking chain in relevant DMVs before selecting a corrective action."
         }
       ],
       "correctOption": "C",
-      "correctLabel": "Inspect relevant dynamic management views and identify the blocking chain before choosing a corrective action",
+      "correctLabel": "Trace the blocking chain in relevant DMVs before selecting a corrective action.",
       "rationaleHtml": "DMVs expose session and request information that helps identify blockers, blocked sessions, and wait conditions.",
       "extraHtml": "Resolve the root cause of a blocking chain, such as transaction scope or workload behavior, rather than treating blocking as an automatic capacity issue. Reference: <a href=\"https://learn.microsoft.com/en-us/sql/relational-databases/system-dynamic-management-views/system-dynamic-management-views\">Microsoft Learn</a>"
     },
@@ -751,7 +751,7 @@
       "extraHtml": "Resource Governor availability and capabilities depend on the SQL Server edition and deployment. Use it for supported resource governance scenarios, not as a substitute for scaling or query tuning. Reference: <a href=\"https://learn.microsoft.com/en-us/sql/relational-databases/resource-governor/resource-governor\">Microsoft Learn</a>"
     },
     {
-      "id": "dp300-5ef8d390205a",
+      "id": "dp300-3e594de5f30f",
       "examSlug": "dp300",
       "domain": "MonitorOptimize",
       "topic": "ScalingAndConfiguration",
@@ -764,7 +764,7 @@
       "options": [
         {
           "key": "A",
-          "label": "Apply every server configuration change at once and skip workload testing to preserve the existing query plans, despite skipping compatibility checks and workload testing"
+          "label": "Apply server configuration changes together to reduce deployment cycles, then compare workload behavior afterward"
         },
         {
           "key": "B",
@@ -1051,7 +1051,7 @@
       "extraHtml": "Retention and point-in-time capabilities vary by Azure SQL offering and configuration. Verify the supported retention window and restore workflow for the target service. Reference: <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/database/long-term-retention-overview\">Microsoft Learn</a>"
     },
     {
-      "id": "dp300-499eed3ca663",
+      "id": "dp300-8e20ace89bbc",
       "examSlug": "dp300",
       "domain": "HADR",
       "topic": "TsqlAndCloudBackup",
@@ -1068,7 +1068,7 @@
         },
         {
           "key": "B",
-          "label": "Use supported backup and restore commands with configured cloud-storage access, then verify the backup and restore results"
+          "label": "Use supported T-SQL backup and restore commands with cloud access configured, then verify the results."
         },
         {
           "key": "C",
@@ -1076,7 +1076,7 @@
         }
       ],
       "correctOption": "B",
-      "correctLabel": "Use supported backup and restore commands with configured cloud-storage access, then verify the backup and restore results",
+      "correctLabel": "Use supported T-SQL backup and restore commands with cloud access configured, then verify the results.",
       "rationaleHtml": "SQL Server supports backup and restore workflows with cloud storage when the destination and credentials are configured correctly.",
       "extraHtml": "T-SQL backup and restore operations must follow the required backup chain and storage access configuration. Protect credentials and restrict access to backup data. Reference: <a href=\"https://learn.microsoft.com/en-us/sql/relational-databases/backup-restore/sql-server-backup-to-url\">Microsoft Learn</a>"
     },

@@ -4,7 +4,7 @@
 - **Guide:** [Study guide for Exam DP-300: Administering Microsoft Azure SQL Solutions](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-300)
 - **Visible page update date:** 2026-10-30 (`Last updated on 10/30/2026`)
 - **Current objectives effective:** 2026-10-27 (`Skills measured as of October 27, 2026`)
-- **Revision:** Microsoft does not display a numeric revision identifier. The effective date above identifies the current skills version reviewed here. The page HTML also had an `updated_at` metadata value of 2026-11-30; it is not substituted for the page's visible update date.
+- **Revision:** Microsoft does not display a numeric revision identifier. The effective date above identifies the current skills version reviewed here. The page HTML also had an `updated_at` metadata value of 2026-11-30T22:40:00Z; it is not substituted for the page's visible update date.
 - **Upcoming objectives:** No upcoming skills set or future effective date was displayed on the guide page during this review.
 - **Retirement or replacement:** No DP-300 retirement or exam-replacement notice was found on the certification page or in Microsoft's retired-certification page search on 2026-12-03. This records the result of that check, not a prediction about future status. The certification page does say that the legacy Learn practice assessment is no longer updated and recommends its newer assessment experience; that is an assessment notice, not an exam retirement.
 - **Practice assessment:** The existing catalog entry points to Microsoft's DP-300 assessment (`assessmentId=58`): <https://learn.microsoft.com/en-us/credentials/certifications/azure-database-administrator-associate/practice/assessment?assessment-type=practice&assessmentId=58&practice-assessment-type=certification>.
@@ -29,10 +29,10 @@ The primary domain counts are within the published ranges. The generated deck us
 | Official objective(s) | Card evidence |
 |---|---|
 | Recommend a database offering based on specific requirements | `PlanImplement/OfferingSelection` — `dp300-9f9d6c50b246` |
-| Choose an automated deployment method | `PlanImplement/AutomatedDeployment` — `dp300-28ece5271ed0` |
+| Choose an automated deployment method | `PlanImplement/AutomatedDeployment` — `dp300-d82ca078e8c8` |
 | Identify use cases for Azure Arc-enabled SQL services; identify use cases for Azure SQL Database in Microsoft Fabric | `PlanImplement/ArcAndFabricUseCases` — `dp300-4ff567d35fd8` |
 | Plan for table partitioning; recommend a database sharding solution; configure table partitioning | `PlanImplement/PartitioningAndSharding` — `dp300-34047f8340ed` |
-| Deploy database offerings on selected platforms; deploy hybrid SQL Server solutions; apply patches and updates for hybrid and IaaS deployment | `PlanImplement/PlatformDeploymentAndPatching` — `dp300-d281438d27ca` |
+| Deploy database offerings on selected platforms; deploy hybrid SQL Server solutions; apply patches and updates for hybrid and IaaS deployment | `PlanImplement/PlatformDeploymentAndPatching` — `dp300-fd604b6eaf06` |
 | Configure Azure SQL Database, Azure SQL Managed Instance, and SQL Server on Azure VMs for scale and performance; configure data compression | `PlanImplement/ScaleAndCompression` — `dp300-e4a8aaf7e5ce` |
 | Evaluate migration requirements and online/offline strategies; implement online/offline migration; implement a migration to Azure | `PlanImplement/MigrationStrategy` — `dp300-28d1563884f4` |
 | Implement a migration between Azure SQL services; implement Managed Instance database copy and move; troubleshoot a migration | `PlanImplement/MigrationBetweenServices` — `dp300-4500df0fed3c` |
@@ -41,10 +41,10 @@ The primary domain counts are within the published ranges. The generated deck us
 
 | Official objective(s) | Card evidence |
 |---|---|
-| Configure Microsoft Entra ID authentication for Azure SQL Database, Managed Instance, and SQL Server; configure authentication for SQL on Azure VMs and Managed Instance | `Secure/EntraAuthentication` — `dp300-6811f0451022` |
-| Configure security principals; create users from Microsoft Entra identities; configure database/object permissions using graphical tools; apply least privilege | `Secure/PrincipalsAndPermissions` — `dp300-8de1392ce521` |
+| Configure Microsoft Entra ID authentication for Azure SQL Database, Managed Instance, and SQL Server; configure authentication for SQL on Azure VMs and Managed Instance | `Secure/EntraAuthentication` — `dp300-39489bf4f49e` |
+| Configure security principals; create users from Microsoft Entra identities; configure database/object permissions using graphical tools; apply least privilege | `Secure/PrincipalsAndPermissions` — `dp300-bd81140b8a70` |
 | Troubleshoot authentication and authorization; manage authentication and authorization by using T-SQL | `Secure/TsqlAuthorizationTroubleshooting` — `dp300-eafbd53267d0` |
-| Implement TDE and object-level encryption; protect data in transit | `Secure/TdeAndObjectEncryption` — `dp300-790e2635f889` |
+| Implement TDE and object-level encryption; protect data in transit | `Secure/TdeAndObjectEncryption` — `dp300-bb4376ac3689` |
 | Implement Always Encrypted and Always Encrypted with secure enclaves | `Secure/AlwaysEncrypted` — `dp300-15912a5aab7b` |
 | Configure private links and service endpoints | `Secure/PrivateConnectivity` — `dp300-5f0ec135e083` |
 | Configure server- and database-level firewall rules | `Secure/FirewallRules` — `dp300-5864ae838dd2` |
@@ -54,15 +54,15 @@ The primary domain counts are within the published ranges. The generated deck us
 
 | Official objective(s) | Card evidence |
 |---|---|
-| Prepare an operational performance baseline; determine sources for metrics; interpret metrics | `MonitorOptimize/BaselineAndMetrics` — `dp300-09445dd25782` |
-| Configure and monitor activity/performance; monitor by using Database Watcher and Extended Events | `MonitorOptimize/WatcherAndEvents` — `dp300-9752e9bcbb4d` |
+| Prepare an operational performance baseline; determine sources for metrics; interpret metrics | `MonitorOptimize/BaselineAndMetrics` — `dp300-4bece3b5277a` |
+| Configure and monitor activity/performance; monitor by using Database Watcher and Extended Events | `MonitorOptimize/WatcherAndEvents` — `dp300-da36992e2c3b` |
 | Configure and monitor Query Store; monitor by using Intelligent Insights | `MonitorOptimize/QueryStoreAndInsights` — `dp300-d19bd7541210` |
-| Identify and resolve session blocking; identify performance issues using DMVs | `MonitorOptimize/BlockingAndDmv` — `dp300-d7d54d7db6c6` |
+| Identify and resolve session blocking; identify performance issues using DMVs | `MonitorOptimize/BlockingAndDmv` — `dp300-1449ef59f466` |
 | Identify and implement index changes; recommend query-construct modifications; review execution plans | `MonitorOptimize/QueryPlanAndIndexes` — `dp300-670a68d770db` |
 | Implement index maintenance, statistics maintenance, and database integrity checks | `MonitorOptimize/MaintenanceAndIntegrity` — `dp300-34e891093cfc` |
 | Configure automatic tuning and server settings for performance | `MonitorOptimize/AutomaticTuningAndIqP` — `dp300-d660d555bb00` |
 | Configure Resource Governor for performance | `MonitorOptimize/ResourceGovernor` — `dp300-eaf941837603` |
-| Implement database-scoped configuration; configure compute/storage scaling; identify IQP use cases | `MonitorOptimize/ScalingAndConfiguration` — `dp300-5ef8d390205a` |
+| Implement database-scoped configuration; configure compute/storage scaling; identify IQP use cases | `MonitorOptimize/ScalingAndConfiguration` — `dp300-3e594de5f30f` |
 
 ### Configure and manage automation of tasks
 
@@ -83,7 +83,7 @@ The primary domain counts are within the published ranges. The generated deck us
 | Recommend an HA/DR strategy based on RPO/RTO; evaluate hybrid and Azure-specific HA/DR; plan an HA/DR test | `HADR/StrategyAndTesting` — `dp300-df2a708a6764` |
 | Recommend a backup/restore strategy; perform native database backups and restores | `HADR/BackupRestoreStrategy` — `dp300-99b30d2a190d`; `HADR/NativeBackupRestoreTsql` — `dp300-c554999a44e7` |
 | Restore to a point in time; configure long-term retention | `HADR/PointInTimeAndRetention` — `dp300-6f1e1361c7e7` |
-| Back up/restore by using T-SQL; back up to and restore from cloud storage | `HADR/TsqlAndCloudBackup` — `dp300-499eed3ca663`; `HADR/NativeBackupRestoreTsql` — `dp300-c554999a44e7` |
+| Back up/restore by using T-SQL; back up to and restore from cloud storage | `HADR/TsqlAndCloudBackup` — `dp300-8e20ace89bbc`; `HADR/NativeBackupRestoreTsql` — `dp300-c554999a44e7` |
 | Configure active geo-replication and failover groups | `HADR/GeoReplicationAndFailoverGroups` — `dp300-ead89de17ef2` |
 | Configure Always On availability groups on Managed Instance and Azure VMs | `HADR/AvailabilityGroups` — `dp300-8261293cc24e` |
 | Configure Always On Failover Cluster Instances on Azure VMs and configure log shipping | `HADR/FciAndLogShipping` — `dp300-3df896a224bf` |
