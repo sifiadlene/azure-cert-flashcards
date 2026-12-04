@@ -1,6 +1,6 @@
 # Exam date report
 
-Official English study guides checked at **2026-12-04T16:21:03.316Z**. Covers **16 exams** with local flashcard decks.
+Official English study guides checked at **2026-12-04T21:17:58.932Z**. Covers **17 exams** with local flashcard decks.
 
 | Exam / official study guide | Latest generation date / source CSV | Guide last updated | Published objective-effective date(s) | Notes |
 | --- | --- | --- | --- | --- |
@@ -18,6 +18,7 @@ Official English study guides checked at **2026-12-04T16:21:03.316Z**. Covers **
 | [AZ-900](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900) - Microsoft Azure Fundamentals | [2026-04-02](flashcards/az900_flashcards_2026-04-02.csv) | 2026-06-22 | 2026-07-20 | - |
 | [DP-300](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-300) - Administering Microsoft Azure SQL Solutions | [2026-12-04](flashcards/dp300_flashcards_2026-12-04.csv) | 2026-10-30 | 2026-10-27 | - |
 | [DP-700](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-700) - Implementing Data Engineering Solutions Using Microsoft Fabric | [2026-09-04](flashcards/dp700_flashcards_2026-09-04.csv) | 2026-10-30 | Not stated | Objective-effective date not stated |
+| [DP-900](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-900) - Microsoft Azure Data Fundamentals | [2026-12-04](flashcards/dp900_flashcards_2026-12-04.csv) | 2026-11-13 | 2026-07-21 | - |
 | [GH-300](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/gh-300) - GitHub Copilot | [2026-08-28](flashcards/gh300_flashcards_2026-08-28.csv) | 2026-07-09 | 2026-08-07 | - |
 | [GH-900](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/gh-900) - GitHub Foundations | [2026-08-29](flashcards/gh900_flashcards_2026-08-29.csv) | 2026-02-19 | 2026-01 | Exact objective day not stated |
 

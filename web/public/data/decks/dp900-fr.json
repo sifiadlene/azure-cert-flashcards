@@ -1,0 +1,3050 @@
+{
+  "exam": {
+    "slug": "dp900",
+    "code": "DP-900",
+    "title": "Microsoft Azure Data Fundamentals",
+    "sourceFile": "dp900_flashcards_2026-12-04.csv",
+    "deckVersion": "2026-12-04",
+    "updatedOn": "2026-12-04",
+    "questionCount": 100,
+    "domains": [
+      "Analytics",
+      "CoreData",
+      "NonRelational",
+      "Relational"
+    ],
+    "topics": [
+      "AnalyticalStores",
+      "AnalyticalWorkloads",
+      "AnalyticsServices",
+      "AzureDataStores",
+      "AzureFiles",
+      "AzureSQL",
+      "BatchAndStreaming",
+      "BlobStorage",
+      "CosmosAPIs",
+      "CosmosDB",
+      "DataIngestion",
+      "DataModels",
+      "DataProcessing",
+      "DataRoles",
+      "DataStores",
+      "DatabaseObjects",
+      "FileFormats",
+      "Normalization",
+      "OpenSourceServices",
+      "PowerBI",
+      "RealTimeServices",
+      "RelationalConcepts",
+      "SQLStatements",
+      "SemiStructuredData",
+      "StructuredData",
+      "TableStorage",
+      "TransactionalWorkloads",
+      "UnstructuredData",
+      "Visualizations"
+    ]
+  },
+  "questions": [
+    {
+      "id": "dp900-1a13cecb0439",
+      "examSlug": "dp900",
+      "domain": "CoreData",
+      "topic": "StructuredData",
+      "tags": [
+        "DP-900",
+        "CoreData",
+        "StructuredData"
+      ],
+      "promptHtml": "Un détaillant stocke une ligne par commande dans un tableau avec des colonnes fixes et des types de données. Comment ces données sont-elles classifiées ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Données semi-structurées avec balises imbriquées"
+        },
+        {
+          "key": "B",
+          "label": "Données non structurées sans modèle"
+        },
+        {
+          "key": "C",
+          "label": "Données structurées dans un schéma défini"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Données structurées dans un schéma défini",
+      "rationaleHtml": "La table utilise une structure prédéfinie pour ses enregistrements.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/training/modules/explore-core-data-concepts/\">concepts de données de base</a>",
+      "extraHtml": "Les documents semi-structurés comportent des champs flexibles ; le contenu non structuré comme la vidéo ne correspond pas à un modèle tabulaire fixe."
+    },
+    {
+      "id": "dp900-5f6ba17366e6",
+      "examSlug": "dp900",
+      "domain": "CoreData",
+      "topic": "SemiStructuredData",
+      "tags": [
+        "DP-900",
+        "CoreData",
+        "SemiStructuredData"
+      ],
+      "promptHtml": "Une application reçoit des documents JSON dont les propriétés optionnelles diffèrent d’un enregistrement à l’autre. Quelle description leur convient le mieux ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Données de documents semi-structurées"
+        },
+        {
+          "key": "B",
+          "label": "Contenu média non structuré"
+        },
+        {
+          "key": "C",
+          "label": "Données relationnelles à schéma fixe"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Données de documents semi-structurées",
+      "rationaleHtml": "JSON utilise des propriétés et une structure nommées sans nécessiter de champs identiques dans chaque document.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/training/modules/explore-core-data-concepts/\">concepts de données de base</a>",
+      "extraHtml": "Une table relationnelle possède normalement un schéma de colonnes défini ; les fichiers média n’exposent pas nécessairement des propriétés nommées."
+    },
+    {
+      "id": "dp900-961e67c54dfd",
+      "examSlug": "dp900",
+      "domain": "CoreData",
+      "topic": "UnstructuredData",
+      "tags": [
+        "DP-900",
+        "CoreData",
+        "UnstructuredData"
+      ],
+      "promptHtml": "Une organisation conserve des enregistrements audio bruts pour une transcription ultérieure. Quel type de données sont ces enregistrements ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Données de transaction tabulaires"
+        },
+        {
+          "key": "B",
+          "label": "Enregistrements de documents balisés"
+        },
+        {
+          "key": "C",
+          "label": "Données médias non structurées"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Données médias non structurées",
+      "rationaleHtml": "Le contenu audio n’est pas naturellement organisé en lignes et colonnes.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/training/modules/explore-core-data-concepts/\">concepts de données de base</a>",
+      "extraHtml": "Les métadonnées concernant un fichier audio peuvent être structurées même lorsque le contenu audio lui-même est non structuré."
+    },
+    {
+      "id": "dp900-80d8b8e7a374",
+      "examSlug": "dp900",
+      "domain": "CoreData",
+      "topic": "FileFormats",
+      "tags": [
+        "DP-900",
+        "CoreData",
+        "FileFormats"
+      ],
+      "promptHtml": "Un développeur a besoin d’un format texte portable pour un tableau type feuille de calcul avec un enregistrement par ligne. Quel format convient le mieux ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "JSON avec objets imbriqués"
+        },
+        {
+          "key": "B",
+          "label": "XML avec structures imbriquées"
+        },
+        {
+          "key": "C",
+          "label": "CSV avec champs délimités"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "CSV avec champs délimités",
+      "rationaleHtml": "CSV représente les enregistrements tabulaires sous forme de champs de texte délimités.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/training/modules/explore-core-data-concepts/\">concepts de données de base</a>",
+      "extraHtml": "JSON et XML peuvent représenter des structures imbriquées, tandis que CSV est bien adapté à l’échange tabulaire plat."
+    },
+    {
+      "id": "dp900-85f550d26e57",
+      "examSlug": "dp900",
+      "domain": "CoreData",
+      "topic": "FileFormats",
+      "tags": [
+        "DP-900",
+        "CoreData",
+        "FileFormats"
+      ],
+      "promptHtml": "Un service échange des objets imbriqués et des tableaux sous forme de texte lisible par l’humain. Quel format supporte directement cette structure ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "JSON avec propriétés nommées"
+        },
+        {
+          "key": "B",
+          "label": "CSV avec enregistrements plats"
+        },
+        {
+          "key": "C",
+          "label": "Parquet avec blocs de colonnes"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "JSON avec propriétés nommées",
+      "rationaleHtml": "JSON représente des objets imbriqués et des tableaux à l’aide du texte.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/training/modules/explore-core-data-concepts/\">concepts de données de base</a>",
+      "extraHtml": "CSV est adapté aux enregistrements plats ; Parquet est un format binaire columnaire optimisé pour le traitement analytique."
+    },
+    {
+      "id": "dp900-376e1e24bcd8",
+      "examSlug": "dp900",
+      "domain": "CoreData",
+      "topic": "FileFormats",
+      "tags": [
+        "DP-900",
+        "CoreData",
+        "FileFormats"
+      ],
+      "promptHtml": "Une requête de type data lake ne lit que trois colonnes provenant de fichiers très larges. Quel format est conçu pour des lectures axées sur colonnes efficaces ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Documents texte JSON"
+        },
+        {
+          "key": "B",
+          "label": "Enregistrements délimités par CSV"
+        },
+        {
+          "key": "C",
+          "label": "Fichiers à colonnes en parquet"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Fichiers à colonnes en parquet",
+      "rationaleHtml": "Parquet stocke les données par colonne afin que les lecteurs analytiques puissent éviter les colonnes sans lien.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/architecture/data-guide/big-data/\">Architectures de big data</a>",
+      "extraHtml": "CSV et JSON sont souvent pratiques pour l’échange, mais nécessitent généralement de lire davantage chaque enregistrement."
+    },
+    {
+      "id": "dp900-69c22e398258",
+      "examSlug": "dp900",
+      "domain": "CoreData",
+      "topic": "FileFormats",
+      "tags": [
+        "DP-900",
+        "CoreData",
+        "FileFormats"
+      ],
+      "promptHtml": "Une équipe doit échanger des enregistrements dans un format binaire basé sur des lignes avec un schéma associé. Quel format doit-elle envisager ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Enregistrements textes encodés en JSON"
+        },
+        {
+          "key": "B",
+          "label": "Fichiers à colonnes en parquet"
+        },
+        {
+          "key": "C",
+          "label": "Enregistrements sérialisés d’Avro"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Enregistrements sérialisés d’Avro",
+      "rationaleHtml": "Avro utilise un schéma pour sérialiser les enregistrements et est couramment utilisé pour l’échange de données.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/architecture/data-guide/big-data/\">Architectures de big data</a>",
+      "extraHtml": "Parquet privilégie l’analytique orientée colonnes ; JSON est basé sur le texte plutôt qu’un format de sérialisation binaire basé sur des lignes."
+    },
+    {
+      "id": "dp900-05be63aa96ff",
+      "examSlug": "dp900",
+      "domain": "CoreData",
+      "topic": "DataStores",
+      "tags": [
+        "DP-900",
+        "CoreData",
+        "DataStores"
+      ],
+      "promptHtml": "Une banque doit faire respecter les relations entre les clients et les comptes et les interroger avec SQL. Quel magasin de données est le plus adapté ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Une base de données de documents"
+        },
+        {
+          "key": "B",
+          "label": "Une base de données relationnelle"
+        },
+        {
+          "key": "C",
+          "label": "Un compte de stockage d’objets"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Une base de données relationnelle",
+      "rationaleHtml": "Les bases de données relationnelles organisent les données associées dans des tables et supportent les requêtes SQL.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/training/modules/explore-relational-data-offerings/\">Relational data on Azure</a>",
+      "extraHtml": "Les magasins de documents et d’objets servent des modèles d’accès différents et ne fournissent pas intrinsèquement le même modèle de table relationnelle."
+    },
+    {
+      "id": "dp900-b53f31be7a7d",
+      "examSlug": "dp900",
+      "domain": "CoreData",
+      "topic": "DataStores",
+      "tags": [
+        "DP-900",
+        "CoreData",
+        "DataStores"
+      ],
+      "promptHtml": "Un catalogue de produits nécessite des éléments imbriqués avec des attributs qui varient selon le produit. Quel modèle correspond le mieux à cette exigence ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Tables du registre relationnel"
+        },
+        {
+          "key": "B",
+          "label": "Fichiers texte à largeur fixe"
+        },
+        {
+          "key": "C",
+          "label": "Documents JSON flexibles"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Documents JSON flexibles",
+      "rationaleHtml": "Les bases de données de documents peuvent stocker des enregistrements imbriqués avec des propriétés variées.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/cosmos-db/overview\">Azure Cosmos DB for NoSQL</a>",
+      "extraHtml": "Un fichier à largeur fixe impose une mise en page rigide ; les tables relationnelles peuvent modéliser les données mais ne sont pas les plus adaptées aux documents flexibles."
+    },
+    {
+      "id": "dp900-8d3c2b614915",
+      "examSlug": "dp900",
+      "domain": "CoreData",
+      "topic": "DataStores",
+      "tags": [
+        "DP-900",
+        "CoreData",
+        "DataStores"
+      ],
+      "promptHtml": "Une application web récupère un panier d’achat par son ID unique de panier sans interroger les champs individuels. Quel modèle de magasin correspond à ce schéma d’accès ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Base de données de parcours de graphes"
+        },
+        {
+          "key": "B",
+          "label": "Recherche de magasin clé-valeur"
+        },
+        {
+          "key": "C",
+          "label": "Magasin analytique en colonne"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Recherche de magasin clé-valeur",
+      "rationaleHtml": "Un magasin clé-valeur récupère une valeur par sa clé.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/architecture/guide/technology-choices/data-store-overview\">Modèles de magasin de données</a>",
+      "extraHtml": "Les bases de données graphiques mettent l’accent sur les relations ; les magasins columnaires sont optimisés pour les analyses analytiques."
+    },
+    {
+      "id": "dp900-d05c23585299",
+      "examSlug": "dp900",
+      "domain": "CoreData",
+      "topic": "DataStores",
+      "tags": [
+        "DP-900",
+        "CoreData",
+        "DataStores"
+      ],
+      "promptHtml": "Une application sociale doit traverser les connexions entre les personnes et leurs amis. Quel modèle de données est conçu autour des nœuds et des arêtes ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Modèle de base de données graphique"
+        },
+        {
+          "key": "B",
+          "label": "Format de fichier tabulaire"
+        },
+        {
+          "key": "C",
+          "label": "Modèle de données clé-valeur"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Modèle de base de données graphique",
+      "rationaleHtml": "Un graphe représente les entités comme sommets et les relations comme arêtes.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/cosmos-db/gremlin/introduction\">Azure Cosmos DB for Gremlin</a>",
+      "extraHtml": "Les magasins clé-valeur récupèrent les valeurs par clé ; les fichiers tabulaires ne permettent pas de parcourir nativement les graphes."
+    },
+    {
+      "id": "dp900-44a45a05ad1a",
+      "examSlug": "dp900",
+      "domain": "CoreData",
+      "topic": "DataStores",
+      "tags": [
+        "DP-900",
+        "CoreData",
+        "DataStores"
+      ],
+      "promptHtml": "Un système collecte des enregistrements comportant de nombreuses propriétés optionnelles et les interroge par une clé de partition et une clé de ligne. Quel modèle convient le mieux ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Tables de lignes relationnelles"
+        },
+        {
+          "key": "B",
+          "label": "Blobs de stockage d’objets"
+        },
+        {
+          "key": "C",
+          "label": "Entités à attribut clé"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Entités à attribut clé",
+      "rationaleHtml": "Un magasin clé-attribut peut contenir des entités aux propriétés variables identifiées par des clés.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/storage/tables/table-storage-overview\">Azure Table storage</a>",
+      "extraHtml": "Les tables relationnelles partagent généralement un schéma défini ; les blobs stockent des objets plutôt que des entités adressables par clé possédant des propriétés."
+    },
+    {
+      "id": "dp900-2d41e988f425",
+      "examSlug": "dp900",
+      "domain": "CoreData",
+      "topic": "AzureDataStores",
+      "tags": [
+        "DP-900",
+        "CoreData",
+        "AzureDataStores"
+      ],
+      "promptHtml": "Une entreprise a besoin d’un stockage peu coûteux pour les images brutes d’application accessibles sous forme d’objets via HTTP. Quel service Azure doit-elle évaluer ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Stockage Azure Table"
+        },
+        {
+          "key": "B",
+          "label": "Azure Blob Storage"
+        },
+        {
+          "key": "C",
+          "label": "Azure SQL Database"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Azure Blob Storage",
+      "rationaleHtml": "Blob Storage est conçu pour stocker des données d’objets non structurées telles que des images.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/storage/blobs/storage-blobs-introduction\">Azure Blob Storage</a>",
+      "extraHtml": "SQL Database stocke les données relationnelles ; Le stockage de table contient des entités NoSQL plutôt que des objets multimédia volumineux."
+    },
+    {
+      "id": "dp900-0217432917e9",
+      "examSlug": "dp900",
+      "domain": "CoreData",
+      "topic": "AzureDataStores",
+      "tags": [
+        "DP-900",
+        "CoreData",
+        "AzureDataStores"
+      ],
+      "promptHtml": "Une application a besoin d’enregistrements JSON distribués globalement et d’un accès aux documents à faible latence. Quel magasin de données Azure est le plus approprié ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Azure Blob archive tier"
+        },
+        {
+          "key": "B",
+          "label": "Azure Cosmos DB for NoSQL"
+        },
+        {
+          "key": "C",
+          "label": "Partages Azure Files SMB"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Azure Cosmos DB for NoSQL",
+      "rationaleHtml": "Cosmos DB pour NoSQL fournit une base de données de documents globalement distribuée.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/cosmos-db/overview\">Azure Cosmos DB for NoSQL</a>",
+      "extraHtml": "Azure Files expose les partages de fichiers ; les blobs de niveau archive sont destinés aux objets rarement consultés plutôt qu’aux requêtes de documents à faible latence."
+    },
+    {
+      "id": "dp900-890e8eaa5afa",
+      "examSlug": "dp900",
+      "domain": "CoreData",
+      "topic": "TransactionalWorkloads",
+      "tags": [
+        "DP-900",
+        "CoreData",
+        "TransactionalWorkloads"
+      ],
+      "promptHtml": "Un système de paiement enregistre les achats individuels et met à jour immédiatement l’inventaire. Quelle charge de travail exécute-t-il principalement ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Charge de travail transactionnelle"
+        },
+        {
+          "key": "B",
+          "label": "Charge de travail d’analyse historique"
+        },
+        {
+          "key": "C",
+          "label": "Charge de travail de rapports batch"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Charge de travail transactionnelle",
+      "rationaleHtml": "Les systèmes transactionnels traitent les changements opérationnels individuels tels que les achats.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/architecture/data-guide/relational-data/online-transaction-processing\">Traitement des transactions en ligne</a>",
+      "extraHtml": "L’analyse résume généralement les données sur de nombreux enregistrements ; c’est différent du traitement de chaque achat au fur et à mesure qu’il se produit."
+    },
+    {
+      "id": "dp900-e3d586197d22",
+      "examSlug": "dp900",
+      "domain": "CoreData",
+      "topic": "AnalyticalWorkloads",
+      "tags": [
+        "DP-900",
+        "CoreData",
+        "AnalyticalWorkloads"
+      ],
+      "promptHtml": "Une équipe de reporting agrège plusieurs années de ventes par région pour identifier les tendances. Quelle charge de travail est-ce ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Charge de travail de recherche opérationnelle"
+        },
+        {
+          "key": "B",
+          "label": "Charge de travail de reporting analytique"
+        },
+        {
+          "key": "C",
+          "label": "Charge de travail des commandes transactionnelles"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Charge de travail de reporting analytique",
+      "rationaleHtml": "Les charges de travail analytiques interrogent et agrégent les données historiques pour soutenir les décisions.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/architecture/data-guide/relational-data/online-analytical-processing\">traitement analytique en ligne</a>",
+      "extraHtml": "Le traitement des transactions est optimisé pour les changements opérationnels fréquents plutôt que pour de grands résumés historiques."
+    },
+    {
+      "id": "dp900-b98cf6063552",
+      "examSlug": "dp900",
+      "domain": "CoreData",
+      "topic": "TransactionalWorkloads",
+      "tags": [
+        "DP-900",
+        "CoreData",
+        "TransactionalWorkloads"
+      ],
+      "promptHtml": "Un paiement transfère de l’argent entre deux comptes. Si l’une des mises à jour du compte échoue, toute l’opération doit être annulée. Quel bien est requis ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Duplique de données"
+        },
+        {
+          "key": "B",
+          "label": "Atomicité de la transaction"
+        },
+        {
+          "key": "C",
+          "label": "Agrégation finale"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Atomicité de la transaction",
+      "rationaleHtml": "L’atomicité fait que les modifications de la transaction réussissent ou échouent ensemble.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/architecture/data-guide/relational-data/online-transaction-processing\">Traitement des transactions en ligne</a>",
+      "extraHtml": "L’atomicité se distingue du simple fait de dupliquer des données ou d’agréger des événements ultérieurement."
+    },
+    {
+      "id": "dp900-27f7783f6208",
+      "examSlug": "dp900",
+      "domain": "CoreData",
+      "topic": "AnalyticalWorkloads",
+      "tags": [
+        "DP-900",
+        "CoreData",
+        "AnalyticalWorkloads"
+      ],
+      "promptHtml": "Une organisation sépare son système de commandes en direct des requêtes de rapport à grande envergure. Quel est le principal avantage ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Cela supprime le besoin de sécurité des données"
+        },
+        {
+          "key": "B",
+          "label": "Cela transforme chaque rapport en transaction"
+        },
+        {
+          "key": "C",
+          "label": "Il réduit la charge de reporting sur les opérations"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Il réduit la charge de reporting sur les opérations",
+      "rationaleHtml": "Séparer les requêtes analytiques peut protéger le système opérationnel contre des charges de travail lourdes de rapports.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/architecture/data-guide/relational-data/online-analytical-processing\">traitement analytique en ligne</a>",
+      "extraHtml": "Le magasin de reporting a toujours besoin de sécurité et d’un moyen de recevoir les données actuelles ; les systèmes séparés n’éliminent pas ces responsabilités."
+    },
+    {
+      "id": "dp900-1baeb899a4e0",
+      "examSlug": "dp900",
+      "domain": "CoreData",
+      "topic": "DataRoles",
+      "tags": [
+        "DP-900",
+        "CoreData",
+        "DataRoles"
+      ],
+      "promptHtml": "Quel professionnel des données est principalement responsable des contrôles d’accès aux bases de données, des sauvegardes et de la restauration ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Administrateur de base de données"
+        },
+        {
+          "key": "B",
+          "label": "Analyste de données métier"
+        },
+        {
+          "key": "C",
+          "label": "Concepteur de visualisation"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Administrateur de base de données",
+      "rationaleHtml": "Les administrateurs de bases de données gèrent l’état opérationnel, l’accès et la récupération des systèmes de base de données.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/training/modules/explore-core-data-concepts/\">concepts de données de base</a>",
+      "extraHtml": "Les analystes interprètent les données et communiquent les résultats ; les administrateurs de bases de données assurent la gestion de la plateforme de base de données et sa disponibilité."
+    },
+    {
+      "id": "dp900-b049e6255979",
+      "examSlug": "dp900",
+      "domain": "CoreData",
+      "topic": "DataRoles",
+      "tags": [
+        "DP-900",
+        "CoreData",
+        "DataRoles"
+      ],
+      "promptHtml": "Une équipe a besoin de pipelines qui intèrent, transforment et livrent des données pour l’analyse. Quel rôle construit principalement ces pipelines ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Analyste métier"
+        },
+        {
+          "key": "B",
+          "label": "Utilisateur final de la base de données"
+        },
+        {
+          "key": "C",
+          "label": "Ingénieur des données"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Ingénieur des données",
+      "rationaleHtml": "Les ingénieurs de données construisent et maintiennent les systèmes qui déplacent et préparent les données.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/training/modules/explore-core-data-concepts/\">concepts de données de base</a>",
+      "extraHtml": "Les analystes consomment les données préparées pour obtenir des informations ; les administrateurs de bases de données se concentrent sur les opérations et la sécurité des bases de données."
+    },
+    {
+      "id": "dp900-0f0653e1e8a1",
+      "examSlug": "dp900",
+      "domain": "CoreData",
+      "topic": "DataRoles",
+      "tags": [
+        "DP-900",
+        "CoreData",
+        "DataRoles"
+      ],
+      "promptHtml": "Une entreprise souhaite un professionnel pour interpréter les tendances et communiquer les résultats via des tableaux de bord. Quel poste correspond le mieux ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Analyste de données métier"
+        },
+        {
+          "key": "B",
+          "label": "Administrateur de base de données"
+        },
+        {
+          "key": "C",
+          "label": "Ingénieur pipeline de données"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Analyste de données métier",
+      "rationaleHtml": "Les analystes de données analysent les données et présentent des analyses aux décideurs.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/training/modules/explore-core-data-concepts/\">concepts de données de base</a>",
+      "extraHtml": "Les ingénieurs préparent les données et les pipelines ; les administrateurs tiennent les bases de données plutôt que d’interpréter principalement les tendances métier."
+    },
+    {
+      "id": "dp900-3ad0ae8874df",
+      "examSlug": "dp900",
+      "domain": "CoreData",
+      "topic": "StructuredData",
+      "tags": [
+        "DP-900",
+        "CoreData",
+        "StructuredData"
+      ],
+      "promptHtml": "Une base de données comporte des tables avec des colonnes saisies de manière cohérente et une ligne par client. Quelle caractéristique rend les données structurées ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Un flux vidéo arbitraire"
+        },
+        {
+          "key": "B",
+          "label": "Un schéma tabulaire prédéfini"
+        },
+        {
+          "key": "C",
+          "label": "Un ensemble variable de champs JSON"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Un schéma tabulaire prédéfini",
+      "rationaleHtml": "Les données structurées suivent un schéma organisé tel que des colonnes typées nommées.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/training/modules/explore-core-data-concepts/\">concepts de données de base</a>",
+      "extraHtml": "JSON peut être semi-structuré ; la vidéo est généralement non structurée malgré les métadonnées associées."
+    },
+    {
+      "id": "dp900-d1c4f76277bf",
+      "examSlug": "dp900",
+      "domain": "CoreData",
+      "topic": "SemiStructuredData",
+      "tags": [
+        "DP-900",
+        "CoreData",
+        "SemiStructuredData"
+      ],
+      "promptHtml": "Un ensemble de fichiers XML inclut des éléments et des attributs imbriqués mais n’utilise pas de disposition de tableau fixe. Comment le contenu doit-il être classé ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Données d’image non structurées"
+        },
+        {
+          "key": "B",
+          "label": "Données semi-structurées"
+        },
+        {
+          "key": "C",
+          "label": "Données strictement tabulaires"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Données semi-structurées",
+      "rationaleHtml": "Les balises XML fournissent la structure même lorsque le contenu n’est pas stocké dans des tables relationnelles.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/training/modules/explore-core-data-concepts/\">concepts de données de base</a>",
+      "extraHtml": "La présence de balises rend le XML structuré d’une certaine manière, mais ne fait pas du fichier une table relationnelle fixe."
+    },
+    {
+      "id": "dp900-ee676bf5eb69",
+      "examSlug": "dp900",
+      "domain": "CoreData",
+      "topic": "UnstructuredData",
+      "tags": [
+        "DP-900",
+        "CoreData",
+        "UnstructuredData"
+      ],
+      "promptHtml": "Une équipe de recherche médicale stocke les scans aux côtés des identifiants patients indexés séparément. Qu’est-ce qui décrit les images d’analyse elles-mêmes ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Contenu d’image non structuré"
+        },
+        {
+          "key": "B",
+          "label": "Lignes de table relationnelle"
+        },
+        {
+          "key": "C",
+          "label": "Attributs du document JSON"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Contenu d’image non structuré",
+      "rationaleHtml": "Les images sont du contenu non structuré même si leurs métadonnées sont organisées dans une base de données.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/training/modules/explore-core-data-concepts/\">concepts de données de base</a>",
+      "extraHtml": "La classification des données peut différer entre le contenu d’un fichier et les métadonnées structurées utilisées pour le trouver."
+    },
+    {
+      "id": "dp900-652fd4a943c6",
+      "examSlug": "dp900",
+      "domain": "CoreData",
+      "topic": "DataRoles",
+      "tags": [
+        "DP-900",
+        "CoreData",
+        "DataRoles"
+      ],
+      "promptHtml": "Un ingénieur des données est chargé de préparer des fichiers provenant de plusieurs systèmes pour le reporting en aval. Quelle activité fait partie de ce rôle ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Transformation et chargement des données"
+        },
+        {
+          "key": "B",
+          "label": "Remplacement de chaque sauvegarde de base de données"
+        },
+        {
+          "key": "C",
+          "label": "Approbation de toutes les décisions commerciales"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Transformation et chargement des données",
+      "rationaleHtml": "Préparer et déplacer les données vers des archives analytiques utilisables est une responsabilité en ingénierie des données.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/training/modules/explore-core-data-concepts/\">concepts de données de base</a>",
+      "extraHtml": "La propriété des décisions d’entreprise et l’administration de sauvegarde de bases de données sont des responsabilités distinctes."
+    },
+    {
+      "id": "dp900-24d2186b0a64",
+      "examSlug": "dp900",
+      "domain": "CoreData",
+      "topic": "SemiStructuredData",
+      "tags": [
+        "DP-900",
+        "CoreData",
+        "SemiStructuredData"
+      ],
+      "promptHtml": "Un analyste a besoin d’un identifiant cohérent pour chaque événement avant de combiner des ensembles de données. Quelle caractéristique distingue les enregistrements semi-structurés des supports bruts arbitraires ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Chaque enregistrement possède des colonnes identiques"
+        },
+        {
+          "key": "B",
+          "label": "Les enregistrements nécessitent une clé primaire SQL"
+        },
+        {
+          "key": "C",
+          "label": "Les enregistrements peuvent contenir des champs nommés"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Les enregistrements peuvent contenir des champs nommés",
+      "rationaleHtml": "Les données semi-structurées peuvent exposer des propriétés nommées même lorsque les enregistrements diffèrent de forme.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/training/modules/explore-core-data-concepts/\">concepts de données de base</a>",
+      "extraHtml": "Les champs nommés ne nécessitent pas de schéma fixe ni de clé primaire relationnelle."
+    },
+    {
+      "id": "dp900-a88ba21f0c8e",
+      "examSlug": "dp900",
+      "domain": "CoreData",
+      "topic": "TransactionalWorkloads",
+      "tags": [
+        "DP-900",
+        "CoreData",
+        "TransactionalWorkloads"
+      ],
+      "promptHtml": "Une base de données de point de vente gère de nombreuses petites insertions et mises à jour simultanées. Quel objectif de conception est le plus caractéristique de cette charge de travail ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Valider les transactions opérationnelles courtes"
+        },
+        {
+          "key": "B",
+          "label": "Afficher les rapports agrégés de tendances"
+        },
+        {
+          "key": "C",
+          "label": "Numérisez des années de documents archivés"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Valider les transactions opérationnelles courtes",
+      "rationaleHtml": "Les charges de travail OLTP gèrent généralement de nombreuses transactions courtes qui lisent ou modifient les données actuelles.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/architecture/data-guide/relational-data/online-transaction-processing\">Traitement des transactions en ligne</a>",
+      "extraHtml": "Les grands scans historiques et les rapports de tendance sont plus typiques du traitement analytique."
+    },
+    {
+      "id": "dp900-fad5ecb4ff00",
+      "examSlug": "dp900",
+      "domain": "CoreData",
+      "topic": "AnalyticalWorkloads",
+      "tags": [
+        "DP-900",
+        "CoreData",
+        "AnalyticalWorkloads"
+      ],
+      "promptHtml": "Un analyste compare les ventes moyennes selon les mois et les régions. Quelle opération est typique de cette charge de travail ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Agrégation des archives historiques"
+        },
+        {
+          "key": "B",
+          "label": "Verrouillage d’une ligne d’inventaire en cours"
+        },
+        {
+          "key": "C",
+          "label": "Validation d’une mise à jour de commande unique"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Agrégation des archives historiques",
+      "rationaleHtml": "Les requêtes analytiques regroupent et résument souvent de grands volumes de documents historiques.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/architecture/data-guide/relational-data/online-analytical-processing\">traitement analytique en ligne</a>",
+      "extraHtml": "Les mises à jour sur une seule ligne et les blocages courts sont typiques du traitement des transactions."
+    },
+    {
+      "id": "dp900-522a4138cfdd",
+      "examSlug": "dp900",
+      "domain": "CoreData",
+      "topic": "DataRoles",
+      "tags": [
+        "DP-900",
+        "CoreData",
+        "DataRoles"
+      ],
+      "promptHtml": "Une équipe doit restaurer une base de données après suppression accidentelle. Quel spécialiste planifie et teste normalement le processus de restauration ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Consommateur de rapports de données"
+        },
+        {
+          "key": "B",
+          "label": "Administrateur de base de données"
+        },
+        {
+          "key": "C",
+          "label": "Concepteur de tableaux de bord"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Administrateur de base de données",
+      "rationaleHtml": "La planification de la sauvegarde et de la restauration sont des tâches clés d’administration de la base de données.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/training/modules/explore-core-data-concepts/\">concepts de données de base</a>",
+      "extraHtml": "Les auteurs de tableau de bord et les visualiseurs de rapports utilisent les données mais ne possèdent normalement pas la récupération de la base de données."
+    },
+    {
+      "id": "dp900-c764937b155f",
+      "examSlug": "dp900",
+      "domain": "Relational",
+      "topic": "RelationalConcepts",
+      "tags": [
+        "DP-900",
+        "Relational",
+        "RelationalConcepts"
+      ],
+      "promptHtml": "Un système d’inventaire stocke les produits en lignes et décrit chaque produit à l’aide de colonnes nommées. Quel objet relationnel détient ces enregistrements ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Une table de base de données"
+        },
+        {
+          "key": "B",
+          "label": "Une procédure stockée"
+        },
+        {
+          "key": "C",
+          "label": "Une vue de base de données"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Une table de base de données",
+      "rationaleHtml": "Une table relationnelle organise les données en lignes et colonnes.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/training/modules/explore-relational-data-offerings/\">Relational data on Azure</a>",
+      "extraHtml": "Les vues exposent les résultats des requêtes et les procédures stockées contiennent des instructions exécutables ; ni la table sous-jacente elle-même."
+    },
+    {
+      "id": "dp900-7f1699680f85",
+      "examSlug": "dp900",
+      "domain": "Relational",
+      "topic": "RelationalConcepts",
+      "tags": [
+        "DP-900",
+        "Relational",
+        "RelationalConcepts"
+      ],
+      "promptHtml": "Chaque ligne client nécessite un identifiant unique non nul. Quelle contrainte de base de données remplit ce rôle ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Une définition de vue ordinaire"
+        },
+        {
+          "key": "B",
+          "label": "Contrainte de clé primaire"
+        },
+        {
+          "key": "C",
+          "label": "Une colonne de texte annulable"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Contrainte de clé primaire",
+      "rationaleHtml": "Une clé primaire identifie de manière unique chaque ligne et ne peut pas contenir de valeurs nulles.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/sql/relational-databases/tables/primary-and-foreign-key-constraints\">clés primaires et étrangères</a>",
+      "extraHtml": "Une colonne nullable ne garantit pas l’identité ; une vue est une requête stockée plutôt qu’un identifiant de ligne."
+    },
+    {
+      "id": "dp900-1a007da18a7d",
+      "examSlug": "dp900",
+      "domain": "Relational",
+      "topic": "RelationalConcepts",
+      "tags": [
+        "DP-900",
+        "Relational",
+        "RelationalConcepts"
+      ],
+      "promptHtml": "Une ligne de commande fait référence à son client dans un tableau séparé. Quelle contrainte peut imposer l’existence du client référencé ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Une contrainte de clé étrangère"
+        },
+        {
+          "key": "B",
+          "label": "Un ordre de tri séparé"
+        },
+        {
+          "key": "C",
+          "label": "Un nom de vue de base de données"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Une contrainte de clé étrangère",
+      "rationaleHtml": "Une clé étrangère peut renforcer une relation avec une clé référencée dans une autre table.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/sql/relational-databases/tables/primary-and-foreign-key-constraints\">clés primaires et étrangères</a>",
+      "extraHtml": "Trier, changements, présenter et nommer une vue ne garantit pas l’intégrité référentielle."
+    },
+    {
+      "id": "dp900-1d817a654240",
+      "examSlug": "dp900",
+      "domain": "Relational",
+      "topic": "Normalization",
+      "tags": [
+        "DP-900",
+        "Relational",
+        "Normalization"
+      ],
+      "promptHtml": "Une adresse client est répétée sur de nombreuses lignes de commande et devient incohérente après modifications. Quelle approche de conception réduit cette duplication ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Normaliser les tables associées"
+        },
+        {
+          "key": "B",
+          "label": "Exporter les commandes vers des fichiers texte"
+        },
+        {
+          "key": "C",
+          "label": "Ajouter davantage de colonnes en double"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Normaliser les tables associées",
+      "rationaleHtml": "La normalisation organise les faits liés en tables afin de réduire les répétitions inutiles et les anomalies de mise à jour.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/office/troubleshoot/access/database-normalization-description\">Notions de base sur la normalisation des bases de données</a>",
+      "extraHtml": "Dupliquer les champs peut augmenter les anomalies de mise à jour ; l’exportation de données ne corrige pas la conception sous-jacente."
+    },
+    {
+      "id": "dp900-b309c4f7e595",
+      "examSlug": "dp900",
+      "domain": "Relational",
+      "topic": "Normalization",
+      "tags": [
+        "DP-900",
+        "Relational",
+        "Normalization"
+      ],
+      "promptHtml": "Un design stocke les détails du client une fois dans une table client et fait référence à ce client à partir des commandes. Pourquoi est-ce utile ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Cela réduit les faits clients répétés"
+        },
+        {
+          "key": "B",
+          "label": "Il empêche toutes les requêtes de base de données"
+        },
+        {
+          "key": "C",
+          "label": "Cela supprime le besoin de touches"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Cela réduit les faits clients répétés",
+      "rationaleHtml": "La séparation des entités liées peut réduire la redondance lorsque plusieurs commandes partagent un client.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/office/troubleshoot/access/database-normalization-description\">Notions de base sur la normalisation des bases de données</a>",
+      "extraHtml": "Des clés sont toujours nécessaires pour relier les tableaux, et les requêtes peuvent joindre les enregistrements associés."
+    },
+    {
+      "id": "dp900-1090cf01538f",
+      "examSlug": "dp900",
+      "domain": "Relational",
+      "topic": "SQLStatements",
+      "tags": [
+        "DP-900",
+        "Relational",
+        "SQLStatements"
+      ],
+      "promptHtml": "Un analyste doit récupérer les noms des produits à partir d’une table sans modifier les données. Quelle instruction SQL doit-il utiliser ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "SUPPRIMER du tableau"
+        },
+        {
+          "key": "B",
+          "label": "METTEZ À JOUR les lignes du tableau"
+        },
+        {
+          "key": "C",
+          "label": "SELECT à partir du tableau"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "SELECT à partir du tableau",
+      "rationaleHtml": "SELECT récupère les données d’une ou plusieurs sources.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/sql/t-sql/queries/select-transact-sql\">instruction SELECT</a>",
+      "extraHtml": "DELETE supprime les lignes et UPDATE modifie les lignes existantes ; SELECT les lit."
+    },
+    {
+      "id": "dp900-70aee1832733",
+      "examSlug": "dp900",
+      "domain": "Relational",
+      "topic": "SQLStatements",
+      "tags": [
+        "DP-900",
+        "Relational",
+        "SQLStatements"
+      ],
+      "promptHtml": "Un rapport ne doit retourner que les commandes pour un client sélectionné. Quelle clause SQL filtre les lignes avant leur retour ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "WHERE pour le filtrage"
+        },
+        {
+          "key": "B",
+          "label": "GROUP BY pour le regroupement"
+        },
+        {
+          "key": "C",
+          "label": "ORDER BY pour le tri"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "WHERE pour le filtrage",
+      "rationaleHtml": "WHERE restreint les lignes à l’aide d’une condition de recherche.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/sql/t-sql/queries/where-transact-sql\">clause WHERE</a>",
+      "extraHtml": "ORDER BY trie les résultats ; GROUP BY regroupe les lignes pour l’agrégation plutôt que de filtrer les lignes source individuelles."
+    },
+    {
+      "id": "dp900-b51087a7112a",
+      "examSlug": "dp900",
+      "domain": "Relational",
+      "topic": "SQLStatements",
+      "tags": [
+        "DP-900",
+        "Relational",
+        "SQLStatements"
+      ],
+      "promptHtml": "Un rapport doit afficher chaque commande avec le nom de son client provenant de deux tables liées. Quelle opération SQL combine les lignes correspondantes ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "MODIFIER les définitions des colonnes"
+        },
+        {
+          "key": "B",
+          "label": "SUPPRIMER des deux tables"
+        },
+        {
+          "key": "C",
+          "label": "JOIN sur les touches associées"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "JOIN sur les touches associées",
+      "rationaleHtml": "Une jonction combine des lignes apparentées provenant de plusieurs tables en fonction d’une condition.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/sql/relational-databases/performance/joins\">Jointures SQL</a>",
+      "extraHtml": "DELETE supprime les données et ALTER modifie la définition d’un objet ; aucun des deux ne récupère les données correspondantes de deux tableaux."
+    },
+    {
+      "id": "dp900-03b7025a421e",
+      "examSlug": "dp900",
+      "domain": "Relational",
+      "topic": "SQLStatements",
+      "tags": [
+        "DP-900",
+        "Relational",
+        "SQLStatements"
+      ],
+      "promptHtml": "Une requête doit calculer séparément le total des ventes pour chaque région. Quelle clause regroupe les lignes pour l’agrégation ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "OÙ par région"
+        },
+        {
+          "key": "B",
+          "label": "GROUPE PAR RÉGION"
+        },
+        {
+          "key": "C",
+          "label": "ORDRE PAR région"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "GROUPE PAR RÉGION",
+      "rationaleHtml": "GROUP BY forme des groupes sur lesquels les fonctions agrégées peuvent calculer les totaux.<br><br>Clause de référence : <a href=\"https://learn.microsoft.com/en-us/sql/t-sql/queries/select-group-by-transact-sql\">GROUP BY</a>",
+      "extraHtml": "WHERE filtre les lignes source ; ORDER BY trie la sortie sans définir les groupes agrégés."
+    },
+    {
+      "id": "dp900-ebd792d8ba0a",
+      "examSlug": "dp900",
+      "domain": "Relational",
+      "topic": "SQLStatements",
+      "tags": [
+        "DP-900",
+        "Relational",
+        "SQLStatements"
+      ],
+      "promptHtml": "Une requête renvoie déjà des ordres mais doit afficher la plus récente en premier. Quelle clause contrôle l’ordre des résultats ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "WHERE avec une condition"
+        },
+        {
+          "key": "B",
+          "label": "GROUP BY avec une clé"
+        },
+        {
+          "key": "C",
+          "label": "COMMANDER BY avec une date"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "COMMANDER BY avec une date",
+      "rationaleHtml": "ORDER BY trie les résultats des requêtes selon l’expression et la direction spécifiées.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/sql/t-sql/queries/select-order-by-clause-transact-sql\">clause ORDER BY</a>",
+      "extraHtml": "WHERE sélectionne les lignes qualifiées et GROUP BY les groupes de formulaires ; aucun des deux ne garantit l’ordre de sortie souhaité."
+    },
+    {
+      "id": "dp900-5164dad447bb",
+      "examSlug": "dp900",
+      "domain": "Relational",
+      "topic": "SQLStatements",
+      "tags": [
+        "DP-900",
+        "Relational",
+        "SQLStatements"
+      ],
+      "promptHtml": "Un nouveau client s’inscrit et doit être ajouté comme une nouvelle ligne. Quelle instruction SQL ajoute l’enregistrement ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "MISE à jour des lignes correspondantes"
+        },
+        {
+          "key": "B",
+          "label": "INSÉRER dans le tableau"
+        },
+        {
+          "key": "C",
+          "label": "SELECT à partir du tableau"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "INSÉRER dans le tableau",
+      "rationaleHtml": "INSERT ajoute des lignes à un tableau.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/sql/t-sql/statements/insert-transact-sql\">instruction INSERT</a>",
+      "extraHtml": "UPDATE modifie les lignes existantes et SELECT récupère les lignes sans les ajouter."
+    },
+    {
+      "id": "dp900-eaa87fc74984",
+      "examSlug": "dp900",
+      "domain": "Relational",
+      "topic": "SQLStatements",
+      "tags": [
+        "DP-900",
+        "Relational",
+        "SQLStatements"
+      ],
+      "promptHtml": "Un client change son adresse e-mail. Quelle instruction SQL modifie une valeur dans la ligne existante ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "MISE À JOUR la ligne correspondante"
+        },
+        {
+          "key": "B",
+          "label": "SÉLECTIONNEZ la ligne correspondante"
+        },
+        {
+          "key": "C",
+          "label": "CRÉEZ une nouvelle table de base de données"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "MISE À JOUR la ligne correspondante",
+      "rationaleHtml": "MISE à jour modifie les valeurs dans les lignes existantes ; une condition WHERE peut cibler le client souhaité.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/sql/t-sql/queries/update-transact-sql\">instruction UPDATE</a>",
+      "extraHtml": "CREATE définit un objet et SELECT lit les données. Omettre une condition WHERE nécessaire peut mettre à jour plus de lignes que prévu."
+    },
+    {
+      "id": "dp900-33ca290beaaf",
+      "examSlug": "dp900",
+      "domain": "Relational",
+      "topic": "SQLStatements",
+      "tags": [
+        "DP-900",
+        "Relational",
+        "SQLStatements"
+      ],
+      "promptHtml": "Une commande dupliquée doit être supprimée tant que le tableau des ordres est en vie. Quelle instruction SQL supprime une ligne sélectionnée ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "CREATE avec un nom de table"
+        },
+        {
+          "key": "B",
+          "label": "SUPPRIMER avec une condition"
+        },
+        {
+          "key": "C",
+          "label": "ALTER avec un nom de colonne"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "SUPPRIMER avec une condition",
+      "rationaleHtml": "DELETE supprime les lignes qui correspondent à sa condition sans supprimer la table elle-même.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/sql/t-sql/statements/delete-transact-sql\">instruction DELETE</a>",
+      "extraHtml": "CREATE et ALTER définissent ou modifient des objets. Un DELETE sans la condition prévue peut supprimer plus de lignes que prévu."
+    },
+    {
+      "id": "dp900-eb3ad8560d15",
+      "examSlug": "dp900",
+      "domain": "Relational",
+      "topic": "SQLStatements",
+      "tags": [
+        "DP-900",
+        "Relational",
+        "SQLStatements"
+      ],
+      "promptHtml": "Un développeur a besoin d’une nouvelle table pour stocker les produits. Quelle instruction SQL définit la table et ses colonnes ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "CRÉER TABLEAU"
+        },
+        {
+          "key": "B",
+          "label": "SÉLECTIONNER PARMI"
+        },
+        {
+          "key": "C",
+          "label": "SUPPRIMER DE"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "CRÉER TABLEAU",
+      "rationaleHtml": "CREATE TABLE définit une nouvelle table et ses colonnes.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/sql/t-sql/statements/create-table-transact-sql\">CREATE TABLE</a>",
+      "extraHtml": "SELECT lit les données et DELETE supprime les lignes ; aucun des deux ne définit de nouvelle table."
+    },
+    {
+      "id": "dp900-12a7376189ed",
+      "examSlug": "dp900",
+      "domain": "Relational",
+      "topic": "SQLStatements",
+      "tags": [
+        "DP-900",
+        "Relational",
+        "SQLStatements"
+      ],
+      "promptHtml": "Un concepteur de base de données doit ajouter une colonne à une table existante. Quelle instruction SQL modifie la définition de la table ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "INSÉRER des données dans la table"
+        },
+        {
+          "key": "B",
+          "label": "MODIFIER le schéma de la table"
+        },
+        {
+          "key": "C",
+          "label": "SELECT à partir du tableau"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "MODIFIER le schéma de la table",
+      "rationaleHtml": "ALTER TABLE modifie une définition de table existante, par exemple en ajoutant une colonne.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/sql/t-sql/statements/alter-table-transact-sql\">ALTER TABLE</a>",
+      "extraHtml": "INSERT ajoute des lignes de données et SELECT les lit ; aucun des deux ne modifie le schéma de la table."
+    },
+    {
+      "id": "dp900-0bdaa406e9fe",
+      "examSlug": "dp900",
+      "domain": "Relational",
+      "topic": "DatabaseObjects",
+      "tags": [
+        "DP-900",
+        "Relational",
+        "DatabaseObjects"
+      ],
+      "promptHtml": "Une équipe souhaite une requête nommée réutilisable qui présente des colonnes sélectionnées provenant des tables sous-jacentes. Quel objet de base de données doit-elle créer ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Un journal des transactions"
+        },
+        {
+          "key": "B",
+          "label": "Une vue de base de données"
+        },
+        {
+          "key": "C",
+          "label": "Une clé primaire"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Une vue de base de données",
+      "rationaleHtml": "Une vue est une requête nommée qui présente des données provenant de sources sous-jacentes.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/sql/relational-databases/views/views\">Vues SQL</a>",
+      "extraHtml": "Une clé primaire applique l’identité de la ligne et un journal de transactions enregistre les modifications ; aucune des deux n’est une requête nommée."
+    },
+    {
+      "id": "dp900-20032e11404f",
+      "examSlug": "dp900",
+      "domain": "Relational",
+      "topic": "DatabaseObjects",
+      "tags": [
+        "DP-900",
+        "Relational",
+        "DatabaseObjects"
+      ],
+      "promptHtml": "Une table est fréquemment recherchée par ID client. Quel objet de base de données peut aider le moteur à trouver efficacement les lignes correspondantes ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Une vue de tous les documents"
+        },
+        {
+          "key": "B",
+          "label": "Une procédure sans recherche"
+        },
+        {
+          "key": "C",
+          "label": "Un index sur l’ID client"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Un index sur l’ID client",
+      "rationaleHtml": "Un index approprié peut fournir un chemin d’accès efficace pour les recherches sur ses colonnes clés.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/sql/relational-databases/indexes/indexes\">Index SQL</a>",
+      "extraHtml": "Les index comportent des coûts de stockage et d’écriture. Une vue ou une procédure seule ne garantit pas un chemin de recherche efficace."
+    },
+    {
+      "id": "dp900-8b5fcab0283c",
+      "examSlug": "dp900",
+      "domain": "Relational",
+      "topic": "DatabaseObjects",
+      "tags": [
+        "DP-900",
+        "Relational",
+        "DatabaseObjects"
+      ],
+      "promptHtml": "Une application appelle un ensemble réutilisable d’instructions SQL stockées dans la base de données pour effectuer une opération. Quel est cet objet ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Un index de base de données"
+        },
+        {
+          "key": "B",
+          "label": "Une table de base de données"
+        },
+        {
+          "key": "C",
+          "label": "Une procédure stockée"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Une procédure stockée",
+      "rationaleHtml": "Une procédure stockée contient des instructions SQL pouvant être exécutées en tant qu’unité.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/sql/relational-databases/stored-procedures/stored-procedures-database-engine\">Procédures stockées</a>",
+      "extraHtml": "Les tables stockent les lignes et les index fournissent des chemins d’accès ; une procédure stockée empaquete la logique exécutable de la base de données."
+    },
+    {
+      "id": "dp900-0d2fd98bef16",
+      "examSlug": "dp900",
+      "domain": "Relational",
+      "topic": "DatabaseObjects",
+      "tags": [
+        "DP-900",
+        "Relational",
+        "DatabaseObjects"
+      ],
+      "promptHtml": "Une équipe souhaite un conteneur isolé pour les tables, vues et procédures associées dans SQL Server. Quel objet fournit ce conteneur ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Une seule ligne de données"
+        },
+        {
+          "key": "B",
+          "label": "Une seule clé d’index"
+        },
+        {
+          "key": "C",
+          "label": "Une base de données relationnelle"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Une base de données relationnelle",
+      "rationaleHtml": "Une base de données contient des objets de base de données associés et leurs données.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/sql/relational-databases/databases/databases\">bases de données SQL</a>",
+      "extraHtml": "Une ligne est un enregistrement et une clé d’index fait partie d’une structure d’accès ; aucune des deux ne contient l’ensemble complet des objets de base de données."
+    },
+    {
+      "id": "dp900-40c65d9128a7",
+      "examSlug": "dp900",
+      "domain": "Relational",
+      "topic": "AzureSQL",
+      "tags": [
+        "DP-900",
+        "Relational",
+        "AzureSQL"
+      ],
+      "promptHtml": "Une nouvelle application cloud a besoin d’une base de données SQL gérée sans gérer le système d’exploitation ni une instance SQL Server. Quelle offre est la plus directe ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Service Azure SQL Database"
+        },
+        {
+          "key": "B",
+          "label": "SQL Server sur machines virtuelles Azure"
+        },
+        {
+          "key": "C",
+          "label": "Partages de stockage Azure Files"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Service Azure SQL Database",
+      "rationaleHtml": "Azure SQL Database est une plateforme de bases de données gérée qui gère une grande partie de l’administration de l’infrastructure.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/azure-sql-iaas-vs-paas-what-is-overview\">Options Azure SQL</a>",
+      "extraHtml": "SQL Server sur une VM donne au système d’exploitation et à l’instance le contrôle avec plus de responsabilités de gestion ; Azure Files est un service de fichiers."
+    },
+    {
+      "id": "dp900-c871a8beb84b",
+      "examSlug": "dp900",
+      "domain": "Relational",
+      "topic": "AzureSQL",
+      "tags": [
+        "DP-900",
+        "Relational",
+        "AzureSQL"
+      ],
+      "promptHtml": "Une migration nécessite une instance SQL Server gérée avec une large compatibilité et un support de l’agent SQL Server. Quel service correspond le mieux ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Azure SQL Database une seule base de données"
+        },
+        {
+          "key": "B",
+          "label": "Compte Azure Blob Storage"
+        },
+        {
+          "key": "C",
+          "label": "Instance gérée Azure SQL"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Instance gérée Azure SQL",
+      "rationaleHtml": "L’instance gérée offre une large compatibilité des instances SQL Server tandis qu’Azure gère la plateforme sous-jacente.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/managed-instance/sql-managed-instance-paas-overview\">Azure SQL Managed Instance</a>",
+      "extraHtml": "Une base de données unique est à portée de base de données et ne fournit pas d’agent SQL Server ; Blob Storage est un magasin d’objets."
+    },
+    {
+      "id": "dp900-9be91cc37aa6",
+      "examSlug": "dp900",
+      "domain": "Relational",
+      "topic": "AzureSQL",
+      "tags": [
+        "DP-900",
+        "Relational",
+        "AzureSQL"
+      ],
+      "promptHtml": "Une application nécessite un contrôle total du système d’exploitation et de l’installation de SQL Server dans Azure. Quel modèle de déploiement prend en charge cette exigence ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Instance gérée Azure SQL"
+        },
+        {
+          "key": "B",
+          "label": "Service Azure SQL Database"
+        },
+        {
+          "key": "C",
+          "label": "SQL Server sur machines virtuelles Azure"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "SQL Server sur machines virtuelles Azure",
+      "rationaleHtml": "SQL Server sur les machines virtuelles Azure assure le contrôle du système d’exploitation de la VM et de l’instance SQL Server.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/azure-sql-iaas-vs-paas-what-is-overview\">Options Azure SQL</a>",
+      "extraHtml": "Le modèle VM laisse également davantage de gestion du système d’exploitation et des bases de données au client que les services gérés."
+    },
+    {
+      "id": "dp900-2848f6d6c974",
+      "examSlug": "dp900",
+      "domain": "Relational",
+      "topic": "OpenSourceServices",
+      "tags": [
+        "DP-900",
+        "Relational",
+        "OpenSourceServices"
+      ],
+      "promptHtml": "Une équipe souhaite un service relationnel Azure géré utilisant le moteur PostgreSQL. Quel service doit-elle choisir ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Instance gérée Azure SQL"
+        },
+        {
+          "key": "B",
+          "label": "Azure Database for PostgreSQL"
+        },
+        {
+          "key": "C",
+          "label": "Azure Database for MySQL"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Azure Database for PostgreSQL",
+      "rationaleHtml": "Azure Database for PostgreSQL fournit un service de base de données PostgreSQL géré.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/postgresql/overview\">Azure Database for PostgreSQL</a>",
+      "extraHtml": "Azure Database for MySQL utilise MySQL ; Azure SQL Managed Instance utilise le moteur SQL Server."
+    },
+    {
+      "id": "dp900-fd6e1dc3223a",
+      "examSlug": "dp900",
+      "domain": "Relational",
+      "topic": "OpenSourceServices",
+      "tags": [
+        "DP-900",
+        "Relational",
+        "OpenSourceServices"
+      ],
+      "promptHtml": "Une application existante utilise MySQL et a besoin d’un service MySQL géré sur Azure. Quel service est approprié ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Instance gérée Azure SQL"
+        },
+        {
+          "key": "B",
+          "label": "Azure Database for MySQL"
+        },
+        {
+          "key": "C",
+          "label": "Azure Database for PostgreSQL"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Azure Database for MySQL",
+      "rationaleHtml": "Azure Database for MySQL fournit un service géré pour le moteur de base de données MySQL.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/mysql/overview\">Azure Database for MySQL</a>",
+      "extraHtml": "PostgreSQL et SQL Server sont des moteurs de base de données différents ; la compatibilité des applications doit être évaluée lors du changement de moteur."
+    },
+    {
+      "id": "dp900-bb8ebe1f3b82",
+      "examSlug": "dp900",
+      "domain": "NonRelational",
+      "topic": "BlobStorage",
+      "tags": [
+        "DP-900",
+        "NonRelational",
+        "BlobStorage"
+      ],
+      "promptHtml": "Une application doit stocker de grandes vidéos sous forme d’objets indépendants accessibles via des URL. Quel service de stockage Azure convient ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Azure Blob Storage"
+        },
+        {
+          "key": "B",
+          "label": "Partages Azure Files"
+        },
+        {
+          "key": "C",
+          "label": "Stockage Azure Table"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Azure Blob Storage",
+      "rationaleHtml": "Blob Storage est conçu pour les données d’objets non structurées telles que les vidéos et les images.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/storage/blobs/storage-blobs-introduction\">Azure Blob Storage</a>",
+      "extraHtml": "Azure Files fournit des systèmes de fichiers partagés ; Le stockage de tables contient des entités NoSQL adressées par des clés."
+    },
+    {
+      "id": "dp900-935293639a1b",
+      "examSlug": "dp900",
+      "domain": "NonRelational",
+      "topic": "BlobStorage",
+      "tags": [
+        "DP-900",
+        "NonRelational",
+        "BlobStorage"
+      ],
+      "promptHtml": "Un service média télécharge de gros fichiers dans des blocs gérés de manière indépendante. Quel type de blob est conçu pour cet usage ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Ajouter des blobs"
+        },
+        {
+          "key": "B",
+          "label": "Bloc blobs"
+        },
+        {
+          "key": "C",
+          "label": "Blobs de page"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Bloc blobs",
+      "rationaleHtml": "Les blobs de bloc stockent du texte et des données binaires sous forme de blocs et conviennent à de nombreux téléchargements de fichiers.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/storage/blobs/storage-blobs-introduction\">Azure Blob Storage</a>",
+      "extraHtml": "Les blobs d’ajout sont optimisés pour les opérations d’ajout ; les blobs de page supportent les opérations de lecture et d’écriture aléatoires."
+    },
+    {
+      "id": "dp900-7660939293b4",
+      "examSlug": "dp900",
+      "domain": "NonRelational",
+      "topic": "BlobStorage",
+      "tags": [
+        "DP-900",
+        "NonRelational",
+        "BlobStorage"
+      ],
+      "promptHtml": "Une application écrit des enregistrements de diagnostic en ajoutant continuellement des données à la fin d’un blob. Quel type de blob est optimisé pour ce modèle ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Un blob d’appendice"
+        },
+        {
+          "key": "B",
+          "label": "Une tache de page"
+        },
+        {
+          "key": "C",
+          "label": "Un blob de bloc"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Un blob d’appendice",
+      "rationaleHtml": "Les blobs d’append sont optimisés pour les opérations d’append, ce qui les rend adaptés à certains scénarios de journalisation.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/storage/blobs/storage-blobs-introduction\">Azure Blob Storage</a>",
+      "extraHtml": "Les blobs de blocs sont composés de blocs ; les blobs de page sont optimisés pour l’accès aléatoire plutôt que pour les écritures uniquement par ajoute."
+    },
+    {
+      "id": "dp900-762155912a70",
+      "examSlug": "dp900",
+      "domain": "NonRelational",
+      "topic": "BlobStorage",
+      "tags": [
+        "DP-900",
+        "NonRelational",
+        "BlobStorage"
+      ],
+      "promptHtml": "Une entreprise stocke des données qui peuvent supporter des heures de réhydratation avant l’accès et souhaite le coût de stockage le plus bas parmi les niveaux d’accès blob. Quel niveau convient ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Niveau en ligne très chaud"
+        },
+        {
+          "key": "B",
+          "label": "Niveau en ligne sympa"
+        },
+        {
+          "key": "C",
+          "label": "Archiver le niveau hors ligne"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Archiver le niveau hors ligne",
+      "rationaleHtml": "Archive est un niveau hors ligne destiné aux données rarement consultées et nécessite une réhydratation avant la lecture.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/storage/blobs/access-tiers-overview\">Niveaux d’accès Blob</a>",
+      "extraHtml": "Les niveaux chaud et refroidi maintiennent les données en ligne ; choisir un niveau nécessite également de prendre en compte les coûts d’accès et les périodes minimales de rétention."
+    },
+    {
+      "id": "dp900-6f348eec82cc",
+      "examSlug": "dp900",
+      "domain": "NonRelational",
+      "topic": "BlobStorage",
+      "tags": [
+        "DP-900",
+        "NonRelational",
+        "BlobStorage"
+      ],
+      "promptHtml": "Une application lit fréquemment ses données blob et a besoin d’un accès immédiat. Quel niveau d’accès est destiné à ce modèle ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Niveau en ligne sympa"
+        },
+        {
+          "key": "B",
+          "label": "Niveau en ligne très chaud"
+        },
+        {
+          "key": "C",
+          "label": "Niveau en ligne froid"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Niveau en ligne très chaud",
+      "rationaleHtml": "Le niveau chaud est optimisé pour les données fréquemment consultées stockées en ligne.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/storage/blobs/access-tiers-overview\">Niveaux d’accès Blob</a>",
+      "extraHtml": "Les conditions froides et froides offrent également un accès en ligne, mais sont destinées aux données moins fréquemment consultées et ont des coûts d’accès et de rétention différents."
+    },
+    {
+      "id": "dp900-0388401681c0",
+      "examSlug": "dp900",
+      "domain": "NonRelational",
+      "topic": "AzureFiles",
+      "tags": [
+        "DP-900",
+        "NonRelational",
+        "AzureFiles"
+      ],
+      "promptHtml": "Plusieurs machines virtuelles Azure doivent monter le même partage de fichiers SMB géré. Quel service le fournit ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Partages Azure Files"
+        },
+        {
+          "key": "B",
+          "label": "Stockage Azure Table"
+        },
+        {
+          "key": "C",
+          "label": "Azure Blob Storage"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Partages Azure Files",
+      "rationaleHtml": "Azure Files propose des partages de fichiers gérés accessibles via des protocoles de fichiers pris en charge tels que SMB.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/storage/files/storage-files-introduction\">Azure Files</a>",
+      "extraHtml": "Le stockage blob expose le stockage d’objets, tandis que le stockage Table est un stockage NoSQL à attributs clés plutôt qu’un partage SMB monté."
+    },
+    {
+      "id": "dp900-a31b93ca57ab",
+      "examSlug": "dp900",
+      "domain": "NonRelational",
+      "topic": "AzureFiles",
+      "tags": [
+        "DP-900",
+        "NonRelational",
+        "AzureFiles"
+      ],
+      "promptHtml": "Une application ancienne attend un partage de fichiers réseau plutôt qu’une API de stockage d’objets. Quel service de stockage Azure l’équipe doit-elle évaluer en premier ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Stockage Azure Table"
+        },
+        {
+          "key": "B",
+          "label": "Partages Azure Files"
+        },
+        {
+          "key": "C",
+          "label": "Azure Blob Storage"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Partages Azure Files",
+      "rationaleHtml": "Azure Files propose des partages de fichiers réseau gérés compatibles avec les protocoles de partage de fichiers courants.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/storage/files/storage-files-introduction\">Azure Files</a>",
+      "extraHtml": "Le stockage blob est basé sur des objets et le stockage Table expose des entités, donc aucun ne remplace directement un partage SMB."
+    },
+    {
+      "id": "dp900-22040a7e5faf",
+      "examSlug": "dp900",
+      "domain": "NonRelational",
+      "topic": "TableStorage",
+      "tags": [
+        "DP-900",
+        "NonRelational",
+        "TableStorage"
+      ],
+      "promptHtml": "Une application stocke de nombreuses petites entités aux propriétés variables et les récupère par clés de partition et de ligne. Quel service convient ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Azure Blob Storage"
+        },
+        {
+          "key": "B",
+          "label": "Stockage Azure Files"
+        },
+        {
+          "key": "C",
+          "label": "Stockage Azure Table"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Stockage Azure Table",
+      "rationaleHtml": "Le stockage Azure Table est un service NoSQL pour les entités à attributs clés.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/storage/tables/table-storage-overview\">Azure Table storage</a>",
+      "extraHtml": "Azure Files contient des fichiers dans des partages et Blob Storage contient des objets ; Le stockage Table Storage expose les entités clés."
+    },
+    {
+      "id": "dp900-d9a91e58440b",
+      "examSlug": "dp900",
+      "domain": "NonRelational",
+      "topic": "TableStorage",
+      "tags": [
+        "DP-900",
+        "NonRelational",
+        "TableStorage"
+      ],
+      "promptHtml": "Une entité de stockage Table doit être identifiée à l’intérieur d’une table. Quelle combinaison l’identifie de manière unique ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Nom de la base de données et nom du schéma"
+        },
+        {
+          "key": "B",
+          "label": "PartitionKey et RowKey"
+        },
+        {
+          "key": "C",
+          "label": "Nom du conteneur et nom du blob"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "PartitionKey et RowKey",
+      "rationaleHtml": "La combinaison de PartitionKey et RowKey identifie une entité dans une table Azure.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/storage/tables/table-storage-overview\">Azure Table storage</a>",
+      "extraHtml": "Les noms de blobs identifient les objets à l’intérieur des conteneurs ; Les schémas SQL et les bases de données ne sont pas des clés d’entités de stockage de table."
+    },
+    {
+      "id": "dp900-7c52a961570c",
+      "examSlug": "dp900",
+      "domain": "NonRelational",
+      "topic": "TableStorage",
+      "tags": [
+        "DP-900",
+        "NonRelational",
+        "TableStorage"
+      ],
+      "promptHtml": "Une équipe compare le stockage Azure Table à une base de données relationnelle. Quelle instruction décrit les entités de stockage Table ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Chaque entité doit avoir des colonnes identiques"
+        },
+        {
+          "key": "B",
+          "label": "Les entités nécessitent des clés étrangères SQL"
+        },
+        {
+          "key": "C",
+          "label": "Les entités peuvent avoir des propriétés variables"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Les entités peuvent avoir des propriétés variables",
+      "rationaleHtml": "Le stockage de tables est sans schéma, donc les entités dans la même table peuvent avoir différents ensembles de propriétés.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/storage/tables/table-storage-overview\">Azure Table storage</a>",
+      "extraHtml": "Les entités disposent toujours des propriétés système et des clés requises ; l’absence de schéma ne signifie pas qu’elles n’ont aucune structure du tout."
+    },
+    {
+      "id": "dp900-94a65d03a902",
+      "examSlug": "dp900",
+      "domain": "NonRelational",
+      "topic": "CosmosDB",
+      "tags": [
+        "DP-900",
+        "NonRelational",
+        "CosmosDB"
+      ],
+      "promptHtml": "Une application globale a besoin d’une base de données NoSQL gérée capable de répliquer les données à travers les régions Azure. Quel service est conçu pour cela ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "SQL Server sur Azure VM IaaS"
+        },
+        {
+          "key": "B",
+          "label": "Partages Azure Files SMB"
+        },
+        {
+          "key": "C",
+          "label": "Azure Cosmos DB service"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Azure Cosmos DB service",
+      "rationaleHtml": "Azure Cosmos DB est un service de base de données distribuée géré avec des capacités de distribution globale.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/cosmos-db/introduction\">Azure Cosmos DB</a>",
+      "extraHtml": "Azure Files est un service de partage de fichiers ; SQL Server sur une VM est un déploiement relationnel que le client gère lui-même."
+    },
+    {
+      "id": "dp900-9e5695460703",
+      "examSlug": "dp900",
+      "domain": "NonRelational",
+      "topic": "CosmosAPIs",
+      "tags": [
+        "DP-900",
+        "NonRelational",
+        "CosmosAPIs"
+      ],
+      "promptHtml": "Une nouvelle application Cosmos DB stocke les éléments JSON et les interroge en utilisant le langage de requête natif du service. Quelle API doit-elle utiliser ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Cosmos DB pour Gremlin"
+        },
+        {
+          "key": "B",
+          "label": "Cosmos DB pour NoSQL"
+        },
+        {
+          "key": "C",
+          "label": "Cosmos DB pour Cassandra"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Cosmos DB pour NoSQL",
+      "rationaleHtml": "L’API pour NoSQL stocke les éléments JSON et supporte leur requête.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/cosmos-db/overview\">Azure Cosmos DB for NoSQL</a>",
+      "extraHtml": "Gremlin cible les charges de travail graphiques ; Cassandra supporte les applications utilisant l’API Cassandra et le modèle de données."
+    },
+    {
+      "id": "dp900-863445da122d",
+      "examSlug": "dp900",
+      "domain": "NonRelational",
+      "topic": "CosmosAPIs",
+      "tags": [
+        "DP-900",
+        "NonRelational",
+        "CosmosAPIs"
+      ],
+      "promptHtml": "Une équipe souhaite utiliser les pilotes MongoDB existants avec Azure Cosmos DB. Quelle API est destinée à cette compatibilité ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Azure Cosmos DB for Gremlin"
+        },
+        {
+          "key": "B",
+          "label": "Azure Cosmos DB for MongoDB"
+        },
+        {
+          "key": "C",
+          "label": "Azure Cosmos DB for Table"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Azure Cosmos DB for MongoDB",
+      "rationaleHtml": "Cosmos DB pour MongoDB prend en charge les protocoles et pilotes d’application MongoDB dans le cadre de sa portée de compatibilité documentée.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/cosmos-db/mongodb/introduction\">Azure Cosmos DB for MongoDB</a>",
+      "extraHtml": "Gremlin est dédié à la traversée de graphes et Table aux données clés-attributs ; la compatibilité doit être vérifiée pour les fonctionnalités spécifiques de l’application."
+    },
+    {
+      "id": "dp900-39ccb6c6e595",
+      "examSlug": "dp900",
+      "domain": "NonRelational",
+      "topic": "CosmosAPIs",
+      "tags": [
+        "DP-900",
+        "NonRelational",
+        "CosmosAPIs"
+      ],
+      "promptHtml": "Une application stocke les personnes et leurs relations et utilise les traversées Gremlin. Quelle API de Cosmos DB lui correspond ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Azure Cosmos DB for Gremlin"
+        },
+        {
+          "key": "B",
+          "label": "Azure Cosmos DB for MongoDB"
+        },
+        {
+          "key": "C",
+          "label": "Azure Cosmos DB for Table"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Azure Cosmos DB for Gremlin",
+      "rationaleHtml": "Cosmos DB pour Gremlin prend en charge les données de graphes et les requêtes de traversée Gremlin.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/cosmos-db/gremlin/introduction\">Azure Cosmos DB for Gremlin</a>",
+      "extraHtml": "MongoDB et Table ciblent des interfaces et des modèles de données différents plutôt que des parcours de graphes Gremlin."
+    },
+    {
+      "id": "dp900-2ee798eda55c",
+      "examSlug": "dp900",
+      "domain": "NonRelational",
+      "topic": "CosmosAPIs",
+      "tags": [
+        "DP-900",
+        "NonRelational",
+        "CosmosAPIs"
+      ],
+      "promptHtml": "Une application Cassandra a besoin d’un service géré compatible avec ses pilotes Cassandra. Quelle API Cosmos DB l’équipe doit-elle évaluer ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Cosmos DB pour Cassandra"
+        },
+        {
+          "key": "B",
+          "label": "Cosmos DB pour Gremlin"
+        },
+        {
+          "key": "C",
+          "label": "Cosmos DB pour Table"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Cosmos DB pour Cassandra",
+      "rationaleHtml": "L’API Cassandra prend en charge les applications compatibles Cassandra utilisant les pilotes et opérations supportés.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/cosmos-db/cassandra/introduction\">Azure Cosmos DB for Apache Cassandra</a>",
+      "extraHtml": "Les API Gremlin et Table adressent les charges de travail graphiques et clés-attributs. Vérifiez la compatibilité avant de migrer une application spécifique."
+    },
+    {
+      "id": "dp900-10b77e4b936c",
+      "examSlug": "dp900",
+      "domain": "NonRelational",
+      "topic": "CosmosAPIs",
+      "tags": [
+        "DP-900",
+        "NonRelational",
+        "CosmosAPIs"
+      ],
+      "promptHtml": "Une application utilise l’interface Azure Table mais a besoin des capacités de distribution globale de Cosmos DB. Quelle API est pertinente ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Azure Cosmos DB for MongoDB"
+        },
+        {
+          "key": "B",
+          "label": "Azure Cosmos DB for NoSQL"
+        },
+        {
+          "key": "C",
+          "label": "Azure Cosmos DB for Table"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Azure Cosmos DB for Table",
+      "rationaleHtml": "Cosmos DB for Table propose une API de tables soutenue par les fonctionnalités Azure Cosmos DB.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/cosmos-db/table/introduction\">Azure Cosmos DB for Table</a>",
+      "extraHtml": "L’API Table utilise un modèle clé-attribut ; les API NoSQL et MongoDB exposent différentes interfaces orientées document."
+    },
+    {
+      "id": "dp900-70bb56f43131",
+      "examSlug": "dp900",
+      "domain": "NonRelational",
+      "topic": "CosmosDB",
+      "tags": [
+        "DP-900",
+        "NonRelational",
+        "CosmosDB"
+      ],
+      "promptHtml": "Une application globalement distribuée souhaite ajouter des régions proches de ses utilisateurs. Quelle fonctionnalité Cosmos DB traite directement le placement géographique des données ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Distribution mondiale entre régions"
+        },
+        {
+          "key": "B",
+          "label": "Un seul blob d’archive hors ligne"
+        },
+        {
+          "key": "C",
+          "label": "Un partage de fichiers SMB monté localement"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Distribution mondiale entre régions",
+      "rationaleHtml": "Cosmos DB supporte la distribution des données entre les régions Azure configurées.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/cosmos-db/distribute-data-globally\">Distribution globale dans Azure Cosmos DB</a>",
+      "extraHtml": "Un partage de fichiers ou un blob archivé ne remplace pas une base de données distribuée. La latence réelle dépend également des choix d’application et de cohérence."
+    },
+    {
+      "id": "dp900-28ed29c61015",
+      "examSlug": "dp900",
+      "domain": "NonRelational",
+      "topic": "BlobStorage",
+      "tags": [
+        "DP-900",
+        "NonRelational",
+        "BlobStorage"
+      ],
+      "promptHtml": "Un compte de stockage doit contenir un disque dur virtuel avec des opérations de lecture et d’écriture aléatoires. Quel type de blob est conçu pour ce modèle ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Un blob de bloc"
+        },
+        {
+          "key": "B",
+          "label": "Un blob d’appendice"
+        },
+        {
+          "key": "C",
+          "label": "Une tache de page"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Une tache de page",
+      "rationaleHtml": "Les blobs de page supportent l’accès aléatoire et sont utilisés pour des scénarios tels que les disques durs virtuels Azure.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/storage/blobs/storage-blobs-introduction\">Azure Blob Storage</a>",
+      "extraHtml": "Les blobs d’ajout privilégient les opérations d’ajout et les blobs de bloc sont couramment utilisés pour les téléversements de fichiers et d’objets."
+    },
+    {
+      "id": "dp900-ce3ce4c38257",
+      "examSlug": "dp900",
+      "domain": "Analytics",
+      "topic": "DataIngestion",
+      "tags": [
+        "DP-900",
+        "Analytics",
+        "DataIngestion"
+      ],
+      "promptHtml": "Une équipe collecte des données provenant de systèmes opérationnels dans un environnement analytique. Quel est le processus d’intégration de ces données ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Ingestion de données"
+        },
+        {
+          "key": "B",
+          "label": "Visualisation des données"
+        },
+        {
+          "key": "C",
+          "label": "Formatage du rapport"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Ingestion de données",
+      "rationaleHtml": "L’ingestion de données déplace les données des sources vers une destination destinée à son stockage ou au traitement.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/architecture/data-guide/big-data/\">Architectures de big data</a>",
+      "extraHtml": "La visualisation communique les résultats une fois que les données sont disponibles ; l’ingestion est l’étape de déplacement des données la plus précoce."
+    },
+    {
+      "id": "dp900-e20c1100403e",
+      "examSlug": "dp900",
+      "domain": "Analytics",
+      "topic": "DataProcessing",
+      "tags": [
+        "DP-900",
+        "Analytics",
+        "DataProcessing"
+      ],
+      "promptHtml": "Un travail nocturne extrait les données, les nettoie sur un serveur de traitement, puis charge les résultats dans un entrepôt. Quel schéma est-ce ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Extraire, transformer, charger"
+        },
+        {
+          "key": "B",
+          "label": "Extraire, charger, transformer"
+        },
+        {
+          "key": "C",
+          "label": "Streamer, visualiser, supprimer"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Extraire, transformer, charger",
+      "rationaleHtml": "ETL transforme les données avant de les charger dans le stockage cible.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/architecture/data-guide/relational-data/etl\">ETL et ELT</a>",
+      "extraHtml": "ELT charge d’abord et se transforme dans le système cible. Les deux modèles nécessitent une extraction à partir des systèmes sources."
+    },
+    {
+      "id": "dp900-60f53d10f27d",
+      "examSlug": "dp900",
+      "domain": "Analytics",
+      "topic": "DataProcessing",
+      "tags": [
+        "DP-900",
+        "Analytics",
+        "DataProcessing"
+      ],
+      "promptHtml": "Une équipe charge les données sources brutes sur une plateforme analytique puis les transforme là-bas. Quel motif utilisent-ils ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Extraire, charger, transformer"
+        },
+        {
+          "key": "B",
+          "label": "Visualiser, supprimer, recharger"
+        },
+        {
+          "key": "C",
+          "label": "Extraire, transformer, charger"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Extraire, charger, transformer",
+      "rationaleHtml": "L’ELT charge les données dans la destination avant que la transformation ne s’y produise.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/architecture/data-guide/relational-data/etl\">ETL et ELT</a>",
+      "extraHtml": "L’ETL effectue la transformation avant le chargement ; le choix dépend de la destination et des exigences de traitement."
+    },
+    {
+      "id": "dp900-787e3e7848f2",
+      "examSlug": "dp900",
+      "domain": "Analytics",
+      "topic": "DataIngestion",
+      "tags": [
+        "DP-900",
+        "Analytics",
+        "DataIngestion"
+      ],
+      "promptHtml": "Une organisation a besoin d’un pipeline planifié pour copier et orchestrer le transfert de données entre services. Quel service Azure est conçu pour cela ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Azure Data Factory"
+        },
+        {
+          "key": "B",
+          "label": "Stockage Azure Table"
+        },
+        {
+          "key": "C",
+          "label": "Partages de fichiers Azure Files"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Azure Data Factory",
+      "rationaleHtml": "Azure Data Factory offre des fonctionnalités d’intégration et d’orchestration des données pour les pipelines.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/data-factory/introduction\">Azure Data Factory</a>",
+      "extraHtml": "Azure Files fournit des partages de fichiers et le stockage Table fournit des entités clés ; ils n’orchestrent pas eux-mêmes les pipelines de données."
+    },
+    {
+      "id": "dp900-a482a8db2374",
+      "examSlug": "dp900",
+      "domain": "Analytics",
+      "topic": "AnalyticalStores",
+      "tags": [
+        "DP-900",
+        "Analytics",
+        "AnalyticalStores"
+      ],
+      "promptHtml": "Une équipe de données souhaite conserver de grands volumes de fichiers bruts dans plusieurs formats pour un traitement ultérieur. Quel magasin analytique convient le mieux ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Un référentiel de lac de données"
+        },
+        {
+          "key": "B",
+          "label": "Une table transactionnelle"
+        },
+        {
+          "key": "C",
+          "label": "Un seul index SQL"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Un référentiel de lac de données",
+      "rationaleHtml": "Un lac de données peut stocker de grandes quantités de données dans des formats natifs ou variés pour un traitement ultérieur.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/architecture/data-guide/scenarios/data-lake\">Solutions de lacs de données</a>",
+      "extraHtml": "Une table transactionnelle est structurée pour les données opérationnelles ; un index est une structure d’accès plutôt qu’un dépôt de fichiers général."
+    },
+    {
+      "id": "dp900-7af936e27f01",
+      "examSlug": "dp900",
+      "domain": "Analytics",
+      "topic": "AnalyticalStores",
+      "tags": [
+        "DP-900",
+        "Analytics",
+        "AnalyticalStores"
+      ],
+      "promptHtml": "Une organisation a besoin d’un archive analytique soigneusement sélectionné pour les rapports SQL dans les domaines métier. Quelle option convient le mieux ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Un partage de fichiers SMB"
+        },
+        {
+          "key": "B",
+          "label": "Un entrepôt de données"
+        },
+        {
+          "key": "C",
+          "label": "Une file d’attente de messages"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Un entrepôt de données",
+      "rationaleHtml": "Un entrepôt de données organise les données pour les requêtes analytiques et les rapports à travers les domaines métier.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/architecture/data-guide/relational-data/data-warehousing\">Entreposage de données</a>",
+      "extraHtml": "Une file d’attente transporte des messages et un partage de fichiers contient des fichiers ; aucun des deux n’est en tant que seul un entrepôt analytique soigneusement sélectionné."
+    },
+    {
+      "id": "dp900-6eb9f6d4011f",
+      "examSlug": "dp900",
+      "domain": "Analytics",
+      "topic": "AnalyticalStores",
+      "tags": [
+        "DP-900",
+        "Analytics",
+        "AnalyticalStores"
+      ],
+      "promptHtml": "Une équipe souhaite un stockage lacustre ainsi que des capacités de tables analytiques dans une seule architecture. Quel terme décrit cette combinaison ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Un partage de fichiers réseau"
+        },
+        {
+          "key": "B",
+          "label": "Une file d’attente transactionnelle"
+        },
+        {
+          "key": "C",
+          "label": "Un magasin de données de type lakehouse"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Un magasin de données de type lakehouse",
+      "rationaleHtml": "Une maison lacustre combine le stockage de lacs de données avec des capacités utilisées pour l’analyse structurée.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/fabric/data-engineering/lakehouse-overview\">Microsoft Fabric Lakehouse</a>",
+      "extraHtml": "Une maison lacustre et un entrepôt peuvent tous deux servir d’analyses, mais leurs approches de stockage et de traitement diffèrent."
+    },
+    {
+      "id": "dp900-c9b5ad0c24af",
+      "examSlug": "dp900",
+      "domain": "Analytics",
+      "topic": "AnalyticsServices",
+      "tags": [
+        "DP-900",
+        "Analytics",
+        "AnalyticsServices"
+      ],
+      "promptHtml": "Les ingénieurs de données ont besoin de la plateforme Databricks gérée pour le traitement collaboratif Apache Spark dans Azure. Quel service devraient-ils choisir ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Azure Data Factory"
+        },
+        {
+          "key": "B",
+          "label": "Azure Databricks"
+        },
+        {
+          "key": "C",
+          "label": "Azure Blob Storage"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Azure Databricks",
+      "rationaleHtml": "Azure Databricks fournit une plateforme de données et d’IA qui prend en charge les charges de travail Apache Spark.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/databricks/introduction/\">Azure Databricks</a>",
+      "extraHtml": "Data Factory orchestre l’intégration des données et Blob Storage stocke les objets ; la plateforme Databricks gérée ne l’est pas non plus."
+    },
+    {
+      "id": "dp900-d8bd46aca0cd",
+      "examSlug": "dp900",
+      "domain": "Analytics",
+      "topic": "AnalyticsServices",
+      "tags": [
+        "DP-900",
+        "Analytics",
+        "AnalyticsServices"
+      ],
+      "promptHtml": "Une organisation souhaite une plateforme d’analyse SaaS unique qui intègre Power BI avec l’ingénierie des données Fabric et l’entreposage. Quel service doit-elle évaluer ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Azure Data Factory"
+        },
+        {
+          "key": "B",
+          "label": "Microsoft Fabric"
+        },
+        {
+          "key": "C",
+          "label": "Stockage Azure Table"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Microsoft Fabric",
+      "rationaleHtml": "Microsoft Fabric réunit plusieurs expériences d’analytique sur une plateforme unifiée.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/fabric/fundamentals/microsoft-fabric-overview\">aperçu de Microsoft Fabric</a>",
+      "extraHtml": "Le stockage de tables est un stockage NoSQL et Data Factory orchestre l’intégration ; aucun des deux ne fournit l’expérience SaaS complète de Fabric."
+    },
+    {
+      "id": "dp900-e691df3667eb",
+      "examSlug": "dp900",
+      "domain": "Analytics",
+      "topic": "AnalyticsServices",
+      "tags": [
+        "DP-900",
+        "Analytics",
+        "AnalyticsServices"
+      ],
+      "promptHtml": "Une entreprise a besoin d’un service d’analyse Azure avec des pools SQL dédiés, des pools SQL sans serveur et des pools Spark. Quel service convient ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Azure Synapse Analytics"
+        },
+        {
+          "key": "B",
+          "label": "Azure Blob Storage Service"
+        },
+        {
+          "key": "C",
+          "label": "Azure Database for PostgreSQL"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Azure Synapse Analytics",
+      "rationaleHtml": "Azure Synapse Analytics regroupe les capacités SQL et Spark analytics.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/synapse-analytics/overview-what-is\">Azure Synapse Analytics</a>",
+      "extraHtml": "PostgreSQL fournit une base de données relationnelle gérée et Blob Storage stocke des objets ; aucun des deux ne fournit de pools SQL et Spark Synapse."
+    },
+    {
+      "id": "dp900-1bb78106659c",
+      "examSlug": "dp900",
+      "domain": "Analytics",
+      "topic": "AnalyticsServices",
+      "tags": [
+        "DP-900",
+        "Analytics",
+        "AnalyticsServices"
+      ],
+      "promptHtml": "Une organisation souhaite un lac de données logique partagé pour ses charges de travail d’analyse Fabric. Quel composant Fabric fournit cette base ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Entrepôt de tissus"
+        },
+        {
+          "key": "B",
+          "label": "Flux d’événements Fabric"
+        },
+        {
+          "key": "C",
+          "label": "Fabric OneLake"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Fabric OneLake",
+      "rationaleHtml": "OneLake est le lac de données logique unifié pour Microsoft Fabric.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/fabric/onelake/onelake-overview\">aperçu de OneLake</a>",
+      "extraHtml": "Warehouse fournit des analyses relationnelles et Eventstream gère les flux d’événements ; OneLake fournit la fondation du lac partagé."
+    },
+    {
+      "id": "dp900-177575ff29ff",
+      "examSlug": "dp900",
+      "domain": "Analytics",
+      "topic": "BatchAndStreaming",
+      "tags": [
+        "DP-900",
+        "Analytics",
+        "BatchAndStreaming"
+      ],
+      "promptHtml": "Un pipeline traite une collection complète des transactions d’hier une fois par nuit. Quel schéma de traitement est-ce ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Filtrage interactif des rapports"
+        },
+        {
+          "key": "B",
+          "label": "Traitement en flux continu"
+        },
+        {
+          "key": "C",
+          "label": "Traitement par lots programmé"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Traitement par lots programmé",
+      "rationaleHtml": "Le traitement par lots gère une collection limitée de données à un moment planifié ou choisi.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/architecture/data-guide/big-data/real-time-processing\">Traitement en temps réel</a>",
+      "extraHtml": "Le traitement du flux traite les données au fur et à mesure qu’elles arrivent ; le filtrage interactif est une interaction avec rapport plutôt qu’un calendrier d’ingestion."
+    },
+    {
+      "id": "dp900-1c793f7b5a09",
+      "examSlug": "dp900",
+      "domain": "Analytics",
+      "topic": "BatchAndStreaming",
+      "tags": [
+        "DP-900",
+        "Analytics",
+        "BatchAndStreaming"
+      ],
+      "promptHtml": "Un système de fraude évalue les transactions au fur et à mesure qu’elles arrivent au lieu d’attendre un fichier de nuit. Quel est ce schéma de traitement ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Traitement des données en flux"
+        },
+        {
+          "key": "B",
+          "label": "Traitement par lots programmé"
+        },
+        {
+          "key": "C",
+          "label": "Récupération hors ligne des archives"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Traitement des données en flux",
+      "rationaleHtml": "Le traitement du streaming gère les événements entrants en continu ou presque en temps réel.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/architecture/data-guide/big-data/real-time-processing\">Traitement en temps réel</a>",
+      "extraHtml": "Un lot peut traiter les transactions accumulées plus tard ; une couche d’archive est un choix de stockage plutôt qu’un calcul en streaming."
+    },
+    {
+      "id": "dp900-06e95c469879",
+      "examSlug": "dp900",
+      "domain": "Analytics",
+      "topic": "RealTimeServices",
+      "tags": [
+        "DP-900",
+        "Analytics",
+        "RealTimeServices"
+      ],
+      "promptHtml": "Des milliers d’appareils envoient des événements de télémétrie que plusieurs consommateurs en aval doivent lire. Quel service Azure est conçu pour l’ingestion d’événements ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Azure SQL Database"
+        },
+        {
+          "key": "B",
+          "label": "Azure Event Hubs"
+        },
+        {
+          "key": "C",
+          "label": "Stockage Azure Files"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Azure Event Hubs",
+      "rationaleHtml": "Event Hubs est une plateforme de streaming de données et un service d’ingestion d’événements pour des flux d’événements à fort volume.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/event-hubs/event-hubs-about\">Azure Event Hubs</a>",
+      "extraHtml": "Azure Files propose des partages de fichiers et SQL Database stocke des données relationnelles ; ni l’un ni l’autre n’est le service principal d’ingestion d’événements dans ce scénario."
+    },
+    {
+      "id": "dp900-378691730c6e",
+      "examSlug": "dp900",
+      "domain": "Analytics",
+      "topic": "RealTimeServices",
+      "tags": [
+        "DP-900",
+        "Analytics",
+        "RealTimeServices"
+      ],
+      "promptHtml": "Une équipe souhaite un service géré pour exécuter des requêtes continues sur les événements entrants et produire des agrégats continus. Quel service est adapté ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Stockage Azure Files"
+        },
+        {
+          "key": "B",
+          "label": "Azure Stream Analytics"
+        },
+        {
+          "key": "C",
+          "label": "Azure Blob Storage"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Azure Stream Analytics",
+      "rationaleHtml": "Azure Stream Analytics traite les données en continu et peut calculer des agrégats sur des fenêtres d’événements.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/stream-analytics/stream-analytics-introduction\">Azure Stream Analytics</a>",
+      "extraHtml": "Blob Storage et Azure Files stockent les données ; ils n’exécutent pas eux-mêmes des requêtes en streaming continu."
+    },
+    {
+      "id": "dp900-806ea856cb53",
+      "examSlug": "dp900",
+      "domain": "Analytics",
+      "topic": "RealTimeServices",
+      "tags": [
+        "DP-900",
+        "Analytics",
+        "RealTimeServices"
+      ],
+      "promptHtml": "Un travail de traitement de flux calcule la température moyenne sur chaque intervalle de cinq minutes. Quel concept définit les groupes d’événements ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Une clé primaire de table"
+        },
+        {
+          "key": "B",
+          "label": "Une fenêtre horaire de streaming"
+        },
+        {
+          "key": "C",
+          "label": "Un nom de vue de base de données"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Une fenêtre horaire de streaming",
+      "rationaleHtml": "Les fenêtres temporelles regroupent les événements sur des intervalles pour les calculs en streaming.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/stream-analytics/stream-analytics-window-functions\">Fonctions de la fenêtre Stream Analytics</a>",
+      "extraHtml": "Une clé peut identifier ou partitionner les données, mais la fenêtre détermine l’intervalle de temps pour l’agrégat."
+    },
+    {
+      "id": "dp900-c270df5afba6",
+      "examSlug": "dp900",
+      "domain": "Analytics",
+      "topic": "PowerBI",
+      "tags": [
+        "DP-900",
+        "Analytics",
+        "PowerBI"
+      ],
+      "promptHtml": "Un utilisateur métier doit créer des rapports interactifs et partager des insights à partir d’un modèle sémantique. Quel produit Microsoft est conçu pour cela ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Azure Event Hubs"
+        },
+        {
+          "key": "B",
+          "label": "Azure Data Factory"
+        },
+        {
+          "key": "C",
+          "label": "Microsoft Power BI"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Microsoft Power BI",
+      "rationaleHtml": "Power BI fournit des outils pour modéliser, visualiser et partager des informations sur les données.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/power-bi/fundamentals/power-bi-overview\">Aperçu de Power BI</a>",
+      "extraHtml": "Data Factory orchestre le mouvement des données et Event Hubs intègre les flux ; le produit de reporting ne le fait pas non plus."
+    },
+    {
+      "id": "dp900-ed60663e2d99",
+      "examSlug": "dp900",
+      "domain": "Analytics",
+      "topic": "PowerBI",
+      "tags": [
+        "DP-900",
+        "Analytics",
+        "PowerBI"
+      ],
+      "promptHtml": "Un auteur de rapport souhaite préparer des données, créer un modèle sémantique et concevoir des rapports sur un ordinateur local. Quel composant Power BI convient ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Power BI Desktop"
+        },
+        {
+          "key": "B",
+          "label": "Application mobile Power BI"
+        },
+        {
+          "key": "C",
+          "label": "Service Power BI"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Power BI Desktop",
+      "rationaleHtml": "Power BI Desktop sert à se connecter aux données, à les modéliser et à créer des rapports.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/power-bi/fundamentals/power-bi-overview\">Aperçu de Power BI</a>",
+      "extraHtml": "Le service supporte la publication et la collaboration ; les applications mobiles sont conçues pour consommer du contenu sur les appareils mobiles."
+    },
+    {
+      "id": "dp900-fec1b66dc91c",
+      "examSlug": "dp900",
+      "domain": "Analytics",
+      "topic": "PowerBI",
+      "tags": [
+        "DP-900",
+        "Analytics",
+        "PowerBI"
+      ],
+      "promptHtml": "Un rédacteur de rapport doit publier un rapport et collaborer avec ses collègues via un navigateur. Quel composant Power BI est approprié ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Power BI Desktop uniquement"
+        },
+        {
+          "key": "B",
+          "label": "Service Power BI"
+        },
+        {
+          "key": "C",
+          "label": "Un éditeur CSV local"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Service Power BI",
+      "rationaleHtml": "Le service Power BI est l’environnement cloud pour la publication, le partage et la collaboration sur le contenu.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/power-bi/fundamentals/power-bi-overview\">Aperçu de Power BI</a>",
+      "extraHtml": "Desktop est un outil de création ; le partage via le service nécessite toujours des autorisations et des licences appropriées."
+    },
+    {
+      "id": "dp900-330018ee1731",
+      "examSlug": "dp900",
+      "domain": "Analytics",
+      "topic": "DataModels",
+      "tags": [
+        "DP-900",
+        "Analytics",
+        "DataModels"
+      ],
+      "promptHtml": "Un modèle de vente contient une table de vente et une table de produits. Qu’est-ce qui permet à un filtre de produit d’affecter les ventes associées ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Une colonne calculée"
+        },
+        {
+          "key": "B",
+          "label": "Une relation modèle"
+        },
+        {
+          "key": "C",
+          "label": "Une mesure de rapport"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Une relation modèle",
+      "rationaleHtml": "Une relation relie des tables liées afin que les filtres puissent se propager selon la configuration du modèle.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/power-bi/transform-model/desktop-relationships-understand\">Relations Power BI</a>",
+      "extraHtml": "Les mesures et les colonnes calculées définissent les calculs ; la direction et la cardinalité des relations contrôlent la propagation des filtres entre les tableaux."
+    },
+    {
+      "id": "dp900-a43c28280b04",
+      "examSlug": "dp900",
+      "domain": "Analytics",
+      "topic": "DataModels",
+      "tags": [
+        "DP-900",
+        "Analytics",
+        "DataModels"
+      ],
+      "promptHtml": "Un modèle Power BI comporte des transactions de vente et des tableaux séparés pour la date, le produit et le client. Quelle table contient généralement les données numériques des transactions ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "La dimension du produit"
+        },
+        {
+          "key": "B",
+          "label": "La dimension de date"
+        },
+        {
+          "key": "C",
+          "label": "Le tableau des faits de vente"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Le tableau des faits de vente",
+      "rationaleHtml": "Les tables de faits stockent généralement les événements d’affaires et les valeurs numériques ; les dimensions décrivent ces événements.<br><br>Référence : Guide du <a href=\"https://learn.microsoft.com/en-us/power-bi/guidance/star-schema\">schéma stellaire</a>",
+      "extraHtml": "Les tableaux de dates et de produits fournissent généralement des attributs descriptifs utilisés pour filtrer et regrouper les faits."
+    },
+    {
+      "id": "dp900-5d745263130d",
+      "examSlug": "dp900",
+      "domain": "Analytics",
+      "topic": "DataModels",
+      "tags": [
+        "DP-900",
+        "Analytics",
+        "DataModels"
+      ],
+      "promptHtml": "Un rapport nécessite un calcul réutilisable qui change à mesure qu’un lecteur filtre la page. Quel objet modèle Power BI est conçu pour cela ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Une colonne calculée"
+        },
+        {
+          "key": "B",
+          "label": "Une table importée"
+        },
+        {
+          "key": "C",
+          "label": "Une mesure modélaire"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Une mesure modélaire",
+      "rationaleHtml": "Une mesure est évaluée dans le contexte d’une requête de rapport et de ses filtres.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/power-bi/transform-model/desktop-measures\">Mesures Power BI</a>",
+      "extraHtml": "Les colonnes calculées sont calculées pour les lignes lors de l’actualisation ; les tables importées stockent les données du modèle plutôt que de fournir une agrégation dépendante du contexte."
+    },
+    {
+      "id": "dp900-d3729a75ce9d",
+      "examSlug": "dp900",
+      "domain": "Analytics",
+      "topic": "Visualizations",
+      "tags": [
+        "DP-900",
+        "Analytics",
+        "Visualizations"
+      ],
+      "promptHtml": "Un rapport doit mettre en avant la façon dont les revenus évoluent sur les mois de l’année. Quel visuel est généralement le choix le plus clair ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Une seule carte"
+        },
+        {
+          "key": "B",
+          "label": "Un graphique circulaire"
+        },
+        {
+          "key": "C",
+          "label": "Un graphique linéaire"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Un graphique linéaire",
+      "rationaleHtml": "Un graphique linéaire convient parfaitement à montrer les changements et les tendances au fil du temps.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/power-bi/visuals/power-bi-visualization-types-for-reports-and-q-and-a\">Visualisations Power BI</a>",
+      "extraHtml": "Un graphique circulaire met en avant des parties d’un tout et une carte affiche une valeur plutôt que la tendance mensuelle."
+    },
+    {
+      "id": "dp900-53e807808991",
+      "examSlug": "dp900",
+      "domain": "Analytics",
+      "topic": "Visualizations",
+      "tags": [
+        "DP-900",
+        "Analytics",
+        "Visualizations"
+      ],
+      "promptHtml": "Un rapport compare les ventes totales entre plusieurs catégories de produits en utilisant une base de référence commune. Quel visuel rend les valeurs des catégories faciles à comparer ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Une seule carte de résumé"
+        },
+        {
+          "key": "B",
+          "label": "Une carte géographique"
+        },
+        {
+          "key": "C",
+          "label": "Un graphique à barres de catégorie"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Un graphique à barres de catégorie",
+      "rationaleHtml": "Les graphiques à barres comparent les valeurs entre catégories en utilisant une échelle commune.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/power-bi/visuals/power-bi-visualization-types-for-reports-and-q-and-a\">Visualisations Power BI</a>",
+      "extraHtml": "Une seule carte affiche une valeur, tandis qu’une carte est utile lorsque la position géographique est pertinente."
+    },
+    {
+      "id": "dp900-f57318cb722c",
+      "examSlug": "dp900",
+      "domain": "Analytics",
+      "topic": "Visualizations",
+      "tags": [
+        "DP-900",
+        "Analytics",
+        "Visualizations"
+      ],
+      "promptHtml": "Un dirigeant souhaite une valeur marquante indiquant les ventes totales pour la période choisie. Quel visuel Power BI correspond ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Une image numérique de la carte"
+        },
+        {
+          "key": "B",
+          "label": "Un graphique en séries chronologiques"
+        },
+        {
+          "key": "C",
+          "label": "Une carte géographique visuelle"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Une image numérique de la carte",
+      "rationaleHtml": "Une carte met en évidence une valeur unique telle qu’un total ou une métrique clé.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/power-bi/visuals/power-bi-visualization-types-for-reports-and-q-and-a\">Visualisations Power BI</a>",
+      "extraHtml": "Un graphique linéaire met en avant une tendance et une carte met l’accent sur les localisations géographiques plutôt qu’une seule valeur récapitulative."
+    },
+    {
+      "id": "dp900-565ed28afde7",
+      "examSlug": "dp900",
+      "domain": "Analytics",
+      "topic": "Visualizations",
+      "tags": [
+        "DP-900",
+        "Analytics",
+        "Visualizations"
+      ],
+      "promptHtml": "Un rapport doit montrer les ventes par pays en utilisant les localisations géographiques. Quel visuel est le plus approprié ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Une visualisation cartographique"
+        },
+        {
+          "key": "B",
+          "label": "Une carte résumée de KPI"
+        },
+        {
+          "key": "C",
+          "label": "Un graphique chronologique en ligne de tendance"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Une visualisation cartographique",
+      "rationaleHtml": "Une carte peut tracer des données géographiques pour montrer des motifs spatiaux.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/power-bi/visuals/power-bi-visualization-types-for-reports-and-q-and-a\">Visualisations Power BI</a>",
+      "extraHtml": "Une carte KPI met en évidence un seul indicateur ; un graphique linéaire met en avant les changements au fil du temps plutôt que les emplacements géographiques."
+    },
+    {
+      "id": "dp900-147c7c5d6ef2",
+      "examSlug": "dp900",
+      "domain": "Analytics",
+      "topic": "Visualizations",
+      "tags": [
+        "DP-900",
+        "Analytics",
+        "Visualizations"
+      ],
+      "promptHtml": "Un lecteur de rapports souhaite un contrôle dédié pour choisir une région et filtrer les visuels pertinents de manière interactive. Quel visuel Power BI offre cette sélection ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Une image de carte"
+        },
+        {
+          "key": "B",
+          "label": "Un visuel de trancheur"
+        },
+        {
+          "key": "C",
+          "label": "Un visuel KPI"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Un visuel de trancheur",
+      "rationaleHtml": "Un segmentateur fournit une sélection interactive qui filtre les autres visuels du rapport tels qu’ils sont configurés.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/power-bi/visuals/power-bi-visualization-slicers\">Power BI slicers</a>",
+      "extraHtml": "Les interactions avec les trancheurs et les relations entre modèles déterminent quels visuels sont affectés ; les cartes et les KPI affichent principalement des valeurs sommaires."
+    },
+    {
+      "id": "dp900-95d482d3f3cb",
+      "examSlug": "dp900",
+      "domain": "Analytics",
+      "topic": "Visualizations",
+      "tags": [
+        "DP-900",
+        "Analytics",
+        "Visualizations"
+      ],
+      "promptHtml": "Un tableau de bord doit indiquer si une mesure numérique est au-dessus ou en dessous d’une cible. Quel visuel est conçu pour suivre un objectif ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Un visuel de trancheur"
+        },
+        {
+          "key": "B",
+          "label": "Un visuel KPI"
+        },
+        {
+          "key": "C",
+          "label": "Une image de carte"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Un visuel KPI",
+      "rationaleHtml": "Un visuel KPI peut communiquer une valeur mesurée par rapport à un contexte cible et de tendance.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/power-bi/visuals/power-bi-visualization-types-for-reports-and-q-and-a\">Visualisations Power BI</a>",
+      "extraHtml": "Une carte surligne une seule valeur et un trancheur sélectionne des filtres ; un KPI supporte spécifiquement le suivi des performances par rapport à une cible."
+    },
+    {
+      "id": "dp900-390229a48165",
+      "examSlug": "dp900",
+      "domain": "Analytics",
+      "topic": "DataModels",
+      "tags": [
+        "DP-900",
+        "Analytics",
+        "DataModels"
+      ],
+      "promptHtml": "Un modèle Power BI importe une copie des données source. Que doit se produire pour refléter les changements sources ultérieurs dans cette copie importée ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Modifier le thème du rapport"
+        },
+        {
+          "key": "B",
+          "label": "Renommer la page du rapport"
+        },
+        {
+          "key": "C",
+          "label": "Actualiser le modèle sémantique"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Actualiser le modèle sémantique",
+      "rationaleHtml": "La mise à jour d’un modèle d’importation met à jour ses données stockées depuis les sources configurées.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/power-bi/connect-data/refresh-data\">Actualisation des données Power BI</a>",
+      "extraHtml": "Modifier un thème ou un nom de page ne recharge pas les données source ; les plannings de mise à jour et les permissions doivent également être configurés de manière appropriée."
+    }
+  ]
+}

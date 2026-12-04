@@ -23,6 +23,29 @@ const dateFixture = {
 
 test.use({ timezoneId: 'America/Los_Angeles' })
 
+test('shows DP-900 deck and guide review dates in both modes and languages', async ({ page }) => {
+  await page.goto('/')
+  await page.getByLabel('Exam').selectOption('dp900')
+
+  const dates = page.locator('.exam-dates')
+  const expectDates = async (label: string) => {
+    await expect(dates.getByText(label)).toBeVisible()
+    await expect(dates.locator('time').nth(0)).toHaveAttribute('datetime', '2026-12-04')
+    await expect(dates.locator('time').nth(1)).toHaveAttribute('datetime', '2026-11-13')
+    await expect(dates.locator('time').nth(2)).toHaveAttribute('datetime', '2026-12-04')
+  }
+
+  await expectDates('Deck alignment verified')
+  await page.getByRole('button', { name: 'Switch to French' }).click()
+  await expectDates('Alignement du jeu de cartes vérifié')
+
+  await page.getByRole('button', { name: /Défi en direct/ }).click()
+  await page.getByLabel('Examen').selectOption('dp900')
+  await expectDates('Alignement du jeu de cartes vérifié')
+  await page.getByRole('button', { name: 'Passer en anglais' }).click()
+  await expectDates('Deck alignment verified')
+})
+
 test('shows both dates for the selected solo exam and updates them by code', async ({ page }) => {
   await page.route('**/data/study-guide-dates.json', (route) => route.fulfill({ json: dateFixture }))
   await page.goto('/')
