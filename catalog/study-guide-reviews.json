@@ -202,6 +202,159 @@
           "The 2026-10-30 official revision and its predecessor do not provide a verified objective-level diff; historical sentence-level objectives remain unavailable."
         ]
       }
+    },
+    {
+      "code": "DP-300",
+      "guideUrl": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-300",
+      "guideUpdatedOn": "2026-10-30",
+      "deckVersion": "2026-12-04",
+      "reviewedOn": "2026-12-04",
+      "status": "aligned",
+      "reviewEvidence": {
+        "objectivesEffectiveOn": "2026-10-27",
+        "objectiveState": "current",
+        "publishedDomainWeights": {
+          "Plan and implement data platform resources": "15–20%",
+          "Implement a secure environment": "20–25%",
+          "Monitor, configure, and optimize database resources": "20–25%",
+          "Configure and manage automation of tasks": "15–20%",
+          "Plan and configure a high availability and disaster recovery (HA/DR) environment": "20–25%"
+        },
+        "verifiedChangeLog": [
+          "The secure environment domain is unchanged.",
+          "Implement security for data at rest and data in transit is marked Minor."
+        ],
+        "deckCoverage": [
+          {
+            "domain": "Plan and implement data platform resources",
+            "cardCount": 22,
+            "topicTags": [
+              "Availability",
+              "AzureArc",
+              "DataCompression",
+              "DatabaseOffering",
+              "ElasticPools",
+              "FabricSQL",
+              "HybridDeployment",
+              "IaC",
+              "ManagedInstanceMigration",
+              "MigrationAssessment",
+              "MigrationTroubleshooting",
+              "OfflineMigration",
+              "OnlineMigration",
+              "Patching",
+              "ScalePerformance",
+              "Serverless",
+              "Sharding",
+              "TablePartitioning"
+            ]
+          },
+          {
+            "domain": "Implement a secure environment",
+            "cardCount": 23,
+            "topicTags": [
+              "AlwaysEncrypted",
+              "Auditing",
+              "Authentication",
+              "ChangeTracking",
+              "CustomerManagedKeys",
+              "DataClassification",
+              "DynamicMasking",
+              "EntraAuthentication",
+              "Firewall",
+              "GraphicalPermissions",
+              "LeastPrivilege",
+              "Ledger",
+              "ManagedIdentity",
+              "ObjectEncryption",
+              "PrivateLink",
+              "RowLevelSecurity",
+              "SecureEnclaves",
+              "SecurityPrincipals",
+              "TDE",
+              "TSQLAuthorization",
+              "TroubleshootAuthentication",
+              "TroubleshootAuthorization"
+            ]
+          },
+          {
+            "domain": "Monitor, configure, and optimize database resources",
+            "cardCount": 27,
+            "topicTags": [
+              "AutomaticPlanCorrection",
+              "AutomaticTuning",
+              "AzureMonitor",
+              "Blocking",
+              "DMVs",
+              "DatabaseScopedConfiguration",
+              "DatabaseWatcher",
+              "ExecutionPlans",
+              "ExtendedEvents",
+              "IndexMaintenance",
+              "Indexes",
+              "IntegrityChecks",
+              "IntelligentInsights",
+              "IntelligentQueryProcessing",
+              "PerformanceBaseline",
+              "QueryMonitoring",
+              "QueryStore",
+              "QueryTuning",
+              "ResourceGovernor",
+              "ResourceMetrics",
+              "ScaleResources",
+              "ServerConfiguration",
+              "Statistics"
+            ]
+          },
+          {
+            "domain": "Configure and manage automation of tasks",
+            "cardCount": 17,
+            "topicTags": [
+              "AgentAlerts",
+              "AgentSchedules",
+              "AgentSecurity",
+              "AgentTroubleshooting",
+              "AzureCLI",
+              "AzurePowerShell",
+              "DatabaseDeployment",
+              "DeploymentGovernance",
+              "DeploymentTroubleshooting",
+              "ElasticJobTargets",
+              "ElasticJobTroubleshooting",
+              "ElasticJobs",
+              "ResourceDeployment",
+              "TaskAlerts"
+            ]
+          },
+          {
+            "domain": "Plan and configure a high availability and disaster recovery (HA/DR) environment",
+            "cardCount": 23,
+            "topicTags": [
+              "ActiveGeoReplication",
+              "AutomaticFailover",
+              "AvailabilityGroups",
+              "BackupRedundancy",
+              "BackupRestore",
+              "BackupToURL",
+              "DRTesting",
+              "DeletedDatabaseRestore",
+              "FCI",
+              "FailoverGroups",
+              "ForcedFailover",
+              "HybridHADR",
+              "LogShipping",
+              "LongTermRetention",
+              "ManagedInstanceFailover",
+              "NativeBackup",
+              "PointInTimeRestore",
+              "RPOandRTO",
+              "RestoreFromURL",
+              "TroubleshootHADR"
+            ]
+          }
+        ],
+        "evidenceGaps": []
+      }
     }
   ]
 }
