@@ -1,0 +1,18 @@
+{
+  "description": "Legacy decks that predate tools/validate-flashcard-quality.mjs and still fail it. Do not add new entries: regenerate or rebalance the deck instead. A regenerated deck gets a new dated file name and is checked strictly. The checker fails when an entry passes or is no longer the latest deck, so remove entries as decks are fixed.",
+  "files": [
+    "ab100_flashcards_2026-04-02.csv",
+    "ai102_flashcards_2026-03-24.csv",
+    "ai103_flashcards_2026-08-29.csv",
+    "ai300_flashcards_2026-08-29.csv",
+    "ai900_flashcards_2026-03-24.csv",
+    "az104_flashcards_2026-03-24.csv",
+    "az204_flashcards_2026-03-23.csv",
+    "az305_flashcards_2026-03-23.csv",
+    "az400_flashcards_2026-04-02.csv",
+    "az500_flashcards_2026-03-24.csv",
+    "az700_flashcards_2026-04-02.csv",
+    "az900_flashcards_2026-04-02.csv",
+    "gh900_flashcards_2026-08-29.csv"
+  ]
+}

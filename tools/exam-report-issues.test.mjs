@@ -114,9 +114,11 @@ test('prompt keeps exact revision, evidence limits and generator handoff explici
 test('renders pinned source links, exact identity and verification-before-generation criteria', () => {
   const body = renderIssue(row, proposal(), sha);
   assert.ok(body.startsWith(issueIdentity(row).marker));
-  for (const file of ['EXAM-DATE-REPORT.md', row.sourceCsv, '.github/agents/flashcards_generator.agent.md']) {
+  for (const file of ['EXAM-DATE-REPORT.md', row.sourceCsv, '.github/skills/flashcards-generator/SKILL.md']) {
     assert.ok(body.includes(`/blob/${sha}/${file}`));
   }
+  assert.ok(!body.includes('.github/agents/'));
+  assert.ok(body.includes('skill in update mode'));
   assert.ok(body.includes(row.guideUrl));
   assert.ok(body.includes(row.generationDate));
   assert.ok(body.includes('timestamp-only change does not justify regeneration'));
