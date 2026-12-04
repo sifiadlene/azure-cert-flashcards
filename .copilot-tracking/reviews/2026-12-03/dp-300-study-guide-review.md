@@ -45,7 +45,7 @@ The primary domain counts are within the published ranges. The generated deck us
 | Configure security principals; create users from Microsoft Entra identities; configure database/object permissions using graphical tools; apply least privilege | `Secure/PrincipalsAndPermissions` — `dp300-646caa37ba00` |
 | Troubleshoot authentication and authorization; manage authentication and authorization by using T-SQL | `Secure/TsqlAuthorizationTroubleshooting` — `dp300-bdfa3014d550` |
 | Implement TDE and object-level encryption; protect data in transit | `Secure/TdeAndObjectEncryption` — `dp300-e758ca0711c4` |
-| Implement Always Encrypted and Always Encrypted with secure enclaves | `Secure/AlwaysEncrypted` — `dp300-c1a7ec93a75c` |
+| Implement Always Encrypted and Always Encrypted with secure enclaves | `Secure/AlwaysEncrypted` — `dp300-cb161c6e19dd` |
 | Configure private links and service endpoints | `Secure/PrivateConnectivity` — `dp300-3e43d7d4b232` |
 | Configure server- and database-level firewall rules | `Secure/FirewallRules` — `dp300-3d32190006df` |
 | Apply data classification; configure server/database audits; implement change data tracking, dynamic data masking, Azure SQL ledger, and row-level security | `Secure/ClassificationAndAuditing` — `dp300-4294522e016d`; `Secure/ComplianceControls` — `dp300-a38dc4b35c9a` |
@@ -83,7 +83,7 @@ The primary domain counts are within the published ranges. The generated deck us
 | Recommend an HA/DR strategy based on RPO/RTO; evaluate hybrid and Azure-specific HA/DR; plan an HA/DR test | `HADR/StrategyAndTesting` — `dp300-b111b480964a` |
 | Recommend a backup/restore strategy; perform native database backups and restores | `HADR/BackupRestoreStrategy` — `dp300-209495f269f0`; `HADR/NativeBackupRestoreTsql` — `dp300-7cdeab9a76e3` |
 | Restore to a point in time; configure long-term retention | `HADR/PointInTimeAndRetention` — `dp300-55c3faaf49de` |
-| Back up/restore by using T-SQL; back up to and restore from cloud storage | `HADR/TsqlAndCloudBackup` — `dp300-57a858484dc3`; `HADR/NativeBackupRestoreTsql` — `dp300-7cdeab9a76e3` |
+| Back up/restore by using T-SQL; back up to and restore from cloud storage | `HADR/TsqlAndCloudBackup` — `dp300-d04ce0d334e6`; `HADR/NativeBackupRestoreTsql` — `dp300-7cdeab9a76e3` |
 | Configure active geo-replication and failover groups | `HADR/GeoReplicationAndFailoverGroups` — `dp300-a604a9a2a831` |
 | Configure Always On availability groups on Managed Instance and Azure VMs | `HADR/AvailabilityGroups` — `dp300-c1cd9a1cc788` |
 | Configure Always On Failover Cluster Instances on Azure VMs and configure log shipping | `HADR/FciAndLogShipping` — `dp300-ee9a740bca5a` |

@@ -421,7 +421,7 @@
       "extraHtml": "TDE et le chiffrement au niveau objet protègent des portées différentes au repos. Utilisez TLS pour les données en transit ; TDE ne chiffre pas le transport.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/database/transparent-data-encryption-tde-overview\">Microsoft Learn</a>"
     },
     {
-      "id": "dp300-c1a7ec93a75c",
+      "id": "dp300-cb161c6e19dd",
       "examSlug": "dp300",
       "domain": "Secure",
       "topic": "AlwaysEncrypted",
@@ -430,7 +430,7 @@
         "Secure",
         "AlwaysEncrypted"
       ],
-      "promptHtml": "Une application de paiement doit conserver des valeurs client chiffrées sans jamais exposer le texte en clair au moteur de base, tandis que certains calculs, comme la recherche par motif, doivent s’exécuter sur les valeurs chiffrées. Quelle fonctionnalité choisir ?",
+      "promptHtml": "Une application de paiement doit conserver des valeurs client chiffrées sans que les administrateurs de base de données ni le système d’exploitation du serveur voient le texte en clair, tandis que certains calculs, comme la recherche par motif, doivent s’exécuter sur les valeurs chiffrées. Quelle fonctionnalité choisir ?",
       "options": [
         {
           "key": "A",
@@ -447,8 +447,8 @@
       ],
       "correctOption": "A",
       "correctLabel": "Always Encrypted avec des enclaves sécurisées pour les calculs protégés",
-      "rationaleHtml": "Always Encrypted protège les valeurs sélectionnées contre le moteur ; les enclaves sécurisées prennent en charge certaines opérations supplémentaires.",
-      "extraHtml": "TDE chiffre les fichiers, mais le moteur peut lire les données. Always Encrypted sépare l’accès aux clés ; la prise en charge des enclaves dépend du service, du pilote et de l’opération.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/sql/relational-databases/security/encryption/always-encrypted-database-engine\">Microsoft Learn</a>"
+      "rationaleHtml": "Always Encrypted cache le texte en clair aux administrateurs et à l’hôte ; les enclaves sécurisées ne déchiffrent les valeurs que dans une région protégée du processus du moteur pour prendre en charge davantage d’opérations.",
+      "extraHtml": "TDE chiffre les fichiers, mais le moteur peut lire les données. Always Encrypted sépare l’accès aux clés du moteur, sauf dans une enclave attestée ; la prise en charge des enclaves dépend du service, du pilote et de l’opération.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/sql/relational-databases/security/encryption/always-encrypted-database-engine\">Microsoft Learn</a>"
     },
     {
       "id": "dp300-3e43d7d4b232",
@@ -507,7 +507,7 @@
       ],
       "correctOption": "C",
       "correctLabel": "Classer les données, configurer l’audit de base et utiliser des tables ledger pour les enregistrements sélectionnés",
-      "rationaleHtml": "La classification identifie les colonnes sensibles, l’audit consigne l’activité de la base et les tables ledger fournissent des enregistrements vérifiables et inviolables.",
+      "rationaleHtml": "La classification identifie les colonnes sensibles, l’audit consigne l’activité de la base et les tables ledger fournissent des enregistrements vérifiables dont toute altération peut être détectée.",
       "extraHtml": "Le masquage modifie les valeurs retournées, la sécurité au niveau des lignes filtre les enregistrements et Ledger fournit un historique vérifiable. Choisissez chaque contrôle selon son rôle.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/database/security-overview\">Microsoft Learn</a>"
     },
     {
@@ -1051,7 +1051,7 @@
       "extraHtml": "Les capacités et fenêtres de rétention varient selon l’offre Azure SQL. Vérifiez la période prise en charge et le parcours de restauration.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/database/long-term-retention-overview\">Microsoft Learn</a>"
     },
     {
-      "id": "dp300-57a858484dc3",
+      "id": "dp300-d04ce0d334e6",
       "examSlug": "dp300",
       "domain": "HADR",
       "topic": "TsqlAndCloudBackup",
@@ -1060,7 +1060,7 @@
         "HADR",
         "TsqlAndCloudBackup"
       ],
-      "promptHtml": "Un administrateur doit sauvegarder une base SQL Server vers un stockage cloud puis la restaurer avec T-SQL. Quelle approche choisir ?",
+      "promptHtml": "Un administrateur doit sauvegarder une base SQL Server directement vers Stockage Blob Azure, sans fichier de sauvegarde local intermédiaire, puis la restaurer avec T-SQL. Quelle approche choisir ?",
       "options": [
         {
           "key": "A",

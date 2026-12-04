@@ -421,7 +421,7 @@
       "extraHtml": "TDE and object-level encryption solve different data-at-rest requirements. Use TLS to protect data in transit; TDE does not provide transport encryption. Dynamic data masking changes query presentation and is not encryption; firewall rules control network access. Reference: <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/database/transparent-data-encryption-tde-overview\">Microsoft Learn</a>"
     },
     {
-      "id": "dp300-c1a7ec93a75c",
+      "id": "dp300-cb161c6e19dd",
       "examSlug": "dp300",
       "domain": "Secure",
       "topic": "AlwaysEncrypted",
@@ -430,7 +430,7 @@
         "Secure",
         "AlwaysEncrypted"
       ],
-      "promptHtml": "A payment application must keep customer values encrypted so that plaintext is never exposed to the database engine, while some computations, such as pattern matching, must run on the encrypted values. Which feature should the administrator choose?",
+      "promptHtml": "A payment application must keep customer values encrypted so that database administrators and the server operating system never see plaintext, while some computations, such as pattern matching, must run on the encrypted values. Which feature should the administrator choose?",
       "options": [
         {
           "key": "A",
@@ -447,8 +447,8 @@
       ],
       "correctOption": "A",
       "correctLabel": "Always Encrypted with secure enclaves for the protected computations",
-      "rationaleHtml": "Always Encrypted protects selected column values from the database engine; secure enclaves expand supported operations on encrypted data.",
-      "extraHtml": "TDE encrypts database files but the database engine can read the data. Always Encrypted separates key access from the engine, and secure enclave capability depends on supported service, driver, and operation requirements. Reference: <a href=\"https://learn.microsoft.com/en-us/sql/relational-databases/security/encryption/always-encrypted-database-engine\">Microsoft Learn</a>"
+      "rationaleHtml": "Always Encrypted keeps plaintext from administrators and the host; secure enclaves decrypt values only inside a protected region of the engine process to support more operations.",
+      "extraHtml": "TDE encrypts database files but the database engine can read the data. Always Encrypted separates key access from the engine except inside an attested enclave, and secure enclave capability depends on supported service, driver, and operation requirements. Reference: <a href=\"https://learn.microsoft.com/en-us/sql/relational-databases/security/encryption/always-encrypted-database-engine\">Microsoft Learn</a>"
     },
     {
       "id": "dp300-3e43d7d4b232",
@@ -1051,7 +1051,7 @@
       "extraHtml": "Retention and point-in-time capabilities vary by Azure SQL offering and configuration. Verify the supported retention window and restore workflow for the target service. Reference: <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/database/long-term-retention-overview\">Microsoft Learn</a>"
     },
     {
-      "id": "dp300-57a858484dc3",
+      "id": "dp300-d04ce0d334e6",
       "examSlug": "dp300",
       "domain": "HADR",
       "topic": "TsqlAndCloudBackup",
@@ -1060,7 +1060,7 @@
         "HADR",
         "TsqlAndCloudBackup"
       ],
-      "promptHtml": "An administrator must back up a SQL Server database to cloud storage and later restore it using T-SQL. Which approach should be selected?",
+      "promptHtml": "An administrator must back up a SQL Server database directly to Azure Blob Storage, without staging a local backup file, and later restore it using T-SQL. Which approach should be selected?",
       "options": [
         {
           "key": "A",
