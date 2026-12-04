@@ -90,6 +90,22 @@ function review(existing, parsed, at = checkedAt) {
 }
 
 describe('exam catalog workflow safeguards', () => {
+  it('distinguishes canary verification from a normal refresh before checking the source', async () => {
+    const workflow = await readFile(path.join(root, '.github', 'workflows', 'exam-catalog-freshness.yml'), 'utf8')
+    const modeStep = workflow.split(/      - name: Explain the run mode\r?\n/)[1]?.split(/      - name: Check the official source\r?\n/)[0] ?? ''
+    assert.match(modeStep, /CANARY: \$\{\{ github\.event_name == 'workflow_dispatch' && inputs\.canary \}\}/)
+    assert.match(modeStep, /if \[ "\$CANARY" = "true" \]; then/)
+    const [canaryMessage, normalMessage] = modeStep.split(/\r?\n          else\r?\n/)
+    assert.match(canaryMessage, /Canary: approval verification only/)
+    assert.match(canaryMessage, /never updates the catalog or publishes a branch or pull request, even when changes are detected/)
+    assert.match(canaryMessage, /new default-branch run with canary unchecked/)
+    assert.match(normalMessage, /Normal run: reviewed catalog proposal/)
+    assert.match(normalMessage, /pass preflight and receive environment approval/)
+    assert.match(normalMessage, /review, merge, and successful API and site deployments/)
+    assert.match(canaryMessage, />> "\$GITHUB_STEP_SUMMARY"/)
+    assert.match(normalMessage, />> "\$GITHUB_STEP_SUMMARY"/)
+  })
+
   it('records a successful no-op and binds the summary to detection outputs', async (t) => {
     const existing = { schemaVersion: 1, exams: [exam('AB-100', 'Existing')] }
     const parsed = { schemaVersion: 1, exams: [exam('AB-100', 'Existing', checkedAt)] }
