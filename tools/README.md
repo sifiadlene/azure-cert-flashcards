@@ -171,6 +171,32 @@ Changed or unverifiable inputs require a new review, not a bypass.
 
 ### Monitoring and recovery
 
+#### Refresh a stale request list
+
+A successful **canary** verifies the approval gate only. It never publishes a
+branch or PR or updates the catalog, even when it detects new exams. A normal
+run can publish a review PR; it does not merge or deploy it. Check the run mode
+and individual jobs rather than treating a green workflow as a refreshed site.
+
+1. With owner approval, open **Actions > Exam catalog freshness > Run workflow**.
+   Select the default branch and leave **canary** unchecked. Start a **new** run,
+   not a rerun of an earlier attempt.
+2. Read the detection summary and candidate artifact. Review additions, changed
+   titles and links, and every removal against official sources. The total
+   entry count can stay the same while the exams change.
+3. If preflight succeeds and the candidate is acceptable, approve the pending
+   `exam-catalog-review` environment as the designated reviewer. Approval allows
+   the **propose** job to publish the catalog-only PR, not a deployment. If the
+   base revision or upstream fingerprint changes, start a new run and review.
+4. Inspect the resulting PR, or the matching existing proposal linked in the
+   summary. Both tracked catalog snapshots must be identical. Review its checks
+   and obtain authorization before merging.
+5. Follow [Verify deployment after merge](#verify-deployment-after-merge) for the
+   same accepted revision. Confirm the live public catalog and request list
+   include the expected exam without submitting a real exam request.
+
+#### Watch checks and recover failures
+
 At least every **14 days**, check Actions for the latest successful detection
 job and its verification timestamp. A schedule can be delayed, dropped or
 disabled; GitHub also disables scheduled workflows in public repositories after

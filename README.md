@@ -64,6 +64,9 @@ Neither the browser nor the API scrapes Microsoft Learn at runtime.
 
 After the catalog workflow is published and configured, it checks the source
 weekly and proposes changes only after the maintainer approves that candidate.
+A successful canary only verifies the approval gate; it does not refresh the
+catalog. To update a stale request list, follow the
+[normal-run recovery procedure](tools/README.md#refresh-a-stale-request-list).
 Check the source and validate the current copies locally from the repository
 root:
 
