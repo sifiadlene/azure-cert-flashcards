@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T16:34:56.765Z",
+  "generatedAt": "2026-12-04T21:25:44.597Z",
   "exams": [
     {
       "slug": "ab100",
@@ -1299,6 +1299,52 @@
         "VersionControl",
         "WindowingFunctions",
         "WorkspaceAccessControls"
+      ]
+    },
+    {
+      "slug": "dp900",
+      "code": "DP-900",
+      "title": "Microsoft Azure Data Fundamentals",
+      "sourceFile": "dp900_flashcards_2026-12-04.csv",
+      "deckVersion": "2026-12-04",
+      "updatedOn": "2026-12-04",
+      "questionCount": 100,
+      "domains": [
+        "Analytics",
+        "CoreData",
+        "NonRelational",
+        "Relational"
+      ],
+      "topics": [
+        "AnalyticalStores",
+        "AnalyticalWorkloads",
+        "AnalyticsServices",
+        "AzureDataStores",
+        "AzureFiles",
+        "AzureSQL",
+        "BatchAndStreaming",
+        "BlobStorage",
+        "CosmosAPIs",
+        "CosmosDB",
+        "DataIngestion",
+        "DataModels",
+        "DataProcessing",
+        "DataRoles",
+        "DataStores",
+        "DatabaseObjects",
+        "FileFormats",
+        "Normalization",
+        "OpenSourceServices",
+        "PowerBI",
+        "RealTimeServices",
+        "RelationalConcepts",
+        "SQLStatements",
+        "SemiStructuredData",
+        "StructuredData",
+        "TableStorage",
+        "TransactionalWorkloads",
+        "UnstructuredData",
+        "Visualizations"
       ]
     },
     {

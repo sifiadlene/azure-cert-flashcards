@@ -356,6 +356,85 @@
         ],
         "evidenceGaps": []
       }
+    },
+    {
+      "code": "DP-900",
+      "guideUrl": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-900",
+      "guideUpdatedOn": "2026-11-13",
+      "deckVersion": "2026-12-04",
+      "reviewedOn": "2026-12-04",
+      "status": "aligned",
+      "reviewEvidence": {
+        "objectivesEffectiveOn": "2026-07-21",
+        "objectiveState": "current",
+        "publishedDomainWeights": {
+          "Describe core data concepts": "25–30%",
+          "Identify considerations for relational data on Azure": "20–25%",
+          "Describe considerations for working with non-relational data on Azure": "15–20%",
+          "Describe an analytics workload on Azure": "25–30%"
+        },
+        "verifiedChangeLog": [
+          "Describe ways to represent data is marked Minor.",
+          "Describe the capabilities of Azure storage is marked Minor.",
+          "Describe considerations for real-time data analytics is marked Minor."
+        ],
+        "deckCoverage": [
+          {
+            "domain": "CoreData",
+            "cardCount": 29,
+            "topicTags": [
+              "AnalyticalWorkloads",
+              "AzureDataStores",
+              "DataRoles",
+              "DataStores",
+              "FileFormats",
+              "SemiStructuredData",
+              "StructuredData",
+              "TransactionalWorkloads",
+              "UnstructuredData"
+            ]
+          },
+          {
+            "domain": "Relational",
+            "cardCount": 24,
+            "topicTags": [
+              "AzureSQL",
+              "DatabaseObjects",
+              "Normalization",
+              "OpenSourceServices",
+              "RelationalConcepts",
+              "SQLStatements"
+            ]
+          },
+          {
+            "domain": "NonRelational",
+            "cardCount": 18,
+            "topicTags": [
+              "AzureFiles",
+              "BlobStorage",
+              "CosmosAPIs",
+              "CosmosDB",
+              "TableStorage"
+            ]
+          },
+          {
+            "domain": "Analytics",
+            "cardCount": 29,
+            "topicTags": [
+              "AnalyticalStores",
+              "AnalyticsServices",
+              "BatchAndStreaming",
+              "DataIngestion",
+              "DataModels",
+              "DataProcessing",
+              "PowerBI",
+              "RealTimeServices",
+              "Visualizations"
+            ]
+          }
+        ],
+        "evidenceGaps": []
+      }
     }
   ]
 }

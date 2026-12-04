@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "retrievedAt": "2026-12-04T16:21:03.316Z",
+  "retrievedAt": "2026-12-04T21:17:58.932Z",
   "exams": [
     {
       "code": "AB-100",
@@ -267,6 +267,26 @@
       "objectives": [],
       "objectiveEvidence": [
         "Skills measured",
+        "Skills at a glance"
+      ]
+    },
+    {
+      "code": "DP-900",
+      "title": "Microsoft Azure Data Fundamentals",
+      "guideUrl": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-900",
+      "pageUpdatedOn": "2026-11-13",
+      "pageUpdatedAt": "2026-11-13T22:38:00.000Z",
+      "metadataUpdatedAt": "2026-11-30T22:40:00Z",
+      "pageUpdateEvidence": "Last updated on 2026-11-13",
+      "objectives": [
+        {
+          "date": "2026-07-21",
+          "precision": "day",
+          "evidence": "Skills measured as of July 21, 2026"
+        }
+      ],
+      "objectiveEvidence": [
+        "Skills measured as of July 21, 2026",
         "Skills at a glance"
       ]
     },

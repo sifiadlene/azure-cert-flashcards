@@ -1,0 +1,3050 @@
+{
+  "exam": {
+    "slug": "dp900",
+    "code": "DP-900",
+    "title": "Microsoft Azure Data Fundamentals",
+    "sourceFile": "dp900_flashcards_2026-12-04.csv",
+    "deckVersion": "2026-12-04",
+    "updatedOn": "2026-12-04",
+    "questionCount": 100,
+    "domains": [
+      "Analytics",
+      "CoreData",
+      "NonRelational",
+      "Relational"
+    ],
+    "topics": [
+      "AnalyticalStores",
+      "AnalyticalWorkloads",
+      "AnalyticsServices",
+      "AzureDataStores",
+      "AzureFiles",
+      "AzureSQL",
+      "BatchAndStreaming",
+      "BlobStorage",
+      "CosmosAPIs",
+      "CosmosDB",
+      "DataIngestion",
+      "DataModels",
+      "DataProcessing",
+      "DataRoles",
+      "DataStores",
+      "DatabaseObjects",
+      "FileFormats",
+      "Normalization",
+      "OpenSourceServices",
+      "PowerBI",
+      "RealTimeServices",
+      "RelationalConcepts",
+      "SQLStatements",
+      "SemiStructuredData",
+      "StructuredData",
+      "TableStorage",
+      "TransactionalWorkloads",
+      "UnstructuredData",
+      "Visualizations"
+    ]
+  },
+  "questions": [
+    {
+      "id": "dp900-1a13cecb0439",
+      "examSlug": "dp900",
+      "domain": "CoreData",
+      "topic": "StructuredData",
+      "tags": [
+        "DP-900",
+        "CoreData",
+        "StructuredData"
+      ],
+      "promptHtml": "A retailer stores one row per order in a table with fixed columns and data types. How is this data classified?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Semi-structured data with nested tags"
+        },
+        {
+          "key": "B",
+          "label": "Unstructured data without a model"
+        },
+        {
+          "key": "C",
+          "label": "Structured data in a defined schema"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Structured data in a defined schema",
+      "rationaleHtml": "The table uses a predefined structure for its records.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/training/modules/explore-core-data-concepts/\">Core data concepts</a>",
+      "extraHtml": "Semi-structured documents carry flexible fields; unstructured content such as video does not fit a fixed tabular model."
+    },
+    {
+      "id": "dp900-5f6ba17366e6",
+      "examSlug": "dp900",
+      "domain": "CoreData",
+      "topic": "SemiStructuredData",
+      "tags": [
+        "DP-900",
+        "CoreData",
+        "SemiStructuredData"
+      ],
+      "promptHtml": "An application receives JSON documents whose optional properties differ between records. Which description best fits them?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Semi-structured document data"
+        },
+        {
+          "key": "B",
+          "label": "Unstructured media content"
+        },
+        {
+          "key": "C",
+          "label": "Fixed-schema relational data"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Semi-structured document data",
+      "rationaleHtml": "JSON uses named properties and structure without requiring identical fields in every document.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/training/modules/explore-core-data-concepts/\">Core data concepts</a>",
+      "extraHtml": "A relational table normally has a defined column schema; media files do not necessarily expose named properties."
+    },
+    {
+      "id": "dp900-961e67c54dfd",
+      "examSlug": "dp900",
+      "domain": "CoreData",
+      "topic": "UnstructuredData",
+      "tags": [
+        "DP-900",
+        "CoreData",
+        "UnstructuredData"
+      ],
+      "promptHtml": "An organization keeps raw audio recordings for later transcription. What kind of data are the recordings?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Tabular transaction data"
+        },
+        {
+          "key": "B",
+          "label": "Tagged document records"
+        },
+        {
+          "key": "C",
+          "label": "Unstructured media data"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Unstructured media data",
+      "rationaleHtml": "Audio content is not naturally organized as rows and columns.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/training/modules/explore-core-data-concepts/\">Core data concepts</a>",
+      "extraHtml": "Metadata about an audio file can be structured even when the audio content itself is unstructured."
+    },
+    {
+      "id": "dp900-80d8b8e7a374",
+      "examSlug": "dp900",
+      "domain": "CoreData",
+      "topic": "FileFormats",
+      "tags": [
+        "DP-900",
+        "CoreData",
+        "FileFormats"
+      ],
+      "promptHtml": "A developer needs a portable text format for a spreadsheet-like table with one record per line. Which format is the best fit?",
+      "options": [
+        {
+          "key": "A",
+          "label": "JSON with nested objects"
+        },
+        {
+          "key": "B",
+          "label": "XML with nested structures"
+        },
+        {
+          "key": "C",
+          "label": "CSV with delimited fields"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "CSV with delimited fields",
+      "rationaleHtml": "CSV represents tabular records as delimited text fields.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/training/modules/explore-core-data-concepts/\">Core data concepts</a>",
+      "extraHtml": "JSON and XML can represent nested structures, while CSV is well suited to flat tabular exchange."
+    },
+    {
+      "id": "dp900-85f550d26e57",
+      "examSlug": "dp900",
+      "domain": "CoreData",
+      "topic": "FileFormats",
+      "tags": [
+        "DP-900",
+        "CoreData",
+        "FileFormats"
+      ],
+      "promptHtml": "A service exchanges nested objects and arrays as human-readable text. Which format directly supports that structure?",
+      "options": [
+        {
+          "key": "A",
+          "label": "JSON with named properties"
+        },
+        {
+          "key": "B",
+          "label": "CSV with flat records"
+        },
+        {
+          "key": "C",
+          "label": "Parquet with column chunks"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "JSON with named properties",
+      "rationaleHtml": "JSON represents nested objects and arrays using text.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/training/modules/explore-core-data-concepts/\">Core data concepts</a>",
+      "extraHtml": "CSV is suited to flat records; Parquet is a binary columnar format optimized for analytical processing."
+    },
+    {
+      "id": "dp900-376e1e24bcd8",
+      "examSlug": "dp900",
+      "domain": "CoreData",
+      "topic": "FileFormats",
+      "tags": [
+        "DP-900",
+        "CoreData",
+        "FileFormats"
+      ],
+      "promptHtml": "A data lake query reads only three columns from very wide files. Which format is designed for efficient column-oriented reads?",
+      "options": [
+        {
+          "key": "A",
+          "label": "JSON text documents"
+        },
+        {
+          "key": "B",
+          "label": "CSV delimited records"
+        },
+        {
+          "key": "C",
+          "label": "Parquet columnar files"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Parquet columnar files",
+      "rationaleHtml": "Parquet stores data by column so analytical readers can avoid unrelated columns.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/architecture/data-guide/big-data/\">Big data architectures</a>",
+      "extraHtml": "CSV and JSON are often convenient for interchange but typically require reading more of each record."
+    },
+    {
+      "id": "dp900-69c22e398258",
+      "examSlug": "dp900",
+      "domain": "CoreData",
+      "topic": "FileFormats",
+      "tags": [
+        "DP-900",
+        "CoreData",
+        "FileFormats"
+      ],
+      "promptHtml": "A team needs to exchange records in a binary row-based format with an associated schema. Which format should it consider?",
+      "options": [
+        {
+          "key": "A",
+          "label": "JSON-encoded text records"
+        },
+        {
+          "key": "B",
+          "label": "Parquet columnar files"
+        },
+        {
+          "key": "C",
+          "label": "Avro serialized records"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Avro serialized records",
+      "rationaleHtml": "Avro uses a schema to serialize records and is commonly used for data exchange.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/architecture/data-guide/big-data/\">Big data architectures</a>",
+      "extraHtml": "Parquet favors column-oriented analytics; JSON is text-based rather than a binary row-based serialization format."
+    },
+    {
+      "id": "dp900-05be63aa96ff",
+      "examSlug": "dp900",
+      "domain": "CoreData",
+      "topic": "DataStores",
+      "tags": [
+        "DP-900",
+        "CoreData",
+        "DataStores"
+      ],
+      "promptHtml": "A bank must enforce relationships between customers and accounts and query them with SQL. Which data store is the natural fit?",
+      "options": [
+        {
+          "key": "A",
+          "label": "A document database"
+        },
+        {
+          "key": "B",
+          "label": "A relational database"
+        },
+        {
+          "key": "C",
+          "label": "An object storage account"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "A relational database",
+      "rationaleHtml": "Relational databases organize related data in tables and support SQL queries.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/training/modules/explore-relational-data-offerings/\">Relational data on Azure</a>",
+      "extraHtml": "Document and object stores serve different access patterns and do not inherently provide the same relational table model."
+    },
+    {
+      "id": "dp900-b53f31be7a7d",
+      "examSlug": "dp900",
+      "domain": "CoreData",
+      "topic": "DataStores",
+      "tags": [
+        "DP-900",
+        "CoreData",
+        "DataStores"
+      ],
+      "promptHtml": "A product catalog needs nested items with attributes that vary by product. Which model best matches this requirement?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Relational ledger tables"
+        },
+        {
+          "key": "B",
+          "label": "Fixed-width text files"
+        },
+        {
+          "key": "C",
+          "label": "Flexible JSON documents"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Flexible JSON documents",
+      "rationaleHtml": "Document databases can store nested records with varying properties.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/cosmos-db/overview\">Azure Cosmos DB for NoSQL</a>",
+      "extraHtml": "A fixed-width file imposes a rigid layout; relational tables can model the data but are not the most direct fit for flexible documents."
+    },
+    {
+      "id": "dp900-8d3c2b614915",
+      "examSlug": "dp900",
+      "domain": "CoreData",
+      "topic": "DataStores",
+      "tags": [
+        "DP-900",
+        "CoreData",
+        "DataStores"
+      ],
+      "promptHtml": "A web app retrieves a shopping cart by its unique cart ID without querying individual fields. Which store model fits this access pattern?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Graph traversal database"
+        },
+        {
+          "key": "B",
+          "label": "Key-value store lookup"
+        },
+        {
+          "key": "C",
+          "label": "Columnar analytical store"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Key-value store lookup",
+      "rationaleHtml": "A key-value store retrieves a value by its key.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/architecture/guide/technology-choices/data-store-overview\">Data store models</a>",
+      "extraHtml": "Graph databases emphasize relationships; columnar stores are optimized for analytical scans."
+    },
+    {
+      "id": "dp900-d05c23585299",
+      "examSlug": "dp900",
+      "domain": "CoreData",
+      "topic": "DataStores",
+      "tags": [
+        "DP-900",
+        "CoreData",
+        "DataStores"
+      ],
+      "promptHtml": "A social app needs to traverse connections between people and their friends. Which data model is designed around nodes and edges?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Graph database model"
+        },
+        {
+          "key": "B",
+          "label": "Tabular file format"
+        },
+        {
+          "key": "C",
+          "label": "Key-value data model"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Graph database model",
+      "rationaleHtml": "A graph represents entities as vertices and relationships as edges.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/cosmos-db/gremlin/introduction\">Azure Cosmos DB for Gremlin</a>",
+      "extraHtml": "Key-value stores retrieve values by key; tabular files do not provide native graph traversal."
+    },
+    {
+      "id": "dp900-44a45a05ad1a",
+      "examSlug": "dp900",
+      "domain": "CoreData",
+      "topic": "DataStores",
+      "tags": [
+        "DP-900",
+        "CoreData",
+        "DataStores"
+      ],
+      "promptHtml": "A system collects records with many optional properties and queries them by a partition key and row key. Which model best fits?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Relational row tables"
+        },
+        {
+          "key": "B",
+          "label": "Object storage blobs"
+        },
+        {
+          "key": "C",
+          "label": "Key-attribute entities"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Key-attribute entities",
+      "rationaleHtml": "A key-attribute store can hold entities with varying properties identified by keys.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/storage/tables/table-storage-overview\">Azure Table storage</a>",
+      "extraHtml": "Relational tables usually share a defined schema; blobs store objects rather than key-addressable entities with properties."
+    },
+    {
+      "id": "dp900-2d41e988f425",
+      "examSlug": "dp900",
+      "domain": "CoreData",
+      "topic": "AzureDataStores",
+      "tags": [
+        "DP-900",
+        "CoreData",
+        "AzureDataStores"
+      ],
+      "promptHtml": "A company needs inexpensive storage for raw application images accessed as objects over HTTP. Which Azure service should it evaluate?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Azure Table storage"
+        },
+        {
+          "key": "B",
+          "label": "Azure Blob Storage"
+        },
+        {
+          "key": "C",
+          "label": "Azure SQL Database"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Azure Blob Storage",
+      "rationaleHtml": "Blob Storage is designed for storing unstructured object data such as images.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/storage/blobs/storage-blobs-introduction\">Azure Blob Storage</a>",
+      "extraHtml": "SQL Database stores relational data; Table storage holds NoSQL entities rather than large media objects."
+    },
+    {
+      "id": "dp900-0217432917e9",
+      "examSlug": "dp900",
+      "domain": "CoreData",
+      "topic": "AzureDataStores",
+      "tags": [
+        "DP-900",
+        "CoreData",
+        "AzureDataStores"
+      ],
+      "promptHtml": "An application needs globally distributed JSON records and low-latency document access. Which Azure data store is most appropriate?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Azure Blob archive tier"
+        },
+        {
+          "key": "B",
+          "label": "Azure Cosmos DB for NoSQL"
+        },
+        {
+          "key": "C",
+          "label": "Azure Files SMB shares"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Azure Cosmos DB for NoSQL",
+      "rationaleHtml": "Cosmos DB for NoSQL provides a globally distributed document database.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/cosmos-db/overview\">Azure Cosmos DB for NoSQL</a>",
+      "extraHtml": "Azure Files exposes file shares; archive-tier blobs are for infrequently accessed objects rather than low-latency document queries."
+    },
+    {
+      "id": "dp900-890e8eaa5afa",
+      "examSlug": "dp900",
+      "domain": "CoreData",
+      "topic": "TransactionalWorkloads",
+      "tags": [
+        "DP-900",
+        "CoreData",
+        "TransactionalWorkloads"
+      ],
+      "promptHtml": "A checkout system records individual purchases and updates inventory immediately. Which workload does it primarily run?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Transactional workload"
+        },
+        {
+          "key": "B",
+          "label": "Historical analysis workload"
+        },
+        {
+          "key": "C",
+          "label": "Batch reporting workload"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Transactional workload",
+      "rationaleHtml": "Transactional systems process individual operational changes such as purchases.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/architecture/data-guide/relational-data/online-transaction-processing\">Online transaction processing</a>",
+      "extraHtml": "Analytics usually summarizes data across many records; it is different from handling each purchase as it occurs."
+    },
+    {
+      "id": "dp900-e3d586197d22",
+      "examSlug": "dp900",
+      "domain": "CoreData",
+      "topic": "AnalyticalWorkloads",
+      "tags": [
+        "DP-900",
+        "CoreData",
+        "AnalyticalWorkloads"
+      ],
+      "promptHtml": "A reporting team aggregates several years of sales by region to identify trends. Which workload is this?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Operational lookup workload"
+        },
+        {
+          "key": "B",
+          "label": "Analytical reporting workload"
+        },
+        {
+          "key": "C",
+          "label": "Transactional order workload"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Analytical reporting workload",
+      "rationaleHtml": "Analytical workloads query and aggregate historical data to support decisions.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/architecture/data-guide/relational-data/online-analytical-processing\">Online analytical processing</a>",
+      "extraHtml": "Transaction processing is optimized for frequent operational changes rather than large historical summaries."
+    },
+    {
+      "id": "dp900-b98cf6063552",
+      "examSlug": "dp900",
+      "domain": "CoreData",
+      "topic": "TransactionalWorkloads",
+      "tags": [
+        "DP-900",
+        "CoreData",
+        "TransactionalWorkloads"
+      ],
+      "promptHtml": "A payment transfers money between two accounts. If either account update fails the whole operation must be undone. Which property is required?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Data duplication"
+        },
+        {
+          "key": "B",
+          "label": "Transaction atomicity"
+        },
+        {
+          "key": "C",
+          "label": "Eventual aggregation"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Transaction atomicity",
+      "rationaleHtml": "Atomicity makes the transaction's changes succeed or fail together.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/architecture/data-guide/relational-data/online-transaction-processing\">Online transaction processing</a>",
+      "extraHtml": "Atomicity is distinct from merely duplicating data or aggregating events later."
+    },
+    {
+      "id": "dp900-27f7783f6208",
+      "examSlug": "dp900",
+      "domain": "CoreData",
+      "topic": "AnalyticalWorkloads",
+      "tags": [
+        "DP-900",
+        "CoreData",
+        "AnalyticalWorkloads"
+      ],
+      "promptHtml": "An organization separates its live order system from large reporting queries. What is the main benefit?",
+      "options": [
+        {
+          "key": "A",
+          "label": "It removes the need for data security"
+        },
+        {
+          "key": "B",
+          "label": "It makes every report a transaction"
+        },
+        {
+          "key": "C",
+          "label": "It reduces reporting load on operations"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "It reduces reporting load on operations",
+      "rationaleHtml": "Separating analytical queries can protect the operational system from heavy reporting workloads.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/architecture/data-guide/relational-data/online-analytical-processing\">Online analytical processing</a>",
+      "extraHtml": "The reporting store still needs security and a way to receive current data; separate systems do not eliminate those responsibilities."
+    },
+    {
+      "id": "dp900-1baeb899a4e0",
+      "examSlug": "dp900",
+      "domain": "CoreData",
+      "topic": "DataRoles",
+      "tags": [
+        "DP-900",
+        "CoreData",
+        "DataRoles"
+      ],
+      "promptHtml": "Which data professional is primarily responsible for database access controls, backups, and recovery?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Database administrator"
+        },
+        {
+          "key": "B",
+          "label": "Business data analyst"
+        },
+        {
+          "key": "C",
+          "label": "Visualization designer"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Database administrator",
+      "rationaleHtml": "Database administrators manage operational health, access, and recovery of database systems.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/training/modules/explore-core-data-concepts/\">Core data concepts</a>",
+      "extraHtml": "Analysts interpret data and communicate findings; database administrators maintain the database platform and its availability."
+    },
+    {
+      "id": "dp900-b049e6255979",
+      "examSlug": "dp900",
+      "domain": "CoreData",
+      "topic": "DataRoles",
+      "tags": [
+        "DP-900",
+        "CoreData",
+        "DataRoles"
+      ],
+      "promptHtml": "A team needs pipelines that ingest, transform, and deliver data for analytics. Which role primarily builds those pipelines?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Business analyst"
+        },
+        {
+          "key": "B",
+          "label": "Database end user"
+        },
+        {
+          "key": "C",
+          "label": "Data engineer"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Data engineer",
+      "rationaleHtml": "Data engineers build and maintain the systems that move and prepare data.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/training/modules/explore-core-data-concepts/\">Core data concepts</a>",
+      "extraHtml": "Analysts consume prepared data for insights; database administrators focus on database operations and security."
+    },
+    {
+      "id": "dp900-0f0653e1e8a1",
+      "examSlug": "dp900",
+      "domain": "CoreData",
+      "topic": "DataRoles",
+      "tags": [
+        "DP-900",
+        "CoreData",
+        "DataRoles"
+      ],
+      "promptHtml": "A company wants a professional to interpret trends and communicate findings with dashboards. Which role is the closest fit?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Business data analyst"
+        },
+        {
+          "key": "B",
+          "label": "Database administrator"
+        },
+        {
+          "key": "C",
+          "label": "Data pipeline engineer"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Business data analyst",
+      "rationaleHtml": "Data analysts explore data and present insights to decision-makers.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/training/modules/explore-core-data-concepts/\">Core data concepts</a>",
+      "extraHtml": "Engineers prepare data and pipelines; administrators maintain databases rather than primarily interpreting business trends."
+    },
+    {
+      "id": "dp900-3ad0ae8874df",
+      "examSlug": "dp900",
+      "domain": "CoreData",
+      "topic": "StructuredData",
+      "tags": [
+        "DP-900",
+        "CoreData",
+        "StructuredData"
+      ],
+      "promptHtml": "A database has tables with consistently typed columns and one row per customer. Which characteristic makes the data structured?",
+      "options": [
+        {
+          "key": "A",
+          "label": "An arbitrary video stream"
+        },
+        {
+          "key": "B",
+          "label": "A predefined tabular schema"
+        },
+        {
+          "key": "C",
+          "label": "A variable set of JSON fields"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "A predefined tabular schema",
+      "rationaleHtml": "Structured data follows an organized schema such as named typed columns.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/training/modules/explore-core-data-concepts/\">Core data concepts</a>",
+      "extraHtml": "JSON may be semi-structured; video is generally unstructured despite any associated metadata."
+    },
+    {
+      "id": "dp900-d1c4f76277bf",
+      "examSlug": "dp900",
+      "domain": "CoreData",
+      "topic": "SemiStructuredData",
+      "tags": [
+        "DP-900",
+        "CoreData",
+        "SemiStructuredData"
+      ],
+      "promptHtml": "A set of XML files includes nested elements and attributes but does not use a fixed table layout. How should the content be classified?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Unstructured image data"
+        },
+        {
+          "key": "B",
+          "label": "Semi-structured data"
+        },
+        {
+          "key": "C",
+          "label": "Strictly tabular data"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Semi-structured data",
+      "rationaleHtml": "XML tags supply structure even when the content is not stored in relational tables.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/training/modules/explore-core-data-concepts/\">Core data concepts</a>",
+      "extraHtml": "The presence of tags makes XML structured in some way, but it does not make the file a fixed relational table."
+    },
+    {
+      "id": "dp900-ee676bf5eb69",
+      "examSlug": "dp900",
+      "domain": "CoreData",
+      "topic": "UnstructuredData",
+      "tags": [
+        "DP-900",
+        "CoreData",
+        "UnstructuredData"
+      ],
+      "promptHtml": "A medical research team stores scans alongside separately indexed patient IDs. What describes the scan images themselves?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Unstructured image content"
+        },
+        {
+          "key": "B",
+          "label": "Relational table rows"
+        },
+        {
+          "key": "C",
+          "label": "JSON document attributes"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Unstructured image content",
+      "rationaleHtml": "The images are unstructured content even if their metadata is organized in a database.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/training/modules/explore-core-data-concepts/\">Core data concepts</a>",
+      "extraHtml": "Data classification can differ between a file's content and the structured metadata used to find it."
+    },
+    {
+      "id": "dp900-652fd4a943c6",
+      "examSlug": "dp900",
+      "domain": "CoreData",
+      "topic": "DataRoles",
+      "tags": [
+        "DP-900",
+        "CoreData",
+        "DataRoles"
+      ],
+      "promptHtml": "A data engineer is asked to prepare files from several systems for downstream reporting. Which activity is part of that role?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Transforming and loading data"
+        },
+        {
+          "key": "B",
+          "label": "Replacing every database backup"
+        },
+        {
+          "key": "C",
+          "label": "Approving all business decisions"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Transforming and loading data",
+      "rationaleHtml": "Preparing and moving data into usable analytical stores is a data engineering responsibility.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/training/modules/explore-core-data-concepts/\">Core data concepts</a>",
+      "extraHtml": "Business decision ownership and database backup administration are separate responsibilities."
+    },
+    {
+      "id": "dp900-24d2186b0a64",
+      "examSlug": "dp900",
+      "domain": "CoreData",
+      "topic": "SemiStructuredData",
+      "tags": [
+        "DP-900",
+        "CoreData",
+        "SemiStructuredData"
+      ],
+      "promptHtml": "An analyst needs a consistent identifier for each event before combining datasets. Which feature distinguishes semi-structured records from arbitrary raw media?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Every record has identical columns"
+        },
+        {
+          "key": "B",
+          "label": "Records require a SQL primary key"
+        },
+        {
+          "key": "C",
+          "label": "Records can contain named fields"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Records can contain named fields",
+      "rationaleHtml": "Semi-structured data can expose named properties even when records differ in shape.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/training/modules/explore-core-data-concepts/\">Core data concepts</a>",
+      "extraHtml": "Named fields do not require a fixed schema or a relational primary key."
+    },
+    {
+      "id": "dp900-a88ba21f0c8e",
+      "examSlug": "dp900",
+      "domain": "CoreData",
+      "topic": "TransactionalWorkloads",
+      "tags": [
+        "DP-900",
+        "CoreData",
+        "TransactionalWorkloads"
+      ],
+      "promptHtml": "A point-of-sale database handles many small concurrent inserts and updates. Which design goal is most characteristic of this workload?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Commit short operational transactions"
+        },
+        {
+          "key": "B",
+          "label": "Render aggregate trend reports"
+        },
+        {
+          "key": "C",
+          "label": "Scan years of archived records"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Commit short operational transactions",
+      "rationaleHtml": "OLTP workloads commonly handle many short transactions that read or change current data.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/architecture/data-guide/relational-data/online-transaction-processing\">Online transaction processing</a>",
+      "extraHtml": "Large historical scans and trend reports are more typical of analytical processing."
+    },
+    {
+      "id": "dp900-fad5ecb4ff00",
+      "examSlug": "dp900",
+      "domain": "CoreData",
+      "topic": "AnalyticalWorkloads",
+      "tags": [
+        "DP-900",
+        "CoreData",
+        "AnalyticalWorkloads"
+      ],
+      "promptHtml": "An analyst compares average sales across months and regions. Which operation is typical of this workload?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Aggregating historical records"
+        },
+        {
+          "key": "B",
+          "label": "Locking one current inventory row"
+        },
+        {
+          "key": "C",
+          "label": "Committing a single order update"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Aggregating historical records",
+      "rationaleHtml": "Analytical queries often group and summarize large volumes of historical records.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/architecture/data-guide/relational-data/online-analytical-processing\">Online analytical processing</a>",
+      "extraHtml": "Single-row updates and short locks are typical of transaction processing."
+    },
+    {
+      "id": "dp900-522a4138cfdd",
+      "examSlug": "dp900",
+      "domain": "CoreData",
+      "topic": "DataRoles",
+      "tags": [
+        "DP-900",
+        "CoreData",
+        "DataRoles"
+      ],
+      "promptHtml": "A team needs to restore a database after accidental deletion. Which specialist normally plans and tests the restore process?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Data report consumer"
+        },
+        {
+          "key": "B",
+          "label": "Database administrator"
+        },
+        {
+          "key": "C",
+          "label": "Dashboard designer"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Database administrator",
+      "rationaleHtml": "Backup and recovery planning are core database administration tasks.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/training/modules/explore-core-data-concepts/\">Core data concepts</a>",
+      "extraHtml": "Dashboard authors and report viewers use the data but do not normally own database recovery."
+    },
+    {
+      "id": "dp900-c764937b155f",
+      "examSlug": "dp900",
+      "domain": "Relational",
+      "topic": "RelationalConcepts",
+      "tags": [
+        "DP-900",
+        "Relational",
+        "RelationalConcepts"
+      ],
+      "promptHtml": "An inventory system stores products in rows and describes each product using named columns. Which relational object holds these records?",
+      "options": [
+        {
+          "key": "A",
+          "label": "A database table"
+        },
+        {
+          "key": "B",
+          "label": "A stored procedure"
+        },
+        {
+          "key": "C",
+          "label": "A database view"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "A database table",
+      "rationaleHtml": "A relational table organizes data into rows and columns.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/training/modules/explore-relational-data-offerings/\">Relational data on Azure</a>",
+      "extraHtml": "Views expose query results and stored procedures contain executable statements; neither is the underlying table itself."
+    },
+    {
+      "id": "dp900-7f1699680f85",
+      "examSlug": "dp900",
+      "domain": "Relational",
+      "topic": "RelationalConcepts",
+      "tags": [
+        "DP-900",
+        "Relational",
+        "RelationalConcepts"
+      ],
+      "promptHtml": "Each customer row needs a unique non-null identifier. Which database constraint fulfills that role?",
+      "options": [
+        {
+          "key": "A",
+          "label": "An ordinary view definition"
+        },
+        {
+          "key": "B",
+          "label": "A primary key constraint"
+        },
+        {
+          "key": "C",
+          "label": "A nullable text column"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "A primary key constraint",
+      "rationaleHtml": "A primary key uniquely identifies each row and cannot contain null values.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/sql/relational-databases/tables/primary-and-foreign-key-constraints\">Primary and foreign keys</a>",
+      "extraHtml": "A nullable column does not guarantee identity; a view is a stored query rather than a row identifier."
+    },
+    {
+      "id": "dp900-1a007da18a7d",
+      "examSlug": "dp900",
+      "domain": "Relational",
+      "topic": "RelationalConcepts",
+      "tags": [
+        "DP-900",
+        "Relational",
+        "RelationalConcepts"
+      ],
+      "promptHtml": "An order row refers to its customer in a separate table. Which constraint can enforce that the referenced customer exists?",
+      "options": [
+        {
+          "key": "A",
+          "label": "A foreign key constraint"
+        },
+        {
+          "key": "B",
+          "label": "A separate sort order"
+        },
+        {
+          "key": "C",
+          "label": "A database view name"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "A foreign key constraint",
+      "rationaleHtml": "A foreign key can enforce a relationship to a referenced key in another table.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/sql/relational-databases/tables/primary-and-foreign-key-constraints\">Primary and foreign keys</a>",
+      "extraHtml": "Sorting changes presentation and naming a view does not enforce referential integrity."
+    },
+    {
+      "id": "dp900-1d817a654240",
+      "examSlug": "dp900",
+      "domain": "Relational",
+      "topic": "Normalization",
+      "tags": [
+        "DP-900",
+        "Relational",
+        "Normalization"
+      ],
+      "promptHtml": "A customer address is repeated across many order rows and becomes inconsistent after changes. Which design approach reduces this duplication?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Normalize related tables"
+        },
+        {
+          "key": "B",
+          "label": "Export orders to text files"
+        },
+        {
+          "key": "C",
+          "label": "Add more duplicate columns"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Normalize related tables",
+      "rationaleHtml": "Normalization organizes related facts into tables to reduce unnecessary repetition and update anomalies.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/office/troubleshoot/access/database-normalization-description\">Database normalization basics</a>",
+      "extraHtml": "Duplicating fields can increase update anomalies; exporting data does not fix the underlying design."
+    },
+    {
+      "id": "dp900-b309c4f7e595",
+      "examSlug": "dp900",
+      "domain": "Relational",
+      "topic": "Normalization",
+      "tags": [
+        "DP-900",
+        "Relational",
+        "Normalization"
+      ],
+      "promptHtml": "A design stores customer details once in a customer table and references that customer from orders. Why is this useful?",
+      "options": [
+        {
+          "key": "A",
+          "label": "It reduces repeated customer facts"
+        },
+        {
+          "key": "B",
+          "label": "It prevents all database queries"
+        },
+        {
+          "key": "C",
+          "label": "It removes the need for any keys"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "It reduces repeated customer facts",
+      "rationaleHtml": "Separating related entities can reduce redundancy when multiple orders share a customer.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/office/troubleshoot/access/database-normalization-description\">Database normalization basics</a>",
+      "extraHtml": "Keys are still needed to relate the tables, and queries can join the related records."
+    },
+    {
+      "id": "dp900-1090cf01538f",
+      "examSlug": "dp900",
+      "domain": "Relational",
+      "topic": "SQLStatements",
+      "tags": [
+        "DP-900",
+        "Relational",
+        "SQLStatements"
+      ],
+      "promptHtml": "An analyst needs to retrieve product names from a table without modifying the data. Which SQL statement should they use?",
+      "options": [
+        {
+          "key": "A",
+          "label": "DELETE from the table"
+        },
+        {
+          "key": "B",
+          "label": "UPDATE the table rows"
+        },
+        {
+          "key": "C",
+          "label": "SELECT from the table"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "SELECT from the table",
+      "rationaleHtml": "SELECT retrieves data from one or more sources.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/sql/t-sql/queries/select-transact-sql\">SELECT statement</a>",
+      "extraHtml": "DELETE removes rows and UPDATE changes existing rows; SELECT reads them."
+    },
+    {
+      "id": "dp900-70aee1832733",
+      "examSlug": "dp900",
+      "domain": "Relational",
+      "topic": "SQLStatements",
+      "tags": [
+        "DP-900",
+        "Relational",
+        "SQLStatements"
+      ],
+      "promptHtml": "A report should return only orders for a selected customer. Which SQL clause filters rows before they are returned?",
+      "options": [
+        {
+          "key": "A",
+          "label": "WHERE for filtering"
+        },
+        {
+          "key": "B",
+          "label": "GROUP BY for grouping"
+        },
+        {
+          "key": "C",
+          "label": "ORDER BY for sorting"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "WHERE for filtering",
+      "rationaleHtml": "WHERE restricts rows using a search condition.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/sql/t-sql/queries/where-transact-sql\">WHERE clause</a>",
+      "extraHtml": "ORDER BY sorts results; GROUP BY groups rows for aggregation rather than filtering individual source rows."
+    },
+    {
+      "id": "dp900-b51087a7112a",
+      "examSlug": "dp900",
+      "domain": "Relational",
+      "topic": "SQLStatements",
+      "tags": [
+        "DP-900",
+        "Relational",
+        "SQLStatements"
+      ],
+      "promptHtml": "A report must show each order with its customer's name from two related tables. Which SQL operation combines the matching rows?",
+      "options": [
+        {
+          "key": "A",
+          "label": "ALTER the column definitions"
+        },
+        {
+          "key": "B",
+          "label": "DELETE from both tables"
+        },
+        {
+          "key": "C",
+          "label": "JOIN on the related keys"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "JOIN on the related keys",
+      "rationaleHtml": "A join combines related rows from multiple tables based on a condition.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/sql/relational-databases/performance/joins\">SQL joins</a>",
+      "extraHtml": "DELETE removes data and ALTER changes an object definition; neither retrieves matched data from two tables."
+    },
+    {
+      "id": "dp900-03b7025a421e",
+      "examSlug": "dp900",
+      "domain": "Relational",
+      "topic": "SQLStatements",
+      "tags": [
+        "DP-900",
+        "Relational",
+        "SQLStatements"
+      ],
+      "promptHtml": "A query must calculate total sales separately for each region. Which clause groups the rows for aggregation?",
+      "options": [
+        {
+          "key": "A",
+          "label": "WHERE by region"
+        },
+        {
+          "key": "B",
+          "label": "GROUP BY region"
+        },
+        {
+          "key": "C",
+          "label": "ORDER BY region"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "GROUP BY region",
+      "rationaleHtml": "GROUP BY forms groups over which aggregate functions can calculate totals.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/sql/t-sql/queries/select-group-by-transact-sql\">GROUP BY clause</a>",
+      "extraHtml": "WHERE filters source rows; ORDER BY sorts the output without defining aggregate groups."
+    },
+    {
+      "id": "dp900-ebd792d8ba0a",
+      "examSlug": "dp900",
+      "domain": "Relational",
+      "topic": "SQLStatements",
+      "tags": [
+        "DP-900",
+        "Relational",
+        "SQLStatements"
+      ],
+      "promptHtml": "A query already returns orders but must display the newest first. Which clause controls the order of the results?",
+      "options": [
+        {
+          "key": "A",
+          "label": "WHERE with a condition"
+        },
+        {
+          "key": "B",
+          "label": "GROUP BY with a key"
+        },
+        {
+          "key": "C",
+          "label": "ORDER BY with a date"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "ORDER BY with a date",
+      "rationaleHtml": "ORDER BY sorts query results by the specified expression and direction.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/sql/t-sql/queries/select-order-by-clause-transact-sql\">ORDER BY clause</a>",
+      "extraHtml": "WHERE selects qualifying rows and GROUP BY forms groups; neither guarantees the desired output order."
+    },
+    {
+      "id": "dp900-5164dad447bb",
+      "examSlug": "dp900",
+      "domain": "Relational",
+      "topic": "SQLStatements",
+      "tags": [
+        "DP-900",
+        "Relational",
+        "SQLStatements"
+      ],
+      "promptHtml": "A new customer signs up and must be added as a new row. Which SQL statement adds the record?",
+      "options": [
+        {
+          "key": "A",
+          "label": "UPDATE matching rows"
+        },
+        {
+          "key": "B",
+          "label": "INSERT into the table"
+        },
+        {
+          "key": "C",
+          "label": "SELECT from the table"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "INSERT into the table",
+      "rationaleHtml": "INSERT adds rows to a table.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/sql/t-sql/statements/insert-transact-sql\">INSERT statement</a>",
+      "extraHtml": "UPDATE changes existing rows and SELECT retrieves rows without adding them."
+    },
+    {
+      "id": "dp900-eaa87fc74984",
+      "examSlug": "dp900",
+      "domain": "Relational",
+      "topic": "SQLStatements",
+      "tags": [
+        "DP-900",
+        "Relational",
+        "SQLStatements"
+      ],
+      "promptHtml": "A customer changes their email address. Which SQL statement changes a value in the existing row?",
+      "options": [
+        {
+          "key": "A",
+          "label": "UPDATE the matching row"
+        },
+        {
+          "key": "B",
+          "label": "SELECT the matching row"
+        },
+        {
+          "key": "C",
+          "label": "CREATE a new database table"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "UPDATE the matching row",
+      "rationaleHtml": "UPDATE modifies values in existing rows; a WHERE condition can target the desired customer.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/sql/t-sql/queries/update-transact-sql\">UPDATE statement</a>",
+      "extraHtml": "CREATE defines an object and SELECT reads data. Omitting a needed WHERE condition can update more rows than intended."
+    },
+    {
+      "id": "dp900-33ca290beaaf",
+      "examSlug": "dp900",
+      "domain": "Relational",
+      "topic": "SQLStatements",
+      "tags": [
+        "DP-900",
+        "Relational",
+        "SQLStatements"
+      ],
+      "promptHtml": "A duplicate order must be removed while the orders table remains. Which SQL statement removes a selected row?",
+      "options": [
+        {
+          "key": "A",
+          "label": "CREATE with a table name"
+        },
+        {
+          "key": "B",
+          "label": "DELETE with a condition"
+        },
+        {
+          "key": "C",
+          "label": "ALTER with a column name"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "DELETE with a condition",
+      "rationaleHtml": "DELETE removes rows that match its condition without removing the table itself.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/sql/t-sql/statements/delete-transact-sql\">DELETE statement</a>",
+      "extraHtml": "CREATE and ALTER define or change objects. A DELETE without the intended condition can remove more rows than expected."
+    },
+    {
+      "id": "dp900-eb3ad8560d15",
+      "examSlug": "dp900",
+      "domain": "Relational",
+      "topic": "SQLStatements",
+      "tags": [
+        "DP-900",
+        "Relational",
+        "SQLStatements"
+      ],
+      "promptHtml": "A developer needs a new table to store products. Which SQL statement defines the table and its columns?",
+      "options": [
+        {
+          "key": "A",
+          "label": "CREATE TABLE"
+        },
+        {
+          "key": "B",
+          "label": "SELECT FROM"
+        },
+        {
+          "key": "C",
+          "label": "DELETE FROM"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "CREATE TABLE",
+      "rationaleHtml": "CREATE TABLE defines a new table and its columns.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/sql/t-sql/statements/create-table-transact-sql\">CREATE TABLE</a>",
+      "extraHtml": "SELECT reads data and DELETE removes rows; neither defines a new table."
+    },
+    {
+      "id": "dp900-12a7376189ed",
+      "examSlug": "dp900",
+      "domain": "Relational",
+      "topic": "SQLStatements",
+      "tags": [
+        "DP-900",
+        "Relational",
+        "SQLStatements"
+      ],
+      "promptHtml": "A database designer needs to add a column to an existing table. Which SQL statement changes the table definition?",
+      "options": [
+        {
+          "key": "A",
+          "label": "INSERT data into the table"
+        },
+        {
+          "key": "B",
+          "label": "ALTER the table schema"
+        },
+        {
+          "key": "C",
+          "label": "SELECT from the table"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "ALTER the table schema",
+      "rationaleHtml": "ALTER TABLE changes an existing table definition, such as adding a column.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/sql/t-sql/statements/alter-table-transact-sql\">ALTER TABLE</a>",
+      "extraHtml": "INSERT adds data rows and SELECT reads them; neither changes the table schema."
+    },
+    {
+      "id": "dp900-0bdaa406e9fe",
+      "examSlug": "dp900",
+      "domain": "Relational",
+      "topic": "DatabaseObjects",
+      "tags": [
+        "DP-900",
+        "Relational",
+        "DatabaseObjects"
+      ],
+      "promptHtml": "A team wants a reusable named query that presents selected columns from underlying tables. Which database object should it create?",
+      "options": [
+        {
+          "key": "A",
+          "label": "A transaction log"
+        },
+        {
+          "key": "B",
+          "label": "A database view"
+        },
+        {
+          "key": "C",
+          "label": "A primary key"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "A database view",
+      "rationaleHtml": "A view is a named query that presents data from underlying sources.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/sql/relational-databases/views/views\">SQL views</a>",
+      "extraHtml": "A primary key enforces row identity and a transaction log records changes; neither is a named query."
+    },
+    {
+      "id": "dp900-20032e11404f",
+      "examSlug": "dp900",
+      "domain": "Relational",
+      "topic": "DatabaseObjects",
+      "tags": [
+        "DP-900",
+        "Relational",
+        "DatabaseObjects"
+      ],
+      "promptHtml": "A table is frequently searched by customer ID. Which database object can help the engine find matching rows efficiently?",
+      "options": [
+        {
+          "key": "A",
+          "label": "A view of all records"
+        },
+        {
+          "key": "B",
+          "label": "A procedure without a search"
+        },
+        {
+          "key": "C",
+          "label": "An index on customer ID"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "An index on customer ID",
+      "rationaleHtml": "An appropriate index can provide an efficient access path for searches on its key columns.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/sql/relational-databases/indexes/indexes\">SQL indexes</a>",
+      "extraHtml": "Indexes have storage and write costs. A view or procedure alone does not guarantee an efficient search path."
+    },
+    {
+      "id": "dp900-8b5fcab0283c",
+      "examSlug": "dp900",
+      "domain": "Relational",
+      "topic": "DatabaseObjects",
+      "tags": [
+        "DP-900",
+        "Relational",
+        "DatabaseObjects"
+      ],
+      "promptHtml": "An application calls a reusable set of SQL statements stored in the database to perform an operation. What is this object?",
+      "options": [
+        {
+          "key": "A",
+          "label": "A database index"
+        },
+        {
+          "key": "B",
+          "label": "A database table"
+        },
+        {
+          "key": "C",
+          "label": "A stored procedure"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "A stored procedure",
+      "rationaleHtml": "A stored procedure contains SQL statements that can be executed as a unit.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/sql/relational-databases/stored-procedures/stored-procedures-database-engine\">Stored procedures</a>",
+      "extraHtml": "Tables store rows and indexes provide access paths; a stored procedure packages executable database logic."
+    },
+    {
+      "id": "dp900-0d2fd98bef16",
+      "examSlug": "dp900",
+      "domain": "Relational",
+      "topic": "DatabaseObjects",
+      "tags": [
+        "DP-900",
+        "Relational",
+        "DatabaseObjects"
+      ],
+      "promptHtml": "A team wants an isolated container for related tables, views, and procedures in SQL Server. Which object provides that container?",
+      "options": [
+        {
+          "key": "A",
+          "label": "A single data row"
+        },
+        {
+          "key": "B",
+          "label": "A single index key"
+        },
+        {
+          "key": "C",
+          "label": "A relational database"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "A relational database",
+      "rationaleHtml": "A database contains related database objects and their data.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/sql/relational-databases/databases/databases\">SQL databases</a>",
+      "extraHtml": "A row is one record and an index key is part of an access structure; neither contains the full set of database objects."
+    },
+    {
+      "id": "dp900-40c65d9128a7",
+      "examSlug": "dp900",
+      "domain": "Relational",
+      "topic": "AzureSQL",
+      "tags": [
+        "DP-900",
+        "Relational",
+        "AzureSQL"
+      ],
+      "promptHtml": "A new cloud application needs a managed SQL database without managing the operating system or a SQL Server instance. Which offering is most direct?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Azure SQL Database service"
+        },
+        {
+          "key": "B",
+          "label": "SQL Server on Azure VMs"
+        },
+        {
+          "key": "C",
+          "label": "Azure Files storage shares"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Azure SQL Database service",
+      "rationaleHtml": "Azure SQL Database is a managed database platform that handles much of the infrastructure administration.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/azure-sql-iaas-vs-paas-what-is-overview\">Azure SQL options</a>",
+      "extraHtml": "SQL Server on a VM gives OS and instance control with more management responsibility; Azure Files is a file service."
+    },
+    {
+      "id": "dp900-c871a8beb84b",
+      "examSlug": "dp900",
+      "domain": "Relational",
+      "topic": "AzureSQL",
+      "tags": [
+        "DP-900",
+        "Relational",
+        "AzureSQL"
+      ],
+      "promptHtml": "A migration needs a managed SQL Server instance with broad compatibility and SQL Server Agent support. Which service is the closest fit?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Azure SQL Database single database"
+        },
+        {
+          "key": "B",
+          "label": "Azure Blob Storage account"
+        },
+        {
+          "key": "C",
+          "label": "Azure SQL Managed Instance"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Azure SQL Managed Instance",
+      "rationaleHtml": "Managed Instance offers broad SQL Server instance compatibility while Azure manages the underlying platform.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/managed-instance/sql-managed-instance-paas-overview\">Azure SQL Managed Instance</a>",
+      "extraHtml": "A single database is database-scoped and does not provide SQL Server Agent; Blob Storage is an object store."
+    },
+    {
+      "id": "dp900-9be91cc37aa6",
+      "examSlug": "dp900",
+      "domain": "Relational",
+      "topic": "AzureSQL",
+      "tags": [
+        "DP-900",
+        "Relational",
+        "AzureSQL"
+      ],
+      "promptHtml": "An application requires full control of the operating system and SQL Server installation in Azure. Which deployment model supports that requirement?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Azure SQL Managed Instance"
+        },
+        {
+          "key": "B",
+          "label": "Azure SQL Database service"
+        },
+        {
+          "key": "C",
+          "label": "SQL Server on Azure VMs"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "SQL Server on Azure VMs",
+      "rationaleHtml": "SQL Server on Azure Virtual Machines provides control of the VM operating system and SQL Server instance.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/azure-sql-iaas-vs-paas-what-is-overview\">Azure SQL options</a>",
+      "extraHtml": "The VM model also leaves more operating-system and database management to the customer than the managed services."
+    },
+    {
+      "id": "dp900-2848f6d6c974",
+      "examSlug": "dp900",
+      "domain": "Relational",
+      "topic": "OpenSourceServices",
+      "tags": [
+        "DP-900",
+        "Relational",
+        "OpenSourceServices"
+      ],
+      "promptHtml": "A team wants a managed Azure relational service using the PostgreSQL engine. Which service should it choose?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Azure SQL Managed Instance"
+        },
+        {
+          "key": "B",
+          "label": "Azure Database for PostgreSQL"
+        },
+        {
+          "key": "C",
+          "label": "Azure Database for MySQL"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Azure Database for PostgreSQL",
+      "rationaleHtml": "Azure Database for PostgreSQL provides a managed PostgreSQL database service.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/postgresql/overview\">Azure Database for PostgreSQL</a>",
+      "extraHtml": "Azure Database for MySQL uses MySQL; Azure SQL Managed Instance uses the SQL Server engine."
+    },
+    {
+      "id": "dp900-fd6e1dc3223a",
+      "examSlug": "dp900",
+      "domain": "Relational",
+      "topic": "OpenSourceServices",
+      "tags": [
+        "DP-900",
+        "Relational",
+        "OpenSourceServices"
+      ],
+      "promptHtml": "An existing application uses MySQL and needs a managed MySQL service on Azure. Which service is appropriate?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Azure SQL Managed Instance"
+        },
+        {
+          "key": "B",
+          "label": "Azure Database for MySQL"
+        },
+        {
+          "key": "C",
+          "label": "Azure Database for PostgreSQL"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Azure Database for MySQL",
+      "rationaleHtml": "Azure Database for MySQL provides a managed service for the MySQL database engine.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/mysql/overview\">Azure Database for MySQL</a>",
+      "extraHtml": "PostgreSQL and SQL Server are different database engines; application compatibility must be assessed when changing engines."
+    },
+    {
+      "id": "dp900-bb8ebe1f3b82",
+      "examSlug": "dp900",
+      "domain": "NonRelational",
+      "topic": "BlobStorage",
+      "tags": [
+        "DP-900",
+        "NonRelational",
+        "BlobStorage"
+      ],
+      "promptHtml": "An application needs to store large videos as independent objects accessible through URLs. Which Azure Storage service fits?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Azure Blob Storage"
+        },
+        {
+          "key": "B",
+          "label": "Azure Files shares"
+        },
+        {
+          "key": "C",
+          "label": "Azure Table storage"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Azure Blob Storage",
+      "rationaleHtml": "Blob Storage is designed for unstructured object data such as videos and images.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/storage/blobs/storage-blobs-introduction\">Azure Blob Storage</a>",
+      "extraHtml": "Azure Files provides shared file systems; Table storage holds NoSQL entities addressed by keys."
+    },
+    {
+      "id": "dp900-935293639a1b",
+      "examSlug": "dp900",
+      "domain": "NonRelational",
+      "topic": "BlobStorage",
+      "tags": [
+        "DP-900",
+        "NonRelational",
+        "BlobStorage"
+      ],
+      "promptHtml": "A media service uploads large files in independently managed blocks. Which blob type is designed for this use?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Append blobs"
+        },
+        {
+          "key": "B",
+          "label": "Block blobs"
+        },
+        {
+          "key": "C",
+          "label": "Page blobs"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Block blobs",
+      "rationaleHtml": "Block blobs store text and binary data as blocks and are suitable for many file uploads.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/storage/blobs/storage-blobs-introduction\">Azure Blob Storage</a>",
+      "extraHtml": "Append blobs are optimized for append operations; page blobs support random read and write operations."
+    },
+    {
+      "id": "dp900-7660939293b4",
+      "examSlug": "dp900",
+      "domain": "NonRelational",
+      "topic": "BlobStorage",
+      "tags": [
+        "DP-900",
+        "NonRelational",
+        "BlobStorage"
+      ],
+      "promptHtml": "An application writes diagnostic records by continually adding data to the end of a blob. Which blob type is optimized for that pattern?",
+      "options": [
+        {
+          "key": "A",
+          "label": "An append blob"
+        },
+        {
+          "key": "B",
+          "label": "A page blob"
+        },
+        {
+          "key": "C",
+          "label": "A block blob"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "An append blob",
+      "rationaleHtml": "Append blobs are optimized for append operations, making them suitable for some logging scenarios.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/storage/blobs/storage-blobs-introduction\">Azure Blob Storage</a>",
+      "extraHtml": "Block blobs are composed of blocks; page blobs are optimized for random access rather than append-only writes."
+    },
+    {
+      "id": "dp900-762155912a70",
+      "examSlug": "dp900",
+      "domain": "NonRelational",
+      "topic": "BlobStorage",
+      "tags": [
+        "DP-900",
+        "NonRelational",
+        "BlobStorage"
+      ],
+      "promptHtml": "A company stores data that can tolerate hours of rehydration before access and wants the lowest storage cost among blob access tiers. Which tier fits?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Hot online tier"
+        },
+        {
+          "key": "B",
+          "label": "Cool online tier"
+        },
+        {
+          "key": "C",
+          "label": "Archive offline tier"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Archive offline tier",
+      "rationaleHtml": "Archive is an offline tier intended for rarely accessed data and requires rehydration before reading.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/storage/blobs/access-tiers-overview\">Blob access tiers</a>",
+      "extraHtml": "Hot and cool tiers keep data online; choosing a tier also requires considering access costs and minimum retention periods."
+    },
+    {
+      "id": "dp900-6f348eec82cc",
+      "examSlug": "dp900",
+      "domain": "NonRelational",
+      "topic": "BlobStorage",
+      "tags": [
+        "DP-900",
+        "NonRelational",
+        "BlobStorage"
+      ],
+      "promptHtml": "An application reads its blob data frequently and needs immediate access. Which access tier is intended for this pattern?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Cool online tier"
+        },
+        {
+          "key": "B",
+          "label": "Hot online tier"
+        },
+        {
+          "key": "C",
+          "label": "Cold online tier"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Hot online tier",
+      "rationaleHtml": "The hot tier is optimized for frequently accessed data stored online.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/storage/blobs/access-tiers-overview\">Blob access tiers</a>",
+      "extraHtml": "Cool and cold also provide online access, but are intended for less frequently accessed data and have different access and retention costs."
+    },
+    {
+      "id": "dp900-0388401681c0",
+      "examSlug": "dp900",
+      "domain": "NonRelational",
+      "topic": "AzureFiles",
+      "tags": [
+        "DP-900",
+        "NonRelational",
+        "AzureFiles"
+      ],
+      "promptHtml": "Several Azure virtual machines must mount the same managed SMB file share. Which service provides it?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Azure Files shares"
+        },
+        {
+          "key": "B",
+          "label": "Azure Table storage"
+        },
+        {
+          "key": "C",
+          "label": "Azure Blob Storage"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Azure Files shares",
+      "rationaleHtml": "Azure Files provides managed file shares that can be accessed with supported file protocols such as SMB.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/storage/files/storage-files-introduction\">Azure Files</a>",
+      "extraHtml": "Blob Storage exposes object storage, while Table storage is a NoSQL key-attribute store rather than a mounted SMB share."
+    },
+    {
+      "id": "dp900-a31b93ca57ab",
+      "examSlug": "dp900",
+      "domain": "NonRelational",
+      "topic": "AzureFiles",
+      "tags": [
+        "DP-900",
+        "NonRelational",
+        "AzureFiles"
+      ],
+      "promptHtml": "A legacy application expects a network file share rather than an object-storage API. Which Azure Storage service should the team evaluate first?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Azure Table storage"
+        },
+        {
+          "key": "B",
+          "label": "Azure Files shares"
+        },
+        {
+          "key": "C",
+          "label": "Azure Blob Storage"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Azure Files shares",
+      "rationaleHtml": "Azure Files offers managed network file shares compatible with common file-sharing protocols.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/storage/files/storage-files-introduction\">Azure Files</a>",
+      "extraHtml": "Blob Storage is object based and Table storage exposes entities, so neither directly replaces an SMB share."
+    },
+    {
+      "id": "dp900-22040a7e5faf",
+      "examSlug": "dp900",
+      "domain": "NonRelational",
+      "topic": "TableStorage",
+      "tags": [
+        "DP-900",
+        "NonRelational",
+        "TableStorage"
+      ],
+      "promptHtml": "An application stores many small entities with varying properties and retrieves them by partition and row keys. Which service fits?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Azure Blob Storage"
+        },
+        {
+          "key": "B",
+          "label": "Azure Files storage"
+        },
+        {
+          "key": "C",
+          "label": "Azure Table storage"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Azure Table storage",
+      "rationaleHtml": "Azure Table storage is a NoSQL service for key-attribute entities.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/storage/tables/table-storage-overview\">Azure Table storage</a>",
+      "extraHtml": "Azure Files holds files in shares and Blob Storage holds objects; Table storage exposes keyed entities."
+    },
+    {
+      "id": "dp900-d9a91e58440b",
+      "examSlug": "dp900",
+      "domain": "NonRelational",
+      "topic": "TableStorage",
+      "tags": [
+        "DP-900",
+        "NonRelational",
+        "TableStorage"
+      ],
+      "promptHtml": "A Table storage entity must be identified within a table. Which combination uniquely identifies it?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Database name and schema name"
+        },
+        {
+          "key": "B",
+          "label": "PartitionKey and RowKey"
+        },
+        {
+          "key": "C",
+          "label": "Container name and blob name"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "PartitionKey and RowKey",
+      "rationaleHtml": "The combination of PartitionKey and RowKey identifies an entity in an Azure table.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/storage/tables/table-storage-overview\">Azure Table storage</a>",
+      "extraHtml": "Blob names identify objects within containers; SQL schemas and databases are not Table storage entity keys."
+    },
+    {
+      "id": "dp900-7c52a961570c",
+      "examSlug": "dp900",
+      "domain": "NonRelational",
+      "topic": "TableStorage",
+      "tags": [
+        "DP-900",
+        "NonRelational",
+        "TableStorage"
+      ],
+      "promptHtml": "A team compares Azure Table storage with a relational database. Which statement describes Table storage entities?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Every entity must have identical columns"
+        },
+        {
+          "key": "B",
+          "label": "Entities require SQL foreign keys"
+        },
+        {
+          "key": "C",
+          "label": "Entities can have varying properties"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Entities can have varying properties",
+      "rationaleHtml": "Table storage is schemaless, so entities in the same table can have different sets of properties.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/storage/tables/table-storage-overview\">Azure Table storage</a>",
+      "extraHtml": "Entities still have required system properties and keys; schemaless does not mean they have no structure at all."
+    },
+    {
+      "id": "dp900-94a65d03a902",
+      "examSlug": "dp900",
+      "domain": "NonRelational",
+      "topic": "CosmosDB",
+      "tags": [
+        "DP-900",
+        "NonRelational",
+        "CosmosDB"
+      ],
+      "promptHtml": "A global application needs a managed NoSQL database that can replicate data across Azure regions. Which service is designed for this?",
+      "options": [
+        {
+          "key": "A",
+          "label": "SQL Server on Azure VM IaaS"
+        },
+        {
+          "key": "B",
+          "label": "Azure Files SMB shares"
+        },
+        {
+          "key": "C",
+          "label": "Azure Cosmos DB service"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Azure Cosmos DB service",
+      "rationaleHtml": "Azure Cosmos DB is a managed distributed database service with global distribution capabilities.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/cosmos-db/introduction\">Azure Cosmos DB</a>",
+      "extraHtml": "Azure Files is a file-share service; SQL Server on a VM is a relational deployment that the customer manages."
+    },
+    {
+      "id": "dp900-9e5695460703",
+      "examSlug": "dp900",
+      "domain": "NonRelational",
+      "topic": "CosmosAPIs",
+      "tags": [
+        "DP-900",
+        "NonRelational",
+        "CosmosAPIs"
+      ],
+      "promptHtml": "A new Cosmos DB application stores JSON items and queries them using the service's native query language. Which API should it use?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Cosmos DB for Gremlin"
+        },
+        {
+          "key": "B",
+          "label": "Cosmos DB for NoSQL"
+        },
+        {
+          "key": "C",
+          "label": "Cosmos DB for Cassandra"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Cosmos DB for NoSQL",
+      "rationaleHtml": "The API for NoSQL stores JSON items and supports querying them.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/cosmos-db/overview\">Azure Cosmos DB for NoSQL</a>",
+      "extraHtml": "Gremlin targets graph workloads; Cassandra supports applications using the Cassandra API and data model."
+    },
+    {
+      "id": "dp900-863445da122d",
+      "examSlug": "dp900",
+      "domain": "NonRelational",
+      "topic": "CosmosAPIs",
+      "tags": [
+        "DP-900",
+        "NonRelational",
+        "CosmosAPIs"
+      ],
+      "promptHtml": "A team wants to use existing MongoDB drivers with Azure Cosmos DB. Which API is intended for that compatibility?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Azure Cosmos DB for Gremlin"
+        },
+        {
+          "key": "B",
+          "label": "Azure Cosmos DB for MongoDB"
+        },
+        {
+          "key": "C",
+          "label": "Azure Cosmos DB for Table"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Azure Cosmos DB for MongoDB",
+      "rationaleHtml": "Cosmos DB for MongoDB supports MongoDB application protocols and drivers within its documented compatibility scope.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/cosmos-db/mongodb/introduction\">Azure Cosmos DB for MongoDB</a>",
+      "extraHtml": "Gremlin is for graph traversal and Table is for key-attribute data; compatibility should be checked for the application's specific features."
+    },
+    {
+      "id": "dp900-39ccb6c6e595",
+      "examSlug": "dp900",
+      "domain": "NonRelational",
+      "topic": "CosmosAPIs",
+      "tags": [
+        "DP-900",
+        "NonRelational",
+        "CosmosAPIs"
+      ],
+      "promptHtml": "An application stores people and their relationships and uses Gremlin traversals. Which Cosmos DB API matches it?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Azure Cosmos DB for Gremlin"
+        },
+        {
+          "key": "B",
+          "label": "Azure Cosmos DB for MongoDB"
+        },
+        {
+          "key": "C",
+          "label": "Azure Cosmos DB for Table"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Azure Cosmos DB for Gremlin",
+      "rationaleHtml": "Cosmos DB for Gremlin supports graph data and Gremlin traversal queries.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/cosmos-db/gremlin/introduction\">Azure Cosmos DB for Gremlin</a>",
+      "extraHtml": "MongoDB and Table target different interfaces and data models rather than Gremlin graph traversals."
+    },
+    {
+      "id": "dp900-2ee798eda55c",
+      "examSlug": "dp900",
+      "domain": "NonRelational",
+      "topic": "CosmosAPIs",
+      "tags": [
+        "DP-900",
+        "NonRelational",
+        "CosmosAPIs"
+      ],
+      "promptHtml": "A Cassandra application needs a managed service compatible with its Cassandra drivers. Which Cosmos DB API should the team evaluate?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Cosmos DB for Cassandra"
+        },
+        {
+          "key": "B",
+          "label": "Cosmos DB for Gremlin"
+        },
+        {
+          "key": "C",
+          "label": "Cosmos DB for Table"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Cosmos DB for Cassandra",
+      "rationaleHtml": "The Cassandra API supports Cassandra-compatible applications using supported drivers and operations.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/cosmos-db/cassandra/introduction\">Azure Cosmos DB for Apache Cassandra</a>",
+      "extraHtml": "The Gremlin and Table APIs address graph and key-attribute workloads. Verify compatibility before migrating a specific application."
+    },
+    {
+      "id": "dp900-10b77e4b936c",
+      "examSlug": "dp900",
+      "domain": "NonRelational",
+      "topic": "CosmosAPIs",
+      "tags": [
+        "DP-900",
+        "NonRelational",
+        "CosmosAPIs"
+      ],
+      "promptHtml": "An application uses the Azure Table interface but needs Cosmos DB's global distribution capabilities. Which API is relevant?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Azure Cosmos DB for MongoDB"
+        },
+        {
+          "key": "B",
+          "label": "Azure Cosmos DB for NoSQL"
+        },
+        {
+          "key": "C",
+          "label": "Azure Cosmos DB for Table"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Azure Cosmos DB for Table",
+      "rationaleHtml": "Cosmos DB for Table offers a table API backed by Azure Cosmos DB capabilities.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/cosmos-db/table/introduction\">Azure Cosmos DB for Table</a>",
+      "extraHtml": "The Table API uses a key-attribute model; the NoSQL and MongoDB APIs expose different document-oriented interfaces."
+    },
+    {
+      "id": "dp900-70bb56f43131",
+      "examSlug": "dp900",
+      "domain": "NonRelational",
+      "topic": "CosmosDB",
+      "tags": [
+        "DP-900",
+        "NonRelational",
+        "CosmosDB"
+      ],
+      "promptHtml": "A globally distributed application wants to add regions close to its users. Which Cosmos DB capability directly addresses geographic data placement?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Global distribution across regions"
+        },
+        {
+          "key": "B",
+          "label": "A single offline archive blob"
+        },
+        {
+          "key": "C",
+          "label": "A locally mounted SMB file share"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Global distribution across regions",
+      "rationaleHtml": "Cosmos DB supports distributing data across configured Azure regions.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/cosmos-db/distribute-data-globally\">Global distribution in Azure Cosmos DB</a>",
+      "extraHtml": "A file share or archived blob is not a substitute for a distributed database. Actual latency also depends on application and consistency choices."
+    },
+    {
+      "id": "dp900-28ed29c61015",
+      "examSlug": "dp900",
+      "domain": "NonRelational",
+      "topic": "BlobStorage",
+      "tags": [
+        "DP-900",
+        "NonRelational",
+        "BlobStorage"
+      ],
+      "promptHtml": "A storage account must hold a virtual hard disk with random read and write operations. Which blob type is designed for this pattern?",
+      "options": [
+        {
+          "key": "A",
+          "label": "A block blob"
+        },
+        {
+          "key": "B",
+          "label": "An append blob"
+        },
+        {
+          "key": "C",
+          "label": "A page blob"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "A page blob",
+      "rationaleHtml": "Page blobs support random access and are used for scenarios such as Azure virtual hard disks.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/storage/blobs/storage-blobs-introduction\">Azure Blob Storage</a>",
+      "extraHtml": "Append blobs favor append operations and block blobs are commonly used for file and object uploads."
+    },
+    {
+      "id": "dp900-ce3ce4c38257",
+      "examSlug": "dp900",
+      "domain": "Analytics",
+      "topic": "DataIngestion",
+      "tags": [
+        "DP-900",
+        "Analytics",
+        "DataIngestion"
+      ],
+      "promptHtml": "A team collects data from operational systems into an analytics environment. What is the process of bringing that data in called?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Data ingestion"
+        },
+        {
+          "key": "B",
+          "label": "Data visualization"
+        },
+        {
+          "key": "C",
+          "label": "Report formatting"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Data ingestion",
+      "rationaleHtml": "Data ingestion moves data from sources into a destination for storage or processing.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/architecture/data-guide/big-data/\">Big data architectures</a>",
+      "extraHtml": "Visualization communicates results after data is available; ingestion is the earlier data movement step."
+    },
+    {
+      "id": "dp900-e20c1100403e",
+      "examSlug": "dp900",
+      "domain": "Analytics",
+      "topic": "DataProcessing",
+      "tags": [
+        "DP-900",
+        "Analytics",
+        "DataProcessing"
+      ],
+      "promptHtml": "A nightly job extracts data, cleans it on a processing server, and then loads the results into a warehouse. Which pattern is this?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Extract, transform, load"
+        },
+        {
+          "key": "B",
+          "label": "Extract, load, transform"
+        },
+        {
+          "key": "C",
+          "label": "Stream, visualize, delete"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Extract, transform, load",
+      "rationaleHtml": "ETL transforms data before loading it into the target store.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/architecture/data-guide/relational-data/etl\">ETL and ELT</a>",
+      "extraHtml": "ELT loads first and transforms in the target system. Both patterns require extraction from source systems."
+    },
+    {
+      "id": "dp900-60f53d10f27d",
+      "examSlug": "dp900",
+      "domain": "Analytics",
+      "topic": "DataProcessing",
+      "tags": [
+        "DP-900",
+        "Analytics",
+        "DataProcessing"
+      ],
+      "promptHtml": "A team loads raw source data into an analytical platform and transforms it there afterward. Which pattern are they using?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Extract, load, transform"
+        },
+        {
+          "key": "B",
+          "label": "Visualize, delete, reload"
+        },
+        {
+          "key": "C",
+          "label": "Extract, transform, load"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Extract, load, transform",
+      "rationaleHtml": "ELT loads data into the destination before transformation happens there.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/architecture/data-guide/relational-data/etl\">ETL and ELT</a>",
+      "extraHtml": "ETL performs the transformation before loading; the choice depends on the destination and processing requirements."
+    },
+    {
+      "id": "dp900-787e3e7848f2",
+      "examSlug": "dp900",
+      "domain": "Analytics",
+      "topic": "DataIngestion",
+      "tags": [
+        "DP-900",
+        "Analytics",
+        "DataIngestion"
+      ],
+      "promptHtml": "An organization needs a scheduled pipeline to copy and orchestrate data movement between services. Which Azure service is designed for this?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Azure Data Factory"
+        },
+        {
+          "key": "B",
+          "label": "Azure Table storage"
+        },
+        {
+          "key": "C",
+          "label": "Azure Files file shares"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Azure Data Factory",
+      "rationaleHtml": "Azure Data Factory provides data integration and orchestration capabilities for pipelines.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/data-factory/introduction\">Azure Data Factory</a>",
+      "extraHtml": "Azure Files provides file shares and Table storage provides keyed entities; they do not themselves orchestrate data pipelines."
+    },
+    {
+      "id": "dp900-a482a8db2374",
+      "examSlug": "dp900",
+      "domain": "Analytics",
+      "topic": "AnalyticalStores",
+      "tags": [
+        "DP-900",
+        "Analytics",
+        "AnalyticalStores"
+      ],
+      "promptHtml": "A data team wants to keep large volumes of raw files in multiple formats for later processing. Which analytical store best fits?",
+      "options": [
+        {
+          "key": "A",
+          "label": "A data lake repository"
+        },
+        {
+          "key": "B",
+          "label": "A transactional table"
+        },
+        {
+          "key": "C",
+          "label": "A single SQL index"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "A data lake repository",
+      "rationaleHtml": "A data lake can store large amounts of data in native or varied formats for later processing.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/architecture/data-guide/scenarios/data-lake\">Data lake solutions</a>",
+      "extraHtml": "A transactional table is structured for operational data; an index is an access structure rather than a general file repository."
+    },
+    {
+      "id": "dp900-7af936e27f01",
+      "examSlug": "dp900",
+      "domain": "Analytics",
+      "topic": "AnalyticalStores",
+      "tags": [
+        "DP-900",
+        "Analytics",
+        "AnalyticalStores"
+      ],
+      "promptHtml": "An organization needs a curated analytical store for SQL reporting across business subject areas. Which option is the best fit?",
+      "options": [
+        {
+          "key": "A",
+          "label": "An SMB file share"
+        },
+        {
+          "key": "B",
+          "label": "A data warehouse"
+        },
+        {
+          "key": "C",
+          "label": "A message queue"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "A data warehouse",
+      "rationaleHtml": "A data warehouse organizes data for analytical queries and reporting across business domains.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/architecture/data-guide/relational-data/data-warehousing\">Data warehousing</a>",
+      "extraHtml": "A queue transports messages and a file share holds files; neither by itself is a curated analytical warehouse."
+    },
+    {
+      "id": "dp900-6eb9f6d4011f",
+      "examSlug": "dp900",
+      "domain": "Analytics",
+      "topic": "AnalyticalStores",
+      "tags": [
+        "DP-900",
+        "Analytics",
+        "AnalyticalStores"
+      ],
+      "promptHtml": "A team wants lake storage together with analytical table capabilities in one architecture. Which term describes this combination?",
+      "options": [
+        {
+          "key": "A",
+          "label": "A network file share"
+        },
+        {
+          "key": "B",
+          "label": "A transactional queue"
+        },
+        {
+          "key": "C",
+          "label": "A lakehouse data store"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "A lakehouse data store",
+      "rationaleHtml": "A lakehouse combines data lake storage with capabilities used for structured analytics.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/fabric/data-engineering/lakehouse-overview\">Microsoft Fabric lakehouse</a>",
+      "extraHtml": "A lakehouse and a warehouse can both serve analytics, but their storage and processing approaches differ."
+    },
+    {
+      "id": "dp900-c9b5ad0c24af",
+      "examSlug": "dp900",
+      "domain": "Analytics",
+      "topic": "AnalyticsServices",
+      "tags": [
+        "DP-900",
+        "Analytics",
+        "AnalyticsServices"
+      ],
+      "promptHtml": "Data engineers need the managed Databricks platform for collaborative Apache Spark processing in Azure. Which service should they choose?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Azure Data Factory"
+        },
+        {
+          "key": "B",
+          "label": "Azure Databricks"
+        },
+        {
+          "key": "C",
+          "label": "Azure Blob Storage"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Azure Databricks",
+      "rationaleHtml": "Azure Databricks provides a data and AI platform that supports Apache Spark workloads.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/databricks/introduction/\">Azure Databricks</a>",
+      "extraHtml": "Data Factory orchestrates data integration and Blob Storage stores objects; neither is the managed Databricks platform."
+    },
+    {
+      "id": "dp900-d8bd46aca0cd",
+      "examSlug": "dp900",
+      "domain": "Analytics",
+      "topic": "AnalyticsServices",
+      "tags": [
+        "DP-900",
+        "Analytics",
+        "AnalyticsServices"
+      ],
+      "promptHtml": "An organization wants a single SaaS analytics platform that integrates Power BI with Fabric data engineering and warehousing. Which service should it evaluate?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Azure Data Factory"
+        },
+        {
+          "key": "B",
+          "label": "Microsoft Fabric"
+        },
+        {
+          "key": "C",
+          "label": "Azure Table storage"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Microsoft Fabric",
+      "rationaleHtml": "Microsoft Fabric brings multiple analytics experiences together on a unified platform.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/fabric/fundamentals/microsoft-fabric-overview\">Microsoft Fabric overview</a>",
+      "extraHtml": "Table storage is a NoSQL store and Data Factory orchestrates integration; neither supplies the full Fabric SaaS experience."
+    },
+    {
+      "id": "dp900-e691df3667eb",
+      "examSlug": "dp900",
+      "domain": "Analytics",
+      "topic": "AnalyticsServices",
+      "tags": [
+        "DP-900",
+        "Analytics",
+        "AnalyticsServices"
+      ],
+      "promptHtml": "A company needs an Azure analytics service with dedicated SQL pools, serverless SQL, and Spark pools. Which service fits?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Azure Synapse Analytics"
+        },
+        {
+          "key": "B",
+          "label": "Azure Blob Storage service"
+        },
+        {
+          "key": "C",
+          "label": "Azure Database for PostgreSQL"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Azure Synapse Analytics",
+      "rationaleHtml": "Azure Synapse Analytics brings together SQL and Spark analytics capabilities.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/synapse-analytics/overview-what-is\">Azure Synapse Analytics</a>",
+      "extraHtml": "PostgreSQL provides a managed relational database and Blob Storage stores objects; neither provides Synapse SQL and Spark pools."
+    },
+    {
+      "id": "dp900-1bb78106659c",
+      "examSlug": "dp900",
+      "domain": "Analytics",
+      "topic": "AnalyticsServices",
+      "tags": [
+        "DP-900",
+        "Analytics",
+        "AnalyticsServices"
+      ],
+      "promptHtml": "An organization wants a shared logical data lake for its Fabric analytics workloads. Which Fabric component provides that foundation?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Fabric Warehouse"
+        },
+        {
+          "key": "B",
+          "label": "Fabric Eventstream"
+        },
+        {
+          "key": "C",
+          "label": "Fabric OneLake"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Fabric OneLake",
+      "rationaleHtml": "OneLake is the unified logical data lake for Microsoft Fabric.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/fabric/onelake/onelake-overview\">OneLake overview</a>",
+      "extraHtml": "Warehouse provides relational analytics and Eventstream handles event flows; OneLake provides the shared lake foundation."
+    },
+    {
+      "id": "dp900-177575ff29ff",
+      "examSlug": "dp900",
+      "domain": "Analytics",
+      "topic": "BatchAndStreaming",
+      "tags": [
+        "DP-900",
+        "Analytics",
+        "BatchAndStreaming"
+      ],
+      "promptHtml": "A pipeline processes a complete collection of yesterday's transactions once per night. Which processing pattern is this?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Interactive report filtering"
+        },
+        {
+          "key": "B",
+          "label": "Continuous stream processing"
+        },
+        {
+          "key": "C",
+          "label": "Scheduled batch processing"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Scheduled batch processing",
+      "rationaleHtml": "Batch processing handles a bounded collection of data together at a scheduled or chosen time.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/architecture/data-guide/big-data/real-time-processing\">Real-time processing</a>",
+      "extraHtml": "Stream processing handles data as it arrives; interactive filtering is a report interaction rather than an ingestion schedule."
+    },
+    {
+      "id": "dp900-1c793f7b5a09",
+      "examSlug": "dp900",
+      "domain": "Analytics",
+      "topic": "BatchAndStreaming",
+      "tags": [
+        "DP-900",
+        "Analytics",
+        "BatchAndStreaming"
+      ],
+      "promptHtml": "A fraud system evaluates transactions as they arrive instead of waiting for an overnight file. Which processing pattern is this?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Streaming data processing"
+        },
+        {
+          "key": "B",
+          "label": "Scheduled batch processing"
+        },
+        {
+          "key": "C",
+          "label": "Offline archive retrieval"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Streaming data processing",
+      "rationaleHtml": "Streaming processing handles incoming events continuously or near real time.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/architecture/data-guide/big-data/real-time-processing\">Real-time processing</a>",
+      "extraHtml": "A batch can process accumulated transactions later; an archive tier is a storage choice rather than a streaming computation."
+    },
+    {
+      "id": "dp900-06e95c469879",
+      "examSlug": "dp900",
+      "domain": "Analytics",
+      "topic": "RealTimeServices",
+      "tags": [
+        "DP-900",
+        "Analytics",
+        "RealTimeServices"
+      ],
+      "promptHtml": "Thousands of devices send telemetry events that multiple downstream consumers must read. Which Azure service is designed for event ingestion?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Azure SQL Database"
+        },
+        {
+          "key": "B",
+          "label": "Azure Event Hubs"
+        },
+        {
+          "key": "C",
+          "label": "Azure Files storage"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Azure Event Hubs",
+      "rationaleHtml": "Event Hubs is a data streaming platform and event ingestion service for high-volume event streams.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/event-hubs/event-hubs-about\">Azure Event Hubs</a>",
+      "extraHtml": "Azure Files offers file shares and SQL Database stores relational data; neither is the primary event ingestion service in this scenario."
+    },
+    {
+      "id": "dp900-378691730c6e",
+      "examSlug": "dp900",
+      "domain": "Analytics",
+      "topic": "RealTimeServices",
+      "tags": [
+        "DP-900",
+        "Analytics",
+        "RealTimeServices"
+      ],
+      "promptHtml": "A team wants a managed service to run continuous queries over incoming events and produce rolling aggregates. Which service is suitable?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Azure Files storage"
+        },
+        {
+          "key": "B",
+          "label": "Azure Stream Analytics"
+        },
+        {
+          "key": "C",
+          "label": "Azure Blob Storage"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Azure Stream Analytics",
+      "rationaleHtml": "Azure Stream Analytics processes streaming data and can compute aggregates over event windows.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/stream-analytics/stream-analytics-introduction\">Azure Stream Analytics</a>",
+      "extraHtml": "Blob Storage and Azure Files store data; they do not by themselves run continuous streaming queries."
+    },
+    {
+      "id": "dp900-806ea856cb53",
+      "examSlug": "dp900",
+      "domain": "Analytics",
+      "topic": "RealTimeServices",
+      "tags": [
+        "DP-900",
+        "Analytics",
+        "RealTimeServices"
+      ],
+      "promptHtml": "A stream-processing job calculates average temperature over each five-minute interval. What concept defines the groups of events?",
+      "options": [
+        {
+          "key": "A",
+          "label": "A table primary key"
+        },
+        {
+          "key": "B",
+          "label": "A streaming time window"
+        },
+        {
+          "key": "C",
+          "label": "A database view name"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "A streaming time window",
+      "rationaleHtml": "Time windows group events over intervals for streaming calculations.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/stream-analytics/stream-analytics-window-functions\">Stream Analytics window functions</a>",
+      "extraHtml": "A key can identify or partition data, but the window determines the time interval for the aggregate."
+    },
+    {
+      "id": "dp900-c270df5afba6",
+      "examSlug": "dp900",
+      "domain": "Analytics",
+      "topic": "PowerBI",
+      "tags": [
+        "DP-900",
+        "Analytics",
+        "PowerBI"
+      ],
+      "promptHtml": "A business user needs to build interactive reports and share insights from a semantic model. Which Microsoft product is designed for this?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Azure Event Hubs"
+        },
+        {
+          "key": "B",
+          "label": "Azure Data Factory"
+        },
+        {
+          "key": "C",
+          "label": "Microsoft Power BI"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Microsoft Power BI",
+      "rationaleHtml": "Power BI provides tools for modeling, visualizing, and sharing data insights.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/power-bi/fundamentals/power-bi-overview\">Power BI overview</a>",
+      "extraHtml": "Data Factory orchestrates data movement and Event Hubs ingests streams; neither is the reporting product."
+    },
+    {
+      "id": "dp900-ed60663e2d99",
+      "examSlug": "dp900",
+      "domain": "Analytics",
+      "topic": "PowerBI",
+      "tags": [
+        "DP-900",
+        "Analytics",
+        "PowerBI"
+      ],
+      "promptHtml": "A report author wants to prepare data, create a semantic model, and design reports on a local computer. Which Power BI component fits?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Power BI Desktop"
+        },
+        {
+          "key": "B",
+          "label": "Power BI mobile app"
+        },
+        {
+          "key": "C",
+          "label": "Power BI service"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Power BI Desktop",
+      "rationaleHtml": "Power BI Desktop is used to connect to data, model it, and create reports.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/power-bi/fundamentals/power-bi-overview\">Power BI overview</a>",
+      "extraHtml": "The service supports publishing and collaboration; the mobile apps are designed to consume content on mobile devices."
+    },
+    {
+      "id": "dp900-fec1b66dc91c",
+      "examSlug": "dp900",
+      "domain": "Analytics",
+      "topic": "PowerBI",
+      "tags": [
+        "DP-900",
+        "Analytics",
+        "PowerBI"
+      ],
+      "promptHtml": "A report author needs to publish a report and collaborate with colleagues through a browser. Which Power BI component is appropriate?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Power BI Desktop only"
+        },
+        {
+          "key": "B",
+          "label": "Power BI service"
+        },
+        {
+          "key": "C",
+          "label": "A local CSV editor"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Power BI service",
+      "rationaleHtml": "The Power BI service is the cloud environment for publishing, sharing, and collaborating on content.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/power-bi/fundamentals/power-bi-overview\">Power BI overview</a>",
+      "extraHtml": "Desktop is an authoring tool; sharing through the service still requires appropriate permissions and licensing."
+    },
+    {
+      "id": "dp900-330018ee1731",
+      "examSlug": "dp900",
+      "domain": "Analytics",
+      "topic": "DataModels",
+      "tags": [
+        "DP-900",
+        "Analytics",
+        "DataModels"
+      ],
+      "promptHtml": "A sales model contains a sales table and a product table. What lets a product filter affect related sales?",
+      "options": [
+        {
+          "key": "A",
+          "label": "A calculated column"
+        },
+        {
+          "key": "B",
+          "label": "A model relationship"
+        },
+        {
+          "key": "C",
+          "label": "A report measure"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "A model relationship",
+      "rationaleHtml": "A relationship connects related tables so filters can propagate according to the model configuration.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/power-bi/transform-model/desktop-relationships-understand\">Power BI relationships</a>",
+      "extraHtml": "Measures and calculated columns define calculations; relationship direction and cardinality control how filters propagate between tables."
+    },
+    {
+      "id": "dp900-a43c28280b04",
+      "examSlug": "dp900",
+      "domain": "Analytics",
+      "topic": "DataModels",
+      "tags": [
+        "DP-900",
+        "Analytics",
+        "DataModels"
+      ],
+      "promptHtml": "A Power BI model has sales transactions and separate tables for date, product, and customer. Which table typically contains numeric transaction facts?",
+      "options": [
+        {
+          "key": "A",
+          "label": "The product dimension"
+        },
+        {
+          "key": "B",
+          "label": "The date dimension"
+        },
+        {
+          "key": "C",
+          "label": "The sales fact table"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "The sales fact table",
+      "rationaleHtml": "Fact tables usually store business events and numeric values; dimensions describe those events.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/power-bi/guidance/star-schema\">Star schema guidance</a>",
+      "extraHtml": "Date and product tables typically provide descriptive attributes used to filter and group the facts."
+    },
+    {
+      "id": "dp900-5d745263130d",
+      "examSlug": "dp900",
+      "domain": "Analytics",
+      "topic": "DataModels",
+      "tags": [
+        "DP-900",
+        "Analytics",
+        "DataModels"
+      ],
+      "promptHtml": "A report needs a reusable calculation that changes as a reader filters the page. Which Power BI model object is designed for this?",
+      "options": [
+        {
+          "key": "A",
+          "label": "A calculated column"
+        },
+        {
+          "key": "B",
+          "label": "An imported table"
+        },
+        {
+          "key": "C",
+          "label": "A model measure"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "A model measure",
+      "rationaleHtml": "A measure is evaluated in the context of a report query and its filters.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/power-bi/transform-model/desktop-measures\">Power BI measures</a>",
+      "extraHtml": "Calculated columns are computed for rows during refresh; imported tables store model data rather than providing a context-dependent aggregation."
+    },
+    {
+      "id": "dp900-d3729a75ce9d",
+      "examSlug": "dp900",
+      "domain": "Analytics",
+      "topic": "Visualizations",
+      "tags": [
+        "DP-900",
+        "Analytics",
+        "Visualizations"
+      ],
+      "promptHtml": "A report must emphasize how revenue trends across the months of a year. Which visual is generally the clearest choice?",
+      "options": [
+        {
+          "key": "A",
+          "label": "A single card"
+        },
+        {
+          "key": "B",
+          "label": "A pie chart"
+        },
+        {
+          "key": "C",
+          "label": "A line chart"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "A line chart",
+      "rationaleHtml": "A line chart is well suited to showing changes and trends over time.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/power-bi/visuals/power-bi-visualization-types-for-reports-and-q-and-a\">Power BI visualizations</a>",
+      "extraHtml": "A pie chart emphasizes parts of a whole and a card shows one value rather than the monthly trend."
+    },
+    {
+      "id": "dp900-53e807808991",
+      "examSlug": "dp900",
+      "domain": "Analytics",
+      "topic": "Visualizations",
+      "tags": [
+        "DP-900",
+        "Analytics",
+        "Visualizations"
+      ],
+      "promptHtml": "A report compares total sales across several product categories using a common baseline. Which visual makes the category values easy to compare?",
+      "options": [
+        {
+          "key": "A",
+          "label": "A single summary card"
+        },
+        {
+          "key": "B",
+          "label": "A geographic map"
+        },
+        {
+          "key": "C",
+          "label": "A category bar chart"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "A category bar chart",
+      "rationaleHtml": "Bar charts compare values across categories using a common scale.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/power-bi/visuals/power-bi-visualization-types-for-reports-and-q-and-a\">Power BI visualizations</a>",
+      "extraHtml": "A single card shows one value, while a map is useful when geographic position is relevant."
+    },
+    {
+      "id": "dp900-f57318cb722c",
+      "examSlug": "dp900",
+      "domain": "Analytics",
+      "topic": "Visualizations",
+      "tags": [
+        "DP-900",
+        "Analytics",
+        "Visualizations"
+      ],
+      "promptHtml": "An executive wants one prominent value showing total sales for the selected period. Which Power BI visual fits?",
+      "options": [
+        {
+          "key": "A",
+          "label": "A numeric card visual"
+        },
+        {
+          "key": "B",
+          "label": "A time-series line chart"
+        },
+        {
+          "key": "C",
+          "label": "A geographic map visual"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "A numeric card visual",
+      "rationaleHtml": "A card highlights a single value such as a total or key metric.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/power-bi/visuals/power-bi-visualization-types-for-reports-and-q-and-a\">Power BI visualizations</a>",
+      "extraHtml": "A line chart emphasizes a trend and a map emphasizes geographic locations rather than one summary value."
+    },
+    {
+      "id": "dp900-565ed28afde7",
+      "examSlug": "dp900",
+      "domain": "Analytics",
+      "topic": "Visualizations",
+      "tags": [
+        "DP-900",
+        "Analytics",
+        "Visualizations"
+      ],
+      "promptHtml": "A report needs to show sales by country using geographic locations. Which visual is most appropriate?",
+      "options": [
+        {
+          "key": "A",
+          "label": "A map visualization"
+        },
+        {
+          "key": "B",
+          "label": "A KPI summary card"
+        },
+        {
+          "key": "C",
+          "label": "A time trend line chart"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "A map visualization",
+      "rationaleHtml": "A map can plot geographic data to show spatial patterns.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/power-bi/visuals/power-bi-visualization-types-for-reports-and-q-and-a\">Power BI visualizations</a>",
+      "extraHtml": "A KPI card highlights a single metric; a line chart emphasizes changes over time rather than geographic locations."
+    },
+    {
+      "id": "dp900-147c7c5d6ef2",
+      "examSlug": "dp900",
+      "domain": "Analytics",
+      "topic": "Visualizations",
+      "tags": [
+        "DP-900",
+        "Analytics",
+        "Visualizations"
+      ],
+      "promptHtml": "A report reader wants a dedicated control to choose a region and filter relevant visuals interactively. Which Power BI visual offers that selection?",
+      "options": [
+        {
+          "key": "A",
+          "label": "A card visual"
+        },
+        {
+          "key": "B",
+          "label": "A slicer visual"
+        },
+        {
+          "key": "C",
+          "label": "A KPI visual"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "A slicer visual",
+      "rationaleHtml": "A slicer provides an interactive selection that filters other report visuals as configured.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/power-bi/visuals/power-bi-visualization-slicers\">Power BI slicers</a>",
+      "extraHtml": "Slicer interactions and model relationships determine which visuals are affected; cards and KPIs primarily display summary values."
+    },
+    {
+      "id": "dp900-95d482d3f3cb",
+      "examSlug": "dp900",
+      "domain": "Analytics",
+      "topic": "Visualizations",
+      "tags": [
+        "DP-900",
+        "Analytics",
+        "Visualizations"
+      ],
+      "promptHtml": "A dashboard needs to show whether one numerical measure is above or below a target. Which visual is designed for tracking a goal?",
+      "options": [
+        {
+          "key": "A",
+          "label": "A slicer visual"
+        },
+        {
+          "key": "B",
+          "label": "A KPI visual"
+        },
+        {
+          "key": "C",
+          "label": "A card visual"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "A KPI visual",
+      "rationaleHtml": "A KPI visual can communicate a measured value against a target and trend context.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/power-bi/visuals/power-bi-visualization-types-for-reports-and-q-and-a\">Power BI visualizations</a>",
+      "extraHtml": "A card highlights a single value and a slicer selects filters; a KPI specifically supports tracking performance against a target."
+    },
+    {
+      "id": "dp900-390229a48165",
+      "examSlug": "dp900",
+      "domain": "Analytics",
+      "topic": "DataModels",
+      "tags": [
+        "DP-900",
+        "Analytics",
+        "DataModels"
+      ],
+      "promptHtml": "A Power BI model imports a copy of source data. What must occur to reflect later source changes in that imported copy?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Change the report theme"
+        },
+        {
+          "key": "B",
+          "label": "Rename the report page"
+        },
+        {
+          "key": "C",
+          "label": "Refresh the semantic model"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Refresh the semantic model",
+      "rationaleHtml": "Refreshing an import model updates its stored data from the configured sources.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/power-bi/connect-data/refresh-data\">Power BI data refresh</a>",
+      "extraHtml": "Changing a theme or page name does not reload source data; refresh schedules and permissions must also be configured appropriately."
+    }
+  ]
+}
