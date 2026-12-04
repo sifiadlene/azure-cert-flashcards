@@ -84,7 +84,8 @@ avoid two independent publishers. Leave the other local automations unchanged.
 
 New issues contain comparison dates, pinned report/source/generator links,
 official evidence, verified changes or evidence gaps, effective-date status,
-acceptance criteria and an implementation handoff to `flashcards_generator`.
+acceptance criteria and an implementation handoff to the
+[`flashcards-generator`](../.github/skills/flashcards-generator/SKILL.md) skill.
 The workflow never generates decks, edits tracked files, commits, pushes,
 opens PRs, assigns agents or merges. Independent exams continue after
 row-specific failures, but any error makes the final run fail with an explicit

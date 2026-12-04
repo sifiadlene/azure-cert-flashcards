@@ -143,28 +143,32 @@ describe('GitHubAppIssues', () => {
     })
   })
 
-  it('renders a detailed request body with derived exam paths and the marker last', () => {
+  it('renders a short skill handoff with the exam inputs and the marker last', () => {
     const practiceUrl = 'https://learn.microsoft.com/en-us/credentials/certifications/azure-database-administrator-associate/practice/assessment?assessment-type=practice&assessmentId=19'
     const body = renderExamRequestBody({
       code: 'DP-300', title: 'Administering Microsoft Azure SQL Solutions', sourceUrl: practiceUrl, marker: 'stable-marker',
     }, 'owner/repo')
-    expect(body).toMatch(/^Please add flashcards for \*\*DP-300 — Administering Microsoft Azure SQL Solutions\*\*\./)
-    expect(body).toContain('[Certification page](https://learn.microsoft.com/en-us/credentials/certifications/azure-database-administrator-associate)')
-    expect(body).toContain(`[Practice assessment](${practiceUrl})`)
-    expect(body).toContain('https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-300#skills-measured')
-    expect(body).toContain('`flashcards/dp300_flashcards_<YYYY-MM-DD>.csv`')
-    expect(body).toContain('`web/public/data/decks/dp300-fr.json`')
-    expect(body).toContain('https://github.com/owner/repo/blob/main/.github/agents/flashcards_generator.agent.md')
-    expect(body.endsWith('\n\n<!-- exam-request-marker:stable-marker -->')).toBe(true)
+    expect(body).toBe(`Please add flashcards for **DP-300 — Administering Microsoft Azure SQL Solutions**.
+
+Run the [\`flashcards-generator\`](https://github.com/owner/repo/blob/main/.github/skills/flashcards-generator/SKILL.md) skill with:
+- Exam: \`DP-300\`
+- Certification page: https://learn.microsoft.com/en-us/credentials/certifications/azure-database-administrator-associate
+- Practice assessment: ${practiceUrl}
+
+The skill defines all deliverables and checks. This is a request only and doesn't authorize automatic generation.
+
+<!-- exam-request-marker:stable-marker -->`)
+    for (const duplicatedRule of ['study-guides/dp-300', 'supported-exam-codes.json', 'dp300-fr.json', 'validate-exam-data', '1.6×', '.github/agents/']) {
+      expect(body).not.toContain(duplicatedRule)
+    }
   })
 
-  it('falls back to the practice assessments index when the catalog source is not a Learn assessment', () => {
+  it('marks the practice assessment as not listed when the catalog source is not a Learn assessment', () => {
     const body = renderExamRequestBody({
       code: 'DP-800', title: 'Example', sourceUrl: 'https://aiskillsnavigator.microsoft.com/credentials/cert-abc', marker: 'm',
     }, 'owner/repo')
-    expect(body).toContain('[Certification page](https://aiskillsnavigator.microsoft.com/credentials/cert-abc)')
-    expect(body).toContain('Practice assessment: not listed in the catalog')
-    expect(body).toContain('https://learn.microsoft.com/en-us/credentials/certifications/practice-assessments-for-microsoft-certifications')
+    expect(body).toContain('- Certification page: https://aiskillsnavigator.microsoft.com/credentials/cert-abc\n')
+    expect(body).toContain('- Practice assessment: not listed in the catalog\n')
   })
 
   it('lists open repository issues by marker with pagination and excludes pull requests', async () => {

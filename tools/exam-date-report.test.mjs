@@ -232,7 +232,7 @@ describe('offline CLI integration', () => {
       for (const name of ['flashcards', 'catalog', 'web/public/data']) {
         await cp(path.join(repositoryDirectory, name), path.join(directory, name), { recursive: true })
       }
-      for (const name of ['deck-files.mjs', 'exam-catalog.mjs']) {
+      for (const name of ['deck-files.mjs', 'exam-catalog.mjs', 'flashcard-csv.mjs']) {
         await cp(path.join(toolsDirectory, name), path.join(directory, 'tools', name))
       }
       await cp(path.join(repositoryDirectory, 'web/scripts/buildFlashcardData.mjs'),

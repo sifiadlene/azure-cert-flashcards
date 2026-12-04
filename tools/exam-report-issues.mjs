@@ -6,7 +6,8 @@ import { parseStudyGuide, studyGuideUrl } from './exam-date-report.mjs';
 
 const repository = 'sifiadlene/azure-cert-flashcards';
 const reportPath = 'EXAM-DATE-REPORT.md';
-const agentPath = '.github/agents/flashcards_generator.agent.md';
+const skillPath = '.github/skills/flashcards-generator/SKILL.md';
+const cardFormatPath = '.github/skills/flashcards-generator/references/card-format.md';
 const headers = ['Exam / official study guide', 'Latest generation date / source CSV', 'Guide last updated'];
 
 function requireDate(value) {
@@ -154,7 +155,7 @@ topics, historical comparisons, deck alignment or a flashcard count.
 Use concrete acceptance criteria grounded in ${row.sourceCsv}, the deck catalog,
 and the current generator requirements supplied below. CSV evidence is an excerpt;
 it cannot establish exhaustive topic coverage. Handoff is to the eventual implementer,
-not this monitoring job: use ${agentPath} for this exam and verified changed topics,
+not this monitoring job: use ${skillPath} for this exam and verified changed topics,
 preserve existing deck conventions and require official objective alignment plus
 repository-standard CSV/deck validation. Do not broaden the exam scope.
 
@@ -215,11 +216,9 @@ ${proposal.acceptanceCriteria.map((item) => `- ${item}`).join('\n')}
 
 ## Implementation handoff
 
-Use [flashcards_generator](${link(agentPath)}) for **${row.code}** and only the
-verified changed topics if an update is justified. Follow that agent's current
-official topic-map, weighted coverage, quality, answer-balance and CSV validation
-requirements; preserve existing deck conventions and verify objective alignment
-and repository-standard deck/CSV validation. Do not infer a flashcard count.
+Run the [\`flashcards-generator\`](${link(skillPath)}) skill in update mode for
+**${row.code}** with only the verified changed topics above, if an update is
+justified. The skill defines the deliverables and checks.
 This monitoring issue does not automatically assign an agent or authorize
 generation, tracked-file edits, commits, pushes, pull requests or merges.
 `;
@@ -272,7 +271,7 @@ export async function reconcileIssue(row, body, list, create) {
 async function prepare(directory) {
   const sha = mainSha();
   const report = parseReport(mainFile(reportPath, sha));
-  const agent = mainFile(agentPath, sha);
+  const agent = [skillPath, cardFormatPath].map((file) => `--- ${file} ---\n${mainFile(file, sha)}`).join('\n\n');
   const catalog = JSON.parse(mainFile('web/public/data/exams.json', sha));
   if (!Array.isArray(catalog.exams)) throw new Error('Invalid committed deck catalog.');
   const issues = listIssues();
