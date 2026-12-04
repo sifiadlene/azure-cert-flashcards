@@ -1017,7 +1017,7 @@
       "extraHtml": "Database permissions are evaluated after network access. Row-level security filters rows and isn't an IP firewall."
     },
     {
-      "id": "dp300-edad124422c8",
+      "id": "dp300-e76ec0c2e8d9",
       "examSlug": "dp300",
       "domain": "ImplementSecureEnvironment",
       "topic": "Auditing",
@@ -1030,7 +1030,7 @@
       "options": [
         {
           "key": "A",
-          "label": "Azure SQL auditing to Azure Blob Storage with an immutability policy"
+          "label": "Azure SQL auditing to Blob Storage with an immutability policy"
         },
         {
           "key": "B",
@@ -1042,7 +1042,7 @@
         }
       ],
       "correctOption": "A",
-      "correctLabel": "Azure SQL auditing to Azure Blob Storage with an immutability policy",
+      "correctLabel": "Azure SQL auditing to Blob Storage with an immutability policy",
       "rationaleHtml": "Azure SQL auditing records database events outside the database. Configure an immutability policy on the destination Blob Storage container to protect the audit logs from modification or deletion during the required retention period; auditing alone does not enforce immutability.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/database/auditing-overview?view=azuresql\">Auditing for Azure SQL</a>",
       "extraHtml": "Query Store captures query performance and runtime statistics, not a security audit trail. Masking alters displayed data rather than recording access events."
     },

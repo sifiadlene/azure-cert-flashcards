@@ -966,11 +966,11 @@
         "ImplementSecureEnvironment",
         "ServiceEndpoints"
       ],
-      "promptHtml": "Un sous-réseau d’un réseau virtuel doit se connecter à Azure SQL Database sans attribuer d’adresse IP privée à la ressource SQL. Que faut-il configurer ?",
+      "promptHtml": "Un sous-réseau dans un réseau virtuel doit se connecter à la base de données Azure SQL sans attribuer à la ressource SQL une adresse IP privée. Qu’est-ce qui doit être configuré ?",
       "options": [
         {
           "key": "A",
-          "label": "Activer Microsoft.Sql sur le sous-réseau, puis ajouter une règle de réseau virtuel au serveur SQL"
+          "label": "Activez Microsoft.SQL sur le sous-réseau, puis ajoutez une règle de réseau virtuel SQL Server"
         },
         {
           "key": "B",
@@ -978,13 +978,13 @@
         },
         {
           "key": "C",
-          "label": "Ajouter une règle de pare-feu public pour chaque adresse IP cliente"
+          "label": "Ajouter une règle de pare-feu public pour chaque adresse IP client"
         }
       ],
       "correctOption": "A",
-      "correctLabel": "Activer Microsoft.Sql sur le sous-réseau, puis ajouter une règle de réseau virtuel au serveur SQL",
-      "rationaleHtml": "Le point de terminaison de service identifie le sous-réseau auprès d’Azure SQL, et la règle de réseau virtuel du serveur autorise ce sous-réseau à se connecter via le réseau dorsal Azure.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/database/vnet-service-endpoint-rule-overview?view=azuresql\">Points de terminaison et règles de réseau virtuel</a>",
-      "extraHtml": "Un point de terminaison de service n’attribue pas d’adresse IP privée à la ressource SQL et ne désactive pas son point de terminaison public. Un point de terminaison privé fournit une connectivité par IP privée, tandis qu’une règle de pare-feu public filtre les adresses IP clientes."
+      "correctLabel": "Activez Microsoft.SQL sur le sous-réseau, puis ajoutez une règle de réseau virtuel SQL Server",
+      "rationaleHtml": "Le point de terminaison du service identifie le sous-réseau vers Azure SQL, et la règle du réseau virtuel du serveur permet à ce sous-réseau de se connecter via le backbone Azure.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/database/vnet-service-endpoint-rule-overview?view=azuresql\">Points de terminaison et règles de réseau virtuel</a>",
+      "extraHtml": "Un point de terminaison de service n’attribue pas d’adresse IP privée à la ressource SQL ni ne désactive son point de terminaison public. Un point de terminaison privé fournit une connectivité IP privée, tandis qu’une règle de pare-feu public filtre les adresses IP des clients."
     },
     {
       "id": "dp300-331f75d9c22b",
@@ -1017,7 +1017,7 @@
       "extraHtml": "Les permissions de base de données sont évaluées après l’accès au réseau. La sécurité au niveau ligne filtre les lignes et n’est pas un pare-feu IP."
     },
     {
-      "id": "dp300-edad124422c8",
+      "id": "dp300-e76ec0c2e8d9",
       "examSlug": "dp300",
       "domain": "ImplementSecureEnvironment",
       "topic": "Auditing",
@@ -1030,7 +1030,7 @@
       "options": [
         {
           "key": "A",
-          "label": "Audit Azure SQL vers Stockage Blob avec une stratégie d’immuabilité"
+          "label": "Auditage Azure SQL vers Blob Storage avec une politique d’immutabilité"
         },
         {
           "key": "B",
@@ -1042,8 +1042,8 @@
         }
       ],
       "correctOption": "A",
-      "correctLabel": "Audit Azure SQL vers Stockage Blob avec une stratégie d’immuabilité",
-      "rationaleHtml": "L’audit Azure SQL enregistre les événements de la base de données en dehors de celle-ci. Configurez une stratégie d’immuabilité sur le conteneur Stockage Blob de destination afin de protéger les journaux d’audit contre toute modification ou suppression pendant la période de rétention requise ; l’audit seul ne garantit pas l’immuabilité.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/database/auditing-overview?view=azuresql\">Auditing for Azure SQL</a>",
+      "correctLabel": "Auditage Azure SQL vers Blob Storage avec une politique d’immutabilité",
+      "rationaleHtml": "L’audit Azure SQL enregistre les événements de la base de données en dehors de la base de données. Configurez une politique d’immutabilité sur le conteneur Blob Storage de destination pour protéger les journaux d’audit contre toute modification ou suppression pendant la période de conservation requise ; l’audit seul ne garantit pas l’immutabilité.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/database/auditing-overview?view=azuresql\">Auditing for Azure SQL</a>",
       "extraHtml": "Le magasin de requêtes capture les statistiques de performance des requêtes et d’exécution, et non une trace d’audit de sécurité. Le masquage modifiait les données affichées plutôt que d’enregistrer les événements d’accès."
     },
     {
@@ -2076,7 +2076,7 @@
         "ConfigureManageAutomationTasks",
         "AgentAlerts"
       ],
-      "promptHtml": "Un travail SQL Server Agent échoue de façon intermittente et l’équipe des opérations doit recevoir un e-mail lorsque le travail échoue. Database Mail et les paramètres de messagerie de l’Agent sont déjà configurés. Que faut-il configurer ?",
+      "promptHtml": "Une tâche SQL Server Agent échoue de manière intermittente et l’équipe des opérations a besoin d’une notification par e-mail lorsque la tâche échoue. Les paramètres de messagerie de base de données et de messagerie de l’agent sont déjà configurés. Que doit-on configurer ?",
       "options": [
         {
           "key": "A",
@@ -2088,13 +2088,13 @@
         },
         {
           "key": "C",
-          "label": "Configurer la page Notifications du travail pour envoyer un e-mail à un opérateur en cas d’échec"
+          "label": "Configurez la page Notifications de la tâche pour envoyer un e-mail à un opérateur lorsque la tâche échoue"
         }
       ],
       "correctOption": "C",
-      "correctLabel": "Configurer la page Notifications du travail pour envoyer un e-mail à un opérateur en cas d’échec",
-      "rationaleHtml": "Les notifications d’un travail SQL Server Agent peuvent envoyer un e-mail à un opérateur lorsque le travail échoue. Une étape en échec ne déclenche cette notification que si elle entraîne l’échec du travail.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/ssms/agent/notify-an-operator-of-job-status\">Notifier un opérateur de l’état du travail</a>",
-      "extraHtml": "Les paramètres à périmètre de base de données ne fournissent pas de notifications générales d’échec de travail. La géoréplication est une fonctionnalité de continuité, pas un mécanisme de notification de travail."
+      "correctLabel": "Configurez la page Notifications de la tâche pour envoyer un e-mail à un opérateur lorsque la tâche échoue",
+      "rationaleHtml": "Les notifications de tâches de l’agent SQL Server peuvent envoyer un e-mail à un opérateur lorsque la tâche échoue. Une étape échouée doit entraîner un échec de la tâche pour déclencher cette notification.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/ssms/agent/notify-an-operator-of-job-status\">Notifier un opérateur de l’état du poste</a>",
+      "extraHtml": "Les paramètres à portée de base de données ne fournissent pas de notifications générales d’échec de tâche. La géoréplication est une fonctionnalité de continuité, pas un mécanisme de notification de tâches."
     },
     {
       "id": "dp300-eda2803d4a3c",
@@ -3306,7 +3306,7 @@
         "ImplementSecureEnvironment",
         "TroubleshootAuthentication"
       ],
-      "promptHtml": "Un utilisateur peut se connecter à la base de données principale du serveur mais reçoit l’erreur 18456 lorsqu’il se connecte à une base de données Azure SQL avec un utilisateur de base de données contenu. Quelle est la solution la plus probable ?",
+      "promptHtml": "Un utilisateur de base de données contenue n’existe que dans une base de données utilisateur Azure SQL. Une connexion qui omet le catalogue initial passe par défaut à master et échoue avec l’erreur 18456. Quelle est la solution la plus probable ?",
       "options": [
         {
           "key": "A",
