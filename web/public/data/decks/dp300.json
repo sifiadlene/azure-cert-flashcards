@@ -6,7 +6,7 @@
     "sourceFile": "dp300_flashcards_2026-12-04.csv",
     "deckVersion": "2026-12-04",
     "updatedOn": "2026-12-04",
-    "questionCount": 112,
+    "questionCount": 113,
     "domains": [
       "ConfigureManageAutomationTasks",
       "ImplementSecureEnvironment",
@@ -103,6 +103,7 @@
       "SecurityPrincipals",
       "ServerConfiguration",
       "Serverless",
+      "ServiceEndpoints",
       "Sharding",
       "Statistics",
       "TDE",
@@ -956,6 +957,36 @@
       "extraHtml": "A firewall rule still exposes a public endpoint to selected source addresses. Auditing records activity but does not control the network path."
     },
     {
+      "id": "dp300-ecc31fbffc94",
+      "examSlug": "dp300",
+      "domain": "ImplementSecureEnvironment",
+      "topic": "ServiceEndpoints",
+      "tags": [
+        "DP-300",
+        "ImplementSecureEnvironment",
+        "ServiceEndpoints"
+      ],
+      "promptHtml": "A subnet in a virtual network must connect to Azure SQL Database without assigning the SQL resource a private IP address. What should be configured?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Enable Microsoft.Sql on the subnet, then add a SQL server virtual network rule"
+        },
+        {
+          "key": "B",
+          "label": "Create a private endpoint and disable public network access"
+        },
+        {
+          "key": "C",
+          "label": "Add a public firewall rule for each client IP address"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Enable Microsoft.Sql on the subnet, then add a SQL server virtual network rule",
+      "rationaleHtml": "The service endpoint identifies the subnet to Azure SQL, and the server's virtual network rule allows that subnet to connect over the Azure backbone.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/database/vnet-service-endpoint-rule-overview?view=azuresql\">Virtual network endpoints and rules</a>",
+      "extraHtml": "A service endpoint does not assign a private IP address to the SQL resource or disable its public endpoint. A private endpoint provides private IP connectivity, while a public firewall rule filters client IP addresses."
+    },
+    {
       "id": "dp300-331f75d9c22b",
       "examSlug": "dp300",
       "domain": "ImplementSecureEnvironment",
@@ -986,7 +1017,7 @@
       "extraHtml": "Database permissions are evaluated after network access. Row-level security filters rows and isn't an IP firewall."
     },
     {
-      "id": "dp300-862c2e10f984",
+      "id": "dp300-edad124422c8",
       "examSlug": "dp300",
       "domain": "ImplementSecureEnvironment",
       "topic": "Auditing",
@@ -999,7 +1030,7 @@
       "options": [
         {
           "key": "A",
-          "label": "Azure SQL auditing to a log destination"
+          "label": "Azure SQL auditing to Azure Blob Storage with an immutability policy"
         },
         {
           "key": "B",
@@ -1011,8 +1042,8 @@
         }
       ],
       "correctOption": "A",
-      "correctLabel": "Azure SQL auditing to a log destination",
-      "rationaleHtml": "Azure SQL auditing tracks database events and can write audit logs to configured storage or monitoring destinations for investigation and retention.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/database/auditing-overview?view=azuresql\">Auditing for Azure SQL</a>",
+      "correctLabel": "Azure SQL auditing to Azure Blob Storage with an immutability policy",
+      "rationaleHtml": "Azure SQL auditing records database events outside the database. Configure an immutability policy on the destination Blob Storage container to protect the audit logs from modification or deletion during the required retention period; auditing alone does not enforce immutability.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/database/auditing-overview?view=azuresql\">Auditing for Azure SQL</a>",
       "extraHtml": "Query Store captures query performance and runtime statistics, not a security audit trail. Masking alters displayed data rather than recording access events."
     },
     {
@@ -2036,7 +2067,7 @@
       "extraHtml": "Firewall rules affect network admission. Forcing unrelated query plans does not resolve a schedule collision."
     },
     {
-      "id": "dp300-ae9a08520808",
+      "id": "dp300-eb0dd0702c22",
       "examSlug": "dp300",
       "domain": "ConfigureManageAutomationTasks",
       "topic": "AgentAlerts",
@@ -2045,7 +2076,7 @@
         "ConfigureManageAutomationTasks",
         "AgentAlerts"
       ],
-      "promptHtml": "A SQL Server Agent job step fails intermittently and the operations team needs notification when it fails. What should be configured?",
+      "promptHtml": "A SQL Server Agent job fails intermittently and the operations team needs an email notification when the job fails. Database Mail and Agent mail settings are already configured. What should be configured?",
       "options": [
         {
           "key": "A",
@@ -2057,13 +2088,13 @@
         },
         {
           "key": "C",
-          "label": "Configure an Agent failure alert for an operator"
+          "label": "Configure the job's Notifications page to email an operator when the job fails"
         }
       ],
       "correctOption": "C",
-      "correctLabel": "Configure an Agent failure alert for an operator",
-      "rationaleHtml": "SQL Server Agent alerts and operators can notify administrators about job failures and other configured conditions.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/ssms/agent/alerts?view=sql-server-ver17\">SQL Server Agent alerts</a>",
-      "extraHtml": "Database-scoped settings don't provide general job failure notifications. Geo-replication is a continuity feature, not an Agent alert mechanism."
+      "correctLabel": "Configure the job's Notifications page to email an operator when the job fails",
+      "rationaleHtml": "SQL Server Agent job notifications can email an operator when the job fails. A failed step must result in job failure to trigger this notification.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/ssms/agent/notify-an-operator-of-job-status\">Notify an operator of job status</a>",
+      "extraHtml": "Database-scoped settings don't provide general job failure notifications. Geo-replication is a continuity feature, not a job notification mechanism."
     },
     {
       "id": "dp300-eda2803d4a3c",
@@ -3266,7 +3297,7 @@
       "extraHtml": "FROM WINDOWS creates Windows logins for SQL Server, not Entra principals in Azure SQL Database. Azure SQL Database doesn't support adding members to sysadmin, and that would violate least privilege."
     },
     {
-      "id": "dp300-bbceb1132b68",
+      "id": "dp300-0d1b199fa62b",
       "examSlug": "dp300",
       "domain": "ImplementSecureEnvironment",
       "topic": "TroubleshootAuthentication",
@@ -3275,7 +3306,7 @@
         "ImplementSecureEnvironment",
         "TroubleshootAuthentication"
       ],
-      "promptHtml": "A user can connect to the server's master database but receives error 18456 when connecting to an Azure SQL database with a contained database user. What is the most likely fix?",
+      "promptHtml": "A contained database user exists only in an Azure SQL user database. A connection that omits Initial Catalog defaults to master and fails with error 18456. What is the most likely fix?",
       "options": [
         {
           "key": "A",

@@ -6,7 +6,7 @@
     "sourceFile": "dp300_flashcards_2026-12-04.csv",
     "deckVersion": "2026-12-04",
     "updatedOn": "2026-12-04",
-    "questionCount": 112,
+    "questionCount": 113,
     "domains": [
       "ConfigureManageAutomationTasks",
       "ImplementSecureEnvironment",
@@ -103,6 +103,7 @@
       "SecurityPrincipals",
       "ServerConfiguration",
       "Serverless",
+      "ServiceEndpoints",
       "Sharding",
       "Statistics",
       "TDE",
@@ -956,6 +957,36 @@
       "extraHtml": "Une règle de pare-feu expose toujours un endpoint public à des adresses source sélectionnées. L’audit enregistre l’activité mais ne contrôle pas le chemin réseau."
     },
     {
+      "id": "dp300-ecc31fbffc94",
+      "examSlug": "dp300",
+      "domain": "ImplementSecureEnvironment",
+      "topic": "ServiceEndpoints",
+      "tags": [
+        "DP-300",
+        "ImplementSecureEnvironment",
+        "ServiceEndpoints"
+      ],
+      "promptHtml": "Un sous-réseau d’un réseau virtuel doit se connecter à Azure SQL Database sans attribuer d’adresse IP privée à la ressource SQL. Que faut-il configurer ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Activer Microsoft.Sql sur le sous-réseau, puis ajouter une règle de réseau virtuel au serveur SQL"
+        },
+        {
+          "key": "B",
+          "label": "Créer un point de terminaison privé et désactiver l’accès au réseau public"
+        },
+        {
+          "key": "C",
+          "label": "Ajouter une règle de pare-feu public pour chaque adresse IP cliente"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Activer Microsoft.Sql sur le sous-réseau, puis ajouter une règle de réseau virtuel au serveur SQL",
+      "rationaleHtml": "Le point de terminaison de service identifie le sous-réseau auprès d’Azure SQL, et la règle de réseau virtuel du serveur autorise ce sous-réseau à se connecter via le réseau dorsal Azure.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/database/vnet-service-endpoint-rule-overview?view=azuresql\">Points de terminaison et règles de réseau virtuel</a>",
+      "extraHtml": "Un point de terminaison de service n’attribue pas d’adresse IP privée à la ressource SQL et ne désactive pas son point de terminaison public. Un point de terminaison privé fournit une connectivité par IP privée, tandis qu’une règle de pare-feu public filtre les adresses IP clientes."
+    },
+    {
       "id": "dp300-331f75d9c22b",
       "examSlug": "dp300",
       "domain": "ImplementSecureEnvironment",
@@ -986,7 +1017,7 @@
       "extraHtml": "Les permissions de base de données sont évaluées après l’accès au réseau. La sécurité au niveau ligne filtre les lignes et n’est pas un pare-feu IP."
     },
     {
-      "id": "dp300-862c2e10f984",
+      "id": "dp300-edad124422c8",
       "examSlug": "dp300",
       "domain": "ImplementSecureEnvironment",
       "topic": "Auditing",
@@ -999,7 +1030,7 @@
       "options": [
         {
           "key": "A",
-          "label": "Azure SQL auditing vers une destination de journal"
+          "label": "Audit Azure SQL vers Stockage Blob avec une stratégie d’immuabilité"
         },
         {
           "key": "B",
@@ -1011,8 +1042,8 @@
         }
       ],
       "correctOption": "A",
-      "correctLabel": "Azure SQL auditing vers une destination de journal",
-      "rationaleHtml": "L’audit Azure SQL suit les événements de la base de données et peut écrire des journaux d’audit sur des destinations de stockage ou de surveillance configurées pour enquête et rétention.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/database/auditing-overview?view=azuresql\">Auditing for Azure SQL</a>",
+      "correctLabel": "Audit Azure SQL vers Stockage Blob avec une stratégie d’immuabilité",
+      "rationaleHtml": "L’audit Azure SQL enregistre les événements de la base de données en dehors de celle-ci. Configurez une stratégie d’immuabilité sur le conteneur Stockage Blob de destination afin de protéger les journaux d’audit contre toute modification ou suppression pendant la période de rétention requise ; l’audit seul ne garantit pas l’immuabilité.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/database/auditing-overview?view=azuresql\">Auditing for Azure SQL</a>",
       "extraHtml": "Le magasin de requêtes capture les statistiques de performance des requêtes et d’exécution, et non une trace d’audit de sécurité. Le masquage modifiait les données affichées plutôt que d’enregistrer les événements d’accès."
     },
     {
@@ -2036,7 +2067,7 @@
       "extraHtml": "Les règles de pare-feu affectent l’accès réseau. Forcer des plans de requête non liés ne résout pas une collision de calendrier."
     },
     {
-      "id": "dp300-ae9a08520808",
+      "id": "dp300-eb0dd0702c22",
       "examSlug": "dp300",
       "domain": "ConfigureManageAutomationTasks",
       "topic": "AgentAlerts",
@@ -2045,7 +2076,7 @@
         "ConfigureManageAutomationTasks",
         "AgentAlerts"
       ],
-      "promptHtml": "Une étape de tâche de l’agent SQL Server échoue de façon intermittente et l’équipe des opérations doit être informée lorsqu’elle échoue. Que doit-on configurer ?",
+      "promptHtml": "Un travail SQL Server Agent échoue de façon intermittente et l’équipe des opérations doit recevoir un e-mail lorsque le travail échoue. Database Mail et les paramètres de messagerie de l’Agent sont déjà configurés. Que faut-il configurer ?",
       "options": [
         {
           "key": "A",
@@ -2057,13 +2088,13 @@
         },
         {
           "key": "C",
-          "label": "Configurer une alerte de défaillance d’agent pour un opérateur"
+          "label": "Configurer la page Notifications du travail pour envoyer un e-mail à un opérateur en cas d’échec"
         }
       ],
       "correctOption": "C",
-      "correctLabel": "Configurer une alerte de défaillance d’agent pour un opérateur",
-      "rationaleHtml": "Les alertes et les opérateurs de l’agent SQL Server peuvent informer les administrateurs des échecs de tâche et d’autres conditions configurées.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/ssms/agent/alerts?view=sql-server-ver17\">alertes de l’agent SQL Server</a>",
-      "extraHtml": "Les paramètres à périmètre de base de données ne fournissent pas de notifications générales d’échec de tâche. La géo-réplication est une fonctionnalité de continuité, pas un mécanisme d’alerte de l’agent."
+      "correctLabel": "Configurer la page Notifications du travail pour envoyer un e-mail à un opérateur en cas d’échec",
+      "rationaleHtml": "Les notifications d’un travail SQL Server Agent peuvent envoyer un e-mail à un opérateur lorsque le travail échoue. Une étape en échec ne déclenche cette notification que si elle entraîne l’échec du travail.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/ssms/agent/notify-an-operator-of-job-status\">Notifier un opérateur de l’état du travail</a>",
+      "extraHtml": "Les paramètres à périmètre de base de données ne fournissent pas de notifications générales d’échec de travail. La géoréplication est une fonctionnalité de continuité, pas un mécanisme de notification de travail."
     },
     {
       "id": "dp300-eda2803d4a3c",
@@ -3266,7 +3297,7 @@
       "extraHtml": "FROM WINDOWS crée les identifiants Windows pour SQL Server, pas les principaux Entra dans Azure SQL Database. Azure SQL Database ne supporte pas l’ajout de membres à l’administrateur système, ce qui violerait le privilège le moindre d’usage."
     },
     {
-      "id": "dp300-bbceb1132b68",
+      "id": "dp300-0d1b199fa62b",
       "examSlug": "dp300",
       "domain": "ImplementSecureEnvironment",
       "topic": "TroubleshootAuthentication",

@@ -1115,7 +1115,7 @@
       "sourceFile": "dp300_flashcards_2026-12-04.csv",
       "deckVersion": "2026-12-04",
       "updatedOn": "2026-12-04",
-      "questionCount": 112,
+      "questionCount": 113,
       "domains": [
         "ConfigureManageAutomationTasks",
         "ImplementSecureEnvironment",
@@ -1212,6 +1212,7 @@
         "SecurityPrincipals",
         "ServerConfiguration",
         "Serverless",
+        "ServiceEndpoints",
         "Sharding",
         "Statistics",
         "TDE",
