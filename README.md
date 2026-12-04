@@ -250,7 +250,7 @@ The skill:
 - saves `flashcards/{exam}_flashcards_{YYYY-MM-DD}.csv` and checks it with `node tools/validate-flashcard-quality.mjs`
 - builds the English and French decks, updates the catalog and study-guide dates, and runs the repository validation
 
-CI runs `node tools/validate-flashcard-quality.mjs` on the latest deck for each exam. Legacy decks that still fail are listed in [tools/flashcard-quality-exceptions.json](tools/flashcard-quality-exceptions.json). That list can only shrink: new or regenerated decks must pass every check.
+CI runs `node tools/validate-flashcard-quality.mjs` on the latest deck for each exam. Legacy decks that still fail are listed in [tools/flashcard-quality-exceptions.json](tools/flashcard-quality-exceptions.json). That list can only shrink: on pull requests, CI compares it with the base branch and rejects new entries, so new or regenerated decks must pass every check.
 
 ## Deployment
 

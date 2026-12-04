@@ -40,7 +40,18 @@ jobs:
         run: node --test tools/validate-flashcard-quality.test.mjs tools/skill-references.test.mjs tools/exam-report-issues.test.mjs
 
       - name: Check flashcard deck quality
-        run: node tools/validate-flashcard-quality.mjs
+        env:
+          BASE_REF: ${{ github.base_ref }}
+        run: |
+          args=()
+          if [ -n "$BASE_REF" ]; then
+            git fetch --no-tags --depth=1 origin "$BASE_REF"
+            if git cat-file -e FETCH_HEAD:tools/flashcard-quality-exceptions.json 2>/dev/null; then
+              git show FETCH_HEAD:tools/flashcard-quality-exceptions.json > "$RUNNER_TEMP/base-flashcard-quality-exceptions.json"
+              args=(--baseline-exceptions "$RUNNER_TEMP/base-flashcard-quality-exceptions.json")
+            fi
+          fi
+          node tools/validate-flashcard-quality.mjs "${args[@]}"
 
       - name: Check public study-guide snapshot
         run: node tools/sync-study-guide-public.mjs --check

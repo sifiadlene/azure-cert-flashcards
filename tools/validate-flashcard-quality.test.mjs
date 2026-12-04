@@ -34,9 +34,20 @@ test('rejects option labels that are not exactly A), B) or C)', () => {
   assert.match(check(deck(3, (i) => (i === 0 ? { front: bad } : {}))).join('\n'), /row 2: Option is not in A\/B\/C format/);
 });
 
-test('rejects a Back that does not repeat the Front option text, but allows a trailing justification', () => {
-  assert.match(check(deck(3, (i) => (i === 0 ? { back: 'A) Paraphrased firewall' } : {}))).join('\n'), /row 2: Back answer does not match option A\)/);
-  assert.deepEqual(check(deck(3, (i) => (i === 0 ? { back: 'A) Azure Firewall. It inspects TLS.' } : {}))), []);
+test('rejects duplicate or out-of-order option labels', () => {
+  const duplicate = `"Q<br><br>A) One<br>A) Two<br>C) Three"`;
+  assert.match(check(deck(3, (i) => (i === 0 ? { front: duplicate } : {}))).join('\n'), /row 2: Options must be labeled A\), B\) and C\) in order/);
+});
+
+test('rejects a row that ends inside a quoted field', () => {
+  const source = [HEADER, card(0, { tags: '"AZ-104 Networking Firewall' })].join('\n');
+  assert.match(check(source).join('\n'), /row 2: Unterminated quoted field/);
+});
+
+test('requires the Back to repeat the Front option text exactly, with any justification after <br>', () => {
+  assert.match(check(deck(3, (i) => (i === 0 ? { back: 'A) Paraphrased firewall' } : {}))).join('\n'), /row 2: Back answer does not exactly match option A\)/);
+  assert.match(check(deck(3, (i) => (i === 0 ? { back: 'A) Azure Firewall Manager' } : {}))).join('\n'), /row 2: Back answer does not exactly match option A\)/);
+  assert.deepEqual(check(deck(3, (i) => (i === 0 ? { back: 'A) Azure Firewall<br>It inspects TLS.' } : {}))), []);
 });
 
 test('rejects empty fields, duplicate fronts and tags without the exam code', () => {
@@ -50,6 +61,11 @@ test('rejects empty fields, duplicate fronts and tags without the exam code', ()
 test('rejects a correct option longer than 1.6x the median option length on any deck size', () => {
   const options = ['Azure Firewall Premium with TLS inspection', 'NSG rules', 'App Gateway'];
   assert.match(check(deck(1, () => ({ letter: 'A', options }))).join('\n'), /more than 1.6x the median/);
+});
+
+test('ignores HTML markup when measuring option length', () => {
+  const options = ['<b>NSG</b>', 'ASG', 'UDR'];
+  assert.deepEqual(check(deck(1, () => ({ letter: 'A', options }))), []);
 });
 
 test('enforces deck-wide letter and longest-answer shares from 30 cards', () => {
@@ -99,6 +115,22 @@ test('checks the latest deck per exam and ratchets the exceptions list', (t) => 
   writeFileSync(exceptionsPath, JSON.stringify({ files: [] }));
   const single = validateFlashcardQuality({ files: [path.join(directory, 'ai900_flashcards_2026-12-04.csv')], flashcardsDirectory: directory, exceptionsPath });
   assert.deepEqual(single.checked, ['ai900_flashcards_2026-12-04.csv']);
+});
+
+test('rejects exceptions that are not in the baseline list', (t) => {
+  const directory = mkdtempSync(path.join(tmpdir(), 'flashcard-baseline-'));
+  t.after(() => rmSync(directory, { recursive: true, force: true }));
+  const exceptionsPath = path.join(directory, 'exceptions.json');
+  const baselineExceptionsPath = path.join(directory, 'baseline.json');
+  writeFileSync(path.join(directory, 'az104_flashcards_2026-12-04.csv'), deck(30, () => ({ letter: 'A' })));
+  writeFileSync(exceptionsPath, JSON.stringify({ files: ['az104_flashcards_2026-12-04.csv'] }));
+  const run = (files) => {
+    writeFileSync(baselineExceptionsPath, JSON.stringify({ files }));
+    return validateFlashcardQuality({ flashcardsDirectory: directory, exceptionsPath, baselineExceptionsPath }).errors;
+  };
+
+  assert.match(run(['az104_flashcards_2026-01-01.csv']).join('\n'), /az104_flashcards_2026-12-04\.csv: New exceptions are not allowed/);
+  assert.deepEqual(run(['az104_flashcards_2026-12-04.csv', 'ai900_flashcards_2026-03-24.csv']), []);
 });
 
 test('every committed latest deck passes or is a listed exception', () => {

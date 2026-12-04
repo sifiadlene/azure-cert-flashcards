@@ -12,8 +12,8 @@ Every card is one CSV record with the header `Front,Back,Extra,Tags`.
 
 **Back**: a precise, technically accurate answer.
 
-- Start with the correct letter and the option text exactly as written in Front, for example `B) Network Security Group`. Never paraphrase it: the validator checks that the Back starts with the exact option text.
-- Add a brief justification of why it is correct.
+- Start with the correct letter and the option text exactly as written in Front, for example `B) Network Security Group`. Never paraphrase it or add words before the first `<br>`: the validator checks that the text before the first `<br>` is exactly the option text.
+- After `<br>`, add a brief justification of why it is correct.
 - End with a reference to the official vendor documentation (Microsoft Learn for Azure exams, GitHub Docs for GitHub exams) in this format: `<br><br>Reference: <a href=""URL"">Link text</a>`.
 
 **Extra**: always present, and it must go beyond restating the answer. Use it to:

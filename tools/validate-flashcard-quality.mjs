@@ -16,6 +16,7 @@ const defaultExceptionsPath = path.join(repositoryDirectory, 'tools', 'flashcard
 
 const median = (values) => [...values].sort((left, right) => left - right)[Math.floor(values.length / 2)]
 const normalizeText = (value) => value.replace(/\s+/g, ' ').trim()
+const optionLength = (value) => normalizeText(value.replace(/<[^>]+>/g, '')).length
 
 export function checkDeckSource(source, sourceFile) {
   const errors = []
@@ -61,17 +62,18 @@ export function checkDeckSource(source, sourceFile) {
     }
 
     const correct = options.find((option) => option.key === correctOption)
-    if (!correct || !normalizeText(correctLabel).startsWith(normalizeText(correct.label))) {
-      errors.push(`${at}: Back answer does not match option ${correctOption}) in Front`)
+    if (!correct || normalizeText(correctLabel) !== normalizeText(correct.label)) {
+      errors.push(`${at}: Back answer does not exactly match option ${correctOption}) in Front; put any justification after <br>`)
       return
     }
 
     letters[correctOption] += 1
-    const lengths = options.map((option) => option.label.length)
-    if (correct.label.length > MAX_CORRECT_TO_MEDIAN_RATIO * median(lengths)) {
+    const lengths = options.map((option) => optionLength(option.label))
+    const correctLength = optionLength(correct.label)
+    if (correctLength > MAX_CORRECT_TO_MEDIAN_RATIO * median(lengths)) {
       errors.push(`${at}: Correct option is more than ${MAX_CORRECT_TO_MEDIAN_RATIO}x the median option length`)
     }
-    if (correct.label.length === Math.max(...lengths) && correct.label.length > Math.min(...lengths)) {
+    if (correctLength === Math.max(...lengths) && correctLength > Math.min(...lengths)) {
       correctIsLongest += 1
     }
   })
@@ -104,6 +106,7 @@ export function validateFlashcardQuality({
   files,
   flashcardsDirectory = defaultFlashcardsDirectory,
   exceptionsPath = defaultExceptionsPath,
+  baselineExceptionsPath,
 } = {}) {
   const exceptions = readExceptions(exceptionsPath)
   const latest = selectLatestDecks(readdirSync(flashcardsDirectory)).map((deck) => deck.filename)
@@ -111,6 +114,15 @@ export function validateFlashcardQuality({
   const errors = []
   const skipped = []
   const checked = []
+
+  if (baselineExceptionsPath) {
+    const baseline = readExceptions(baselineExceptionsPath)
+    for (const name of exceptions) {
+      if (!baseline.has(name)) {
+        errors.push(`${name}: New exceptions are not allowed; fix the deck so it passes every check`)
+      }
+    }
+  }
 
   if (!files?.length) {
     for (const name of exceptions) {
@@ -137,11 +149,13 @@ export function validateFlashcardQuality({
 
 function parseArguments(argv) {
   const files = []
+  let baselineExceptionsPath
   for (let index = 0; index < argv.length; index += 1) {
     if (argv[index] === '--file' && argv[index + 1]) files.push(path.resolve(argv[++index]))
-    else throw new Error('Usage: node tools/validate-flashcard-quality.mjs [--file <csv>]...')
+    else if (argv[index] === '--baseline-exceptions' && argv[index + 1]) baselineExceptionsPath = path.resolve(argv[++index])
+    else throw new Error('Usage: node tools/validate-flashcard-quality.mjs [--file <csv>]... [--baseline-exceptions <json>]')
   }
-  return { files }
+  return { files, baselineExceptionsPath }
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {

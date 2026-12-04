@@ -63,7 +63,7 @@ Save the file as `flashcards/{slug}_flashcards_{YYYY-MM-DD}.csv` using today's d
 node tools/validate-flashcard-quality.mjs --file flashcards/{slug}_flashcards_{YYYY-MM-DD}.csv
 ```
 
-Every rule is a hard failure: the header, four populated fields, exact `A)`/`B)`/`C)` labels, a Back that starts with the correct option's exact text, unique Fronts, tags that start with the exam code, the correct option at most 1.6× the median option length, and (for 30+ cards) each answer letter at 25–42% with the correct option the longest on at most 40% of cards.
+Every rule is a hard failure: the header, four populated fields, exact `A)`/`B)`/`C)` labels (each once, in order), a Back whose text before the first `<br>` is exactly the correct option's text, unique Fronts, tags that start with the exam code, the correct option at most 1.6× the median option length, and (for 30+ cards) each answer letter at 25–42% with the correct option the longest on at most 40% of cards.
 
 Fix every error and re-run the check until it reports 0 errors. When rebalancing, change the option order and length, never which answer is correct. Never add a new or regenerated deck to `tools/flashcard-quality-exceptions.json`. That list only holds legacy decks and can only shrink.
 

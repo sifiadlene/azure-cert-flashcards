@@ -45,6 +45,10 @@ export function splitCsvLine(line, sourceFile, rowNumber) {
 
   fields.push(currentField)
 
+  if (inQuotes) {
+    throw new Error(`${sourceFile} row ${rowNumber}: Unterminated quoted field`)
+  }
+
   if (fields.length !== 4) {
     throw new Error(`${sourceFile} row ${rowNumber}: Expected 4 columns, found ${fields.length}`)
   }
@@ -88,6 +92,10 @@ export function parseFront(front, sourceFile, rowNumber) {
       label: match[2].trim(),
     }
   })
+
+  if (options.map((option) => option.key).join('') !== 'ABC') {
+    throw new Error(`${sourceFile} row ${rowNumber}: Options must be labeled A), B) and C) in order`)
+  }
 
   return {
     promptHtml,
