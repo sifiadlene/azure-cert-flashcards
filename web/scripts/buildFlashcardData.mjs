@@ -24,6 +24,7 @@ const deckOutputDirectory = path.join(outputDirectory, 'decks')
 
 const titleMap = {
   ai102: 'Microsoft Azure AI Engineer Associate',
+  ai200: 'Azure AI Cloud Developer Associate',
   ai900: 'Microsoft Azure AI Fundamentals',
   az104: 'Microsoft Azure Administrator',
   az204: 'Developing Solutions for Microsoft Azure',
