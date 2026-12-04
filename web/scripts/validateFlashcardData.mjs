@@ -10,6 +10,7 @@ const webDirectory = path.resolve(scriptDirectory, '..')
 const repositoryDirectory = path.resolve(webDirectory, '..')
 const flashcardsDirectory = path.join(repositoryDirectory, 'flashcards')
 const decksDirectory = path.join(webDirectory, 'public', 'data', 'decks')
+const defaultReviewsDirectory = path.join(repositoryDirectory, '.copilot-tracking', 'reviews')
 const execFileAsync = promisify(execFile)
 
 const GH300_SOURCE = 'gh300_flashcards_2026-08-28.csv'
@@ -339,19 +340,52 @@ export function findTranslationOrderWarnings(englishDeck, frenchDeck, slug = eng
   })
 }
 
+// Qualifiers that make an option sound careful; reserving them for the correct answer is a style tell.
+const HEDGE_PATTERNS = [
+  /\bwhere (?:supported|possible|applicable)\b/, /\bwhen supported\b/, /\bsuitable\b/, /\bappropriate(?:ly)?\b/,
+  /\brelevant\b/, /\bapproved\b/, /\bapplicable\b/, /\b(?:as|if|where|when) (?:needed|required)\b/, /\btypically\b/,
+  /\bthrough manual review\b/, /\beligible\b/, /\bdepends? on\b/, /\b(?:a|an|the) supported\b/,
+  /\badaptee?s?\b/, /\bappropriee?s?\b/, /\bpertinente?s?\b/, /\bapprouvee?s?\b/, /\bsi necessaire\b/, /\bau besoin\b/,
+  /\bgeneralement\b/, /\ble cas echeant\b/, /\bselon (?:les|vos|ses|leurs) besoins\b/, /\beligibles?\b/, /\b(?:la ou|lorsque|si) (?:c'est |elle est |il est )?pris(?:e)? en charge\b/,
+]
+const HEDGE_GUARD = { maxCorrectOnlyShare: 0.1 }
+
+function normalizeForStyle(text) {
+  return text.replace(/<[^>]+>/g, ' ').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[’‘]/g, "'").toLowerCase()
+}
+
+function hasHedge(text) {
+  const normalized = normalizeForStyle(text)
+  return HEDGE_PATTERNS.some((pattern) => pattern.test(normalized))
+}
+
+function endsWithSentencePunctuation(text) {
+  return /[.!?]$/.test(text.replace(/<[^>]+>/g, '').trim())
+}
+
 export function validateAnswerTells(questions, label) {
   const errors = []
   const positionsByDomain = {}
   let correctLongest = 0
+  let correctOnlyHedges = 0
   questions.forEach((question, index) => {
-    const lengths = (question.options ?? []).map(({ label: text }) => optionLength(text ?? ''))
-    const correctIndex = (question.options ?? []).findIndex(({ key }) => key === question.correctOption)
+    const options = question.options ?? []
+    const lengths = options.map(({ label: text }) => optionLength(text ?? ''))
+    const correctIndex = options.findIndex(({ key }) => key === question.correctOption)
     if (correctIndex < 0 || lengths.length === 0) {
       return
     }
     const median = [...lengths].sort((first, second) => first - second)[Math.floor(lengths.length / 2)]
-    if (lengths[correctIndex] === Math.max(...lengths)) {
+    if (lengths[correctIndex] === Math.max(...lengths) && lengths[correctIndex] > Math.min(...lengths)) {
       correctLongest += 1
+    }
+    const distractors = options.filter((_, optionIndex) => optionIndex !== correctIndex)
+    const correctPunctuation = endsWithSentencePunctuation(options[correctIndex].label ?? '')
+    if (distractors.length > 0 && distractors.every(({ label: text }) => endsWithSentencePunctuation(text ?? '') !== correctPunctuation)) {
+      errors.push(`${label} question ${index + 1}: only the ${correctPunctuation ? 'correct option ends' : 'correct option does not end'} with sentence punctuation`)
+    }
+    if (hasHedge(options[correctIndex].label ?? '') && !distractors.some(({ label: text }) => hasHedge(text ?? ''))) {
+      correctOnlyHedges += 1
     }
     if (median > 0 && lengths[correctIndex] / median > LENGTH_GUARD.maxOptionRatio) {
       errors.push(`${label} question ${index + 1}: correct option is ${(lengths[correctIndex] / median).toFixed(2)}x the median option length (max ${LENGTH_GUARD.maxOptionRatio}x)`)
@@ -361,6 +395,9 @@ export function validateAnswerTells(questions, label) {
   })
   if (questions.length > 0 && correctLongest / questions.length > LENGTH_GUARD.maxLongestShare) {
     errors.push(`${label}: correct option is longest in ${correctLongest}/${questions.length} cards; must be <= ${Math.round(LENGTH_GUARD.maxLongestShare * 100)}%`)
+  }
+  if (questions.length > 0 && correctOnlyHedges / questions.length > HEDGE_GUARD.maxCorrectOnlyShare) {
+    errors.push(`${label}: only the correct option uses a hedging qualifier in ${correctOnlyHedges}/${questions.length} cards; must be <= ${Math.round(HEDGE_GUARD.maxCorrectOnlyShare * 100)}%`)
   }
   for (const [domain, positions] of Object.entries(positionsByDomain)) {
     const total = Object.values(positions).reduce((sum, count) => sum + count, 0)
@@ -393,10 +430,65 @@ export function summarizeChallengePools(deck) {
     }))
 }
 
-export async function validateGeneratedDecks(directory = decksDirectory) {
+// Review evidence cites cards by generated ID; IDs change when Front/Back text changes, so stale citations must fail.
+// Only the newest study-guide review per deck is the coverage evidence; older dated reviews and other notes are history.
+const CARD_ID_PATTERN = /\b([a-z]{2,3}\d{3})-[0-9a-f]{12}\b/g
+
+export function validateReviewCardIds(reviewDocuments, idsBySlug) {
+  const errors = []
+  const latestBySlug = new Map()
+  for (const document of reviewDocuments) {
+    if (!document.file.endsWith('study-guide-review.md')) {
+      continue
+    }
+    for (const [, slug] of document.text.matchAll(CARD_ID_PATTERN)) {
+      const latest = latestBySlug.get(slug)
+      if (idsBySlug.has(slug) && (!latest || latest.file < document.file)) {
+        latestBySlug.set(slug, document)
+      }
+    }
+  }
+  for (const [slug, { file, text }] of latestBySlug) {
+    const deckIds = idsBySlug.get(slug)
+    const referenced = new Set()
+    for (const [id, idSlug] of text.matchAll(CARD_ID_PATTERN)) {
+      if (idSlug !== slug) {
+        continue
+      }
+      referenced.add(id)
+      if (!deckIds.has(id)) {
+        errors.push(`${file}: cites ${id}, which is not in the ${slug} deck`)
+      }
+    }
+    const missing = [...deckIds].filter((id) => !referenced.has(id))
+    if (missing.length > 0) {
+      errors.push(`${file}: review evidence does not cite ${missing.length} ${slug} deck card(s): ${missing.join(', ')}`)
+    }
+  }
+  return [...new Set(errors)]
+}
+
+async function readReviewDocuments(directory) {
+  const entries = await readdir(directory, { recursive: true }).catch((error) => {
+    if (error.code === 'ENOENT') {
+      return []
+    }
+    throw error
+  })
+  return Promise.all(entries
+    .filter((entry) => entry.endsWith('.md'))
+    .sort()
+    .map(async (entry) => ({
+      file: path.relative(repositoryDirectory, path.join(directory, entry)).replaceAll('\\', '/'),
+      text: await readFile(path.join(directory, entry), 'utf8'),
+    })))
+}
+
+export async function validateGeneratedDecks(directory = decksDirectory, reviewsDirectory = defaultReviewsDirectory) {
   const errors = []
   const warnings = []
   const pools = {}
+  const idsBySlug = new Map()
   const filenames = await readdir(directory)
   const englishFilenames = filenames.filter((filename) => /^[a-z0-9]+\.json$/i.test(filename))
   const frenchSlugs = new Set(
@@ -422,12 +514,14 @@ export async function validateGeneratedDecks(directory = decksDirectory) {
       warnings.push(...findTranslationOrderWarnings(englishDeck, frenchDeck, slug))
     }
     pools[slug] = summarizeChallengePools(englishDeck)
+    idsBySlug.set(slug, new Set((englishDeck.questions ?? []).map(({ id }) => id)))
     frenchSlugs.delete(slug)
   }
 
   for (const orphanedSlug of [...frenchSlugs].sort()) {
     errors.push(`${orphanedSlug}: French deck has no matching English deck`)
   }
+  errors.push(...validateReviewCardIds(await readReviewDocuments(reviewsDirectory), idsBySlug))
 
   return { errors, warnings, pools }
 }

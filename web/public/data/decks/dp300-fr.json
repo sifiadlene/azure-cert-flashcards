@@ -91,7 +91,7 @@
       "extraHtml": "Choisissez le service selon la compatibilité nécessaire et la responsabilité opérationnelle : Azure SQL Database est une offre PaaS au niveau base, Managed Instance fournit davantage de compatibilité au niveau instance et SQL Server sur VM offre le plus de contrôle.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/database/sql-database-paas-overview\">Microsoft Learn</a>"
     },
     {
-      "id": "dp300-d82ca078e8c8",
+      "id": "dp300-429300cb2eac",
       "examSlug": "dp300",
       "domain": "PlanImplement",
       "topic": "AutomatedDeployment",
@@ -104,7 +104,7 @@
       "options": [
         {
           "key": "A",
-          "label": "Créer chaque serveur dans le portail et conserver des captures d’écran des paramètres comme référence pour les environnements suivants"
+          "label": "Exporter la configuration du premier serveur depuis le portail et la réappliquer à la main dans les autres environnements"
         },
         {
           "key": "B",
@@ -112,16 +112,16 @@
         },
         {
           "key": "C",
-          "label": "Exécuter un script SQL après avoir créé manuellement chaque ressource dans chaque abonnement"
+          "label": "Créer les ressources avec des commandes Azure CLI saisies de façon interactive dans chaque abonnement"
         }
       ],
       "correctOption": "B",
       "correctLabel": "Utiliser un modèle Bicep déclaratif, paramétrer les valeurs propres à chaque environnement et le déployer par un pipeline",
       "rationaleHtml": "Un modèle Bicep paramétré rend la configuration des ressources reproductible et vérifiable dans plusieurs environnements.",
-      "extraHtml": "Bicep décrit les ressources Azure de façon déclarative et se déploie avec Azure Resource Manager. Un script SQL ne provisionne pas l’infrastructure Azure.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/overview\">Microsoft Learn</a>"
+      "extraHtml": "Bicep décrit les ressources Azure de façon déclarative et se déploie avec Azure Resource Manager. Réappliquer à la main une configuration exportée ou saisir des commandes CLI de façon interactive est difficile à vérifier et à reproduire.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/overview\">Microsoft Learn</a>"
     },
     {
-      "id": "dp300-4ff567d35fd8",
+      "id": "dp300-281aad61d7a2",
       "examSlug": "dp300",
       "domain": "PlanImplement",
       "topic": "ArcAndFabricUseCases",
@@ -134,24 +134,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Enregistrer les instances locales comme SQL Server avec Azure Arc et utiliser Fabric SQL Database pour les données applicatives cloud de l’équipe analytique"
+          "label": "Enregistrer les instances locales comme SQL Server avec Azure Arc et utiliser Fabric SQL Database pour les données applicatives de l’équipe analytique"
         },
         {
           "key": "B",
-          "label": "Déplacer toutes les instances locales dans un entrepôt Fabric et utiliser Arc uniquement pour publier des rapports, sans vérifier le besoin d’un moteur relationnel"
+          "label": "Enregistrer les instances locales dans Azure Arc et utiliser des pools SQL dédiés Azure Synapse pour les données applicatives de l’équipe analytique"
         },
         {
           "key": "C",
-          "label": "Utiliser Azure SQL Database comme plan de gestion des instances locales et Fabric uniquement pour stocker des sauvegardes"
+          "label": "Utiliser les travaux élastiques Azure SQL pour inventorier les instances locales et Fabric SQL Database pour les données applicatives de l’équipe analytique"
         }
       ],
       "correctOption": "A",
-      "correctLabel": "Enregistrer les instances locales comme SQL Server avec Azure Arc et utiliser Fabric SQL Database pour les données applicatives cloud de l’équipe analytique",
+      "correctLabel": "Enregistrer les instances locales comme SQL Server avec Azure Arc et utiliser Fabric SQL Database pour les données applicatives de l’équipe analytique",
       "rationaleHtml": "Azure Arc étend la gestion Azure aux environnements SQL Server pris en charge ; Fabric SQL Database répond aux scénarios de base de données cloud intégrés à Fabric.",
       "extraHtml": "Azure Arc-enabled SQL Server permet de gérer depuis Azure des instances SQL Server prises en charge hors d’Azure. Fabric SQL Database est une offre distincte, pas un plan de contrôle Arc.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/azure-arc/data/overview\">Microsoft Learn</a>"
     },
     {
-      "id": "dp300-34047f8340ed",
+      "id": "dp300-6ed313a016b1",
       "examSlug": "dp300",
       "domain": "PlanImplement",
       "topic": "PartitioningAndSharding",
@@ -164,24 +164,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Utiliser le partitionnement pour les deux charges, car les partitions répartissent automatiquement les écritures entre bases"
+          "label": "Utiliser le partitionnement de table pour la table d’historique et pour la charge répartie horizontalement"
         },
         {
           "key": "B",
-          "label": "Utiliser le sharding pour la rétention et le partitionnement pour router les requêtes vers plusieurs serveurs"
+          "label": "Utiliser le sharding pour la table d’historique et le partitionnement de table pour la charge répartie horizontalement"
         },
         {
           "key": "C",
-          "label": "Partitionner la table d’historique par date et utiliser le sharding pour répartir horizontalement la charge"
+          "label": "Partitionner la table d’historique par date et utiliser le sharding pour la charge répartie horizontalement"
         }
       ],
       "correctOption": "C",
-      "correctLabel": "Partitionner la table d’historique par date et utiliser le sharding pour répartir horizontalement la charge",
+      "correctLabel": "Partitionner la table d’historique par date et utiliser le sharding pour la charge répartie horizontalement",
       "rationaleHtml": "Le partitionnement divise une table en partitions gérables ; le sharding répartit les données entre plusieurs bases.",
       "extraHtml": "Le partitionnement facilite la gestion des grandes tables et leur maintenance, sans créer plusieurs bases. Le sharding est une méthode de montée en charge horizontale qui exige un routage adapté.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/database/partitioned-tables-overview\">Microsoft Learn</a>"
     },
     {
-      "id": "dp300-fd604b6eaf06",
+      "id": "dp300-a22a835c121f",
       "examSlug": "dp300",
       "domain": "PlanImplement",
       "topic": "PlatformDeploymentAndPatching",
@@ -194,24 +194,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Placer toutes les charges sur Azure SQL Database et utiliser les règles de pare-feu pour appliquer les correctifs du système invité"
+          "label": "Déplacer l’application dépendante du système vers Azure SQL Database et corriger le parc IaaS et hybride avec Azure Update Manager"
         },
         {
           "key": "B",
-          "label": "Utiliser une VM SQL pour l’application qui exige l’accès au système, puis planifier les correctifs IaaS et hybrides."
+          "label": "Exécuter l’application dépendante du système sur une VM SQL Server et corriger le parc IaaS et hybride avec Azure Update Manager"
         },
         {
           "key": "C",
-          "label": "Installer toutes les charges sur des VM locales et appliquer des correctifs seulement après un incident applicatif"
+          "label": "Exécuter l’application dépendante du système sur une VM SQL Server et compter sur les correctifs du service Azure SQL Database pour le parc IaaS et hybride"
         }
       ],
       "correctOption": "B",
-      "correctLabel": "Utiliser une VM SQL pour l’application qui exige l’accès au système, puis planifier les correctifs IaaS et hybrides.",
+      "correctLabel": "Exécuter l’application dépendante du système sur une VM SQL Server et corriger le parc IaaS et hybride avec Azure Update Manager",
       "rationaleHtml": "Choisissez une plateforme selon les besoins de chaque charge et planifiez les correctifs pour les instances IaaS et hybrides.",
       "extraHtml": "Azure SQL Database et Managed Instance sont des services gérés avec des limites de compatibilité différentes. SQL Server sur VM convient lorsque le contrôle du système invité est nécessaire.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/virtual-machines/windows/sql-server-on-azure-vm-iaas-what-is-overview\">Microsoft Learn</a>"
     },
     {
-      "id": "dp300-e4a8aaf7e5ce",
+      "id": "dp300-82175769b528",
       "examSlug": "dp300",
       "domain": "PlanImplement",
       "topic": "ScaleAndCompression",
@@ -224,24 +224,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Mettre à l’échelle chaque service à l’aide de ses contrôles de calcul et de stockage, puis valider les performances et les besoins de compression"
+          "label": "Modifier le niveau de service SQL Database, les vCores de Managed Instance et la taille de la VM, puis examiner la compression des données"
         },
         {
           "key": "B",
-          "label": "Ajouter des cœurs aux VM des trois services, car Azure SQL Database et Managed Instance exposent le système d’exploitation invité"
+          "label": "Augmenter les vCores de Managed Instance et la taille de la VM, et ajouter le partitionnement de table à SQL Database pour la hausse du processeur et du stockage"
         },
         {
           "key": "C",
-          "label": "Activer le partitionnement dans toutes les bases pour remplacer une augmentation de capacité de calcul ou de stockage, même si les métriques montrent une saturation"
+          "label": "Regrouper les trois charges dans un pool élastique et augmenter les vCores du pool"
         }
       ],
       "correctOption": "A",
-      "correctLabel": "Mettre à l’échelle chaque service à l’aide de ses contrôles de calcul et de stockage, puis valider les performances et les besoins de compression",
+      "correctLabel": "Modifier le niveau de service SQL Database, les vCores de Managed Instance et la taille de la VM, puis examiner la compression des données",
       "rationaleHtml": "Les services Azure SQL et les VM SQL Server ont des contrôles de mise à l’échelle différents ; évaluez le calcul, le stockage et la compression propres à chaque service.",
       "extraHtml": "Azure SQL Database et Managed Instance évoluent par leurs niveaux et paramètres de service ; SQL Server sur VM dépend des ressources de la VM et du stockage. Le partitionnement n’augmente pas la capacité provisionnée.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/database/scale-resources\">Microsoft Learn</a>"
     },
     {
-      "id": "dp300-28d1563884f4",
+      "id": "dp300-cc0b23c952d2",
       "examSlug": "dp300",
       "domain": "PlanImplement",
       "topic": "MigrationStrategy",
@@ -254,24 +254,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Choisir immédiatement une copie hors ligne sans mesurer le volume, le taux de changement, les dépendances ni la durée d’arrêt et ignorer la fenêtre d’indisponibilité nécessaire"
+          "label": "Choisir une sauvegarde et restauration hors ligne, puis planifier la bascule dans la courte fenêtre de maintenance"
         },
         {
           "key": "B",
-          "label": "Évaluer le volume, le taux de changement, les dépendances et la tolérance d’arrêt, puis choisir et tester une méthode de migration en ligne"
+          "label": "Évaluer le volume, le taux de changement et les dépendances, puis tester une migration en ligne avec une bascule planifiée"
         },
         {
           "key": "C",
-          "label": "Lancer une restauration de sauvegarde sans plan de bascule, car toute restauration laisse la source accessible en écriture"
+          "label": "Exporter un fichier BACPAC de la base source et l’importer dans la cible pendant la fenêtre de maintenance"
         }
       ],
       "correctOption": "B",
-      "correctLabel": "Évaluer le volume, le taux de changement, les dépendances et la tolérance d’arrêt, puis choisir et tester une méthode de migration en ligne",
+      "correctLabel": "Évaluer le volume, le taux de changement et les dépendances, puis tester une migration en ligne avec une bascule planifiée",
       "rationaleHtml": "Les exigences de migration et la tolérance d’arrêt déterminent si une méthode en ligne convient ; évaluez et testez le parcours avant la bascule.",
       "extraHtml": "Une migration en ligne réduit l’interruption, mais exige des prérequis et une bascule. Hors ligne, arrêtez les écritures, migrez et validez la cible, puis redirigez les clients pendant l’arrêt planifié.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/data-migration/\">Microsoft Learn</a>"
     },
     {
-      "id": "dp300-4500df0fed3c",
+      "id": "dp300-103f2b011315",
       "examSlug": "dp300",
       "domain": "PlanImplement",
       "topic": "MigrationBetweenServices",
@@ -280,28 +280,28 @@
         "PlanImplement",
         "MigrationBetweenServices"
       ],
-      "promptHtml": "Une équipe déplace des bases entre services Azure SQL et a choisi Managed Instance comme cible. Une base copiée présente ensuite des problèmes de connectivité. Quelle réponse convient ?",
+      "promptHtml": "Une équipe déplace une base d’une instance Azure SQL Managed Instance vers une autre. Après le déplacement, la base copiée présente des problèmes de connectivité. Quelle réponse convient ?",
       "options": [
         {
           "key": "A",
-          "label": "Reconstruire la base manuellement en ignorant la validation, car les services Azure SQL ont des interfaces identiques"
+          "label": "Utiliser une copie ou un déplacement de base Managed Instance, puis redémarrer l’instance source pour actualiser les connexions clientes"
         },
         {
           "key": "B",
-          "label": "Copier uniquement les fichiers de base dans Blob Storage et supposer que le service les attachera automatiquement, sans valider la cible"
+          "label": "Copier les fichiers de base dans Blob Storage, les attacher à l’instance, puis vérifier les paramètres de connexion de la cible"
         },
         {
           "key": "C",
-          "label": "Utiliser une méthode de migration Azure SQL prise en charge, considérer la copie ou le déplacement Managed Instance et diagnostiquer la connectivité et les journaux"
+          "label": "Utiliser une copie ou un déplacement de base Managed Instance, puis vérifier les paramètres de connexion et les journaux de migration de la cible"
         }
       ],
       "correctOption": "C",
-      "correctLabel": "Utiliser une méthode de migration Azure SQL prise en charge, considérer la copie ou le déplacement Managed Instance et diagnostiquer la connectivité et les journaux",
-      "rationaleHtml": "Utilisez une méthode de migration ou de copie/déplacement Managed Instance prise en charge, puis validez la cible et diagnostiquez le problème signalé.",
-      "extraHtml": "Le déplacement entre services Azure SQL exige un parcours pris en charge et une validation de la cible. La copie ne supprime pas les contrôles de compatibilité, de connectivité ou de bascule.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/managed-instance/database-copy-move-how-to\">Microsoft Learn</a>"
+      "correctLabel": "Utiliser une copie ou un déplacement de base Managed Instance, puis vérifier les paramètres de connexion et les journaux de migration de la cible",
+      "rationaleHtml": "Utilisez la copie ou le déplacement de base Managed Instance, puis validez la cible et diagnostiquez le problème signalé.",
+      "extraHtml": "La copie ou le déplacement entre instances managées exige toujours une validation de la cible et ne supprime pas les contrôles de connectivité, de compatibilité ou de bascule.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/managed-instance/database-copy-move-how-to\">Microsoft Learn</a>"
     },
     {
-      "id": "dp300-39489bf4f49e",
+      "id": "dp300-f93ccb9d4375",
       "examSlug": "dp300",
       "domain": "Secure",
       "topic": "EntraAuthentication",
@@ -314,24 +314,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Configurer Microsoft Entra lorsque c’est pris en charge et suivre le parcours adapté aux VM SQL ou à Managed Instance."
+          "label": "Définir un administrateur Microsoft Entra pour chaque service et activer l’authentification Entra sur les VM SQL Server"
         },
         {
           "key": "B",
-          "label": "Utiliser un identifiant SQL partagé par tout le personnel et désactiver Microsoft Entra sur tous les services de base de données"
+          "label": "Créer un identifiant SQL partagé sur chaque service et stocker son mot de passe dans Azure Key Vault"
         },
         {
           "key": "C",
-          "label": "Autoriser les connexions anonymes et utiliser les règles de pare-feu comme unique mécanisme d’authentification"
+          "label": "Définir un administrateur Microsoft Entra sur Azure SQL Database et utiliser des identifiants SQL sur Managed Instance et les VM SQL Server"
         }
       ],
       "correctOption": "A",
-      "correctLabel": "Configurer Microsoft Entra lorsque c’est pris en charge et suivre le parcours adapté aux VM SQL ou à Managed Instance.",
+      "correctLabel": "Définir un administrateur Microsoft Entra pour chaque service et activer l’authentification Entra sur les VM SQL Server",
       "rationaleHtml": "Microsoft Entra est pris en charge dans ces environnements, mais la configuration dépend du service et du type de déploiement.",
-      "extraHtml": "Configurez l’authentification à chaque frontière de service. Un pare-feu limite la connectivité, mais n’authentifie pas les utilisateurs de la base.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/database/authentication-aad-overview\">Microsoft Learn</a>"
+      "extraHtml": "Configurez l’authentification à chaque frontière de service. Un identifiant SQL partagé supprime la traçabilité individuelle, même si son mot de passe est dans Key Vault, et les identifiants SQL ne fournissent pas d’identité Entra centralisée.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/database/authentication-aad-overview\">Microsoft Learn</a>"
     },
     {
-      "id": "dp300-bd81140b8a70",
+      "id": "dp300-646caa37ba00",
       "examSlug": "dp300",
       "domain": "Secure",
       "topic": "PrincipalsAndPermissions",
@@ -344,24 +344,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Ajouter l’analyste au rôle d’administrateur serveur pour lui permettre d’accéder à la base sans accorder de permissions séparées sur les objets"
+          "label": "Ajouter l’analyste au groupe Entra défini comme administrateur Microsoft Entra du serveur"
         },
         {
           "key": "B",
-          "label": "Partager l’identifiant SQL du propriétaire du service et accorder de larges permissions sur chaque base"
+          "label": "Créer un utilisateur de base lié à Microsoft Entra et l’ajouter au rôle db_owner de la base cible"
         },
         {
           "key": "C",
-          "label": "Créer un utilisateur de base lié à l’identité Microsoft Entra et accorder les permissions nécessaires sur la base et les objets."
+          "label": "Créer un utilisateur de base lié à Microsoft Entra et accorder SELECT sur le schéma requis"
         }
       ],
       "correctOption": "C",
-      "correctLabel": "Créer un utilisateur de base lié à l’identité Microsoft Entra et accorder les permissions nécessaires sur la base et les objets.",
+      "correctLabel": "Créer un utilisateur de base lié à Microsoft Entra et accorder SELECT sur le schéma requis",
       "rationaleHtml": "Créez un principal de base lié à l’identité et accordez uniquement les permissions nécessaires aux tâches de l’analyste.",
       "extraHtml": "Les principaux représentent des identités dans la base. Les permissions de base et d’objet peuvent être configurées graphiquement ou avec T-SQL ; le moindre privilège évite une autorité inutile.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/database/authentication-aad-configure\">Microsoft Learn</a>"
     },
     {
-      "id": "dp300-eafbd53267d0",
+      "id": "dp300-bdfa3014d550",
       "examSlug": "dp300",
       "domain": "Secure",
       "topic": "TsqlAuthorizationTroubleshooting",
@@ -374,24 +374,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Gérer les principaux et les permissions avec T-SQL, puis examiner les appartenances et permissions effectives de l’identité concernée"
+          "label": "Exécuter GRANT SELECT ON SCHEMA pour le groupe, puis vérifier les rôles de l’utilisateur et sys.database_permissions"
         },
         {
           "key": "B",
-          "label": "Accorder au groupe le rôle de propriétaire de base et vérifier uniquement le pare-feu si une requête est refusée"
+          "label": "Ajouter le groupe à db_datareader, puis vérifier les règles de pare-feu serveur pour l’adresse IP de l’utilisateur"
         },
         {
           "key": "C",
-          "label": "Réinitialiser le mot de passe administrateur et supprimer toutes les permissions explicites de la base"
+          "label": "Exécuter GRANT SELECT ON SCHEMA pour le groupe, puis examiner l’historique des travaux SQL Server Agent de l’utilisateur"
         }
       ],
       "correctOption": "A",
-      "correctLabel": "Gérer les principaux et les permissions avec T-SQL, puis examiner les appartenances et permissions effectives de l’identité concernée",
+      "correctLabel": "Exécuter GRANT SELECT ON SCHEMA pour le groupe, puis vérifier les rôles de l’utilisateur et sys.database_permissions",
       "rationaleHtml": "T-SQL gère l’autorisation ; vérifier les appartenances et les droits effectifs permet d’isoler un refus d’accès.",
       "extraHtml": "Une connexion réussie ne donne pas accès à tous les objets. Examinez l’identité, les rôles et les permissions avant de modifier les contrôles réseau ou d’élargir les droits.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/sql/relational-databases/security/permissions-database-engine\">Microsoft Learn</a>"
     },
     {
-      "id": "dp300-bb4376ac3689",
+      "id": "dp300-e758ca0711c4",
       "examSlug": "dp300",
       "domain": "Secure",
       "topic": "TdeAndObjectEncryption",
@@ -404,24 +404,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Utiliser le masquage dynamique pour chiffrer les fichiers de base de données et les valeurs de la colonne sélectionnée"
+          "label": "Utiliser le masquage dynamique pour les fichiers de base de données et le chiffrement au niveau cellule pour la colonne sensible"
         },
         {
           "key": "B",
-          "label": "Utiliser TDE pour les fichiers de base de données et un chiffrement au niveau objet pour la colonne sensible."
+          "label": "Utiliser TDE pour les fichiers de base de données et le chiffrement au niveau cellule pour la colonne sensible"
         },
         {
           "key": "C",
-          "label": "Utiliser une règle de pare-feu serveur pour chiffrer les données stockées et les objets sélectionnés"
+          "label": "Utiliser TDE pour les fichiers de base de données et le masquage dynamique pour la colonne sensible"
         }
       ],
       "correctOption": "B",
-      "correctLabel": "Utiliser TDE pour les fichiers de base de données et un chiffrement au niveau objet pour la colonne sensible.",
+      "correctLabel": "Utiliser TDE pour les fichiers de base de données et le chiffrement au niveau cellule pour la colonne sensible",
       "rationaleHtml": "Le chiffrement transparent protège les fichiers de base au repos ; le chiffrement au niveau objet répond à des besoins ciblés.",
       "extraHtml": "TDE et le chiffrement au niveau objet protègent des portées différentes au repos. Utilisez TLS pour les données en transit ; TDE ne chiffre pas le transport.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/database/transparent-data-encryption-tde-overview\">Microsoft Learn</a>"
     },
     {
-      "id": "dp300-15912a5aab7b",
+      "id": "dp300-c1a7ec93a75c",
       "examSlug": "dp300",
       "domain": "Secure",
       "topic": "AlwaysEncrypted",
@@ -430,28 +430,28 @@
         "Secure",
         "AlwaysEncrypted"
       ],
-      "promptHtml": "Une application de paiement doit traiter des valeurs client chiffrées sans exposer le texte en clair au moteur de base ; certains calculs peuvent utiliser un enclave sécurisé. Quelle fonctionnalité choisir ?",
+      "promptHtml": "Une application de paiement doit conserver des valeurs client chiffrées sans jamais exposer le texte en clair au moteur de base, tandis que certains calculs, comme la recherche par motif, doivent s’exécuter sur les valeurs chiffrées. Quelle fonctionnalité choisir ?",
       "options": [
         {
           "key": "A",
-          "label": "Always Encrypted, avec des enclaves sécurisés lorsque les opérations protégées le permettent"
+          "label": "Always Encrypted avec des enclaves sécurisées pour les calculs protégés"
         },
         {
           "key": "B",
-          "label": "Le masquage dynamique, qui chiffre les valeurs en transit et permet au moteur de calculer sur le texte clair masqué"
+          "label": "Le masquage dynamique avec une fonction de masquage sur chaque colonne sensible"
         },
         {
           "key": "C",
-          "label": "Le chiffrement transparent, qui empêche les requêtes autorisées de lire les colonnes de la base"
+          "label": "Le chiffrement transparent des données (TDE) avec une clé gérée par le client dans Key Vault"
         }
       ],
       "correctOption": "A",
-      "correctLabel": "Always Encrypted, avec des enclaves sécurisés lorsque les opérations protégées le permettent",
-      "rationaleHtml": "Always Encrypted protège les valeurs sélectionnées contre le moteur ; les enclaves sécurisés prennent en charge certaines opérations supplémentaires.",
+      "correctLabel": "Always Encrypted avec des enclaves sécurisées pour les calculs protégés",
+      "rationaleHtml": "Always Encrypted protège les valeurs sélectionnées contre le moteur ; les enclaves sécurisées prennent en charge certaines opérations supplémentaires.",
       "extraHtml": "TDE chiffre les fichiers, mais le moteur peut lire les données. Always Encrypted sépare l’accès aux clés ; la prise en charge des enclaves dépend du service, du pilote et de l’opération.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/sql/relational-databases/security/encryption/always-encrypted-database-engine\">Microsoft Learn</a>"
     },
     {
-      "id": "dp300-5f0ec135e083",
+      "id": "dp300-3e43d7d4b232",
       "examSlug": "dp300",
       "domain": "Secure",
       "topic": "PrivateConnectivity",
@@ -464,24 +464,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Activer le masquage dynamique pour bloquer les connexions depuis Internet"
+          "label": "Ajouter une règle de réseau virtuel pour le sous-réseau et laisser l’accès au réseau public activé"
         },
         {
           "key": "B",
-          "label": "Ajouter une règle de pare-feu publique pour chaque client et considérer le point de terminaison public comme privé"
+          "label": "Créer un point de terminaison privé et une zone DNS privée, et laisser l’accès au réseau public activé"
         },
         {
           "key": "C",
-          "label": "Créer un point de terminaison privé pour Azure SQL, configurer la résolution DNS pour le réseau privé connecté et désactiver l’accès au réseau public"
+          "label": "Créer un point de terminaison privé et une zone DNS privée, et désactiver l’accès au réseau public"
         }
       ],
       "correctOption": "C",
-      "correctLabel": "Créer un point de terminaison privé pour Azure SQL, configurer la résolution DNS pour le réseau privé connecté et désactiver l’accès au réseau public",
+      "correctLabel": "Créer un point de terminaison privé et une zone DNS privée, et désactiver l’accès au réseau public",
       "rationaleHtml": "Private Link expose le service via un point de terminaison privé, mais le point de terminaison public reste accessible tant que l’accès au réseau public n’est pas désactivé ; la configuration DNS fait aussi partie de la solution.",
       "extraHtml": "Les points de terminaison privés et de service répondent à des conceptions réseau différentes. Pour l’accès public, utilisez des règles de pare-feu serveur ou base étroitement limitées. Exigez TLS en transit ; le réseau ne remplace pas l’authentification.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/database/private-endpoint-overview\">Microsoft Learn</a>"
     },
     {
-      "id": "dp300-87828cf20586",
+      "id": "dp300-a38dc4b35c9a",
       "examSlug": "dp300",
       "domain": "Secure",
       "topic": "ComplianceControls",
@@ -494,24 +494,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Activer TDE et supposer qu’il audite automatiquement les requêtes, masque les résultats et filtre les lignes"
+          "label": "Activer TDE, configurer l’audit de base et appliquer la sécurité au niveau des lignes aux enregistrements sélectionnés"
         },
         {
           "key": "B",
-          "label": "Utiliser uniquement un pare-feu serveur et supposer qu’il classe les colonnes et consigne chaque modification"
+          "label": "Classer les données, activer Query Store et utiliser des tables ledger pour les enregistrements sélectionnés"
         },
         {
           "key": "C",
-          "label": "Classer les données, configurer l’audit et choisir le suivi des changements, Ledger, le masquage ou la sécurité au niveau des lignes selon le besoin"
+          "label": "Classer les données, configurer l’audit de base et utiliser des tables ledger pour les enregistrements sélectionnés"
         }
       ],
       "correctOption": "C",
-      "correctLabel": "Classer les données, configurer l’audit et choisir le suivi des changements, Ledger, le masquage ou la sécurité au niveau des lignes selon le besoin",
-      "rationaleHtml": "La classification et l’audit aident à identifier les données et à assurer la traçabilité ; les autres contrôles répondent à des besoins distincts.",
+      "correctLabel": "Classer les données, configurer l’audit de base et utiliser des tables ledger pour les enregistrements sélectionnés",
+      "rationaleHtml": "La classification identifie les colonnes sensibles, l’audit consigne l’activité de la base et les tables ledger fournissent des enregistrements vérifiables et inviolables.",
       "extraHtml": "Le masquage modifie les valeurs retournées, la sécurité au niveau des lignes filtre les enregistrements et Ledger fournit un historique vérifiable. Choisissez chaque contrôle selon son rôle.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/database/security-overview\">Microsoft Learn</a>"
     },
     {
-      "id": "dp300-4bece3b5277a",
+      "id": "dp300-d1a38571de62",
       "examSlug": "dp300",
       "domain": "MonitorOptimize",
       "topic": "BaselineAndMetrics",
@@ -524,24 +524,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Enregistrer des métriques représentatives depuis des sources adaptées et y comparer les mesures ultérieures"
+          "label": "Mesurer processeur, attentes et requêtes sur une période représentative, puis y comparer les mesures ultérieures"
         },
         {
           "key": "B",
-          "label": "Comparer un pic de processeur au maximum du serveur et utiliser cette valeur pour établir la référence de performances"
+          "label": "Capturer le processeur pendant le pic de la mise en production, puis comparer les mesures ultérieures à cette seule valeur"
         },
         {
           "key": "C",
-          "label": "Désactiver les métriques avant un incident et tenter ensuite de déduire la charge initiale des textes de requête"
+          "label": "Relever les limites processeur du niveau de service, puis comparer les mesures ultérieures à ces limites"
         }
       ],
       "correctOption": "A",
-      "correctLabel": "Enregistrer des métriques représentatives depuis des sources adaptées et y comparer les mesures ultérieures",
+      "correctLabel": "Mesurer processeur, attentes et requêtes sur une période représentative, puis y comparer les mesures ultérieures",
       "rationaleHtml": "Une référence représentative permet d’interpréter les mesures ultérieures par rapport au comportement normal de la charge.",
       "extraHtml": "Utilisez les métriques du service, les informations sur les requêtes et la télémétrie adaptés à l’environnement. Interprétez-les selon la charge et la période observées.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/database/monitoring-tuning-index\">Microsoft Learn</a>"
     },
     {
-      "id": "dp300-da36992e2c3b",
+      "id": "dp300-98777a37b92a",
       "examSlug": "dp300",
       "domain": "MonitorOptimize",
       "topic": "WatcherAndEvents",
@@ -554,24 +554,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Utiliser un journal de pare-feu pour les performances des requêtes et la compression des tables pour capturer les événements"
+          "label": "Utiliser le journal d’activité Azure Monitor pour la supervision centralisée et Extended Events pour les événements du moteur"
         },
         {
           "key": "B",
-          "label": "Utiliser Database Watcher pour la supervision centralisée et Extended Events pour capturer des événements ciblés"
+          "label": "Utiliser Database Watcher pour la supervision centralisée et Extended Events pour les événements du moteur"
         },
         {
           "key": "C",
-          "label": "Utiliser l’historique SQL Server Agent comme vue partagée des performances d’Azure SQL Database et des événements du moteur"
+          "label": "Utiliser Database Watcher pour la supervision centralisée et les alertes SQL Server Agent pour les événements du moteur"
         }
       ],
       "correctOption": "B",
-      "correctLabel": "Utiliser Database Watcher pour la supervision centralisée et Extended Events pour capturer des événements ciblés",
+      "correctLabel": "Utiliser Database Watcher pour la supervision centralisée et Extended Events pour les événements du moteur",
       "rationaleHtml": "Database Watcher fournit des données de supervision Azure SQL ; Extended Events capture des événements ciblés du moteur.",
       "extraHtml": "Configurez la supervision adaptée au service et gardez les sessions Extended Events ciblées afin de limiter leur coût. L’historique Agent n’est pas un outil universel Azure SQL.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/database/monitoring-overview\">Microsoft Learn</a>"
     },
     {
-      "id": "dp300-d19bd7541210",
+      "id": "dp300-aafea80a6f16",
       "examSlug": "dp300",
       "domain": "MonitorOptimize",
       "topic": "QueryStoreAndInsights",
@@ -584,24 +584,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Configurer Query Store pour conserver l’historique des requêtes et des plans, puis examiner Intelligent Insights"
+          "label": "Activer Query Store pour l’historique des requêtes et des plans, puis examiner Intelligent Insights"
         },
         {
           "key": "B",
-          "label": "Reconstruire immédiatement tous les index et utiliser les journaux de pare-feu pour choisir le nouveau plan d’exécution"
+          "label": "Activer Query Store pour l’historique des requêtes et des plans, puis examiner le journal d’activité Azure"
         },
         {
           "key": "C",
-          "label": "Désactiver Query Store et utiliser une seule métrique processeur pour trouver l’instruction modifiée"
+          "label": "Consulter sys.dm_exec_query_stats pour l’historique des requêtes, puis examiner Intelligent Insights"
         }
       ],
       "correctOption": "A",
-      "correctLabel": "Configurer Query Store pour conserver l’historique des requêtes et des plans, puis examiner Intelligent Insights",
+      "correctLabel": "Activer Query Store pour l’historique des requêtes et des plans, puis examiner Intelligent Insights",
       "rationaleHtml": "Query Store conserve l’historique des requêtes et des plans ; Intelligent Insights peut signaler des problèmes de performance.",
       "extraHtml": "Query Store permet de comparer plans et comportements dans le temps. Validez le problème signalé avant d’appliquer un changement.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/database/query-store-usage\">Microsoft Learn</a>"
     },
     {
-      "id": "dp300-1449ef59f466",
+      "id": "dp300-e2479c86e24a",
       "examSlug": "dp300",
       "domain": "MonitorOptimize",
       "topic": "BlockingAndDmv",
@@ -614,24 +614,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Désactiver la journalisation des transactions et redémarrer la base lorsqu’une session attend"
+          "label": "Interroger sys.dm_db_index_physical_stats et sys.dm_db_index_usage_stats pour les sessions bloquées et leurs attentes"
         },
         {
           "key": "B",
-          "label": "Augmenter le stockage lorsque des sessions bloquées surviennent en même temps qu’une utilisation élevée du stockage"
+          "label": "Examiner le journal d’activité Azure pour les sessions bloquées et leurs attentes"
         },
         {
           "key": "C",
-          "label": "Tracer la chaîne de blocage dans les DMV pertinents avant de choisir une action corrective."
+          "label": "Interroger sys.dm_exec_requests et sys.dm_os_waiting_tasks pour les sessions bloquantes et les attentes"
         }
       ],
       "correctOption": "C",
-      "correctLabel": "Tracer la chaîne de blocage dans les DMV pertinents avant de choisir une action corrective.",
+      "correctLabel": "Interroger sys.dm_exec_requests et sys.dm_os_waiting_tasks pour les sessions bloquantes et les attentes",
       "rationaleHtml": "Les vues de gestion dynamique exposent les sessions et requêtes nécessaires pour repérer les bloqueurs et les sessions bloquées.",
       "extraHtml": "Corrigez la cause du blocage, par exemple la portée d’une transaction ou le comportement d’une charge ; ne supposez pas automatiquement un manque de stockage.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/sql/relational-databases/system-dynamic-management-views/system-dynamic-management-views\">Microsoft Learn</a>"
     },
     {
-      "id": "dp300-670a68d770db",
+      "id": "dp300-628c845ed1d5",
       "examSlug": "dp300",
       "domain": "MonitorOptimize",
       "topic": "QueryPlanAndIndexes",
@@ -640,28 +640,28 @@
         "MonitorOptimize",
         "QueryPlanAndIndexes"
       ],
-      "promptHtml": "Une requête de rapport effectue une analyse coûteuse et son plan montre un prédicat inefficace. Que doit faire l’administrateur avant de recommander un index ou une réécriture ?",
+      "promptHtml": "Une requête de rapport effectue une analyse coûteuse et son plan montre un prédicat inefficace. Que doit faire l’administrateur ensuite ?",
       "options": [
         {
           "key": "A",
-          "label": "Modifier une règle de pare-feu et utiliser l’historique des connexions à la place du plan d’exécution de la requête"
+          "label": "Ajouter un index couvrant sur les colonnes du prédicat, puis examiner le plan d’exécution"
         },
         {
           "key": "B",
-          "label": "Examiner le plan et l’usage des ressources, puis évaluer un index ou une modification de requête selon la charge"
+          "label": "Comparer les lignes estimées et réelles de l’analyse dans le plan d’exécution réel"
         },
         {
           "key": "C",
-          "label": "Ajouter toutes les colonnes à un nouvel index et supposer que l’optimiseur le choisira toujours"
+          "label": "Mettre à jour les statistiques avec FULLSCAN, puis ajouter un index couvrant sur les colonnes du prédicat"
         }
       ],
       "correctOption": "B",
-      "correctLabel": "Examiner le plan et l’usage des ressources, puis évaluer un index ou une modification de requête selon la charge",
+      "correctLabel": "Comparer les lignes estimées et réelles de l’analyse dans le plan d’exécution réel",
       "rationaleHtml": "Le plan d’exécution et l’utilisation observée aident à déterminer si un index ou la forme de la requête entraîne le coût.",
       "extraHtml": "Les index et réécritures ont des compromis. Testez le changement avec des requêtes représentatives au lieu d’ajouter des index sans preuve.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/sql/relational-databases/performance/execution-plans\">Microsoft Learn</a>"
     },
     {
-      "id": "dp300-34e891093cfc",
+      "id": "dp300-3d5e459d5367",
       "examSlug": "dp300",
       "domain": "MonitorOptimize",
       "topic": "MaintenanceAndIntegrity",
@@ -670,28 +670,28 @@
         "MonitorOptimize",
         "MaintenanceAndIntegrity"
       ],
-      "promptHtml": "Une fenêtre de maintenance est disponible. Quel ensemble de tâches couvre les index, les statistiques et l’intégrité des données ?",
+      "promptHtml": "Une base OLTP active 24 h/24 sur une VM SQL Server dans Azure présente une fragmentation d’index de 10 à 30 %, des statistiques obsolètes après chaque chargement nocturne et une fenêtre de maintenance hebdomadaire. Quel plan couvre les index, les statistiques et l’intégrité ?",
       "options": [
         {
           "key": "A",
-          "label": "Reconstruire chaque base après chaque requête, effacer les journaux d’audit et éviter tous les contrôles de cohérence de la base"
+          "label": "Réorganiser les index chaque semaine, mettre à jour les statistiques après chaque chargement nocturne et exécuter DBCC SHRINKDATABASE chaque semaine"
         },
         {
           "key": "B",
-          "label": "Planifier la maintenance adaptée des index et statistiques et exécuter des contrôles d’intégrité à une fréquence appropriée"
+          "label": "Réorganiser les index chaque semaine, mettre à jour les statistiques après chaque chargement nocturne et exécuter DBCC CHECKDB chaque semaine"
         },
         {
           "key": "C",
-          "label": "Augmenter le pool de connexions applicatif pour remplacer la maintenance de la base"
+          "label": "Réorganiser les index chaque semaine en comptant sur cette étape pour actualiser les statistiques, puis exécuter DBCC CHECKDB chaque semaine"
         }
       ],
       "correctOption": "B",
-      "correctLabel": "Planifier la maintenance adaptée des index et statistiques et exécuter des contrôles d’intégrité à une fréquence appropriée",
-      "rationaleHtml": "La maintenance des index et statistiques aide l’optimiseur ; les contrôles d’intégrité détectent des problèmes de cohérence.",
+      "correctLabel": "Réorganiser les index chaque semaine, mettre à jour les statistiques après chaque chargement nocturne et exécuter DBCC CHECKDB chaque semaine",
+      "rationaleHtml": "REORGANIZE convient à une fragmentation modérée mais ne met pas à jour les statistiques, qui doivent être actualisées après chaque chargement ; DBCC CHECKDB vérifie la cohérence, alors que DBCC SHRINKDATABASE récupère seulement de l’espace.",
       "extraHtml": "Adaptez la maintenance à la charge et aux recommandations du service. Les contrôles d’intégrité sont distincts de la maintenance des index.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/sql/relational-databases/maintenance-plans/maintenance-plan-subplans\">Microsoft Learn</a>"
     },
     {
-      "id": "dp300-d660d555bb00",
+      "id": "dp300-b9c225a1448d",
       "examSlug": "dp300",
       "domain": "MonitorOptimize",
       "topic": "AutomaticTuningAndIqP",
@@ -704,24 +704,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Activer le réglage automatique lorsque cela convient et examiner les paramètres serveur et base pour cette charge"
+          "label": "Activer l’option de réglage automatique FORCE_LAST_GOOD_PLAN et examiner les paramètres au niveau base"
         },
         {
           "key": "B",
-          "label": "Désactiver l’optimisation et utiliser Resource Governor pour réécrire automatiquement chaque procédure stockée lente"
+          "label": "Activer les options de réglage automatique CREATE_INDEX et DROP_INDEX et examiner les paramètres au niveau base"
         },
         {
           "key": "C",
-          "label": "Désactiver la configuration au niveau base, car le réglage dépend uniquement de la taille de la VM"
+          "label": "Ajouter des indicateurs Query Store à la requête et examiner les paramètres au niveau base"
         }
       ],
       "correctOption": "A",
-      "correctLabel": "Activer le réglage automatique lorsque cela convient et examiner les paramètres serveur et base pour cette charge",
-      "rationaleHtml": "Le réglage automatique et la configuration au niveau base peuvent traiter certains comportements de requête ; validez leur effet.",
+      "correctLabel": "Activer l’option de réglage automatique FORCE_LAST_GOOD_PLAN et examiner les paramètres au niveau base",
+      "rationaleHtml": "FORCE_LAST_GOOD_PLAN force automatiquement le dernier plan correct connu lorsqu’une régression de plan est détectée ; CREATE_INDEX et DROP_INDEX gèrent les index et les indicateurs Query Store sont appliqués manuellement.",
       "extraHtml": "Le réglage automatique, les paramètres serveur, les options au niveau base et Resource Governor ont des rôles différents. Vérifiez aussi le niveau de compatibilité des fonctions IQP.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/database/automatic-tuning-overview\">Microsoft Learn</a>"
     },
     {
-      "id": "dp300-eaf941837603",
+      "id": "dp300-fb31185c982e",
       "examSlug": "dp300",
       "domain": "MonitorOptimize",
       "topic": "ResourceGovernor",
@@ -734,24 +734,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Activer la sécurité au niveau des lignes pour attribuer une limite de processeur à chaque utilisateur"
+          "label": "Configurer des stratégies de sécurité au niveau des lignes avec une fonction de prédicat qui filtre les lignes de chaque client"
         },
         {
           "key": "B",
-          "label": "Utiliser Query Store pour réserver des parts processeur sans configurer de groupes de charges"
+          "label": "Configurer des indicateurs Query Store MAXDOP pour les requêtes de chaque client"
         },
         {
           "key": "C",
-          "label": "Configurer Resource Governor pour gérer les ressources des charges prises en charge et valider le comportement obtenu"
+          "label": "Configurer des pools Resource Governor et des groupes de charges avec une fonction de classification par client"
         }
       ],
       "correctOption": "C",
-      "correctLabel": "Configurer Resource Governor pour gérer les ressources des charges prises en charge et valider le comportement obtenu",
+      "correctLabel": "Configurer des pools Resource Governor et des groupes de charges avec une fonction de classification par client",
       "rationaleHtml": "Resource Governor peut gérer la consommation des ressources de charges SQL Server prises en charge.",
       "extraHtml": "La disponibilité et les capacités dépendent de l’édition et du déploiement SQL Server. Ce contrôle ne remplace ni la montée en capacité ni le réglage des requêtes.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/sql/relational-databases/resource-governor/resource-governor\">Microsoft Learn</a>"
     },
     {
-      "id": "dp300-3e594de5f30f",
+      "id": "dp300-f5309d3ba60e",
       "examSlug": "dp300",
       "domain": "MonitorOptimize",
       "topic": "ScalingAndConfiguration",
@@ -764,24 +764,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Appliquer les changements de configuration serveur simultanément pour réduire les cycles de déploiement, puis comparer le comportement de la charge"
+          "label": "Relever le niveau de compatibilité et augmenter le calcul dans la même modification, puis comparer le comportement de la charge"
         },
         {
           "key": "B",
-          "label": "Augmenter uniquement le délai d’expiration des connexions, en supposant qu’il provisionne du calcul et du stockage supplémentaires"
+          "label": "Augmenter le calcul et le stockage en conservant le niveau de compatibilité actuel pour éviter les changements de plan"
         },
         {
           "key": "C",
-          "label": "Examiner le calcul, le stockage, la configuration au niveau base et les fonctions IQP applicables, puis tester les changements"
+          "label": "Examiner le calcul, le stockage et la configuration au niveau base, puis tester les fonctions IQP au nouveau niveau de compatibilité"
         }
       ],
       "correctOption": "C",
-      "correctLabel": "Examiner le calcul, le stockage, la configuration au niveau base et les fonctions IQP applicables, puis tester les changements",
+      "correctLabel": "Examiner le calcul, le stockage et la configuration au niveau base, puis tester les fonctions IQP au nouveau niveau de compatibilité",
       "rationaleHtml": "Mettez les ressources à l’échelle et évaluez les fonctions du moteur selon les exigences et le niveau de compatibilité.",
       "extraHtml": "La mise à l’échelle ne remplace pas l’optimisation. Les fonctions IQP varient selon la version et le niveau de compatibilité ; validez leurs effets avant le déploiement.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/sql/relational-databases/performance/intelligent-query-processing\">Microsoft Learn</a>"
     },
     {
-      "id": "dp300-bcf06ed548a6",
+      "id": "dp300-8dd473faea2b",
       "examSlug": "dp300",
       "domain": "Automation",
       "topic": "AgentJobsAndSchedules",
@@ -790,28 +790,28 @@
         "Automation",
         "AgentJobsAndSchedules"
       ],
-      "promptHtml": "Un travail SQL Server Agent doit exécuter la maintenance chaque nuit et rester vérifiable. Comment l’administrateur doit-il le configurer ?",
+      "promptHtml": "La maintenance nocturne d’une instance SQL Server sur une VM Azure doit s’exécuter sans intervention et rester vérifiable. Comment l’administrateur doit-il la configurer ?",
       "options": [
         {
           "key": "A",
-          "label": "Planifier un travail élastique Azure SQL sur la VM sans configurer de groupe cible"
+          "label": "Créer un agent de travaux élastiques avec une planification nocturne, des étapes définies et un groupe cible qui désigne la VM"
         },
         {
           "key": "B",
-          "label": "Placer la commande dans le script de connexion d’un utilisateur et laisser son poste de travail allumé en permanence"
+          "label": "Créer une tâche du Planificateur de tâches Windows sur la VM qui appelle sqlcmd chaque nuit"
         },
         {
           "key": "C",
-          "label": "Créer un travail Agent avec des étapes définies, une planification explicite et un contexte d’exécution adapté"
+          "label": "Créer un travail SQL Server Agent avec des étapes, une planification nocturne et un contexte de propriétaire ou de proxy"
         }
       ],
       "correctOption": "C",
-      "correctLabel": "Créer un travail Agent avec des étapes définies, une planification explicite et un contexte d’exécution adapté",
+      "correctLabel": "Créer un travail SQL Server Agent avec des étapes, une planification nocturne et un contexte de propriétaire ou de proxy",
       "rationaleHtml": "Les travaux SQL Server Agent définissent des étapes et des planifications pour les tâches récurrentes.",
       "extraHtml": "Choisissez un propriétaire et un contexte d’exécution appropriés, puis surveillez l’historique. Agent ne s’applique pas à tous les services Azure SQL.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/sql/ssms/agent/sql-server-agent\">Microsoft Learn</a>"
     },
     {
-      "id": "dp300-6951cfd1e685",
+      "id": "dp300-e10db8041159",
       "examSlug": "dp300",
       "domain": "Automation",
       "topic": "JobAlertsTroubleshooting",
@@ -824,24 +824,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Désactiver toutes les notifications et augmenter les tentatives jusqu’à ce que le travail réussisse"
+          "label": "Ajouter des tentatives à l’étape en échec et examiner l’historique du travail chaque semaine"
         },
         {
           "key": "B",
-          "label": "Configurer des alertes ou notifications, examiner l’historique et le contexte d’exécution, puis diagnostiquer l’étape en échec"
+          "label": "Associer un opérateur à la notification d’échec, puis examiner l’historique du travail pour l’étape en échec"
         },
         {
           "key": "C",
-          "label": "Créer une règle de pare-feu pour consigner les erreurs d’étape et envoyer des messages aux opérateurs"
+          "label": "Configurer Database Mail pour l’instance, puis examiner l’historique du travail pour l’étape en échec"
         }
       ],
       "correctOption": "B",
-      "correctLabel": "Configurer des alertes ou notifications, examiner l’historique et le contexte d’exécution, puis diagnostiquer l’étape en échec",
+      "correctLabel": "Associer un opérateur à la notification d’échec, puis examiner l’historique du travail pour l’étape en échec",
       "rationaleHtml": "Les alertes signalent les échecs ; l’historique et le contexte des étapes fournissent les éléments de diagnostic.",
       "extraHtml": "Les tentatives ne suffisent pas à expliquer un échec récurrent. Vérifiez l’étape, les permissions, les dépendances et la planification.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/sql/ssms/agent/alerts\">Microsoft Learn</a>"
     },
     {
-      "id": "dp300-05590b727178",
+      "id": "dp300-0c2e36ae0683",
       "examSlug": "dp300",
       "domain": "Automation",
       "topic": "ArmBicepDeployment",
@@ -854,24 +854,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Exécuter une requête SQL sur une base vide pour provisionner toutes les ressources réseau Azure"
+          "label": "Stocker les modèles Bicep dans le contrôle de code source et les déployer depuis un poste de développeur"
         },
         {
           "key": "B",
-          "label": "Créer les ressources manuellement et utiliser des captures d’écran comme seul historique de déploiement"
+          "label": "Exporter les modèles ARM depuis le portail après chaque modification manuelle et les stocker dans le contrôle de code source"
         },
         {
           "key": "C",
-          "label": "Stocker des modèles ARM ou Bicep dans le contrôle de code, examiner les changements et les déployer par un pipeline approuvé"
+          "label": "Stocker les modèles Bicep dans le contrôle de code source, examiner les pull requests et les déployer par un pipeline"
         }
       ],
       "correctOption": "C",
-      "correctLabel": "Stocker des modèles ARM ou Bicep dans le contrôle de code, examiner les changements et les déployer par un pipeline approuvé",
+      "correctLabel": "Stocker les modèles Bicep dans le contrôle de code source, examiner les pull requests et les déployer par un pipeline",
       "rationaleHtml": "Les modèles rendent le déploiement reproductible ; le contrôle de code et le pipeline prennent en charge les vérifications.",
       "extraHtml": "ARM et Bicep décrivent des ressources Azure. Le déploiement de l’infrastructure est distinct du déploiement du schéma de base.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/overview\">Microsoft Learn</a>"
     },
     {
-      "id": "dp300-883a1e9ce85f",
+      "id": "dp300-afcce814c041",
       "examSlug": "dp300",
       "domain": "Automation",
       "topic": "PowerShellAndCli",
@@ -880,28 +880,28 @@
         "Automation",
         "PowerShellAndCli"
       ],
-      "promptHtml": "Un script d’exploitation doit provisionner un groupe de ressources dans un processus contrôlé utilisant des outils en ligne de commande. Quelles options conviennent ?",
+      "promptHtml": "Un script d’exploitation doit provisionner un groupe de ressources de base de données dans un processus de déploiement contrôlé et sans intervention. Quelle approche le script doit-il utiliser ?",
       "options": [
         {
           "key": "A",
-          "label": "Utiliser des instructions T-SQL SQL Server Agent pour créer des abonnements et groupes de ressources ARM"
+          "label": "Utiliser Azure CLI connecté de façon interactive avec un compte administrateur partagé à chaque exécution"
         },
         {
           "key": "B",
-          "label": "Utiliser Azure PowerShell ou Azure CLI avec une identité authentifiée et des commandes paramétrées"
+          "label": "Utiliser Azure CLI connecté avec une identité managée disposant d’un rôle de déploiement limité"
         },
         {
           "key": "C",
-          "label": "Utiliser une session navigateur non authentifiée et copier les identifiants dans une feuille partagée"
+          "label": "Utiliser Azure PowerShell connecté avec le compte personnel d’un ingénieur disposant du rôle Owner sur l’abonnement"
         }
       ],
       "correctOption": "B",
-      "correctLabel": "Utiliser Azure PowerShell ou Azure CLI avec une identité authentifiée et des commandes paramétrées",
-      "rationaleHtml": "Azure PowerShell et Azure CLI automatisent les déploiements Azure avec une identité correctement authentifiée.",
-      "extraHtml": "Utilisez une identité de déploiement au moindre privilège, des paramètres propres à l’environnement et des résultats de commande exploitables.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/deploy-powershell\">Microsoft Learn</a>"
+      "correctLabel": "Utiliser Azure CLI connecté avec une identité managée disposant d’un rôle de déploiement limité",
+      "rationaleHtml": "Azure CLI et Azure PowerShell automatisent les déploiements Azure lorsqu’ils s’exécutent avec une identité non interactive au moindre privilège, comme une identité managée.",
+      "extraHtml": "Utilisez une identité de déploiement au moindre privilège, des paramètres propres à l’environnement et des résultats de commande exploitables.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/deploy-cli\">Microsoft Learn</a>"
     },
     {
-      "id": "dp300-c1ad42396d6d",
+      "id": "dp300-af2047524f45",
       "examSlug": "dp300",
       "domain": "Automation",
       "topic": "DeploymentTroubleshooting",
@@ -914,24 +914,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Examiner les opérations et dépendances du déploiement, puis diagnostiquer la ressource manquante et la connectivité"
+          "label": "Examiner les opérations de déploiement et l’ordre dependsOn, puis vérifier la ressource manquante et le point de terminaison"
         },
         {
           "key": "B",
-          "label": "Répéter le même déploiement sans lire les erreurs, car un statut de réussite garantit que toutes les dépendances existent"
+          "label": "Redéployer le modèle en mode Complete avec les mêmes paramètres, puis vérifier les paramètres réseau du point de terminaison"
         },
         {
           "key": "C",
-          "label": "Restaurer la base à un instant antérieur pour réparer le déploiement incomplet des ressources Azure"
+          "label": "Restaurer la base à un instant antérieur, puis vérifier les paramètres du point de terminaison"
         }
       ],
       "correctOption": "A",
-      "correctLabel": "Examiner les opérations et dépendances du déploiement, puis diagnostiquer la ressource manquante et la connectivité",
+      "correctLabel": "Examiner les opérations de déploiement et l’ordre dependsOn, puis vérifier la ressource manquante et le point de terminaison",
       "rationaleHtml": "Les opérations et dépendances du déploiement aident à diagnostiquer un provisionnement incomplet et l’accès au point de terminaison.",
       "extraHtml": "Un statut de déploiement réussi ne prouve pas que le parcours applicatif est accessible. Vérifiez les détails, les dépendances, les permissions et le réseau.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/azure-resource-manager/templates/deployment-history\">Microsoft Learn</a>"
     },
     {
-      "id": "dp300-aa7c78738cd0",
+      "id": "dp300-af52a62a02bb",
       "examSlug": "dp300",
       "domain": "Automation",
       "topic": "ElasticJobsAndTasks",
@@ -944,24 +944,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Un groupe cible de travaux élastiques Azure SQL et les fonctions d’automatisation Azure adaptées à la tâche"
+          "label": "Des travaux élastiques avec un groupe cible de bases et une planification Azure Automation pour la tâche"
         },
         {
           "key": "B",
-          "label": "Un travail Agent sur chaque poste applicatif, sans définition centrale des bases cibles"
+          "label": "SQL Server Agent sur une VM d’administration avec des serveurs liés vers chaque base"
         },
         {
           "key": "C",
-          "label": "Un groupe de basculement par base, car les groupes de basculement exécutent les tâches de maintenance planifiées"
+          "label": "Database Watcher avec une liste cible pour les bases et une règle d’alerte Azure Monitor pour la tâche planifiée"
         }
       ],
       "correctOption": "A",
-      "correctLabel": "Un groupe cible de travaux élastiques Azure SQL et les fonctions d’automatisation Azure adaptées à la tâche",
+      "correctLabel": "Des travaux élastiques avec un groupe cible de bases et une planification Azure Automation pour la tâche",
       "rationaleHtml": "Les travaux élastiques ciblent des groupes de bases Azure SQL ; choisissez la fonction d’automatisation correspondant au besoin.",
       "extraHtml": "Configurez les groupes cibles, identifiants, planifications, alertes et gestion des échecs, puis testez sur un ensemble contrôlé.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/database/elastic-jobs-overview\">Microsoft Learn</a>"
     },
     {
-      "id": "dp300-df2a708a6764",
+      "id": "dp300-b111b480964a",
       "examSlug": "dp300",
       "domain": "HADR",
       "topic": "StrategyAndTesting",
@@ -974,24 +974,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Activer la réplication la plus rapide sans évaluer la perte de données, le temps de reprise ni les dépendances hybrides"
+          "label": "Configurer d’abord la géoréplication active, puis mesurer le RPO et le RTO lors du premier basculement"
         },
         {
           "key": "B",
-          "label": "Traduire RPO et RTO en exigences, comparer les options Azure et hybrides et planifier un basculement testé"
+          "label": "Associer le RPO et le RTO aux options Azure et hybrides candidates, puis planifier un test de basculement"
         },
         {
           "key": "C",
-          "label": "Compter uniquement sur des sauvegardes quotidiennes, supposées garantir une perte nulle et une reprise immédiate"
+          "label": "Choisir d’abord le stockage de sauvegarde géoredondant, puis documenter les dépendances du composant hybride"
         }
       ],
       "correctOption": "B",
-      "correctLabel": "Traduire RPO et RTO en exigences, comparer les options Azure et hybrides et planifier un basculement testé",
+      "correctLabel": "Associer le RPO et le RTO aux options Azure et hybrides candidates, puis planifier un test de basculement",
       "rationaleHtml": "Les exigences RPO et RTO guident la conception HA/DR ; le plan doit inclure les dépendances hybrides et les tests.",
       "extraHtml": "Comparez réplication, disponibilité, sauvegarde et reprise selon les objectifs mesurables. Un test valide les personnes, applications et données.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/database/business-continuity-high-availability-disaster-recover-hadr-overview\">Microsoft Learn</a>"
     },
     {
-      "id": "dp300-99b30d2a190d",
+      "id": "dp300-209495f269f0",
       "examSlug": "dp300",
       "domain": "HADR",
       "topic": "BackupRestoreStrategy",
@@ -1004,24 +1004,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Copier les fichiers de base pendant son fonctionnement et traiter la copie comme une sauvegarde cohérente"
+          "label": "Planifier des sauvegardes complètes et de journaux avec les commandes BACKUP natives, puis vérifier que chaque travail réussit"
         },
         {
           "key": "B",
-          "label": "Conserver uniquement la dernière sauvegarde complète et ne jamais tester la restauration tant que les sauvegardes réussissent"
+          "label": "Copier chaque nuit les fichiers de données et de journaux en ligne, puis les attacher sur un serveur de test"
         },
         {
           "key": "C",
-          "label": "Choisir une stratégie selon les objectifs de reprise, utiliser les outils natifs pris en charge et tester la restauration"
+          "label": "Planifier des sauvegardes complètes et de journaux avec les commandes BACKUP natives, puis les restaurer sur un serveur de test"
         }
       ],
       "correctOption": "C",
-      "correctLabel": "Choisir une stratégie selon les objectifs de reprise, utiliser les outils natifs pris en charge et tester la restauration",
+      "correctLabel": "Planifier des sauvegardes complètes et de journaux avec les commandes BACKUP natives, puis les restaurer sur un serveur de test",
       "rationaleHtml": "Une stratégie tient compte des objectifs, des types de sauvegarde, de la séquence de restauration et de tests.",
       "extraHtml": "Utilisez les outils natifs pris en charge pour le déploiement SQL choisi. Une sauvegarde réussie ne prouve pas qu’une restauration respecte les délais requis.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/sql/relational-databases/backup-restore/back-up-and-restore-of-sql-server-databases\">Microsoft Learn</a>"
     },
     {
-      "id": "dp300-6f1e1361c7e7",
+      "id": "dp300-55c3faaf49de",
       "examSlug": "dp300",
       "domain": "HADR",
       "topic": "PointInTimeAndRetention",
@@ -1034,24 +1034,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Configurer une restauration à un instant donné et une rétention à long terme pour les points requis"
+          "label": "Utiliser la restauration à un instant donné pour la suppression et la rétention à long terme pour les sauvegardes pluriannuelles"
         },
         {
           "key": "B",
-          "label": "Conserver les graphiques de performance, supposés contenir les pages restaurables de la base"
+          "label": "Utiliser la restauration à un instant donné pour la suppression et le stockage de sauvegarde géoredondant pour les sauvegardes pluriannuelles"
         },
         {
           "key": "C",
-          "label": "Désactiver les sauvegardes automatisées et utiliser les journaux d’audit pour reconstruire les données"
+          "label": "Utiliser une copie de base pour la suppression et la rétention à long terme pour les sauvegardes pluriannuelles"
         }
       ],
       "correctOption": "A",
-      "correctLabel": "Configurer une restauration à un instant donné et une rétention à long terme pour les points requis",
+      "correctLabel": "Utiliser la restauration à un instant donné pour la suppression et la rétention à long terme pour les sauvegardes pluriannuelles",
       "rationaleHtml": "La restauration à un instant donné récupère une base à une heure prise en charge ; la rétention longue conserve des sauvegardes sélectionnées.",
       "extraHtml": "Les capacités et fenêtres de rétention varient selon l’offre Azure SQL. Vérifiez la période prise en charge et le parcours de restauration.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/database/long-term-retention-overview\">Microsoft Learn</a>"
     },
     {
-      "id": "dp300-8e20ace89bbc",
+      "id": "dp300-57a858484dc3",
       "examSlug": "dp300",
       "domain": "HADR",
       "topic": "TsqlAndCloudBackup",
@@ -1064,24 +1064,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Exporter un fichier BACPAC vers le compte de stockage, puis le restaurer avec des commandes RESTORE DATABASE natives"
+          "label": "Exporter un BACPAC vers le compte de stockage, puis exécuter RESTORE DATABASE FROM URL"
         },
         {
           "key": "B",
-          "label": "Utiliser des commandes T-SQL prises en charge avec l’accès cloud configuré, puis vérifier les résultats."
+          "label": "Créer des informations d’identification SAS pour le conteneur, puis exécuter BACKUP TO URL et RESTORE FROM URL"
         },
         {
           "key": "C",
-          "label": "Copier uniquement le journal des transactions dans un conteneur public, sans sauvegarde complète compatible"
+          "label": "Créer des informations d’identification SAS pour le conteneur, puis exécuter BACKUP TO DISK et copier le fichier avec AzCopy"
         }
       ],
       "correctOption": "B",
-      "correctLabel": "Utiliser des commandes T-SQL prises en charge avec l’accès cloud configuré, puis vérifier les résultats.",
+      "correctLabel": "Créer des informations d’identification SAS pour le conteneur, puis exécuter BACKUP TO URL et RESTORE FROM URL",
       "rationaleHtml": "SQL Server prend en charge les sauvegardes et restaurations vers le stockage cloud lorsque la destination et les identifiants sont configurés.",
       "extraHtml": "Les opérations T-SQL doivent respecter la chaîne de sauvegarde et la configuration d’accès. Protégez les identifiants et restreignez l’accès aux sauvegardes.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/sql/relational-databases/backup-restore/sql-server-backup-to-url\">Microsoft Learn</a>"
     },
     {
-      "id": "dp300-ead89de17ef2",
+      "id": "dp300-a604a9a2a831",
       "examSlug": "dp300",
       "domain": "HADR",
       "topic": "GeoReplicationAndFailoverGroups",
@@ -1094,24 +1094,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Activer le partitionnement, qui promeut automatiquement les partitions vers une région secondaire"
+          "label": "Configurer la géoréplication active et se connecter par le nom du serveur principal"
         },
         {
           "key": "B",
-          "label": "Configurer une planification SQL Agent qui réplique automatiquement entre régions"
+          "label": "Configurer un déploiement redondant interzone et se connecter par le nom du serveur principal"
         },
         {
           "key": "C",
-          "label": "Configurer la géoréplication active ou un groupe de basculement selon les exigences de reprise et de gestion des connexions"
+          "label": "Configurer un groupe de basculement et se connecter par son point de terminaison d’écouteur en lecture-écriture"
         }
       ],
       "correctOption": "C",
-      "correctLabel": "Configurer la géoréplication active ou un groupe de basculement selon les exigences de reprise et de gestion des connexions",
-      "rationaleHtml": "La géoréplication active et les groupes de basculement sont des options de continuité régionale avec des comportements différents.",
+      "correctLabel": "Configurer un groupe de basculement et se connecter par son point de terminaison d’écouteur en lecture-écriture",
+      "rationaleHtml": "Un groupe de basculement fournit des points de terminaison d’écouteur qui suivent la base primaire après un basculement régional ; la géoréplication active seule exige de modifier les connexions et la redondance interzone protège uniquement au sein d’une région.",
       "extraHtml": "Examinez le retard de réplication, le contrôle du basculement, l’accès en lecture et les connexions de l’application. La réplication ne remplace pas la rétention des sauvegardes.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/database/active-geo-replication-overview\">Microsoft Learn</a>"
     },
     {
-      "id": "dp300-8261293cc24e",
+      "id": "dp300-c1cd9a1cc788",
       "examSlug": "dp300",
       "domain": "HADR",
       "topic": "AvailabilityGroups",
@@ -1124,24 +1124,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Configurer une topologie de groupe de disponibilité prise en charge par type de déploiement et valider prérequis, points de terminaison et basculement"
+          "label": "Utiliser le lien Managed Instance pour l’instance et configurer écouteurs, points de terminaison et quorum de groupe de disponibilité sur les VM"
         },
         {
           "key": "B",
-          "label": "Supposer que les deux déploiements ont les mêmes valeurs par défaut et activer le basculement sans test"
+          "label": "Créer un cluster de basculement Windows sur Managed Instance et configurer des écouteurs de groupe de disponibilité sur les VM"
         },
         {
           "key": "C",
-          "label": "Remplacer les groupes de disponibilité par une règle de pare-feu et compter sur les nouvelles tentatives client"
+          "label": "Utiliser le lien Managed Instance pour l’instance et configurer la copie des journaux de transaction sur les VM"
         }
       ],
       "correctOption": "A",
-      "correctLabel": "Configurer une topologie de groupe de disponibilité prise en charge par type de déploiement et valider prérequis, points de terminaison et basculement",
+      "correctLabel": "Utiliser le lien Managed Instance pour l’instance et configurer écouteurs, points de terminaison et quorum de groupe de disponibilité sur les VM",
       "rationaleHtml": "La configuration des groupes de disponibilité dépend du type de déploiement SQL et de la topologie prise en charge.",
       "extraHtml": "Planifiez les réplicas, le quorum et la connectivité selon le modèle de déploiement, puis effectuez un test contrôlé.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/managed-instance/availability-group-configure\">Microsoft Learn</a>"
     },
     {
-      "id": "dp300-3df896a224bf",
+      "id": "dp300-ee9a740bca5a",
       "examSlug": "dp300",
       "domain": "HADR",
       "topic": "FciAndLogShipping",
@@ -1150,28 +1150,28 @@
         "HADR",
         "FciAndLogShipping"
       ],
-      "promptHtml": "Une charge SQL Server sur VM Azure nécessite un basculement au niveau instance, tandis qu’une autre application utilise une conception plus simple de copie des journaux de transaction (log shipping). Quelle mise en œuvre convient ?",
+      "promptHtml": "Une charge SQL Server sur VM Azure nécessite une protection de l’instance entière, bases système comprises, sur un stockage partagé. Une autre application tolère quelques minutes de perte de données avec un serveur de secours alimenté par des sauvegardes de journaux périodiques. Quelle mise en œuvre convient ?",
       "options": [
         {
           "key": "A",
-          "label": "Utiliser un groupe de basculement Azure SQL Database pour fournir un cluster Windows aux deux applications"
+          "label": "Configurer un groupe de disponibilité Always On pour la première charge et la copie des journaux de transaction pour la seconde"
         },
         {
           "key": "B",
-          "label": "Configurer une FCI Always On prise en charge pour la VM et la copie des journaux de transaction (log shipping) selon les exigences de l’autre charge"
+          "label": "Configurer une instance de cluster de basculement pour la première charge et la copie des journaux de transaction pour la seconde"
         },
         {
           "key": "C",
-          "label": "Utiliser Query Store pour synchroniser les journaux et fournir un basculement de système d’exploitation"
+          "label": "Configurer une instance de cluster de basculement pour la première charge et la réplication transactionnelle pour la seconde"
         }
       ],
       "correctOption": "B",
-      "correctLabel": "Configurer une FCI Always On prise en charge pour la VM et la copie des journaux de transaction (log shipping) selon les exigences de l’autre charge",
+      "correctLabel": "Configurer une instance de cluster de basculement pour la première charge et la copie des journaux de transaction pour la seconde",
       "rationaleHtml": "Les instances FCI et la copie des journaux de transaction (log shipping) sont des méthodes HA/DR distinctes avec des prérequis différents.",
-      "extraHtml": "Validez les exigences de réseau, stockage, quorum et édition SQL pour une FCI. La copie des journaux de transaction (log shipping) demande un plan de sauvegarde, copie, restauration et supervision.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/virtual-machines/windows/availability-group-overview\">Microsoft Learn</a>"
+      "extraHtml": "Validez les exigences de réseau, stockage, quorum et édition SQL pour une FCI. La copie des journaux de transaction (log shipping) demande un plan de sauvegarde, copie, restauration et supervision.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/virtual-machines/windows/failover-cluster-instance-overview\">Microsoft Learn</a>"
     },
     {
-      "id": "dp300-990a92b9bc66",
+      "id": "dp300-80870a1cbdcc",
       "examSlug": "dp300",
       "domain": "HADR",
       "topic": "MonitoringAndTroubleshooting",
@@ -1184,24 +1184,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Désactiver les alertes pendant les tests pour ne pas recevoir d’indication sur les problèmes de reprise"
+          "label": "Suivre les temps de chargement de l’application, puis examiner le journal du cluster pour le test en échec"
         },
         {
           "key": "B",
-          "label": "Surveiller uniquement les pages de l’application et supposer la réplication saine si la page d’accueil s’affiche correctement"
+          "label": "Suivre le retard des réplicas dans le tableau de bord du groupe de disponibilité, puis relancer le test avec une VM plus grande"
         },
         {
           "key": "C",
-          "label": "Surveiller les signaux du service et de SQL propres à la solution HA/DR, puis diagnostiquer le composant défaillant"
+          "label": "Suivre le retard des réplicas dans le tableau de bord et les DMV, puis examiner le journal du cluster pour le test en échec"
         }
       ],
       "correctOption": "C",
-      "correctLabel": "Surveiller les signaux du service et de SQL propres à la solution HA/DR, puis diagnostiquer le composant défaillant",
+      "correctLabel": "Suivre le retard des réplicas dans le tableau de bord et les DMV, puis examiner le journal du cluster pour le test en échec",
       "rationaleHtml": "La supervision et le diagnostic doivent utiliser les signaux de la technologie HA/DR choisie et tester le parcours de reprise.",
       "extraHtml": "Suivez l’état de réplication, les sauvegardes, les événements de basculement et la connectivité applicative. Corrigez les dépendances et les procédures à partir des résultats de test.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/database/monitoring-overview\">Microsoft Learn</a>"
     },
     {
-      "id": "dp300-9a8494fbdbfd",
+      "id": "dp300-4294522e016d",
       "examSlug": "dp300",
       "domain": "Secure",
       "topic": "ClassificationAndAuditing",
@@ -1214,24 +1214,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Utiliser le masquage dynamique pour classer les données et supposer qu’il conserve automatiquement toute la piste d’audit"
+          "label": "Appliquer le masquage dynamique aux colonnes sensibles et activer l’audit de base"
         },
         {
           "key": "B",
-          "label": "Appliquer une stratégie de classification des données et configurer la politique d’audit serveur ou base requise"
+          "label": "Appliquer des étiquettes de sensibilité aux colonnes et activer l’audit de base"
         },
         {
           "key": "C",
-          "label": "Activer le partitionnement et traiter les journaux de maintenance comme des traces d’activité utilisateur"
+          "label": "Appliquer des étiquettes de sensibilité aux colonnes et activer Query Store"
         }
       ],
       "correctOption": "B",
-      "correctLabel": "Appliquer une stratégie de classification des données et configurer la politique d’audit serveur ou base requise",
+      "correctLabel": "Appliquer des étiquettes de sensibilité aux colonnes et activer l’audit de base",
       "rationaleHtml": "La classification identifie les données sensibles ; l’audit consigne les activités configurées pour les enquêtes.",
       "extraHtml": "Les métadonnées de classification aident à découvrir les informations sensibles et l’audit enregistre les événements sélectionnés. Ces contrôles complètent les permissions et le chiffrement.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/database/auditing-overview\">Microsoft Learn</a>"
     },
     {
-      "id": "dp300-66eae3553673",
+      "id": "dp300-3c262a0576a3",
       "examSlug": "dp300",
       "domain": "Automation",
       "topic": "DatabaseTaskMonitoring",
@@ -1244,24 +1244,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Exécuter la tâche manuellement et demander à l’équipe de vérifier la base lorsqu’une alerte survient"
+          "label": "Planifier la tâche dans Azure Automation et examiner sa sortie chaque semaine"
         },
         {
           "key": "B",
-          "label": "Désactiver les notifications et utiliser uniquement les délais d’expiration de l’application comme signal d’échec du travail"
+          "label": "Configurer une alerte Azure Monitor sur le processeur avec un groupe d’actions et examiner l’historique d’exécution de la tâche"
         },
         {
           "key": "C",
-          "label": "Configurer la planification, les alertes et notifications d’échec, puis examiner l’historique et les détails d’exécution"
+          "label": "Planifier la tâche, ajouter une alerte d’échec avec un groupe d’actions et examiner son historique d’exécution"
         }
       ],
       "correctOption": "C",
-      "correctLabel": "Configurer la planification, les alertes et notifications d’échec, puis examiner l’historique et les détails d’exécution",
+      "correctLabel": "Planifier la tâche, ajouter une alerte d’échec avec un groupe d’actions et examiner son historique d’exécution",
       "rationaleHtml": "Les tâches planifiées nécessitent des alertes exploitables et un historique d’exécution pour l’exploitation et le diagnostic.",
       "extraHtml": "Utilisez les fonctions prises en charge par le service choisi, définissez les destinataires et analysez les détails d’exécution plutôt que de relancer à l’aveugle.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/database/elastic-jobs-overview\">Microsoft Learn</a>"
     },
     {
-      "id": "dp300-5864ae838dd2",
+      "id": "dp300-3d32190006df",
       "examSlug": "dp300",
       "domain": "Secure",
       "topic": "FirewallRules",
@@ -1274,24 +1274,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Ajouter une règle de pare-feu au niveau serveur, qui donne accès au client à toutes les bases de ce serveur"
+          "label": "Ajouter une règle de pare-feu au niveau serveur pour l’adresse IP de l’application sur le serveur logique"
         },
         {
           "key": "B",
-          "label": "Ajouter une règle de pare-feu au niveau de la base cible pour l’adresse IP approuvée et ne pas ajouter cette règle aux autres bases"
+          "label": "Ajouter une règle de pare-feu au niveau de la base cible pour l’adresse IP de l’application"
         },
         {
           "key": "C",
-          "label": "Autoriser tous les services Azure dans le pare-feu serveur et compter sur l’authentification seule pour restreindre tout l’accès réseau"
+          "label": "Activer l’option Autoriser les services et ressources Azure à accéder à ce serveur"
         }
       ],
       "correctOption": "B",
-      "correctLabel": "Ajouter une règle de pare-feu au niveau de la base cible pour l’adresse IP approuvée et ne pas ajouter cette règle aux autres bases",
+      "correctLabel": "Ajouter une règle de pare-feu au niveau de la base cible pour l’adresse IP de l’application",
       "rationaleHtml": "Une règle au niveau base limite l’adresse IP autorisée à la base cible plutôt qu’à tout le serveur logique.",
       "extraHtml": "Les règles serveur s’appliquent aux bases du serveur logique ; les règles de base peuvent limiter l’accès à une seule base. Le pare-feu ne remplace pas l’authentification et les connexions doivent être chiffrées.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/database/firewall-configure\">Microsoft Learn</a>"
     },
     {
-      "id": "dp300-c554999a44e7",
+      "id": "dp300-7cdeab9a76e3",
       "examSlug": "dp300",
       "domain": "HADR",
       "topic": "NativeBackupRestoreTsql",
@@ -1304,19 +1304,19 @@
       "options": [
         {
           "key": "A",
-          "label": "Restaurer la sauvegarde complète, puis les sauvegardes différentielles et journaux applicables dans l’ordre, avec NORECOVERY jusqu’à la dernière restauration"
+          "label": "Restaurer dans l’ordre les sauvegardes complète, différentielle et de journaux WITH NORECOVERY, puis récupérer à l’heure cible"
         },
         {
           "key": "B",
-          "label": "Restaurer uniquement le dernier journal et ignorer la sauvegarde complète, car les journaux sont restaurables indépendamment"
+          "label": "Restaurer la sauvegarde complète WITH RECOVERY, puis appliquer les sauvegardes de journaux jusqu’à l’heure cible"
         },
         {
           "key": "C",
-          "label": "Restaurer l’historique Query Store pour reconstruire les pages sans appliquer les fichiers de sauvegarde"
+          "label": "Restaurer la dernière sauvegarde différentielle WITH NORECOVERY, puis appliquer les sauvegardes de journaux jusqu’à l’heure cible"
         }
       ],
       "correctOption": "A",
-      "correctLabel": "Restaurer la sauvegarde complète, puis les sauvegardes différentielles et journaux applicables dans l’ordre, avec NORECOVERY jusqu’à la dernière restauration",
+      "correctLabel": "Restaurer dans l’ordre les sauvegardes complète, différentielle et de journaux WITH NORECOVERY, puis récupérer à l’heure cible",
       "rationaleHtml": "Une restauration à un instant donné exige d’appliquer la chaîne de sauvegarde compatible dans l’ordre avant de terminer la récupération.",
       "extraHtml": "Conservez la chaîne complète, différentielle et des journaux ; laissez la base en restauration entre les étapes puis récupérez-la au point choisi. Testez et validez la procédure.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/sql/relational-databases/backup-restore/restore-and-recovery-overview-sql-server\">Microsoft Learn</a>"
     }

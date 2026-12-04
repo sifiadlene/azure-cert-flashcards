@@ -3,6 +3,7 @@ import {
   findTranslationOrderWarnings,
   summarizeChallengePools,
   validateDeckParity,
+  validateReviewCardIds,
 } from './validateFlashcardData.mjs'
 
 function createDeck() {
@@ -128,6 +129,88 @@ describe('DP-300 answer text', () => {
     )
   })
 
+  it('does not count equal-length options as the correct answer being longest', () => {
+    const english = createDp300Deck()
+    english.questions.forEach((question) => {
+      question.options = question.options.map(({ key }) => ({ key, label: `Option ${key}` }))
+      question.correctLabel = `Option ${question.correctOption}`
+    })
+
+    expect(validateDeckParity(english, structuredClone(english), 'dp300')).toEqual([])
+  })
+
+  it.each([
+    ['only the correct option ends with a period', (label: string, correct: boolean) => correct ? `${label}.` : label, 'only the correct option ends'],
+    ['only the correct option lacks a period', (label: string, correct: boolean) => correct ? label : `${label}.`, 'only the correct option does not end'],
+  ])('rejects cards where %s', (_case, punctuate, message) => {
+    const english = createDp300Deck()
+    const question = english.questions[0]
+    question.options = question.options.map((option) => ({ ...option, label: punctuate(option.label, option.key === question.correctOption) }))
+    question.correctLabel = question.options.find(({ key }) => key === question.correctOption)!.label
+
+    expect(validateDeckParity(english, structuredClone(english), 'dp300')).toContainEqual(
+      expect.stringContaining(`dp300 English question 1: ${message}`),
+    )
+  })
+
+  it('accepts consistent terminal punctuation and SQL syntax punctuation', () => {
+    const english = createDp300Deck()
+    english.questions[0].options.forEach((option) => { option.label = `${option.label}.` })
+    english.questions[1].options[english.questions[1].options.findIndex(({ key }) => key === english.questions[1].correctOption)].label = 'Run DBCC CHECKDB;'
+    english.questions.slice(0, 2).forEach((question) => {
+      question.correctLabel = question.options.find(({ key }) => key === question.correctOption)!.label
+    })
+
+    expect(validateDeckParity(english, structuredClone(english), 'dp300')).toEqual([])
+  })
+
+  function hedgeCorrectOptions(deck: ReturnType<typeof createDeck>, count: number, hedge: string) {
+    deck.questions.slice(0, count).forEach((question) => {
+      const correct = question.options.find(({ key }) => key === question.correctOption)!
+      correct.label = `${correct.label} ${hedge}`
+      question.correctLabel = correct.label
+    })
+  }
+
+  it.each([
+    ['English', 'where supported'],
+    ['English', 'where needed'],
+    ['English', 'when required'],
+    ['English', 'for eligible databases'],
+    ['English', 'that depends on the service'],
+    ['English', 'through a supported path'],
+    ['French', 'à une fréquence adaptée'],
+    ['French', 'le cas échéant'],
+    ['French', 'selon les besoins'],
+  ])('rejects %s decks that reserve hedging qualifiers for the correct option', (language, hedge) => {
+    const english = createDp300Deck()
+    const french = structuredClone(english)
+    hedgeCorrectOptions(language === 'English' ? english : french, 3, hedge)
+
+    expect(validateDeckParity(english, french, 'dp300')).toContainEqual(
+      expect.stringContaining(`dp300 ${language}: only the correct option uses a hedging qualifier in 3/20 cards`),
+    )
+  })
+
+  it('allows correct-only hedges at the cap, hedges shared with distractors, and plain feature support wording', () => {
+    const english = createDp300Deck()
+    hedgeCorrectOptions(english, 2, 'relevant')
+    english.questions.slice(2, 8).forEach((question) => {
+      question.options.forEach((option) => { option.label = `${option.label} where supported` })
+      question.correctLabel = question.options.find(({ key }) => key === question.correctOption)!.label
+    })
+    const french = structuredClone(english)
+    french.questions.slice(10, 15).forEach((question) => {
+      question.options = question.options.map(({ key }) => ({
+        key,
+        label: key === question.correctOption ? `Format pris en charge ${key}` : `Format non retenu ici ${key}`,
+      }))
+      question.correctLabel = question.options.find(({ key }) => key === question.correctOption)!.label
+    })
+
+    expect(validateDeckParity(english, french, 'dp300')).toEqual([])
+  })
+
   const englishOptions = [
     { key: 'A', label: 'SQL Server on an Azure virtual machine, which gives the team control of the guest operating system' },
     { key: 'B', label: 'Azure SQL Database, a fully managed database service for cloud-native applications' },
@@ -170,6 +253,44 @@ describe('DP-300 answer text', () => {
 
     expect(validateDeckParity(englishDeck, frenchDeck, 'exam')).toEqual([])
     expect(findTranslationOrderWarnings(englishDeck, frenchDeck, 'dp300')).not.toEqual([])
+  })
+})
+
+describe('review evidence card IDs', () => {
+  const ids = new Map([['dp300', new Set(['dp300-aaaaaaaaaaaa', 'dp300-bbbbbbbbbbbb'])]])
+  const review = '2026-12-03/dp-300-study-guide-review.md'
+
+  it('accepts review evidence that cites every current card', () => {
+    expect(validateReviewCardIds([
+      { file: review, text: '`dp300-aaaaaaaaaaaa` and `dp300-bbbbbbbbbbbb`; az305-cccccccccccc has no deck here' },
+    ], ids)).toEqual([])
+  })
+
+  it('rejects stale citations and uncited cards', () => {
+    expect(validateReviewCardIds([
+      { file: review, text: '`dp300-aaaaaaaaaaaa` and stale `dp300-000000000000`' },
+    ], ids)).toEqual([
+      `${review}: cites dp300-000000000000, which is not in the dp300 deck`,
+      `${review}: review evidence does not cite 1 dp300 deck card(s): dp300-bbbbbbbbbbbb`,
+    ])
+  })
+
+  it('ignores decks without ID-based review evidence', () => {
+    expect(validateReviewCardIds([{ file: review, text: 'No card IDs' }], ids)).toEqual([])
+  })
+
+  it('checks only the newest study-guide review and ignores other notes', () => {
+    expect(validateReviewCardIds([
+      { file: '2026-12-01/dp-300-study-guide-review.md', text: 'old `dp300-000000000000`' },
+      { file: review, text: '`dp300-aaaaaaaaaaaa` `dp300-bbbbbbbbbbbb`' },
+      { file: '2026-12-04/dp-300-notes.md', text: 'partial `dp300-111111111111`' },
+    ], ids)).toEqual([])
+    expect(validateReviewCardIds([
+      { file: review, text: '`dp300-aaaaaaaaaaaa` `dp300-bbbbbbbbbbbb`' },
+      { file: '2026-12-05/dp-300-study-guide-review.md', text: 'new `dp300-aaaaaaaaaaaa`' },
+    ], ids)).toEqual([
+      '2026-12-05/dp-300-study-guide-review.md: review evidence does not cite 1 dp300 deck card(s): dp300-bbbbbbbbbbbb',
+    ])
   })
 })
 
