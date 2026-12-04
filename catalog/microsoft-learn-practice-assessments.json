@@ -4,30 +4,65 @@
     {
       "code": "AB-100",
       "title": "Agentic AI Business Solutions Architect",
-      "sourceUrl": "https://learn.microsoft.com/en-us/credentials/certifications/exams/ab-100/practice/assessment?assessment-type=practice&assessmentId=1815645847&practice-assessment-type=certification",
+      "sourceUrl": "https://aiskillsnavigator.microsoft.com/credentials/cert-c8cd10e21263eb422163f34e3672bc61b015f187af7467ca6355b4c3f02cd88a",
       "sourcePageUrl": "https://learn.microsoft.com/en-us/credentials/certifications/practice-assessments-for-microsoft-certifications",
-      "retrievedAt": "2026-08-29T00:00:00.000Z"
+      "retrievedAt": "2026-12-04T20:24:43.656Z"
+    },
+    {
+      "code": "AB-210",
+      "title": "Dynamics 365 Sales AI Consultant Associate",
+      "sourceUrl": "https://aiskillsnavigator.microsoft.com/en-us/credentials/cert-52877119ddf1a73eb5b91365f79b984077cc4037a44d68b3ec3f880679ea6a0b",
+      "sourcePageUrl": "https://learn.microsoft.com/en-us/credentials/certifications/practice-assessments-for-microsoft-certifications",
+      "retrievedAt": "2026-12-04T20:24:43.656Z"
+    },
+    {
+      "code": "AB-250",
+      "title": "Dynamics 365 Contact Center AI Engineer Associate",
+      "sourceUrl": "https://aiskillsnavigator.microsoft.com/en-us/credentials/cert-58f18fddea3dd8122cc00b70ecfc61de1fdeb977c9d871e564a4bb6b3c9e3caf",
+      "sourcePageUrl": "https://learn.microsoft.com/en-us/credentials/certifications/practice-assessments-for-microsoft-certifications",
+      "retrievedAt": "2026-12-04T20:24:43.656Z"
+    },
+    {
+      "code": "AB-400",
+      "title": "Power Platform Developer Associate",
+      "sourceUrl": "https://aiskillsnavigator.microsoft.com/en-us/credentials/cert-ab0a98785d0eaceb3100905472d5c6b5c5e171ee7621dfdd24e493525be059a8",
+      "sourcePageUrl": "https://learn.microsoft.com/en-us/credentials/certifications/practice-assessments-for-microsoft-certifications",
+      "retrievedAt": "2026-12-04T20:24:43.656Z"
+    },
+    {
+      "code": "AB-410",
+      "title": "Intelligent Applications Builder Associate",
+      "sourceUrl": "https://aiskillsnavigator.microsoft.com/en-us/credentials/cert-5098c91b4878b505ac66f8840d07c1105e8ad172e3bf8f76ce0a8ccb1234e85f",
+      "sourcePageUrl": "https://learn.microsoft.com/en-us/credentials/certifications/practice-assessments-for-microsoft-certifications",
+      "retrievedAt": "2026-12-04T20:24:43.656Z"
+    },
+    {
+      "code": "AB-620",
+      "title": "AI Agent Builder Associate",
+      "sourceUrl": "https://aiskillsnavigator.microsoft.com/en-us/credentials/cert-d4ad80449fa6ef556a1d727c8285f120e1257880f61de9d48c9e09609f6650f0",
+      "sourcePageUrl": "https://learn.microsoft.com/en-us/credentials/certifications/practice-assessments-for-microsoft-certifications",
+      "retrievedAt": "2026-12-04T20:24:43.656Z"
     },
     {
       "code": "AB-730",
       "title": "AI Business Professional",
-      "sourceUrl": "https://learn.microsoft.com/en-us/credentials/certifications/ai-business-professional/practice/assessment?assessment-type=practice&assessmentId=650120434&practice-assessment-type=certification",
+      "sourceUrl": "https://aiskillsnavigator.microsoft.com/en-us/credentials/cert-2f2cc43d5ed0f16864f60719ec39ebfd17a4918401cbedbecfdf6065d6330c5e",
       "sourcePageUrl": "https://learn.microsoft.com/en-us/credentials/certifications/practice-assessments-for-microsoft-certifications",
-      "retrievedAt": "2026-08-29T00:00:00.000Z"
+      "retrievedAt": "2026-12-04T20:24:43.656Z"
     },
     {
       "code": "AB-731",
       "title": "AI Transformation Leader",
-      "sourceUrl": "https://learn.microsoft.com/en-us/credentials/certifications/ai-transformation-leader/practice/assessment?assessment-type=practice&assessmentId=13027212&practice-assessment-type=certification",
+      "sourceUrl": "https://aiskillsnavigator.microsoft.com/en-us/credentials/cert-cdf39a1841cdef420d1ded46dc192d3f09a1b3ec5811521c29f7c6140cf5c791",
       "sourcePageUrl": "https://learn.microsoft.com/en-us/credentials/certifications/practice-assessments-for-microsoft-certifications",
-      "retrievedAt": "2026-08-29T00:00:00.000Z"
+      "retrievedAt": "2026-12-04T20:24:43.656Z"
     },
     {
       "code": "AB-900",
       "title": "Copilot and Agent Administration Fundamentals",
-      "sourceUrl": "https://learn.microsoft.com/en-us/credentials/certifications/copilot-and-agent-administration-fundamentals/practice/assessment?assessment-type=practice&assessmentId=428463062&practice-assessment-type=certification",
+      "sourceUrl": "https://aiskillsnavigator.microsoft.com/en-us/credentials/cert-9522fdc26bbe9d16ecbc494d363fc42759bd208d1d0f865d9eab4df68c13918e",
       "sourcePageUrl": "https://learn.microsoft.com/en-us/credentials/certifications/practice-assessments-for-microsoft-certifications",
-      "retrievedAt": "2026-08-29T00:00:00.000Z"
+      "retrievedAt": "2026-12-04T20:24:43.656Z"
     },
     {
       "code": "AI-103",
@@ -37,6 +72,13 @@
       "retrievedAt": "2026-08-29T00:00:00.000Z"
     },
     {
+      "code": "AI-200",
+      "title": "Azure AI Cloud Developer Associate",
+      "sourceUrl": "https://aiskillsnavigator.microsoft.com/credentials/cert-c8bca807654f6efc31cadb95ede6b0729abd1efb29cbb608f768b4de78edf92b",
+      "sourcePageUrl": "https://learn.microsoft.com/en-us/credentials/certifications/practice-assessments-for-microsoft-certifications",
+      "retrievedAt": "2026-12-04T20:24:43.656Z"
+    },
+    {
       "code": "AI-300",
       "title": "Operationalizing Machine Learning and Generative AI Solutions",
       "sourceUrl": "https://aiskillsnavigator.microsoft.com/credentials/cert-6e7fcf9954d1620318e5d199346ace3b7bd84edc8be79e735bcdc09ada8437bf",
@@ -44,109 +86,88 @@
       "retrievedAt": "2026-08-29T00:00:00.000Z"
     },
     {
-      "code": "AI-900",
-      "title": "Microsoft Azure AI Fundamentals",
-      "sourceUrl": "https://learn.microsoft.com/en-us/credentials/certifications/exams/ai-900/practice/assessment?assessment-type=practice&assessmentId=26",
-      "sourcePageUrl": "https://learn.microsoft.com/en-us/credentials/certifications/practice-assessments-for-microsoft-certifications",
-      "retrievedAt": "2026-08-29T00:00:00.000Z"
-    },
-    {
       "code": "AI-901",
       "title": "Microsoft Azure AI Fundamentals",
-      "sourceUrl": "https://aiskillsnavigator.microsoft.com/credentials/cert-83587e0a0754cfee561ade3e27d9fa1cdaf15ae03be52d2413b2b858d1b4eda4",
+      "sourceUrl": "https://aiskillsnavigator.microsoft.com/en-us/credentials/cert-83587e0a0754cfee561ade3e27d9fa1cdaf15ae03be52d2413b2b858d1b4eda4",
       "sourcePageUrl": "https://learn.microsoft.com/en-us/credentials/certifications/practice-assessments-for-microsoft-certifications",
-      "retrievedAt": "2026-08-29T00:00:00.000Z"
+      "retrievedAt": "2026-12-04T20:24:43.656Z"
     },
     {
       "code": "AZ-104",
       "title": "Microsoft Azure Administrator",
-      "sourceUrl": "https://learn.microsoft.com/en-us/credentials/certifications/azure-administrator/practice/assessment?assessment-type=practice&assessmentId=21&practice-assessment-type=certification",
+      "sourceUrl": "https://aiskillsnavigator.microsoft.com/en-us/credentials/cert-43cb319ee6436b163afb130cedc008b5af26d82c4921b4bab5b265d83bc33907",
       "sourcePageUrl": "https://learn.microsoft.com/en-us/credentials/certifications/practice-assessments-for-microsoft-certifications",
-      "retrievedAt": "2026-08-29T00:00:00.000Z"
+      "retrievedAt": "2026-12-04T20:24:43.656Z"
     },
     {
       "code": "AZ-140",
       "title": "Configuring and Operating Microsoft Azure Virtual Desktop",
-      "sourceUrl": "https://learn.microsoft.com/en-us/credentials/certifications/azure-virtual-desktop-specialty/practice/assessment?assessment-type=practice&assessmentId=69&practice-assessment-type=certification",
+      "sourceUrl": "https://aiskillsnavigator.microsoft.com/en-us/credentials/cert-b817157ef2247f695331acccb0b4f58fc6c649e74cecb4534118208af75fa539",
       "sourcePageUrl": "https://learn.microsoft.com/en-us/credentials/certifications/practice-assessments-for-microsoft-certifications",
-      "retrievedAt": "2026-08-29T00:00:00.000Z"
+      "retrievedAt": "2026-12-04T20:24:43.656Z"
     },
     {
       "code": "AZ-305",
       "title": "Designing Microsoft Azure Infrastructure Solutions",
-      "sourceUrl": "https://learn.microsoft.com/en-us/credentials/certifications/exams/az-305/practice/assessment?assessment-type=practice&assessmentId=15",
+      "sourceUrl": "https://aiskillsnavigator.microsoft.com/en-us/credentials/cert-45b05816a546e99ea5872f433ac74e8fe88c3614934fe90ab2dad0c10bcb313c",
       "sourcePageUrl": "https://learn.microsoft.com/en-us/credentials/certifications/practice-assessments-for-microsoft-certifications",
-      "retrievedAt": "2026-08-29T00:00:00.000Z"
+      "retrievedAt": "2026-12-04T20:24:43.656Z"
     },
     {
       "code": "AZ-400",
       "title": "Designing and Implementing Microsoft DevOps Solutions",
-      "sourceUrl": "https://learn.microsoft.com/en-us/credentials/certifications/exams/az-400/practice/assessment?assessment-type=practice&assessmentId=56",
+      "sourceUrl": "https://aiskillsnavigator.microsoft.com/en-us/credentials/cert-e42a56bc58805f6b63308f96b14b14fbb72a57fa5b482f8395cd272b368c20d8",
       "sourcePageUrl": "https://learn.microsoft.com/en-us/credentials/certifications/practice-assessments-for-microsoft-certifications",
-      "retrievedAt": "2026-08-29T00:00:00.000Z"
-    },
-    {
-      "code": "AZ-500",
-      "title": "Microsoft Azure Security Technologies",
-      "sourceUrl": "https://learn.microsoft.com/en-us/credentials/certifications/azure-security-engineer/practice/assessment?assessment-type=practice&assessmentId=57&practice-assessment-type=certification",
-      "sourcePageUrl": "https://learn.microsoft.com/en-us/credentials/certifications/practice-assessments-for-microsoft-certifications",
-      "retrievedAt": "2026-08-29T00:00:00.000Z"
+      "retrievedAt": "2026-12-04T20:24:43.656Z"
     },
     {
       "code": "AZ-700",
       "title": "Designing and Implementing Microsoft Azure Networking Solutions",
-      "sourceUrl": "https://learn.microsoft.com/en-us/credentials/certifications/azure-network-engineer-associate/practice/assessment?assessment-type=practice&assessmentId=70&practice-assessment-type=certification",
+      "sourceUrl": "https://aiskillsnavigator.microsoft.com/en-us/credentials/cert-26ecd23f44f8edc045f8b0b417864c78af2a612b19308924345e51849afe122a",
       "sourcePageUrl": "https://learn.microsoft.com/en-us/credentials/certifications/practice-assessments-for-microsoft-certifications",
-      "retrievedAt": "2026-08-29T00:00:00.000Z"
+      "retrievedAt": "2026-12-04T20:24:43.656Z"
     },
     {
-      "code": "AZ-800",
-      "title": "Administering Windows Server Hybrid Core Infrastructure",
-      "sourceUrl": "https://learn.microsoft.com/en-us/credentials/certifications/exams/az-800/practice/assessment?assessment-type=practice&assessmentId=67",
+      "code": "AZ-802",
+      "title": "Windows Server Hybrid Administrator Associate",
+      "sourceUrl": "https://aiskillsnavigator.microsoft.com/en-us/credentials/cert-65f9f1e8bdd00485ea7b6478b69232f51dabd0615667541482015275478796e8",
       "sourcePageUrl": "https://learn.microsoft.com/en-us/credentials/certifications/practice-assessments-for-microsoft-certifications",
-      "retrievedAt": "2026-08-29T00:00:00.000Z"
-    },
-    {
-      "code": "AZ-801",
-      "title": "Configuring Windows Server Hybrid Advanced Services",
-      "sourceUrl": "https://learn.microsoft.com/en-us/credentials/certifications/exams/az-801/practice/assessment?assessment-type=practice&assessmentId=68",
-      "sourcePageUrl": "https://learn.microsoft.com/en-us/credentials/certifications/practice-assessments-for-microsoft-certifications",
-      "retrievedAt": "2026-08-29T00:00:00.000Z"
+      "retrievedAt": "2026-12-04T20:24:43.656Z"
     },
     {
       "code": "AZ-900",
       "title": "Microsoft Azure Fundamentals",
-      "sourceUrl": "https://learn.microsoft.com/en-us/credentials/certifications/azure-fundamentals/practice/assessment?assessment-type=practice&assessmentId=23&practice-assessment-type=certification",
+      "sourceUrl": "https://aiskillsnavigator.microsoft.com/en-us/credentials/cert-b63ed7aafdc4b4b208aa02e956faaef1e70c50f656b8244a45c9f33e2a6104c0",
       "sourcePageUrl": "https://learn.microsoft.com/en-us/credentials/certifications/practice-assessments-for-microsoft-certifications",
-      "retrievedAt": "2026-08-29T00:00:00.000Z"
+      "retrievedAt": "2026-12-04T20:24:43.656Z"
     },
     {
       "code": "DP-300",
       "title": "Administering Microsoft Azure SQL Solutions",
-      "sourceUrl": "https://learn.microsoft.com/en-us/credentials/certifications/azure-database-administrator-associate/practice/assessment?assessment-type=practice&assessmentId=58&practice-assessment-type=certification",
+      "sourceUrl": "https://aiskillsnavigator.microsoft.com/en-us/credentials/cert-686a642ee7d05fb74969e8720341228783f4ae39cdd36ce9138acdeeb08a4500",
       "sourcePageUrl": "https://learn.microsoft.com/en-us/credentials/certifications/practice-assessments-for-microsoft-certifications",
-      "retrievedAt": "2026-08-29T00:00:00.000Z"
+      "retrievedAt": "2026-12-04T20:24:43.656Z"
     },
     {
       "code": "DP-420",
       "title": "Azure Cosmos DB Developer Specialty",
-      "sourceUrl": "https://learn.microsoft.com/en-us/credentials/certifications/azure-cosmos-db-developer-specialty/practice/assessment?assessment-type=practice&assessmentId=104&practice-assessment-type=certification",
+      "sourceUrl": "https://aiskillsnavigator.microsoft.com/en-us/credentials/cert-9dd56fc8edb3e7187b5b95c643f6587c81e088731a6e96b3e64e3a94d324df47",
       "sourcePageUrl": "https://learn.microsoft.com/en-us/credentials/certifications/practice-assessments-for-microsoft-certifications",
-      "retrievedAt": "2026-08-29T00:00:00.000Z"
+      "retrievedAt": "2026-12-04T20:24:43.656Z"
     },
     {
       "code": "DP-600",
       "title": "Implementing Analytics Solutions Using Microsoft Fabric",
-      "sourceUrl": "https://learn.microsoft.com/en-us/credentials/certifications/fabric-analytics-engineer-associate/practice/assessment?assessment-type=practice&assessmentId=90&practice-assessment-type=certification",
+      "sourceUrl": "https://aiskillsnavigator.microsoft.com/en-us/credentials/cert-5b83722b4aeedcfd8cc840bcccaab8c86094e472bbbffcd3925910ebe828f949",
       "sourcePageUrl": "https://learn.microsoft.com/en-us/credentials/certifications/practice-assessments-for-microsoft-certifications",
-      "retrievedAt": "2026-08-29T00:00:00.000Z"
+      "retrievedAt": "2026-12-04T20:24:43.656Z"
     },
     {
       "code": "DP-700",
       "title": "Microsoft Certified: Fabric Data Engineer Associate",
-      "sourceUrl": "https://learn.microsoft.com/en-us/credentials/certifications/fabric-data-engineer-associate/practice/assessment?assessment-type=practice&assessmentId=1704375541&practice-assessment-type=certification",
+      "sourceUrl": "https://aiskillsnavigator.microsoft.com/en-us/credentials/cert-b2a43e2d791e9170d795887b92b8b677423652c07d79f710ec00ded962f01232",
       "sourcePageUrl": "https://learn.microsoft.com/en-us/credentials/certifications/practice-assessments-for-microsoft-certifications",
-      "retrievedAt": "2026-08-29T00:00:00.000Z"
+      "retrievedAt": "2026-12-04T20:24:43.656Z"
     },
     {
       "code": "DP-750",
@@ -165,9 +186,9 @@
     {
       "code": "DP-900",
       "title": "Microsoft Azure Data Fundamentals",
-      "sourceUrl": "https://learn.microsoft.com/en-us/credentials/certifications/azure-data-fundamentals/practice/assessment?assessment-type=practice&assessmentId=24&practice-assessment-type=certification",
+      "sourceUrl": "https://aiskillsnavigator.microsoft.com/en-us/credentials/cert-42f71a8cb38a4c54456b97b13866deef0ed36f1155ef640e6a9cf7a74dd04ab8",
       "sourcePageUrl": "https://learn.microsoft.com/en-us/credentials/certifications/practice-assessments-for-microsoft-certifications",
-      "retrievedAt": "2026-08-29T00:00:00.000Z"
+      "retrievedAt": "2026-12-04T20:24:43.656Z"
     },
     {
       "code": "GH-100",
@@ -186,9 +207,9 @@
     {
       "code": "GH-300",
       "title": "GitHub Copilot",
-      "sourceUrl": "https://learn.microsoft.com/en-us/credentials/certifications/github-copilot/practice/assessment?assessment-type=practice&assessmentId=218035372&practice-assessment-type=certification",
+      "sourceUrl": "https://aiskillsnavigator.microsoft.com/en-us/credentials/cert-4c64d19db13165eac18cad5752c633df55b338447ba755c04781b777c36a796d",
       "sourcePageUrl": "https://learn.microsoft.com/en-us/credentials/certifications/practice-assessments-for-microsoft-certifications",
-      "retrievedAt": "2026-08-29T00:00:00.000Z"
+      "retrievedAt": "2026-12-04T20:24:43.656Z"
     },
     {
       "code": "GH-500",
@@ -207,142 +228,121 @@
     {
       "code": "MB-230",
       "title": "Microsoft Dynamics 365 Customer Service Functional Consultant",
-      "sourceUrl": "https://learn.microsoft.com/en-us/credentials/certifications/d365-functional-consultant-customer-service-v3/practice/assessment?assessment-type=practice&assessmentId=72&practice-assessment-type=certification",
+      "sourceUrl": "https://aiskillsnavigator.microsoft.com/en-us/credentials/cert-59bcb8aeafbbdad80dd9ed132e405162a406a5acfe7391859e2d11af6cbaba7b",
       "sourcePageUrl": "https://learn.microsoft.com/en-us/credentials/certifications/practice-assessments-for-microsoft-certifications",
-      "retrievedAt": "2026-08-29T00:00:00.000Z"
-    },
-    {
-      "code": "MB-240",
-      "title": "Microsoft Dynamics 365 Field Service Functional Consultant",
-      "sourceUrl": "https://learn.microsoft.com/en-us/credentials/certifications/d365-functional-consultant-field-service/practice/assessment?assessment-type=practice&assessmentId=106&practice-assessment-type=certification&source=docs",
-      "sourcePageUrl": "https://learn.microsoft.com/en-us/credentials/certifications/practice-assessments-for-microsoft-certifications",
-      "retrievedAt": "2026-08-29T00:00:00.000Z"
+      "retrievedAt": "2026-12-04T20:24:43.656Z"
     },
     {
       "code": "MB-310",
       "title": "Microsoft Dynamics 365 Finance Functional Consultant",
-      "sourceUrl": "https://learn.microsoft.com/en-us/credentials/certifications/d365-functional-consultant-financials/practice/assessment?assessment-type=practice&assessmentId=107&practice-assessment-type=certification&source=docs",
+      "sourceUrl": "https://aiskillsnavigator.microsoft.com/en-us/credentials/cert-80bd4a32ed6de85a1d49f8030b382206b0be83530db035e9eeeccb6e7282db27",
       "sourcePageUrl": "https://learn.microsoft.com/en-us/credentials/certifications/practice-assessments-for-microsoft-certifications",
-      "retrievedAt": "2026-08-29T00:00:00.000Z"
+      "retrievedAt": "2026-12-04T20:24:43.656Z"
     },
     {
       "code": "MB-330",
       "title": "Microsoft Dynamics 365 Supply Chain Management Functional Consultant Associate",
-      "sourceUrl": "https://learn.microsoft.com/en-us/credentials/certifications/d365-functional-consultant-supply-chain-management/practice/assessment?assessment-type=practice&assessmentId=105&practice-assessment-type=certification",
+      "sourceUrl": "https://aiskillsnavigator.microsoft.com/en-us/credentials/cert-ff39c62e753283a84815a861bdbf86c17a3a75afc92a6609fda5edafb2c2ba3f",
       "sourcePageUrl": "https://learn.microsoft.com/en-us/credentials/certifications/practice-assessments-for-microsoft-certifications",
-      "retrievedAt": "2026-08-29T00:00:00.000Z"
+      "retrievedAt": "2026-12-04T20:24:43.656Z"
     },
     {
       "code": "MB-500",
       "title": "Dynamics 365: Finance and Operations Apps Developer Associate",
-      "sourceUrl": "https://learn.microsoft.com/en-us/credentials/certifications/d365-finance-and-operations-apps-developer-associate/practice/assessment?assessment-type=practice&assessmentId=108&practice-assessment-type=certification",
+      "sourceUrl": "https://aiskillsnavigator.microsoft.com/en-us/credentials/cert-6da46c04b9875981f620e4090c93158eec2ce8c4754b9d76a03087b855f8d774",
       "sourcePageUrl": "https://learn.microsoft.com/en-us/credentials/certifications/practice-assessments-for-microsoft-certifications",
-      "retrievedAt": "2026-08-29T00:00:00.000Z"
+      "retrievedAt": "2026-12-04T20:24:43.656Z"
     },
     {
       "code": "MB-800",
       "title": "Microsoft Dynamics 365 Business Central Functional Consultant Associate",
-      "sourceUrl": "https://learn.microsoft.com/en-us/credentials/certifications/d365-business-central-functional-consultant-associate/practice/assessment?assessment-type=practice&assessmentId=109&practice-assessment-type=certification",
+      "sourceUrl": "https://aiskillsnavigator.microsoft.com/en-us/credentials/cert-23d27935c06f3d0a7c451d799b6b75da78cee8eb0d21958e3458825c17131ed0",
       "sourcePageUrl": "https://learn.microsoft.com/en-us/credentials/certifications/practice-assessments-for-microsoft-certifications",
-      "retrievedAt": "2026-08-29T00:00:00.000Z"
+      "retrievedAt": "2026-12-04T20:24:43.656Z"
     },
     {
       "code": "MB-820",
       "title": "Microsoft Dynamics 365 Business Central Developer Associate",
-      "sourceUrl": "https://learn.microsoft.com/en-us/credentials/certifications/d365-business-central-developer-associate/practice/assessment?assessment-type=practice&assessmentId=66154329&practice-assessment-type=certification",
+      "sourceUrl": "https://aiskillsnavigator.microsoft.com/en-us/credentials/cert-31f6b8b4b59192e7bf63ccc85f9a553acf1518d13ffca2f6d8d69fa11a1d38ba",
       "sourcePageUrl": "https://learn.microsoft.com/en-us/credentials/certifications/practice-assessments-for-microsoft-certifications",
-      "retrievedAt": "2026-08-29T00:00:00.000Z"
+      "retrievedAt": "2026-12-04T20:24:43.656Z"
     },
     {
       "code": "MD-102",
       "title": "Endpoint Administrator",
-      "sourceUrl": "https://learn.microsoft.com/en-us/credentials/certifications/modern-desktop/practice/assessment?assessment-type=practice&assessmentId=76&practice-assessment-type=certification",
+      "sourceUrl": "https://aiskillsnavigator.microsoft.com/en-us/credentials/cert-57e330bf940c3190307c3cf3ac748b36ab3f679ffbaf34ba8b4d121fe28d5c3f",
       "sourcePageUrl": "https://learn.microsoft.com/en-us/credentials/certifications/practice-assessments-for-microsoft-certifications",
-      "retrievedAt": "2026-08-29T00:00:00.000Z"
-    },
-    {
-      "code": "MS-102",
-      "title": "Microsoft 365 Administrator",
-      "sourceUrl": "https://learn.microsoft.com/en-us/credentials/certifications/exams/ms-102/practice/assessment?assessment-type=practice&assessmentId=75",
-      "sourcePageUrl": "https://learn.microsoft.com/en-us/credentials/certifications/practice-assessments-for-microsoft-certifications",
-      "retrievedAt": "2026-08-29T00:00:00.000Z"
+      "retrievedAt": "2026-12-04T20:24:43.656Z"
     },
     {
       "code": "MS-700",
       "title": "Managing Microsoft Teams",
-      "sourceUrl": "https://learn.microsoft.com/en-us/credentials/certifications/m365-teams-administrator-associate/practice/assessment?assessment-type=practice&assessmentId=55&practice-assessment-type=certification",
+      "sourceUrl": "https://aiskillsnavigator.microsoft.com/en-us/credentials/cert-a408cea9e0d34546e7f6ea4f6b1b4d1bdb04eb3ac42d4ca06f148fe4d51e1868",
       "sourcePageUrl": "https://learn.microsoft.com/en-us/credentials/certifications/practice-assessments-for-microsoft-certifications",
-      "retrievedAt": "2026-08-29T00:00:00.000Z"
+      "retrievedAt": "2026-12-04T20:24:43.656Z"
     },
     {
       "code": "MS-721",
       "title": "Collaboration Communications Systems Engineer",
-      "sourceUrl": "https://learn.microsoft.com/en-us/credentials/certifications/m365-collaboration-communications-systems-engineer/practice/assessment?assessment-type=practice&assessmentId=78&practice-assessment-type=certification",
+      "sourceUrl": "https://aiskillsnavigator.microsoft.com/en-us/credentials/cert-363c902ec7895204313cc8c3a57c9b38b2e70cf15799259180b0283608545760",
       "sourcePageUrl": "https://learn.microsoft.com/en-us/credentials/certifications/practice-assessments-for-microsoft-certifications",
-      "retrievedAt": "2026-08-29T00:00:00.000Z"
-    },
-    {
-      "code": "PL-200",
-      "title": "Microsoft Power Platform Functional Consultant",
-      "sourceUrl": "https://learn.microsoft.com/en-us/credentials/certifications/power-platform-functional-consultant-associate/practice/assessment?assessment-type=practice&assessmentId=64&practice-assessment-type=certification",
-      "sourcePageUrl": "https://learn.microsoft.com/en-us/credentials/certifications/practice-assessments-for-microsoft-certifications",
-      "retrievedAt": "2026-08-29T00:00:00.000Z"
+      "retrievedAt": "2026-12-04T20:24:43.656Z"
     },
     {
       "code": "PL-300",
       "title": "Microsoft Power BI Data Analyst",
-      "sourceUrl": "https://learn.microsoft.com/en-us/credentials/certifications/data-analyst-associate/practice/assessment?assessment-type=practice&assessmentId=48&practice-assessment-type=certification",
+      "sourceUrl": "https://aiskillsnavigator.microsoft.com/en-us/credentials/cert-7ae676ea8b80d2b4eb3dded90f9ae3f956b1027e09eade134c38bba6dbf78235",
       "sourcePageUrl": "https://learn.microsoft.com/en-us/credentials/certifications/practice-assessments-for-microsoft-certifications",
-      "retrievedAt": "2026-08-29T00:00:00.000Z"
-    },
-    {
-      "code": "PL-400",
-      "title": "Microsoft Power Platform Developer",
-      "sourceUrl": "https://learn.microsoft.com/en-us/credentials/certifications/power-platform-developer-associate/practice/assessment?assessment-type=practice&assessmentId=66&practice-assessment-type=certification",
-      "sourcePageUrl": "https://learn.microsoft.com/en-us/credentials/certifications/practice-assessments-for-microsoft-certifications",
-      "retrievedAt": "2026-08-29T00:00:00.000Z"
+      "retrievedAt": "2026-12-04T20:24:43.656Z"
     },
     {
       "code": "PL-900",
       "title": "Microsoft Power Platform Fundamentals",
-      "sourceUrl": "https://learn.microsoft.com/en-us/credentials/certifications/power-platform-fundamentals/practice/assessment?assessment-type=practice&assessmentId=34&practice-assessment-type=certification",
+      "sourceUrl": "https://aiskillsnavigator.microsoft.com/en-us/credentials/cert-53b884bcc4fd8f5b0dc05d42e91f667f6dcd9b5a8fa46206f28409879ffc8dec",
       "sourcePageUrl": "https://learn.microsoft.com/en-us/credentials/certifications/practice-assessments-for-microsoft-certifications",
-      "retrievedAt": "2026-08-29T00:00:00.000Z"
+      "retrievedAt": "2026-12-04T20:24:43.656Z"
     },
     {
       "code": "SC-100",
       "title": "Microsoft Cybersecurity Architect",
-      "sourceUrl": "https://learn.microsoft.com/en-us/credentials/certifications/exams/sc-100/practice/assessment?assessment-type=practice&assessmentId=87",
+      "sourceUrl": "https://aiskillsnavigator.microsoft.com/en-us/credentials/cert-5aaddaeb8308eacc2c95ee8fe2abf7df504571a6568b56151b2aae7c89285485",
       "sourcePageUrl": "https://learn.microsoft.com/en-us/credentials/certifications/practice-assessments-for-microsoft-certifications",
-      "retrievedAt": "2026-08-29T00:00:00.000Z"
+      "retrievedAt": "2026-12-04T20:24:43.656Z"
     },
     {
       "code": "SC-200",
       "title": "Microsoft Security Operations Analyst",
-      "sourceUrl": "https://learn.microsoft.com/en-us/credentials/certifications/security-operations-analyst/practice/assessment?assessment-type=practice&assessmentId=59&practice-assessment-type=certification",
+      "sourceUrl": "https://aiskillsnavigator.microsoft.com/en-us/credentials/cert-7e91d9f7f202163853f15bc13c1d15ecf71e36738c2bf0b0938e9979ce304678",
       "sourcePageUrl": "https://learn.microsoft.com/en-us/credentials/certifications/practice-assessments-for-microsoft-certifications",
-      "retrievedAt": "2026-08-29T00:00:00.000Z"
+      "retrievedAt": "2026-12-04T20:24:43.656Z"
     },
     {
       "code": "SC-300",
       "title": "Microsoft Identity and Access Administrator",
-      "sourceUrl": "https://learn.microsoft.com/en-us/credentials/certifications/identity-and-access-administrator/practice/assessment?assessment-type=practice&assessmentId=60&practice-assessment-type=certification",
+      "sourceUrl": "https://aiskillsnavigator.microsoft.com/en-us/credentials/cert-9170bd1835d0135db1ac9c66c30647089047f26f041be093e111963322607699",
       "sourcePageUrl": "https://learn.microsoft.com/en-us/credentials/certifications/practice-assessments-for-microsoft-certifications",
-      "retrievedAt": "2026-08-29T00:00:00.000Z"
+      "retrievedAt": "2026-12-04T20:24:43.656Z"
     },
     {
       "code": "SC-401",
       "title": "Microsoft Certified: Information Security Administrator Associate",
-      "sourceUrl": "https://learn.microsoft.com/en-us/credentials/certifications/information-security-administrator/practice/assessment?assessment-type=practice&assessmentId=1801497482&practice-assessment-type=certification",
+      "sourceUrl": "https://aiskillsnavigator.microsoft.com/en-us/credentials/cert-5a9fc78ea4cf574e87dbb7828641a7e110025d44f77f53db412d726ae926a7a1",
       "sourcePageUrl": "https://learn.microsoft.com/en-us/credentials/certifications/practice-assessments-for-microsoft-certifications",
-      "retrievedAt": "2026-08-29T00:00:00.000Z"
+      "retrievedAt": "2026-12-04T20:24:43.656Z"
+    },
+    {
+      "code": "SC-500",
+      "title": "Cloud and AI Security Engineer Associate",
+      "sourceUrl": "https://aiskillsnavigator.microsoft.com/en-us/credentials/cert-77dbd5d7b030c1505c848d12ce0ce0c91b06d281869ca5bd882afb03bdf472ba",
+      "sourcePageUrl": "https://learn.microsoft.com/en-us/credentials/certifications/practice-assessments-for-microsoft-certifications",
+      "retrievedAt": "2026-12-04T20:24:43.656Z"
     },
     {
       "code": "SC-900",
       "title": "Microsoft Security, Compliance, and Identity Fundamentals",
-      "sourceUrl": "https://learn.microsoft.com/en-us/credentials/certifications/security-compliance-and-identity-fundamentals/practice/assessment?assessment-type=practice&assessmentId=11&practice-assessment-type=certification",
+      "sourceUrl": "https://aiskillsnavigator.microsoft.com/en-us/credentials/cert-03a2dfb6333b73a032f6d4726b92b754c1705cd7df6ed39edb5020b7019ec582",
       "sourcePageUrl": "https://learn.microsoft.com/en-us/credentials/certifications/practice-assessments-for-microsoft-certifications",
-      "retrievedAt": "2026-08-29T00:00:00.000Z"
+      "retrievedAt": "2026-12-04T20:24:43.656Z"
     }
   ]
 }
