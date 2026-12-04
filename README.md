@@ -17,6 +17,7 @@ All source decks live in [flashcards](flashcards):
 - AB-100: Agentic AI Business Solutions Architect
 - AI-102: Microsoft Azure AI Engineer Associate
 - AI-103: Developing AI Apps and Agents on Azure
+- AI-200: Azure AI Cloud Developer Associate
 - AI-300: Operationalizing Machine Learning and Generative AI Solutions
 - AI-900: Microsoft Azure AI Fundamentals
 - AZ-104: Microsoft Azure Administrator

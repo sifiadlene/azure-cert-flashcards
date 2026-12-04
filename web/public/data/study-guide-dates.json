@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "retrievedAt": "2026-12-04T21:17:58.932Z",
+  "retrievedAt": "2026-12-04T21:42:29.599Z",
   "exams": [
     {
       "code": "AB-100",
@@ -59,6 +59,20 @@
       ],
       "objectiveEvidence": [
         "Skills measured as of April 16, 2026",
+        "Skills at a glance"
+      ]
+    },
+    {
+      "code": "AI-200",
+      "title": "Developing AI Cloud Solutions on Azure",
+      "guideUrl": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ai-200",
+      "pageUpdatedOn": "2026-10-30",
+      "pageUpdatedAt": "2026-10-30T21:22:00.000Z",
+      "metadataUpdatedAt": "2026-11-30T22:40:00Z",
+      "pageUpdateEvidence": "Last updated on 2026-10-30",
+      "objectives": [],
+      "objectiveEvidence": [
+        "Skills measured",
         "Skills at a glance"
       ]
     },
