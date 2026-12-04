@@ -29,6 +29,7 @@ const titleMap = {
   az204: 'Developing Solutions for Microsoft Azure',
   az305: 'Designing Microsoft Azure Infrastructure Solutions',
   az500: 'Microsoft Azure Security Technologies',
+  dp300: 'Administering Microsoft Azure SQL Solutions',
   dp700: 'Implementing Data Engineering Solutions Using Microsoft Fabric',
   gh300: 'GitHub Copilot',
   gh900: 'GitHub Foundations',

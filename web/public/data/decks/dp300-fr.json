@@ -1,0 +1,3510 @@
+{
+  "exam": {
+    "slug": "dp300",
+    "code": "DP-300",
+    "title": "Administration des solutions SQL Microsoft Azure",
+    "sourceFile": "dp300_flashcards_2026-12-04.csv",
+    "deckVersion": "2026-12-04",
+    "updatedOn": "2026-12-04",
+    "questionCount": 113,
+    "domains": [
+      "ConfigureManageAutomationTasks",
+      "ImplementSecureEnvironment",
+      "MonitorConfigureOptimizeDatabaseResources",
+      "PlanConfigureHAandDREnvironment",
+      "PlanImplementDataPlatformResources"
+    ],
+    "topics": [
+      "ActiveGeoReplication",
+      "AgentAlerts",
+      "AgentSchedules",
+      "AgentSecurity",
+      "AgentTroubleshooting",
+      "AlwaysEncrypted",
+      "Auditing",
+      "Authentication",
+      "AutomaticFailover",
+      "AutomaticPlanCorrection",
+      "AutomaticTuning",
+      "Availability",
+      "AvailabilityGroups",
+      "AzureArc",
+      "AzureCLI",
+      "AzureMonitor",
+      "AzurePowerShell",
+      "BackupRedundancy",
+      "BackupRestore",
+      "BackupToURL",
+      "Blocking",
+      "ChangeTracking",
+      "CustomerManagedKeys",
+      "DMVs",
+      "DRTesting",
+      "DataClassification",
+      "DataCompression",
+      "DatabaseDeployment",
+      "DatabaseOffering",
+      "DatabaseScopedConfiguration",
+      "DatabaseWatcher",
+      "DeletedDatabaseRestore",
+      "DeploymentGovernance",
+      "DeploymentTroubleshooting",
+      "DynamicMasking",
+      "ElasticJobTargets",
+      "ElasticJobTroubleshooting",
+      "ElasticJobs",
+      "ElasticPools",
+      "EntraAuthentication",
+      "ExecutionPlans",
+      "ExtendedEvents",
+      "FCI",
+      "FabricSQL",
+      "FailoverGroups",
+      "Firewall",
+      "ForcedFailover",
+      "GraphicalPermissions",
+      "HybridDeployment",
+      "HybridHADR",
+      "IaC",
+      "IndexMaintenance",
+      "Indexes",
+      "IntegrityChecks",
+      "IntelligentInsights",
+      "IntelligentQueryProcessing",
+      "LeastPrivilege",
+      "Ledger",
+      "LogShipping",
+      "LongTermRetention",
+      "ManagedIdentity",
+      "ManagedInstanceFailover",
+      "ManagedInstanceMigration",
+      "MigrationAssessment",
+      "MigrationTroubleshooting",
+      "NativeBackup",
+      "ObjectEncryption",
+      "OfflineMigration",
+      "OnlineMigration",
+      "Patching",
+      "PerformanceBaseline",
+      "PointInTimeRestore",
+      "PrivateLink",
+      "QueryMonitoring",
+      "QueryStore",
+      "QueryTuning",
+      "RPOandRTO",
+      "ResourceDeployment",
+      "ResourceGovernor",
+      "ResourceMetrics",
+      "RestoreFromURL",
+      "RowLevelSecurity",
+      "ScalePerformance",
+      "ScaleResources",
+      "SecureEnclaves",
+      "SecurityPrincipals",
+      "ServerConfiguration",
+      "Serverless",
+      "ServiceEndpoints",
+      "Sharding",
+      "Statistics",
+      "TDE",
+      "TSQLAuthorization",
+      "TablePartitioning",
+      "TaskAlerts",
+      "TroubleshootAuthentication",
+      "TroubleshootAuthorization",
+      "TroubleshootHADR"
+    ]
+  },
+  "questions": [
+    {
+      "id": "dp300-faf93bd81f14",
+      "examSlug": "dp300",
+      "domain": "PlanImplementDataPlatformResources",
+      "topic": "DatabaseOffering",
+      "tags": [
+        "DP-300",
+        "PlanImplementDataPlatformResources",
+        "DatabaseOffering"
+      ],
+      "promptHtml": "Une application legacy nécessite des tâches SQL Server Agent, des requêtes interbases de données et un service géré qui supprime la maintenance du système d’exploitation. Quelle offre Azure SQL convient le mieux ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Base de données Azure SQL Database unique avec tâches élastiques"
+        },
+        {
+          "key": "B",
+          "label": "SQL Server sur une VM Azure avec correctifs automatiques"
+        },
+        {
+          "key": "C",
+          "label": "Instance gérée Azure SQL"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Instance gérée Azure SQL",
+      "rationaleHtml": "L’instance gérée offre une large compatibilité des instances SQL Server, y compris l’Agent SQL Server, tandis qu’Azure gère la plateforme sous-jacente.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/managed-instance/sql-managed-instance-paas-overview?view=azuresql\">Qu’est-ce que Azure SQL Managed Instance ?</a>",
+      "extraHtml": "SQL Database est limitée par la base de données et ne fournit pas de nom en trois parties de l’agent SQL Server ou de la même base de données. Une VM offre le contrôle d’instance mais conserve l’administration du système d’exploitation."
+    },
+    {
+      "id": "dp300-4a4429b5e79f",
+      "examSlug": "dp300",
+      "domain": "PlanImplementDataPlatformResources",
+      "topic": "ElasticPools",
+      "tags": [
+        "DP-300",
+        "PlanImplementDataPlatformResources",
+        "ElasticPools"
+      ],
+      "promptHtml": "Un fournisseur SaaS exploite des centaines de petites bases de données Azure SQL avec des pics imprévisibles à différents moments. Quel design peut partager le calcul tout en isolant chaque base de données de manière logique ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Placez chaque base de données locataire sur un serveur SQL dédié séparé et provisionnez la capacité maximale"
+        },
+        {
+          "key": "B",
+          "label": "Pool élastique pour les bases de données des locataires"
+        },
+        {
+          "key": "C",
+          "label": "Consolider tous les locataires dans une seule base de données et n’utiliser que des schémas séparés"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Pool élastique pour les bases de données des locataires",
+      "rationaleHtml": "Un pool élastique partage un budget de ressources configuré entre plusieurs bases de données dont l’utilisation varie au fil du temps.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/database/elastic-pool-overview?view=azuresql\">aperçu des piscines élastiques</a>",
+      "extraHtml": "Les bases de données dédiées ne partagent pas la capacité inutilisée. Une base de données partagée modifie l’isolation du tenant et la conception de l’application ; un pool élastique conserve des bases de données séparées."
+    },
+    {
+      "id": "dp300-d0abc97b9f3b",
+      "examSlug": "dp300",
+      "domain": "PlanImplementDataPlatformResources",
+      "topic": "DatabaseOffering",
+      "tags": [
+        "DP-300",
+        "PlanImplementDataPlatformResources",
+        "DatabaseOffering"
+      ],
+      "promptHtml": "Une entreprise doit conserver le contrôle de la version SQL Server, du système d’exploitation et des agents installés lors du transfert d’une charge de travail vers Azure. Quel déploiement répond à ces exigences ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Instance gérée Azure SQL avec mises à jour automatiques"
+        },
+        {
+          "key": "B",
+          "label": "Base de données Azure SQL avec une modification du niveau de compatibilité"
+        },
+        {
+          "key": "C",
+          "label": "SQL Server sur une VM Azure"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "SQL Server sur une VM Azure",
+      "rationaleHtml": "SQL Server sur les VM Azure offre un contrôle au niveau IaaS sur le système d’exploitation et l’instance SQL Server, avec la responsabilité de gestion correspondante.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/virtual-machines/windows/sql-server-on-azure-vm-iaas-what-is-overview?view=azuresql\">SQL Server sur VM Azure</a>",
+      "extraHtml": "Managed Instance et SQL Database sont des offres PaaS où Azure gère le système d’exploitation et une grande partie du cycle de vie du moteur ; les paramètres de compatibilité n’accordent pas le contrôle du système d’exploitation."
+    },
+    {
+      "id": "dp300-4a445f0ac829",
+      "examSlug": "dp300",
+      "domain": "PlanImplementDataPlatformResources",
+      "topic": "FabricSQL",
+      "tags": [
+        "DP-300",
+        "PlanImplementDataPlatformResources",
+        "FabricSQL"
+      ],
+      "promptHtml": "Une équipe d’analyse souhaite interroger les données SQL opérationnelles en utilisant l’environnement analytique de Microsoft Fabric sans maintenir un pipeline d’extraction séparé. Quelle capacité doit-elle évaluer ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Base de données Azure SQL dans Microsoft Fabric"
+        },
+        {
+          "key": "B",
+          "label": "Une tâche d’agent SQL Server qui exporte les fichiers BACPAC nocturnes vers OneLake"
+        },
+        {
+          "key": "C",
+          "label": "Un groupe d’instance de basculement gérée Azure SQL lié à Fabric"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Base de données Azure SQL dans Microsoft Fabric",
+      "rationaleHtml": "L’offre Fabric est conçue pour combiner des charges de travail transactionnelles de bases de données SQL avec l’intégration analytique Fabric et la disponibilité des données dans OneLake.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/fabric/database/sql/overview\">base de données SQL dans Microsoft Fabric</a>",
+      "extraHtml": "Une exportation BACPAC est un mécanisme périodique de migration ou de transfert, et non l’expérience intégrée. Les groupes de basculement fournissent la récupération, pas l’intégration analytique."
+    },
+    {
+      "id": "dp300-131277471b48",
+      "examSlug": "dp300",
+      "domain": "PlanImplementDataPlatformResources",
+      "topic": "AzureArc",
+      "tags": [
+        "DP-300",
+        "PlanImplementDataPlatformResources",
+        "AzureArc"
+      ],
+      "promptHtml": "Une organisation réglementée dispose de bases de données SQL Server sur site et a besoin d’un inventaire et d’une gouvernance Azure Arc tout en conservant les bases de données là où elles s’exécutent. Que doit-elle utiliser ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Géo-réplication Azure SQL Database"
+        },
+        {
+          "key": "B",
+          "label": "SQL Server Azure Arc activé"
+        },
+        {
+          "key": "C",
+          "label": "Migration continue du service de migration de base de données Azure"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "SQL Server Azure Arc activé",
+      "rationaleHtml": "Le SQL Server compatible Azure Arc connecte les instances SQL Server prises en charge en dehors d’Azure aux capacités de gestion et de gouvernance Azure sans les migrer lui-même.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/sql/sql-server/azure-arc/overview?view=sql-server-ver17\">SQL Server compatible Azure Arc</a>",
+      "extraHtml": "La géo-réplication est une fonctionnalité de continuité de base de données, et non un inventaire hybride. Le service de migration de bases de données déplace les bases de données plutôt que d’étendre simplement la gestion à l’instance existante."
+    },
+    {
+      "id": "dp300-c066f2459c64",
+      "examSlug": "dp300",
+      "domain": "PlanImplementDataPlatformResources",
+      "topic": "TablePartitioning",
+      "tags": [
+        "DP-300",
+        "PlanImplementDataPlatformResources",
+        "TablePartitioning"
+      ],
+      "promptHtml": "Une grande table est interrogée par plages de dates et nécessite que les anciennes données soient régulièrement supprimées avec un impact minimal. Quelle conception supporte une maintenance efficace des fenêtres glissantes ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Ajouter un index non regroupé sur chaque colonne utilisée par les rapports"
+        },
+        {
+          "key": "B",
+          "label": "Compressez chaque ligne avant de l’insérer dans un tas non partitionné"
+        },
+        {
+          "key": "C",
+          "label": "Partitionnement aligné avec commutation à fenêtre glissante"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Partitionnement aligné avec commutation à fenêtre glissante",
+      "rationaleHtml": "Le partitionnement organise les lignes selon une fonction de partition et peut prendre en charge les opérations de fenêtre glissante lorsque les tables et les index sont alignés de manière appropriée.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/sql/relational-databases/partitions/partitioned-tables-and-indexes?view=sql-server-ver17\">Tables et index partitionnés</a>",
+      "extraHtml": "Les index peuvent améliorer l’accès mais ne fournissent pas d’opérations de cycle de vie au niveau de la partition. La compression réduit le stockage mais ne partitionne pas ni isole les plages de dates."
+    },
+    {
+      "id": "dp300-3060e9ee8459",
+      "examSlug": "dp300",
+      "domain": "PlanImplementDataPlatformResources",
+      "topic": "DataCompression",
+      "tags": [
+        "DP-300",
+        "PlanImplementDataPlatformResources",
+        "DataCompression"
+      ],
+      "promptHtml": "Une table SQL Server est dominée par des valeurs répétées et le stockage est limité. L’équipe accepte une utilisation supplémentaire du CPU lors des lectures et écritures. Quelle fonctionnalité doit-elle évaluer ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Un fichier journal des transactions plus volumineux avec initialisation instantanée du fichier"
+        },
+        {
+          "key": "B",
+          "label": "Compression des données de ligne ou de page"
+        },
+        {
+          "key": "C",
+          "label": "Mode de capture du magasin de requêtes réglé sur Auto"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Compression des données de ligne ou de page",
+      "rationaleHtml": "La compression des données SQL Server peut réduire le stockage des tables et des index, échangeant ainsi un CPU supplémentaire pour des tâches de compression et de décompression.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/sql/relational-databases/data-compression/data-compression?view=sql-server-ver17\">Compression des données</a>",
+      "extraHtml": "Un journal plus grand ne compresse pas les lignes de la base de données. Le magasin de requêtes capture les données de performance des requêtes et ne réduit pas le stockage des tables."
+    },
+    {
+      "id": "dp300-a29facf623df",
+      "examSlug": "dp300",
+      "domain": "PlanImplementDataPlatformResources",
+      "topic": "Sharding",
+      "tags": [
+        "DP-300",
+        "PlanImplementDataPlatformResources",
+        "Sharding"
+      ],
+      "promptHtml": "Un service multitenant possède de nombreuses bases de données de locataires avec des limites de fragments prévisibles et souhaite acheminer chaque locataire vers une base de données. Quelle approche la conception devrait-elle adopter ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Fragments avec une carte de shard locataire-vers-base de données"
+        },
+        {
+          "key": "B",
+          "label": "Une base de données surdimensionnée avec une connexion SQL distincte pour chaque locataire"
+        },
+        {
+          "key": "C",
+          "label": "Un pool élastique unique et aucune métadonnées de routage tenant vers base de données"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Fragments avec une carte de shard locataire-vers-base de données",
+      "rationaleHtml": "Le sharding distribue les données du tenant entre les bases de données ; une carte de shard enregistre la cartographie nécessaire pour acheminer les opérations du tenant vers le shard approprié.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/database/elastic-scale-introduction?view=azuresql\">Outils de base de données élastiques</a>",
+      "extraHtml": "Un pool peut héberger des shards et partager des calculs, mais ne redirige pas lui-même un locataire vers un shard. Les connexions seules ne partitionnent pas les données ni ne fournissent le routage des applications."
+    },
+    {
+      "id": "dp300-7bf118266d81",
+      "examSlug": "dp300",
+      "domain": "PlanImplementDataPlatformResources",
+      "topic": "Serverless",
+      "tags": [
+        "DP-300",
+        "PlanImplementDataPlatformResources",
+        "Serverless"
+      ],
+      "promptHtml": "Une base de données a une utilisation diurne très variable et des périodes d’inactivité très variables. Elle peut tolérer un délai de reprise et devrait réduire les frais de calcul lorsqu’elle est inactive. Quelle option correspond le mieux ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Calcul provisionné à une taille fixe avec redondance de zone activée"
+        },
+        {
+          "key": "B",
+          "label": "Calcul sans serveur avec pause automatique"
+        },
+        {
+          "key": "C",
+          "label": "Un pool élastique avec une allocation maximale eDTU réservée en permanence"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Calcul sans serveur avec pause automatique",
+      "rationaleHtml": "Azure SQL sans serveur peut faire évoluer le calcul en fonction de la charge de travail et s’arrêter après une période d’inactivité éligible, reprenant lorsque l’activité reprend.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/database/serverless-tier-overview?view=azuresql\">Niveau de calcul sans serveur</a>",
+      "extraHtml": "Le calcul provisionné reste alloué quels que soient les intervalles d’inactivité. Un pool élastique partage les ressources provisionnées mais ne fournit pas de pause automatique serverless par base de données."
+    },
+    {
+      "id": "dp300-a4fce6b11420",
+      "examSlug": "dp300",
+      "domain": "PlanImplementDataPlatformResources",
+      "topic": "ScalePerformance",
+      "tags": [
+        "DP-300",
+        "PlanImplementDataPlatformResources",
+        "ScalePerformance"
+      ],
+      "promptHtml": "Une base de données a besoin de la taille la plus grande prise en charge et d’une mise à l’échelle rapide du calcul et du stockage de manière indépendante pour une charge de travail très axée sur les données. Quel niveau de service doit être évalué en premier ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Niveau de service hyperscale"
+        },
+        {
+          "key": "B",
+          "label": "Usage général avec pause automatique sans serveur"
+        },
+        {
+          "key": "C",
+          "label": "Critique pour l’entreprise avec le stockage SSD local"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Niveau de service hyperscale",
+      "rationaleHtml": "Hyperscale est conçu pour de grandes bases de données et un stockage évolutif, avec une architecture qui découple le calcul et le stockage et permet une mise à l’échelle rapide.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/database/service-tier-hyperscale?view=azuresql\">Niveau de service hyperscale</a>",
+      "extraHtml": "Les charges de travail et les critiques métier ont des conceptions différentes de charge de travail et de stockage ; ils ne constituent pas le premier choix lorsque l’exigence principale est une base de données à très grande échelle."
+    },
+    {
+      "id": "dp300-380c67b865b6",
+      "examSlug": "dp300",
+      "domain": "PlanImplementDataPlatformResources",
+      "topic": "Availability",
+      "tags": [
+        "DP-300",
+        "PlanImplementDataPlatformResources",
+        "Availability"
+      ],
+      "promptHtml": "Une base de données doit rester disponible pendant une panne de zone de disponibilité Azure dans sa région principale. Quelle configuration l’administrateur doit-il évaluer ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Zone redundancy for Azure SQL Database"
+        },
+        {
+          "key": "B",
+          "label": "Conservation à long terme uniquement sur un compte de sauvegarde géo-redundant"
+        },
+        {
+          "key": "C",
+          "label": "Une réplique à échelle en lecture dans la même zone de disponibilité"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Zone redundancy for Azure SQL Database",
+      "rationaleHtml": "La redondance de zone répartit les composants de service pris en charge entre les zones de disponibilité d’une région afin d’améliorer la résilience face à une défaillance de zone.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/database/high-availability-sla-local-zone-redundancy?view=azuresql\">Redondance de zone</a>",
+      "extraHtml": "Les sauvegardes à long terme supportent la récupération, pas la disponibilité continue dans la région. Une réplique dans la même zone ne protège pas contre les pannes de cette zone."
+    },
+    {
+      "id": "dp300-54a26d1c0075",
+      "examSlug": "dp300",
+      "domain": "PlanImplementDataPlatformResources",
+      "topic": "OnlineMigration",
+      "tags": [
+        "DP-300",
+        "PlanImplementDataPlatformResources",
+        "OnlineMigration"
+      ],
+      "promptHtml": "Une migration a une exigence stricte de faible durée d’arrêt, et le serveur SQL source doit continuer à accepter les écritures jusqu’à la coupure. Quel style de migration doit être choisi ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Migration hors ligne avec une sauvegarde et restauration complètes finales"
+        },
+        {
+          "key": "B",
+          "label": "Exportation BACPAC après désactivation des écritures d’application"
+        },
+        {
+          "key": "C",
+          "label": "Migration en ligne avec réplication continue des modifications"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Migration en ligne avec réplication continue des modifications",
+      "rationaleHtml": "Une migration en ligne maintient la disponibilité du code source lors du mouvement initial et synchronise les changements en cours afin que le coupage final puisse être bref.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/dms/dms-overview\">Aperçu du service de migration de base de données Azure</a>",
+      "extraHtml": "Les approches de sauvegarde/restauration hors ligne et BACPAC nécessitent une interruption d’écriture pour le transfert final et la validation ; elles ne respectent pas la contrainte de continuité indiquée."
+    },
+    {
+      "id": "dp300-f7aa3359c6c4",
+      "examSlug": "dp300",
+      "domain": "PlanImplementDataPlatformResources",
+      "topic": "OfflineMigration",
+      "tags": [
+        "DP-300",
+        "PlanImplementDataPlatformResources",
+        "OfflineMigration"
+      ],
+      "promptHtml": "Une petite base de données peut être mise hors ligne pendant plusieurs heures. L’équipe souhaite une simple migration vers Azure SQL Database et a validé que la cible supporte ses fonctionnalités. Quelle méthode est adaptée ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Migration hors ligne de base de données"
+        },
+        {
+          "key": "B",
+          "label": "Configurez un groupe de basculement avant de déplacer la base de données"
+        },
+        {
+          "key": "C",
+          "label": "Utilisez une migration en ligne avec réplication continue des transactions"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Migration hors ligne de base de données",
+      "rationaleHtml": "Avec une fenêtre de panne acceptée, une méthode hors ligne peut transférer des données et des schémas sans la complexité d’une synchronisation continue.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/dms/dms-overview\">Aperçu du service de migration de base de données Azure</a>",
+      "extraHtml": "Les groupes de basculement assurent la reprise après sinistre pour les bases de données Azure existantes. La réplication continue est précieuse lorsque les temps d’arrêt doivent être minimisés, ce qui n’est pas nécessaire ici."
+    },
+    {
+      "id": "dp300-01149e890e0c",
+      "examSlug": "dp300",
+      "domain": "PlanImplementDataPlatformResources",
+      "topic": "ManagedInstanceMigration",
+      "tags": [
+        "DP-300",
+        "PlanImplementDataPlatformResources",
+        "ManagedInstanceMigration"
+      ],
+      "promptHtml": "Une base de données SQL Server doit se déplacer entre deux instances gérées Azure SQL, et une copie basée sur restauration est acceptable. Quelle fonctionnalité MI prise en charge l’équipe devrait-elle envisager ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Géo-réplication active de la base de données Azure SQL entre les instances"
+        },
+        {
+          "key": "B",
+          "label": "Restauration inter-instances ou sauvegarde native"
+        },
+        {
+          "key": "C",
+          "label": "Une importation BACPAC directement dans l’instance cible uniquement"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Restauration inter-instances ou sauvegarde native",
+      "rationaleHtml": "L’instance gérée prend en charge les scénarios de copie et de déplacement de base de données en utilisant des options telles que la restauration inter-instances à un moment précis et la sauvegarde et restauration natives.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/managed-instance/database-copy-move-how-to?view=azuresql\">Copier ou déplacer une base de données</a>",
+      "extraHtml": "La géo-réplication active est une fonctionnalité de la base de données SQL Azure, et non un mécanisme général de copie MI-à-MI. BACPAC n’est pas la seule approche prise en charge et peut ne pas préserver toutes les dépendances d’instance."
+    },
+    {
+      "id": "dp300-54f998e39277",
+      "examSlug": "dp300",
+      "domain": "PlanImplementDataPlatformResources",
+      "topic": "MigrationAssessment",
+      "tags": [
+        "DP-300",
+        "PlanImplementDataPlatformResources",
+        "MigrationAssessment"
+      ],
+      "promptHtml": "Une charge de travail SQL Server utilise des fonctionnalités non prises en charge dans Azure SQL Database, mais l’équipe souhaite une destination PaaS gérée et une compatibilité quasi instance. Qu’est-ce qui doit être évalué ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Instance gérée Azure SQL"
+        },
+        {
+          "key": "B",
+          "label": "Base de données Azure SQL Base de données unique avec un niveau de compatibilité plus élevé"
+        },
+        {
+          "key": "C",
+          "label": "SQL Server sur une VM Azure avec une configuration à portée de base de données"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Instance gérée Azure SQL",
+      "rationaleHtml": "Managed Instance offre une large compatibilité au niveau de l’instance pour la migration tout en restant un service PaaS ; une évaluation est néanmoins requise pour vérifier les différences.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/managed-instance/sql-managed-instance-paas-overview?view=azuresql\">Qu’est-ce que Azure SQL Managed Instance ?</a>",
+      "extraHtml": "Un niveau de compatibilité n’ajoute pas de fonctionnalités d’instance non prises en charge à SQL Database. Une VM offre le contrôle, mais elle ne répond pas à la préférence pour le PaaS géré."
+    },
+    {
+      "id": "dp300-1c896e65b610",
+      "examSlug": "dp300",
+      "domain": "PlanImplementDataPlatformResources",
+      "topic": "IaC",
+      "tags": [
+        "DP-300",
+        "PlanImplementDataPlatformResources",
+        "IaC"
+      ],
+      "promptHtml": "Une équipe déploie plusieurs fois les ressources Azure SQL sur les abonnements test et production et souhaite des définitions d’infrastructure déclaratives et vérifiables. Que doit-elle utiliser ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Un profil de connexion SSMS enregistré exécuté manuellement dans chaque abonnement"
+        },
+        {
+          "key": "B",
+          "label": "Modèles ARM ou Biceps avec paramètres d’environnement"
+        },
+        {
+          "key": "C",
+          "label": "Un travail d’agent SQL Server qui crée des ressources Azure en exécutant T-SQL"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Modèles ARM ou Biceps avec paramètres d’environnement",
+      "rationaleHtml": "ARM et Bicep définissent les ressources Azure de manière déclarative et peuvent être paramétrées et réutilisées à travers différents environnements.<br><br>Référence : aperçu des <a href=\"https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/overview\">biceps</a>",
+      "extraHtml": "Les profils SSMS stockent les paramètres de connexion, pas l’état de l’infrastructure. SQL Server Agent exécute des tâches de base de données et n’est pas le moteur de déploiement des ressources Azure."
+    },
+    {
+      "id": "dp300-24fd4f91337c",
+      "examSlug": "dp300",
+      "domain": "PlanImplementDataPlatformResources",
+      "topic": "Patching",
+      "tags": [
+        "DP-300",
+        "PlanImplementDataPlatformResources",
+        "Patching"
+      ],
+      "promptHtml": "Un serveur SQL sur une VM Azure est en déploiement IaaS. L’administrateur doit maintenir le moteur de base de données sécurisé avec les correctifs en cours. Quelle responsabilité opérationnelle s’applique ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Planifiez les mises à jour de SQL Server et du système d’exploitation pour la VM"
+        },
+        {
+          "key": "B",
+          "label": "Azure corrige automatiquement chaque build du moteur SQL Server sans aucune action client"
+        },
+        {
+          "key": "C",
+          "label": "Modifiez le niveau de compatibilité de la base de données Azure SQL pour installer les correctifs de VM"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Planifiez les mises à jour de SQL Server et du système d’exploitation pour la VM",
+      "rationaleHtml": "Dans une VM SQL Server IaaS, le client gère les correctifs et la configuration des mises à jour pour le système d’exploitation invité et l’instance SQL Server.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/virtual-machines/windows/automated-patching?view=azuresql\">Correctifs automatisés pour SQL Server sur les machines virtuelles Azure</a>",
+      "extraHtml": "Les offres PaaS gèrent une grande partie des patchs de la plateforme, mais une VM IaaS conserve la responsabilité client concernant les correctifs. Les niveaux de compatibilité influencent le comportement de la base de données, pas les mises à jour du système d’exploitation."
+    },
+    {
+      "id": "dp300-76af3f9c194a",
+      "examSlug": "dp300",
+      "domain": "PlanImplementDataPlatformResources",
+      "topic": "MigrationAssessment",
+      "tags": [
+        "DP-300",
+        "PlanImplementDataPlatformResources",
+        "MigrationAssessment"
+      ],
+      "promptHtml": "Avant de migrer une base de données de production, l’équipe doit identifier les fonctionnalités non prises en charge et estimer le travail nécessaire pour les corriger. Que doivent-ils faire en premier ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Augmenter la rétention du journal de transactions de la base de données source"
+        },
+        {
+          "key": "B",
+          "label": "Configurer un groupe de basculement cible et déduire la compatibilité à partir de la réplication"
+        },
+        {
+          "key": "C",
+          "label": "Évaluer la compatibilité source avec la cible"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Évaluer la compatibilité source avec la cible",
+      "rationaleHtml": "Une évaluation de migration met en lumière des blocages de compatibilité et des recommandations pour une destination choisie avant le début du mouvement des données.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/dms/dms-overview\">Aperçu du service de migration de base de données Azure</a>",
+      "extraHtml": "La conservation des logs ne révèle pas la compatibilité cible. Un groupe de basculement est une configuration de continuité, pas une évaluation des fonctionnalités source."
+    },
+    {
+      "id": "dp300-d7121c5eb60f",
+      "examSlug": "dp300",
+      "domain": "ImplementSecureEnvironment",
+      "topic": "EntraAuthentication",
+      "tags": [
+        "DP-300",
+        "ImplementSecureEnvironment",
+        "EntraAuthentication"
+      ],
+      "promptHtml": "Une équipe de sécurité souhaite que les utilisateurs Microsoft Entra se connectent à Azure SQL sans distribuer les mots de passe SQL. Que doit configurer un administrateur ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Administrateur Entra et utilisateurs de base de données mappés par identité"
+        },
+        {
+          "key": "B",
+          "label": "Une connexion SQL partagée stockée dans un fichier de configuration d’application"
+        },
+        {
+          "key": "C",
+          "label": "Une règle de pare-feu pour chaque utilisateur et un compte commun de propriétaire de base de données"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Administrateur Entra et utilisateurs de base de données mappés par identité",
+      "rationaleHtml": "L’authentification Microsoft Entra prend en charge l’accès à la base de données basée sur l’identité ; un administrateur Entra active la configuration et les utilisateurs peuvent être créés à partir des identités Entra.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/database/authentication-microsoft-entra-connect-to-azure-sql?view=azuresql\">authentification Microsoft Entra</a>",
+      "extraHtml": "Une connexion SQL partagée est une identité partagée basée sur un mot de passe qui affaiblit l’attribution. Les règles de pare-feu contrôlent l’accès au réseau, pas l’authentification utilisateur."
+    },
+    {
+      "id": "dp300-1f3019c0f85f",
+      "examSlug": "dp300",
+      "domain": "ImplementSecureEnvironment",
+      "topic": "ManagedIdentity",
+      "tags": [
+        "DP-300",
+        "ImplementSecureEnvironment",
+        "ManagedIdentity"
+      ],
+      "promptHtml": "Une identité d’application doit se connecter à la base de données Azure SQL sans stocker de secret client. Quelle approche d’authentification doit-elle utiliser ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Authentification SQL avec un mot de passe pivoté dans les paramètres de l’application"
+        },
+        {
+          "key": "B",
+          "label": "Une exception de pare-feu de base de données utilisant l’adresse IP sortante de l’application"
+        },
+        {
+          "key": "C",
+          "label": "Identité gérée Microsoft Entra"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Identité gérée Microsoft Entra",
+      "rationaleHtml": "Une identité gérée obtient des jetons Microsoft Entra sans que l’application gère les identifiants, et l’identité doit également être autorisée dans la base de données.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/database/authentication-aad-configure?view=azuresql\">configuration d’authentification Microsoft Entra</a>",
+      "extraHtml": "L’authentification SQL nécessite toujours une identification. Une exception de pare-feu autorise le trafic réseau mais n’authentifie ni n’autorise l’application."
+    },
+    {
+      "id": "dp300-9e56793abd59",
+      "examSlug": "dp300",
+      "domain": "ImplementSecureEnvironment",
+      "topic": "LeastPrivilege",
+      "tags": [
+        "DP-300",
+        "ImplementSecureEnvironment",
+        "LeastPrivilege"
+      ],
+      "promptHtml": "Un utilisateur de base de données devrait être autorisé à lire un schéma de reporting mais sans modifier les données ni accéder à d’autres schémas. Quelle est l’approche à privilège minimum ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Ajouter l’utilisateur à db_owner et se fier aux conventions de l’application"
+        },
+        {
+          "key": "B",
+          "label": "Accorder CONTROL sur la base de données pour éviter un refus accidentel"
+        },
+        {
+          "key": "C",
+          "label": "Accorder SELECT sur le schéma requis"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Accorder SELECT sur le schéma requis",
+      "rationaleHtml": "Accorder l’autorisation étroite au niveau sécurisé nécessaire suit le privilège minimal et évite des droits d’écriture ou d’administration non liés.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/sql/relational-databases/security/permissions-database-engine?view=sql-server-ver17\">Autorisations du moteur de base de données</a>",
+      "extraHtml": "db_owner accorde un contrôle large de la base de données. CONTROL est également plus large que l’accès en lecture seule et ne limite pas les permissions au schéma de rapport."
+    },
+    {
+      "id": "dp300-b34518e4dc61",
+      "examSlug": "dp300",
+      "domain": "ImplementSecureEnvironment",
+      "topic": "SecurityPrincipals",
+      "tags": [
+        "DP-300",
+        "ImplementSecureEnvironment",
+        "SecurityPrincipals"
+      ],
+      "promptHtml": "Un groupe Microsoft Entra a besoin d’un accès à la base de données, et les membres doivent hériter des permissions via le groupe plutôt que d’être provisionnés individuellement. Que doit faire l’administrateur ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Ajouter chaque membre à la liste des autorisations du pare-feu SQL Server"
+        },
+        {
+          "key": "B",
+          "label": "Créer un utilisateur de groupe Entra et accorder des autorisations à portée limitée"
+        },
+        {
+          "key": "C",
+          "label": "Créez une connexion SQL par membre et partagez chaque mot de passe avec le groupe"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Créer un utilisateur de groupe Entra et accorder des autorisations à portée limitée",
+      "rationaleHtml": "Un principal de base de données peut représenter un groupe Entra, permettant ainsi aux permissions d’appartenance au groupe et à la base de données de régir l’accès de manière centralisée.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/database/authentication-microsoft-entra-create-users-with-nonunique-names?view=azuresql\">Créer des utilisateurs Microsoft Entra</a>",
+      "extraHtml": "Les règles de pare-feu n’attribuent pas les permissions de base de données. Les identifiants SQL individuels dupliquent la gestion des identités et ne font pas du groupe Entra le principal de la base de données."
+    },
+    {
+      "id": "dp300-be99813a4562",
+      "examSlug": "dp300",
+      "domain": "ImplementSecureEnvironment",
+      "topic": "TroubleshootAuthorization",
+      "tags": [
+        "DP-300",
+        "ImplementSecureEnvironment",
+        "TroubleshootAuthorization"
+      ],
+      "promptHtml": "Une connexion à la base de données réussit mais une requête échoue avec une erreur d’autorisation sur une table. La connectivité réseau et l’authentification sont confirmées. Que doit-on vérifier en premier ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Vérifier les autorisations effectives sur l’objet et le schéma"
+        },
+        {
+          "key": "B",
+          "label": "Zone DNS privée du point de terminaison du sous-réseau uniquement"
+        },
+        {
+          "key": "C",
+          "label": "Mot de passe du compte de service SQL Server Agent"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Vérifier les autorisations effectives sur l’objet et le schéma",
+      "rationaleHtml": "Après l’authentification, l’autorisation évalue les permissions effectives du principal sur le garant demandé.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/sql/relational-databases/security/permissions-database-engine?view=sql-server-ver17\">Autorisations du moteur de base de données</a>",
+      "extraHtml": "Le DNS privé affecte la connectivité, pas l’autorisation d’objet d’une requête déjà authentifiée. Les identifiants de l’agent SQL Server ne sont pas liés à l’autorisation de requête de l’utilisateur."
+    },
+    {
+      "id": "dp300-c8fb1c4e2123",
+      "examSlug": "dp300",
+      "domain": "ImplementSecureEnvironment",
+      "topic": "TDE",
+      "tags": [
+        "DP-300",
+        "ImplementSecureEnvironment",
+        "TDE"
+      ],
+      "promptHtml": "Une équipe doit chiffrer les fichiers de base de données et les sauvegardes au repos sans modifier les requêtes de l’application. Que doit-elle activer pour Azure SQL Database ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Masquage dynamique des données sur toutes les colonnes"
+        },
+        {
+          "key": "B",
+          "label": "Sécurité au niveau de ligne pour chaque utilisateur de base de données"
+        },
+        {
+          "key": "C",
+          "label": "Chiffrement transparent des données"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Chiffrement transparent des données",
+      "rationaleHtml": "TDE chiffre les fichiers de base de données, les sauvegardes et les fichiers journaux des transactions au repos, de manière transparente pour les applications ; les nouvelles bases de données Azure SQL l’ont activé par défaut.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/database/transparent-data-encryption-tde-overview?view=azuresql\">Chiffrement transparent des données</a>",
+      "extraHtml": "Le masquage dynamique modifie la sortie des requêtes pour certains utilisateurs mais n’est pas un chiffrement de fichiers. La sécurité au niveau de ligne filtre les lignes et ne chiffre pas le stockage."
+    },
+    {
+      "id": "dp300-9441f154794b",
+      "examSlug": "dp300",
+      "domain": "ImplementSecureEnvironment",
+      "topic": "ObjectEncryption",
+      "tags": [
+        "DP-300",
+        "ImplementSecureEnvironment",
+        "ObjectEncryption"
+      ],
+      "promptHtml": "Une application SQL Server doit chiffrer les valeurs d’une colonne à l’aide de fonctions clés de base de données, sans chiffrer l’ensemble de la base de données ni masquer des valeurs au moteur. Quelle fonctionnalité convient ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Chiffrement transparent des données pour les fichiers de base de données"
+        },
+        {
+          "key": "B",
+          "label": "Chiffrement au niveau colonne avec clés SQL Server"
+        },
+        {
+          "key": "C",
+          "label": "Masquage dynamique des données pour la sortie des requêtes"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Chiffrement au niveau colonne avec clés SQL Server",
+      "rationaleHtml": "Les fonctions et clés de chiffrement SQL Server peuvent chiffrer certaines valeurs au niveau de la colonne ou de l’objet, avec une gestion des clés et des modifications d’application requises.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/sql/relational-databases/security/encryption/encrypt-a-column-of-data?view=sql-server-ver17\">Chiffrer une colonne de données</a>",
+      "extraHtml": "TDE protège les fichiers de base de données mais le moteur détecte les valeurs. Les changements de masquage dynamique affichaient les résultats et ne sont pas un chiffrement cryptographique."
+    },
+    {
+      "id": "dp300-c5fcf3b9c1eb",
+      "examSlug": "dp300",
+      "domain": "ImplementSecureEnvironment",
+      "topic": "AlwaysEncrypted",
+      "tags": [
+        "DP-300",
+        "ImplementSecureEnvironment",
+        "AlwaysEncrypted"
+      ],
+      "promptHtml": "Un administrateur de base de données ne doit pas pouvoir consulter les valeurs sensibles d’un client, même lorsqu’il interroge directement la base de données. Quelle fonctionnalité assure le mieux la séparation des tâches ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Masquage dynamique des données avec une large subvention UNMASK aux administrateurs"
+        },
+        {
+          "key": "B",
+          "label": "Chiffrement transparent des données à l’aide d’une clé gérée par le service"
+        },
+        {
+          "key": "C",
+          "label": "Toujours chiffré avec des clés conservées dans une application cliente de confiance"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Toujours chiffré avec des clés conservées dans une application cliente de confiance",
+      "rationaleHtml": "Always Encrypted chiffre chiffre les valeurs sensibles dans le client afin que le moteur de base de données ne reçoive pas les clés en clair ni les valeurs des colonnes protégées.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/sql/relational-databases/security/encryption/always-encrypted-database-engine?view=sql-server-ver17\">Toujours chiffré</a>",
+      "extraHtml": "TDE protège les fichiers au repos mais le moteur voit le texte brut lors des requêtes. Le masquage dynamique est un filtrage de présentation et les utilisateurs privilégiés peuvent le contourner."
+    },
+    {
+      "id": "dp300-a132438e207e",
+      "examSlug": "dp300",
+      "domain": "ImplementSecureEnvironment",
+      "topic": "SecureEnclaves",
+      "tags": [
+        "DP-300",
+        "ImplementSecureEnvironment",
+        "SecureEnclaves"
+      ],
+      "promptHtml": "Une colonne protégée doit supporter des calculs plus riches tandis que le texte brut reste caché pour le moteur de base de données. Quelle option Always Encrypted doit être évaluée ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Toujours chiffré avec des enclaves sécurisées"
+        },
+        {
+          "key": "B",
+          "label": "Masquage dynamique des données avec une fonction personnalisée"
+        },
+        {
+          "key": "C",
+          "label": "TDE avec clé gérée par le client"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Toujours chiffré avec des enclaves sécurisées",
+      "rationaleHtml": "Les enclaves sécurisées prolongent les opérations Always Encrypted en traitant les calculs pris en charge sur des données chiffrées à l’intérieur d’une enclave protégée.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/sql/relational-databases/security/encryption/always-encrypted-enclaves?view=sql-server-ver17\">Toujours chiffré avec enclaves sécurisées</a>",
+      "extraHtml": "Le masquage dynamique ne chiffre pas les valeurs stockées ni ne protège contre le moteur. Le TDE protège les données au repos mais pas l’accès en texte clair par le moteur."
+    },
+    {
+      "id": "dp300-997930613a57",
+      "examSlug": "dp300",
+      "domain": "ImplementSecureEnvironment",
+      "topic": "PrivateLink",
+      "tags": [
+        "DP-300",
+        "ImplementSecureEnvironment",
+        "PrivateLink"
+      ],
+      "promptHtml": "Une base de données doit accepter uniquement les connexions provenant d’un réseau privé, et l’accès public à Internet doit être supprimé. Quel design de réseau répond le mieux à cette exigence ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Ajouter une règle de pare-feu serveur large et exiger TLS auprès des clients"
+        },
+        {
+          "key": "B",
+          "label": "Terminaison privé avec accès public désactivé"
+        },
+        {
+          "key": "C",
+          "label": "Activez l’audit de base de données et conservez les journaux pendant un an"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Terminaison privé avec accès public désactivé",
+      "rationaleHtml": "Un point de terminaison privé fournit une connectivité privée au service Azure SQL ; désactiver l’accès au réseau public empêche les connexions via le point de terminaison public.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/database/private-endpoint-overview?view=azuresql\">Points de terminaison privés</a>",
+      "extraHtml": "Une règle de pare-feu expose toujours un endpoint public à des adresses source sélectionnées. L’audit enregistre l’activité mais ne contrôle pas le chemin réseau."
+    },
+    {
+      "id": "dp300-ecc31fbffc94",
+      "examSlug": "dp300",
+      "domain": "ImplementSecureEnvironment",
+      "topic": "ServiceEndpoints",
+      "tags": [
+        "DP-300",
+        "ImplementSecureEnvironment",
+        "ServiceEndpoints"
+      ],
+      "promptHtml": "Un sous-réseau dans un réseau virtuel doit se connecter à la base de données Azure SQL sans attribuer à la ressource SQL une adresse IP privée. Qu’est-ce qui doit être configuré ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Activez Microsoft.SQL sur le sous-réseau, puis ajoutez une règle de réseau virtuel SQL Server"
+        },
+        {
+          "key": "B",
+          "label": "Créer un point de terminaison privé et désactiver l’accès au réseau public"
+        },
+        {
+          "key": "C",
+          "label": "Ajouter une règle de pare-feu public pour chaque adresse IP client"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Activez Microsoft.SQL sur le sous-réseau, puis ajoutez une règle de réseau virtuel SQL Server",
+      "rationaleHtml": "Le point de terminaison du service identifie le sous-réseau vers Azure SQL, et la règle du réseau virtuel du serveur permet à ce sous-réseau de se connecter via le backbone Azure.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/database/vnet-service-endpoint-rule-overview?view=azuresql\">Points de terminaison et règles de réseau virtuel</a>",
+      "extraHtml": "Un point de terminaison de service n’attribue pas d’adresse IP privée à la ressource SQL ni ne désactive son point de terminaison public. Un point de terminaison privé fournit une connectivité IP privée, tandis qu’une règle de pare-feu public filtre les adresses IP des clients."
+    },
+    {
+      "id": "dp300-331f75d9c22b",
+      "examSlug": "dp300",
+      "domain": "ImplementSecureEnvironment",
+      "topic": "Firewall",
+      "tags": [
+        "DP-300",
+        "ImplementSecureEnvironment",
+        "Firewall"
+      ],
+      "promptHtml": "Un client doit se connecter à Azure SQL via son endpoint public, mais uniquement depuis une IP d’éjection d’entreprise connue. Qu’est-ce qui doit être configuré ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Un rôle de base de données qui accorde au client la permission CONNECT"
+        },
+        {
+          "key": "B",
+          "label": "Règle du pare-feu pour la plage d’IP d’éjection d’entreprise"
+        },
+        {
+          "key": "C",
+          "label": "Un prédicat de sécurité au niveau ligne sur l’adresse IP du client"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Règle du pare-feu pour la plage d’IP d’éjection d’entreprise",
+      "rationaleHtml": "Les règles de pare-feu Azure SQL contrôlent quelles adresses IP clients peuvent atteindre le point de terminaison public du service.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/database/firewall-configure?view=azuresql\">Configurer les règles du pare-feu</a>",
+      "extraHtml": "Les permissions de base de données sont évaluées après l’accès au réseau. La sécurité au niveau ligne filtre les lignes et n’est pas un pare-feu IP."
+    },
+    {
+      "id": "dp300-e76ec0c2e8d9",
+      "examSlug": "dp300",
+      "domain": "ImplementSecureEnvironment",
+      "topic": "Auditing",
+      "tags": [
+        "DP-300",
+        "ImplementSecureEnvironment",
+        "Auditing"
+      ],
+      "promptHtml": "Un audit nécessite des enregistrements immuables des événements de base de données pour examen en dehors de la base de données. Quelle fonctionnalité Azure SQL doit être configurée ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Auditage Azure SQL vers Blob Storage avec une politique d’immutabilité"
+        },
+        {
+          "key": "B",
+          "label": "Magasin de requêtes avec un intervalle de capture court"
+        },
+        {
+          "key": "C",
+          "label": "Masquage dynamique des données avec colonnes d’audit"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Auditage Azure SQL vers Blob Storage avec une politique d’immutabilité",
+      "rationaleHtml": "L’audit Azure SQL enregistre les événements de la base de données en dehors de la base de données. Configurez une politique d’immutabilité sur le conteneur Blob Storage de destination pour protéger les journaux d’audit contre toute modification ou suppression pendant la période de conservation requise ; l’audit seul ne garantit pas l’immutabilité.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/database/auditing-overview?view=azuresql\">Auditing for Azure SQL</a>",
+      "extraHtml": "Le magasin de requêtes capture les statistiques de performance des requêtes et d’exécution, et non une trace d’audit de sécurité. Le masquage modifiait les données affichées plutôt que d’enregistrer les événements d’accès."
+    },
+    {
+      "id": "dp300-58027e8d44e5",
+      "examSlug": "dp300",
+      "domain": "ImplementSecureEnvironment",
+      "topic": "DataClassification",
+      "tags": [
+        "DP-300",
+        "ImplementSecureEnvironment",
+        "DataClassification"
+      ],
+      "promptHtml": "Une équipe de conformité souhaite identifier les colonnes sensibles et appliquer des classifications pouvant être examinées et utilisées pour soutenir les politiques de protection. Que doivent-ils configurer ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Appliquez des étiquettes de classification des données sensibles"
+        },
+        {
+          "key": "B",
+          "label": "Une alerte SQL Agent pour chaque instruction SELECT"
+        },
+        {
+          "key": "C",
+          "label": "Un index de colonne stocké en grappes sur chaque table"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Appliquez des étiquettes de classification des données sensibles",
+      "rationaleHtml": "La découverte et la classification des données Azure SQL aident à identifier, étiqueter et rapporter les données sensibles dans les colonnes de la base de données.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/database/data-discovery-and-classification-overview?view=azuresql\">Découverte et classification des données</a>",
+      "extraHtml": "Une alerte d’agent n’est pas un système de classification et n’est pas disponible dans la base de données SQL. Les index Columnstore optimisent le stockage analytique, pas l’étiquetage de sensibilité."
+    },
+    {
+      "id": "dp300-e235e8b00ca3",
+      "examSlug": "dp300",
+      "domain": "ImplementSecureEnvironment",
+      "topic": "DynamicMasking",
+      "tags": [
+        "DP-300",
+        "ImplementSecureEnvironment",
+        "DynamicMasking"
+      ],
+      "promptHtml": "Le personnel de support ne peut consulter une colonne qu’en forme masquée, tandis que les utilisateurs autorisés conservent les valeurs normales. Quelle fonctionnalité fournit ce comportement de présentation ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Masquage dynamique des données"
+        },
+        {
+          "key": "B",
+          "label": "Toujours chiffré avec des clés détenues par le client"
+        },
+        {
+          "key": "C",
+          "label": "TDE configuré avec une clé de chiffrement de base de données"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Masquage dynamique des données",
+      "rationaleHtml": "Le masquage dynamique des données peut masquer certaines valeurs dans les résultats des requêtes pour les utilisateurs sans autorisation de DÉMASQUE ; il ne modifie pas les données stockées.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/database/dynamic-data-masking-overview?view=azuresql\">Masquage dynamique des données</a>",
+      "extraHtml": "Always Encrypted protège les données de manière cryptographique et a des exigences client/clé. Le TDE chiffre le stockage, pas la valeur affichée à un utilisateur."
+    },
+    {
+      "id": "dp300-4074a7746a73",
+      "examSlug": "dp300",
+      "domain": "ImplementSecureEnvironment",
+      "topic": "RowLevelSecurity",
+      "tags": [
+        "DP-300",
+        "ImplementSecureEnvironment",
+        "RowLevelSecurity"
+      ],
+      "promptHtml": "Une application doit s’assurer que chaque locataire ne peut interroger que les lignes portant son identifiant de locataire, même si une requête omet un filtre locataire. Quel contrôle de base de données doit être utilisé ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Une règle de pare-feu de base de données pour l’adresse client de chaque locataire"
+        },
+        {
+          "key": "B",
+          "label": "Un masque de données dynamique sur la colonne d’identifiant de locataire"
+        },
+        {
+          "key": "C",
+          "label": "Prédicat de sécurité au niveau ligne sur l’identité du locataire"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Prédicat de sécurité au niveau ligne sur l’identité du locataire",
+      "rationaleHtml": "La sécurité au niveau ligne applique un prédicat au filtrage des lignes retournées ou modifiées selon le contexte d’exécution.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/sql/relational-databases/security/row-level-security?view=sql-server-ver17\">Sécurité au niveau de ligne</a>",
+      "extraHtml": "Les pare-feux filtrent les connexions réseau, pas les lignes. Le masquage masque les valeurs mais n’empêche pas l’accès aux lignes d’un autre locataire."
+    },
+    {
+      "id": "dp300-e4db4544b572",
+      "examSlug": "dp300",
+      "domain": "ImplementSecureEnvironment",
+      "topic": "Ledger",
+      "tags": [
+        "DP-300",
+        "ImplementSecureEnvironment",
+        "Ledger"
+      ],
+      "promptHtml": "Une base de données financière a besoin de documents évidibles à la manipulation afin que les enquêteurs puissent vérifier que les données du registre n’ont pas été modifiées. Quelle caractéristique devraient-ils évaluer ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Azure SQL Ledger"
+        },
+        {
+          "key": "B",
+          "label": "Suivi des modifications avec une période de conservation de nettoyage"
+        },
+        {
+          "key": "C",
+          "label": "Magasin de requêtes avec le forment de plan désactivé"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Azure SQL Ledger",
+      "rationaleHtml": "Ledger offre des capacités de falsification pour les données de base de données et supporte la vérification via des résumés cryptographiques.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/database/ledger-overview?view=azuresql\">Azure SQL Ledger</a>",
+      "extraHtml": "Enregistrements de suivi des modifications modifiés pour la synchronisation et n’est pas détectable de manipulation. Le magasin de requêtes est dédié à l’historique des performances des requêtes."
+    },
+    {
+      "id": "dp300-608bfd200b77",
+      "examSlug": "dp300",
+      "domain": "ImplementSecureEnvironment",
+      "topic": "ChangeTracking",
+      "tags": [
+        "DP-300",
+        "ImplementSecureEnvironment",
+        "ChangeTracking"
+      ],
+      "promptHtml": "Une application doit identifier quelles lignes ont changé depuis sa dernière synchronisation et traiter ces changements sans lire l’intégralité du tableau. Quelle fonctionnalité convient ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Audit de bases de données"
+        },
+        {
+          "key": "B",
+          "label": "Masquage dynamique des données"
+        },
+        {
+          "key": "C",
+          "label": "Suivi des changements"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Suivi des changements",
+      "rationaleHtml": "Les enregistrements de suivi des changements modifiés par les lignes et fournit un mécanisme léger permettant aux applications de synchroniser les modifications ; il ne stocke pas les versions historiques complètes des lignes.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/sql/relational-databases/track-changes/about-change-data-capture-sql-server?view=sql-server-ver17\">Suivre les modifications des données</a>",
+      "extraHtml": "Audit des événements pour révision. Le masquage masque les valeurs retournées ; aucun des deux n’est conçu pour énumérer les lignes modifiées pour synchronisation."
+    },
+    {
+      "id": "dp300-c3ab1f536565",
+      "examSlug": "dp300",
+      "domain": "ImplementSecureEnvironment",
+      "topic": "Authentication",
+      "tags": [
+        "DP-300",
+        "ImplementSecureEnvironment",
+        "Authentication"
+      ],
+      "promptHtml": "Une instance SQL Server privée utilise l’authentification intégrée à Windows, et un plan de migration doit préserver l’accès basé sur l’identité. Que doit être évalué pour le déploiement Azure ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Règles de pare-feu du serveur Azure SQL Database comme remplacement de l’authentification"
+        },
+        {
+          "key": "B",
+          "label": "Une connexion SQL commune mappée à chaque groupe Windows"
+        },
+        {
+          "key": "C",
+          "label": "Authentification Microsoft Entra pour la plateforme cible"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Authentification Microsoft Entra pour la plateforme cible",
+      "rationaleHtml": "Les options d’authentification varient selon le modèle de déploiement Azure SQL ; évaluez la configuration Entra prise en charge pour la cible plutôt que de supposer que l’authentification Windows locale est transférée sans modification.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/database/authentication-microsoft-entra-connect-to-azure-sql?view=azuresql\">authentification Microsoft Entra</a>",
+      "extraHtml": "Les règles de pare-feu fournissent un filtrage réseau, pas l’authentification utilisateur. Une connexion partagée supprime l’attribution d’identité individuelle et n’est pas équivalente à l’authentification intégrée."
+    },
+    {
+      "id": "dp300-dcddb74feb9d",
+      "examSlug": "dp300",
+      "domain": "ImplementSecureEnvironment",
+      "topic": "CustomerManagedKeys",
+      "tags": [
+        "DP-300",
+        "ImplementSecureEnvironment",
+        "CustomerManagedKeys"
+      ],
+      "promptHtml": "Une équipe de sécurité souhaite que les clés de base de données soient protégées par une clé contrôlée par le client dans Azure Key Vault. Quel modèle de chiffrement doit être évalué pour les données Azure SQL au repos ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Masquage dynamique des données avec une fonction de masque personnalisée"
+        },
+        {
+          "key": "B",
+          "label": "Sécurité au niveau ligne avec un prédicat de groupe Entra"
+        },
+        {
+          "key": "C",
+          "label": "TDE avec clé gérée par le client"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "TDE avec clé gérée par le client",
+      "rationaleHtml": "TDE peut utiliser une clé gérée par le client pour le protecteur de chiffrement de base de données, permettant ainsi le contrôle du cycle de vie de la clé dans la configuration supportée.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/database/transparent-data-encryption-byok-overview?view=azuresql\">Clés TDE gérées par le client</a>",
+      "extraHtml": "Les modifications de masquage affichent les valeurs et les lignes filtrent la sécurité au niveau de ligne ; aucun des deux ne fournit des clés de chiffrement contrôlées par le client pour les fichiers de base de données."
+    },
+    {
+      "id": "dp300-e97268f7e251",
+      "examSlug": "dp300",
+      "domain": "ImplementSecureEnvironment",
+      "topic": "LeastPrivilege",
+      "tags": [
+        "DP-300",
+        "ImplementSecureEnvironment",
+        "LeastPrivilege"
+      ],
+      "promptHtml": "Un propriétaire de base de données doit accorder à un développeur l’autorisation de créer des tables dans un seul schéma sans modifier la configuration du serveur. Quelle subvention est appropriéement définie ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Accorder MODIFIER TOUTE BASE DE DONNÉES au niveau du serveur logique"
+        },
+        {
+          "key": "B",
+          "label": "Accorder CREATE TABLE et schéma avec schéma à portée ALTER"
+        },
+        {
+          "key": "C",
+          "label": "Ajouter le développeur au rôle db_owner"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Accorder CREATE TABLE et schéma avec schéma à portée ALTER",
+      "rationaleHtml": "Utilisez les permissions minimales de base de données et de schéma nécessaires pour la tâche du développeur plutôt que des droits de propriété étendus ou des droits au niveau serveur.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/sql/relational-databases/security/permissions-database-engine?view=sql-server-ver17\">Autorisations du moteur de base de données</a>",
+      "extraHtml": "Les permissions et db_owner à l’échelle du serveur dépassent la portée indiquée. Les concessions de bases de données et de schémas peuvent limiter le développeur aux objets requis."
+    },
+    {
+      "id": "dp300-76c201de80e5",
+      "examSlug": "dp300",
+      "domain": "MonitorConfigureOptimizeDatabaseResources",
+      "topic": "QueryStore",
+      "tags": [
+        "DP-300",
+        "MonitorConfigureOptimizeDatabaseResources",
+        "QueryStore"
+      ],
+      "promptHtml": "La latence d’une requête a augmenté après une version. L’équipe a besoin de plans historiques et de statistiques d’exécution pour comparer avant et après le changement. Quelle fonctionnalité devraient-ils utiliser ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Diagnostics du pare-feu de base de données"
+        },
+        {
+          "key": "B",
+          "label": "Rétention de sauvegarde à long terme"
+        },
+        {
+          "key": "C",
+          "label": "Magasin de requêtes"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Magasin de requêtes",
+      "rationaleHtml": "Le magasin de requêtes conserve l’historique des statistiques de requêtes, de plans et d’exécution qui peut aider à identifier les changements et régressions du plan au fil du temps.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/database/query-store-performance-impact?view=azuresql\">Magasin de requêtes</a>",
+      "extraHtml": "Les diagnostics du pare-feu concernent l’accès à la connexion, tandis que la conservation des sauvegardes prend en charge la restauration. Aucun des deux ne suit l’historique des plans de requête pour l’analyse des performances."
+    },
+    {
+      "id": "dp300-e8ac74b416dd",
+      "examSlug": "dp300",
+      "domain": "MonitorConfigureOptimizeDatabaseResources",
+      "topic": "QueryStore",
+      "tags": [
+        "DP-300",
+        "MonitorConfigureOptimizeDatabaseResources",
+        "QueryStore"
+      ],
+      "promptHtml": "Une requête en production a régressé après un changement de plan. Le plan précédent est connu pour ses bons résultats, et l’équipe souhaite stabiliser l’exécution pendant l’enquête. Quelle action Query Store est appropriée ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Force le plan reconnu comme bon à passer par le magasin de requêtes"
+        },
+        {
+          "key": "B",
+          "label": "Effacez toutes les données du magasin de requêtes et attendez un nouveau plan"
+        },
+        {
+          "key": "C",
+          "label": "Désactiver l’audit de base de données pour réduire la compilation des plans"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Force le plan reconnu comme bon à passer par le magasin de requêtes",
+      "rationaleHtml": "Le forcing de plan Query Store peut orienter l’optimiseur vers un plan précédemment capturé pendant que la régression est étudiée.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/database/query-store-hints?view=azuresql\">Indices du magasin de requêtes et renforcement du plan</a>",
+      "extraHtml": "Effacer les données supprime l’historique de diagnostic. L’audit ne contrôle pas les plans de requête, et le désactiver ne traiterait pas la régression."
+    },
+    {
+      "id": "dp300-e5074cd4d0f2",
+      "examSlug": "dp300",
+      "domain": "MonitorConfigureOptimizeDatabaseResources",
+      "topic": "Blocking",
+      "tags": [
+        "DP-300",
+        "MonitorConfigureOptimizeDatabaseResources",
+        "Blocking"
+      ],
+      "promptHtml": "Un DBA voit de nombreuses sessions en attente de verrouillage et les utilisateurs signalent des transactions bloquées. Quelle première action aide à identifier la chaîne de blocage ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Reconstruisez chaque index tant que les sessions restent bloquées"
+        },
+        {
+          "key": "B",
+          "label": "Inspecter les requêtes actives et les ID de session bloquant"
+        },
+        {
+          "key": "C",
+          "label": "Augmenter immédiatement le stockage maximal de la base de données"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Inspecter les requêtes actives et les ID de session bloquant",
+      "rationaleHtml": "Identifiez les sessions bloquées et bloquantes ainsi que la ressource impliquée avant de sélectionner une action corrective telle que la résolution d’une transaction en cours.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/sql/relational-databases/performance/monitor-and-troubleshoot-blocking?view=sql-server-ver17\">Surveiller et dépanner le blocage</a>",
+      "extraHtml": "Les reconstructions d’index aveugles peuvent augmenter la charge et aggraver la contention. La capacité de stockage ne résout pas les attentes de verrouillage."
+    },
+    {
+      "id": "dp300-8ff0f97135be",
+      "examSlug": "dp300",
+      "domain": "MonitorConfigureOptimizeDatabaseResources",
+      "topic": "DMVs",
+      "tags": [
+        "DP-300",
+        "MonitorConfigureOptimizeDatabaseResources",
+        "DMVs"
+      ],
+      "promptHtml": "Une base de données affiche un CPU élevé et le DBA souhaite une vue ponctuelle des requêtes, des attentes et de l’utilisation des ressources du moteur. Quelle source d’information est la plus appropriée ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Un journal de connexion Microsoft Entra uniquement"
+        },
+        {
+          "key": "B",
+          "label": "Un rapport de sauvegarde à long terme"
+        },
+        {
+          "key": "C",
+          "label": "DMV SQL Server"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "DMV SQL Server",
+      "rationaleHtml": "Les DMV exposent l’état actuel et historique du moteur utile pour enquêter sur les requêtes, les attentes, la mémoire et d’autres symptômes de performance.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/sql/relational-databases/system-dynamic-management-views/system-dynamic-management-views?view=sql-server-ver17\">Vues de gestion dynamiques</a>",
+      "extraHtml": "Les journaux d’identité se concentrent sur les événements d’authentification, et les rapports de sauvegarde suivent les artefacts de récupération, et non l’état de performance du moteur."
+    },
+    {
+      "id": "dp300-17077d4f7f46",
+      "examSlug": "dp300",
+      "domain": "MonitorConfigureOptimizeDatabaseResources",
+      "topic": "ExtendedEvents",
+      "tags": [
+        "DP-300",
+        "MonitorConfigureOptimizeDatabaseResources",
+        "ExtendedEvents"
+      ],
+      "promptHtml": "Une équipe a besoin de données détaillées d’événements pour un blocage SQL Server reproductible et souhaite filtrer les événements capturés au niveau du moteur. Que doit-elle configurer ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Une règle de pare-feu de base de données avec une plage IP plus longue"
+        },
+        {
+          "key": "B",
+          "label": "Événements étendus avec filtres ciblés"
+        },
+        {
+          "key": "C",
+          "label": "Masquage dynamique des données sur les tables concernées"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Événements étendus avec filtres ciblés",
+      "rationaleHtml": "Extended Events fournit une infrastructure d’événements légère pour capturer et filtrer l’activité du moteur telle que les deadlocks.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/sql/relational-databases/extended-events/extended-events?view=sql-server-ver17\">Événements étendus</a>",
+      "extraHtml": "Un pare-feu contrôle la connectivité et le masquage des changements, la présentation des données ; aucun des deux ne capture les détails des événements du moteur SQL."
+    },
+    {
+      "id": "dp300-71b829f1875c",
+      "examSlug": "dp300",
+      "domain": "MonitorConfigureOptimizeDatabaseResources",
+      "topic": "PerformanceBaseline",
+      "tags": [
+        "DP-300",
+        "MonitorConfigureOptimizeDatabaseResources",
+        "PerformanceBaseline"
+      ],
+      "promptHtml": "Une équipe a besoin d’une base de référence avant de modifier les index. Quelle pratique offre une comparaison utile pour la consommation de ressources et le comportement des requêtes ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Enregistrer une seule fois la taille de stockage provisionnée de la base de données"
+        },
+        {
+          "key": "B",
+          "label": "Reconstruisez chaque index avant de prendre des mesures"
+        },
+        {
+          "key": "C",
+          "label": "Capturer les métriques de charge de travail pendant les opérations normales"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Capturer les métriques de charge de travail pendant les opérations normales",
+      "rationaleHtml": "Une référence doit refléter des schémas et des indicateurs représentatifs de charge de travail afin que les mesures ultérieures puissent distinguer le changement significatif de la variation normale.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/database/monitoring-tuning-index?view=azuresql\">Surveiller et ajuster Azure SQL</a>",
+      "extraHtml": "La taille du stockage seule ne mesure pas le processeur, les entrées (IO), les attentes ou la latence des requêtes. Changer d’index en premier contamine la base de comparaison."
+    },
+    {
+      "id": "dp300-7f1d76c4f0db",
+      "examSlug": "dp300",
+      "domain": "MonitorConfigureOptimizeDatabaseResources",
+      "topic": "AzureMonitor",
+      "tags": [
+        "DP-300",
+        "MonitorConfigureOptimizeDatabaseResources",
+        "AzureMonitor"
+      ],
+      "promptHtml": "Un opérateur souhaite que les métriques Azure SQL et les journaux de diagnostic soient acheminés vers un espace de travail central pour les alertes et l’analyse inter-ressources. Que devraient-ils configurer ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Nettoyage de l’historique de l’agent SQL Server sur chaque base de données"
+        },
+        {
+          "key": "B",
+          "label": "Paramètres de diagnostic et alertes d’Azure Monitor"
+        },
+        {
+          "key": "C",
+          "label": "Une restauration ponctuelle vers une réplique de surveillance"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Paramètres de diagnostic et alertes d’Azure Monitor",
+      "rationaleHtml": "Les paramètres de diagnostic redirigent les journaux et métriques des ressources supportés vers des destinations telles que Log Analytics, tandis que les alertes Azure Monitor évaluent les signaux en fonction des conditions.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/azure-monitor/essentials/diagnostic-settings\">Paramètres de diagnostic Azure Monitor</a>",
+      "extraHtml": "L’historique de l’agent est une métadonnée d’exécution de tâches et n’est pas un pipeline central de télémétrie Azure sous les ressources. La restauration crée une copie de récupération, pas une surveillance."
+    },
+    {
+      "id": "dp300-eb28f3d3ceba",
+      "examSlug": "dp300",
+      "domain": "MonitorConfigureOptimizeDatabaseResources",
+      "topic": "DatabaseWatcher",
+      "tags": [
+        "DP-300",
+        "MonitorConfigureOptimizeDatabaseResources",
+        "DatabaseWatcher"
+      ],
+      "promptHtml": "Une équipe souhaite qu’un seul service de surveillance collecte la télémétrie SQL entre les abonnements et visualise l’état de santé de manière centralisée. Quel outil doit-elle évaluer ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Azure Database Migration Service"
+        },
+        {
+          "key": "B",
+          "label": "Database watcher for Azure SQL"
+        },
+        {
+          "key": "C",
+          "label": "Groupes de basculement Azure SQL"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Database watcher for Azure SQL",
+      "rationaleHtml": "Database Watcher est une solution de surveillance qui collecte une télémétrie Azure SQL détaillée et la présente dans une expérience de surveillance centralisée.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/database-watcher-overview?view=azuresql\">Aperçu du surveillant de base de données</a>",
+      "extraHtml": "Le service de migration déplace les bases de données et les groupes de basculement assurent la continuité. Le service de surveillance SQL centralisé dédié ne l’est pas non plus."
+    },
+    {
+      "id": "dp300-db37f2b1bdba",
+      "examSlug": "dp300",
+      "domain": "MonitorConfigureOptimizeDatabaseResources",
+      "topic": "ExecutionPlans",
+      "tags": [
+        "DP-300",
+        "MonitorConfigureOptimizeDatabaseResources",
+        "ExecutionPlans"
+      ],
+      "promptHtml": "Le plan d’exécution réel d’une requête à forte intensité CPU montre des analyses répétées sur un prédicat sélectif. Que doit le DBA examiner ensuite ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Étudier une réécriture d’index ou de requête pour réduire les lignes analysées"
+        },
+        {
+          "key": "B",
+          "label": "Est-ce que la rétention des sauvegardes de base de données doit être raccourcie"
+        },
+        {
+          "key": "C",
+          "label": "Savoir si une règle de pare-feu de base de données peut mettre en cache les résultats de la requête"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Étudier une réécriture d’index ou de requête pour réduire les lignes analysées",
+      "rationaleHtml": "Les plans d’exécution affichent les méthodes d’accès et les opérateurs ; un prédicat sélectif avec des scans peut indiquer une opportunité en forme d’index ou de requête, qui doit être testée face à l’impact sur la charge de travail.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/sql/relational-databases/performance/display-an-actual-execution-plan?view=sql-server-ver17\">Plans d’exécution réels</a>",
+      "extraHtml": "La rétention de sauvegarde ne règle pas l’exécution des requêtes. Les règles de pare-feu assurent le contrôle d’accès et ne mettent pas en cache les résultats des requêtes."
+    },
+    {
+      "id": "dp300-bebfdcd1273a",
+      "examSlug": "dp300",
+      "domain": "MonitorConfigureOptimizeDatabaseResources",
+      "topic": "QueryTuning",
+      "tags": [
+        "DP-300",
+        "MonitorConfigureOptimizeDatabaseResources",
+        "QueryTuning"
+      ],
+      "promptHtml": "Une requête fonctionne mal parce qu’un prédicat applique une fonction à une colonne indexée, empêchant ainsi une recherche efficace. Quel changement doit être évalué en premier ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Réécrivez le prédicat en tant qu’expression SARGable"
+        },
+        {
+          "key": "B",
+          "label": "Augmenter la fréquence des sauvegardes du journal transactionnel"
+        },
+        {
+          "key": "C",
+          "label": "Activer le masquage dynamique des données sur la colonne de prédicat"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Réécrivez le prédicat en tant qu’expression SARGable",
+      "rationaleHtml": "Un prédicat SARGable peut permettre à l’optimiseur d’utiliser une recherche d’index plutôt que d’appliquer une fonction à chaque ligne, sous réserve de la requête et de la distribution des données.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/sql/relational-databases/sql-server-index-design-guide?view=sql-server-ver17\">Guide de conception d’index SQL Server</a>",
+      "extraHtml": "La fréquence de sauvegarde et le masquage ne modifient pas l’évaluation des prédicats ni les chemins d’accès. Validez la réécriture avec des plans réels et des données représentatives."
+    },
+    {
+      "id": "dp300-5764002bab8f",
+      "examSlug": "dp300",
+      "domain": "MonitorConfigureOptimizeDatabaseResources",
+      "topic": "AutomaticTuning",
+      "tags": [
+        "DP-300",
+        "MonitorConfigureOptimizeDatabaseResources",
+        "AutomaticTuning"
+      ],
+      "promptHtml": "Un conseiller Azure SQL Database recommande un index. L’administrateur souhaite que les modifications soient appliquées automatiquement et annulées si les performances se détériorent. Qu’est-ce qui doit être activé ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Gestionnaire de ressources avec un nouveau groupe de charge de travail"
+        },
+        {
+          "key": "B",
+          "label": "Réglage automatique Azure SQL"
+        },
+        {
+          "key": "C",
+          "label": "Audit de base de données avec journalisation au niveau de l’instruction"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Réglage automatique Azure SQL",
+      "rationaleHtml": "L’ajustement automatique Azure SQL peut appliquer les actions d’ajustement prises en charge et surveiller les résultats, annulant les modifications lorsque sa validation indique une régression.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/database/automatic-tuning-enable?view=azuresql\">Réglage automatique</a>",
+      "extraHtml": "Resource Governor classe et contraint les charges de travail sur les plateformes supportées, et non l’application de recommandation d’index. Audit des événements enregistrés plutôt que de l’ajustement."
+    },
+    {
+      "id": "dp300-53b7a0ae4ebd",
+      "examSlug": "dp300",
+      "domain": "MonitorConfigureOptimizeDatabaseResources",
+      "topic": "AutomaticPlanCorrection",
+      "tags": [
+        "DP-300",
+        "MonitorConfigureOptimizeDatabaseResources",
+        "AutomaticPlanCorrection"
+      ],
+      "promptHtml": "L’optimiseur choisit à plusieurs reprises un plan médiocre pour une requête sensible aux paramètres. Quelle fonctionnalité de base de données peut automatiquement forcer un dernier plan bon connu dans Azure SQL Database ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Correction automatique du plan"
+        },
+        {
+          "key": "B",
+          "label": "Sécurité au niveau de ligne"
+        },
+        {
+          "key": "C",
+          "label": "Rétention de sauvegarde à long terme"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Correction automatique du plan",
+      "rationaleHtml": "La correction automatique de plan utilise les informations du magasin de requêtes pour détecter certaines régressions et peut forcer un plan en dernier état de fonctionnement connu.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/database/automatic-tuning-enable?view=azuresql\">Correction automatique du plan</a>",
+      "extraHtml": "La sécurité au niveau de ligne filtre les lignes selon la politique. La rétention de sauvegarde est un réglage de restauration et n’influence pas la sélection du plan."
+    },
+    {
+      "id": "dp300-3a55f80f13aa",
+      "examSlug": "dp300",
+      "domain": "MonitorConfigureOptimizeDatabaseResources",
+      "topic": "IndexMaintenance",
+      "tags": [
+        "DP-300",
+        "MonitorConfigureOptimizeDatabaseResources",
+        "IndexMaintenance"
+      ],
+      "promptHtml": "Un DBA planifie une maintenance régulière de l’index mais doit éviter des reconstructions inutiles pour chaque table. Quelle contribution doit guider la décision de maintenance ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Si la table possède une clé primaire, quelle que soit sa taille ou son utilisation"
+        },
+        {
+          "key": "B",
+          "label": "L’horodatage de sauvegarde la plus récente uniquement de la base de données"
+        },
+        {
+          "key": "C",
+          "label": "Utiliser les preuves de taille d’index, de fragmentation et de charge de travail"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Utiliser les preuves de taille d’index, de fragmentation et de charge de travail",
+      "rationaleHtml": "La maintenance de l’index doit être basée sur la charge de travail et les preuves ; les reconstructions globales peuvent consommer des ressources sans bénéfice et entraîner un impact supplémentaire sur les logs ou la disponibilité.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/sql/relational-databases/indexes/reorganize-and-rebuild-indexes?view=sql-server-ver17\">Réorganiser et reconstruire les index</a>",
+      "extraHtml": "Une clé primaire ou un horodatage de sauvegarde seul ne garantit pas qu’un index nécessite une maintenance. Évaluez l’index et la charge de travail spécifiques."
+    },
+    {
+      "id": "dp300-1417cd76561a",
+      "examSlug": "dp300",
+      "domain": "MonitorConfigureOptimizeDatabaseResources",
+      "topic": "Statistics",
+      "tags": [
+        "DP-300",
+        "MonitorConfigureOptimizeDatabaseResources",
+        "Statistics"
+      ],
+      "promptHtml": "Un plan de requête comporte des estimations bien inférieures au nombre réel de lignes après modification de la distribution des données. Quelle action de maintenance peut aider l’optimiseur à utiliser les informations de distribution actuelles ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Reconfigurez le pare-feu du serveur pour autoriser davantage d’adresses"
+        },
+        {
+          "key": "B",
+          "label": "Augmenter la rétention des sauvegardes à long terme"
+        },
+        {
+          "key": "C",
+          "label": "Mettre à jour les statistiques des objets affectés"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Mettre à jour les statistiques des objets affectés",
+      "rationaleHtml": "Les statistiques décrivent la distribution des données et aident l’optimiseur à estimer la cardinalité ; les statistiques obsolètes peuvent contribuer à de mauvais choix de plans.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/sql/relational-databases/statistics/statistics?view=sql-server-ver17\">Statistiques</a>",
+      "extraHtml": "Les modifications du pare-feu affectent l’admission de connexion. La rétention des sauvegardes affecte l’historique des restaurations, aucune ne rafraîchissant les statistiques de l’optimiseur."
+    },
+    {
+      "id": "dp300-05924af4d182",
+      "examSlug": "dp300",
+      "domain": "MonitorConfigureOptimizeDatabaseResources",
+      "topic": "IntegrityChecks",
+      "tags": [
+        "DP-300",
+        "MonitorConfigureOptimizeDatabaseResources",
+        "IntegrityChecks"
+      ],
+      "promptHtml": "Un DBA doit vérifier la cohérence des pages de base de données et détecter la corruption lors de la maintenance de routine. Quelle commande doit être planifiée de manière appropriée ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "DBCC SHRINKDATABASE"
+        },
+        {
+          "key": "B",
+          "label": "DBCC CHECKDB"
+        },
+        {
+          "key": "C",
+          "label": "sp_updatestats"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "DBCC CHECKDB",
+      "rationaleHtml": "DBCC CHECKDB vérifie l’intégrité logique et physique des objets de base de données et est utilisé pour détecter les erreurs de coïncidence.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/sql/t-sql/database-console-commands/dbcc-checkdb-transact-sql?view=sql-server-ver17\">DBCC CHECKDB</a>",
+      "extraHtml": "Réduire l’espace des fichiers de récupération peut nuire aux performances ; cela ne valide pas la cohérence. La mise à jour des statistiques met à jour les métadonnées de l’optimiseur, pas l’intégrité de la page."
+    },
+    {
+      "id": "dp300-af3cb394f2bc",
+      "examSlug": "dp300",
+      "domain": "MonitorConfigureOptimizeDatabaseResources",
+      "topic": "ResourceGovernor",
+      "tags": [
+        "DP-300",
+        "MonitorConfigureOptimizeDatabaseResources",
+        "ResourceGovernor"
+      ],
+      "promptHtml": "Une charge de travail d’une unité métier sur SQL Server doit être limitée afin qu’elle ne puisse pas consommer un CPU et une mémoire illimités nécessaires aux charges de travail critiques. Quelle fonctionnalité doit être configurée ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Mode de capture du magasin de requêtes pour l’historique des requêtes"
+        },
+        {
+          "key": "B",
+          "label": "Gestionnaire de ressources avec limites de classificateur et de pool de ressources"
+        },
+        {
+          "key": "C",
+          "label": "Règles de pare-feu pour l’accès client de base de données"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Gestionnaire de ressources avec limites de classificateur et de pool de ressources",
+      "rationaleHtml": "Resource Governor peut classifier les sessions et gérer la consommation de ressources via des groupes de charges de travail et des pools sur les plateformes SQL Server supportées.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/sql/relational-databases/resource-governor/resource-governor?view=sql-server-ver17\">Resource Governor</a>",
+      "extraHtml": "Le magasin de requêtes capture l’historique du plan et de l’exécution. Les pare-feux contrôlent l’accès réseau, pas l’allocation CPU ou mémoire."
+    },
+    {
+      "id": "dp300-8cc7b86f40d8",
+      "examSlug": "dp300",
+      "domain": "MonitorConfigureOptimizeDatabaseResources",
+      "topic": "DatabaseScopedConfiguration",
+      "tags": [
+        "DP-300",
+        "MonitorConfigureOptimizeDatabaseResources",
+        "DatabaseScopedConfiguration"
+      ],
+      "promptHtml": "Un paramètre spécifique à la base de données doit différer du paramètre par défaut du serveur sans modifier d’autres bases de données. Quel périmètre de configuration doit être utilisé lorsque l’option le supporte ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Une politique d’accès conditionnel Entra à l’échelle du locataire"
+        },
+        {
+          "key": "B",
+          "label": "Le verrouillage de ressources de l’abonnement Azure"
+        },
+        {
+          "key": "C",
+          "label": "Configuration à périmètre de base de données"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Configuration à périmètre de base de données",
+      "rationaleHtml": "La configuration à portée de base de données permet aux administrateurs de définir les comportements du moteur pris en charge pour une base de données individuelle au lieu de modifier le moteur par défaut du serveur.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/sql/t-sql/statements/alter-database-scoped-configuration-transact-sql?view=sql-server-ver17\">Configuration à portée de base de données</a>",
+      "extraHtml": "L’accès conditionnel régit les contrôles de connexion d’identité. Les verrouillages de ressources affectent la modification des ressources Azure, pas un paramètre du moteur de base de données."
+    },
+    {
+      "id": "dp300-6e095a91da8e",
+      "examSlug": "dp300",
+      "domain": "MonitorConfigureOptimizeDatabaseResources",
+      "topic": "Indexes",
+      "tags": [
+        "DP-300",
+        "MonitorConfigureOptimizeDatabaseResources",
+        "Indexes"
+      ],
+      "promptHtml": "Une table SQL Server possède une charge de travail principalement analytique à lecture qui analyse de nombreuses lignes et colonnes. Quel type d’index doit être évalué pour la compression et le traitement des analyses par lots ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Un index étroit non regroupé sur une seule colonne fréquemment filtrée"
+        },
+        {
+          "key": "B",
+          "label": "Un index de colonne store en cluster pour la grande table analytique"
+        },
+        {
+          "key": "C",
+          "label": "Un index unique sur chaque colonne pour éliminer les analyses de tables"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Un index de colonne store en cluster pour la grande table analytique",
+      "rationaleHtml": "Les index de colonnes sont conçus pour des analyses analytiques sur de grands ensembles de lignes et utilisent le stockage et la compression en colonnes.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/sql/relational-databases/indexes/columnstore-indexes-overview?view=sql-server-ver17\">Index Columnstore</a>",
+      "extraHtml": "Un index de rangée étroit peut aider à effectuer des recherches sélectives mais pas à effectuer des analyses analytiques larges. Indexer chaque colonne ajoute des surcharges de stockage et d’écriture."
+    },
+    {
+      "id": "dp300-6796ed7fe122",
+      "examSlug": "dp300",
+      "domain": "MonitorConfigureOptimizeDatabaseResources",
+      "topic": "ScaleResources",
+      "tags": [
+        "DP-300",
+        "MonitorConfigureOptimizeDatabaseResources",
+        "ScaleResources"
+      ],
+      "promptHtml": "Le calcul actuel de la base de données d’une charge de travail est constamment saturé au pic, tandis que la capacité de stockage reste suffisante. Quel changement répond directement à la ressource limitante ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Augmenter la rétention des sauvegardes pour créer plus d’espace dans les journaux de transactions"
+        },
+        {
+          "key": "B",
+          "label": "Augmenter la capacité de calcul de la base de données ou du pool et observer les métriques de charge de travail"
+        },
+        {
+          "key": "C",
+          "label": "Ajouter des utilisateurs de base de données avec des permissions plus faibles"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Augmenter la capacité de calcul de la base de données ou du pool et observer les métriques de charge de travail",
+      "rationaleHtml": "Le calcul à l’échelle résout un goulot d’étranglement de calcul, et la surveillance après le changement permet de vérifier si la charge de travail s’est améliorée ou si une autre limite domine.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/database/service-tiers-sql-database-vcore?view=azuresql\">niveaux de service Azure SQL et calcul</a>",
+      "extraHtml": "La rétention de sauvegarde n’est pas liée au calcul provisionné. Les permissions n’allouent pas de CPU ou de mémoire supplémentaires."
+    },
+    {
+      "id": "dp300-f5e0001edaf2",
+      "examSlug": "dp300",
+      "domain": "MonitorConfigureOptimizeDatabaseResources",
+      "topic": "IntelligentQueryProcessing",
+      "tags": [
+        "DP-300",
+        "MonitorConfigureOptimizeDatabaseResources",
+        "IntelligentQueryProcessing"
+      ],
+      "promptHtml": "Une équipe doit identifier des schémas de requête où un traitement intelligent des requêtes peut améliorer les performances sans réécrire chaque requête. Que doivent-ils évaluer ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Plages IP du pare-feu du serveur et enregistrements DNS privés"
+        },
+        {
+          "key": "B",
+          "label": "Fonctionnalités de traitement intelligent des requêtes prises en charge"
+        },
+        {
+          "key": "C",
+          "label": "Rétention et redondance du stockage pour audit de base de données"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Fonctionnalités de traitement intelligent des requêtes prises en charge",
+      "rationaleHtml": "Le traitement intelligent des requêtes inclut des capacités de moteur pouvant améliorer les performances pour les charges de travail éligibles ; le comportement dépend de la plateforme, du niveau de compatibilité et du support des fonctionnalités.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/sql/relational-databases/performance/intelligent-query-processing?view=sql-server-ver17\">Traitement intelligent des requêtes</a>",
+      "extraHtml": "Les paramètres réseau affectent la connectivité, et la rétention de l’audit affecte les preuves de conformité. Aucun des deux ne permet d’optimiser le traitement des requêtes."
+    },
+    {
+      "id": "dp300-8a88569cef79",
+      "examSlug": "dp300",
+      "domain": "MonitorConfigureOptimizeDatabaseResources",
+      "topic": "QueryMonitoring",
+      "tags": [
+        "DP-300",
+        "MonitorConfigureOptimizeDatabaseResources",
+        "QueryMonitoring"
+      ],
+      "promptHtml": "Une équipe de production doit associer un pic soudain de CPU de base de données à la consommation de ressources des requêtes. Que doit-elle inspecter en premier ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Rapports de ressources de requête principaux du magasin de requêtes"
+        },
+        {
+          "key": "B",
+          "label": "L’historique de rotation du protecteur TDE de la base de données uniquement"
+        },
+        {
+          "key": "C",
+          "label": "Adresses e-mail de l’opérateur SQL Agent"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Rapports de ressources de requête principaux du magasin de requêtes",
+      "rationaleHtml": "Le Store de requêtes et les outils de performance de requête Azure SQL exposent la consommation de ressources au niveau des requêtes et aident à cibler quelles instructions contribuent à ce pic.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/database/query-performance-insight-use?view=azuresql\">Query Performance Insight</a>",
+      "extraHtml": "L’historique des rotations de clés concerne la configuration du chiffrement. Les adresses e-mail de l’opérateur concernent les notifications de tâches, pas l’attribution des ressources de requête."
+    },
+    {
+      "id": "dp300-ed8a0b75b003",
+      "examSlug": "dp300",
+      "domain": "MonitorConfigureOptimizeDatabaseResources",
+      "topic": "IntelligentInsights",
+      "tags": [
+        "DP-300",
+        "MonitorConfigureOptimizeDatabaseResources",
+        "IntelligentInsights"
+      ],
+      "promptHtml": "Azure SQL Database détecte une régression de requête et le DBA souhaite une analyse automatisée de la cause racine et des actions recommandées. Quelle fonctionnalité devraient-ils examiner ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Azure SQL Intelligent Insights"
+        },
+        {
+          "key": "B",
+          "label": "Historique des tâches de l’Agent SQL Server"
+        },
+        {
+          "key": "C",
+          "label": "Diagnostics du pare-feu de base de données"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Azure SQL Intelligent Insights",
+      "rationaleHtml": "Intelligent Insights analyse les schémas de performance Azure SQL et peut identifier les problèmes de performance grâce aux informations et recommandations de diagnostic.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/database/intelligent-insights-overview?view=azuresql\">aperçu d’Intelligent Insights</a>",
+      "extraHtml": "L’historique des agents enregistre l’exécution des tâches et les diagnostics du pare-feu concernent la connectivité ; aucun des deux n’analyse les régressions de la charge de travail des requêtes."
+    },
+    {
+      "id": "dp300-52c850030fc6",
+      "examSlug": "dp300",
+      "domain": "MonitorConfigureOptimizeDatabaseResources",
+      "topic": "ExtendedEvents",
+      "tags": [
+        "DP-300",
+        "MonitorConfigureOptimizeDatabaseResources",
+        "ExtendedEvents"
+      ],
+      "promptHtml": "Un DBA souhaite capturer des graphiques de blocage sur SQL Server sans collecter en continu chaque événement dans l’instance. Quelle configuration est la meilleure ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Activer le traçage verbose pour chaque instruction SQL indéfiniment"
+        },
+        {
+          "key": "B",
+          "label": "Session d’événements étendus ciblés"
+        },
+        {
+          "key": "C",
+          "label": "Augmenter le fichier de données de la base de données au double de sa taille actuelle"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Session d’événements étendus ciblés",
+      "rationaleHtml": "Les événements étendus peuvent capturer des événements spécifiques grâce à des filtres et des cibles appropriées, limitant la collecte au besoin de diagnostic.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/sql/relational-databases/extended-events/extended-events?view=sql-server-ver17\">Événements étendus</a>",
+      "extraHtml": "Capturer chaque instruction indéfiniment augmente la charge et le volume. La taille du fichier de données n’aide pas à identifier un graphique de blocage."
+    },
+    {
+      "id": "dp300-e0d7e4ff8233",
+      "examSlug": "dp300",
+      "domain": "MonitorConfigureOptimizeDatabaseResources",
+      "topic": "ResourceMetrics",
+      "tags": [
+        "DP-300",
+        "MonitorConfigureOptimizeDatabaseResources",
+        "ResourceMetrics"
+      ],
+      "promptHtml": "Une équipe étudie si la latence croissante est corrélée aux limites d’entrées de données ou d’entrées logaritaires dans Azure SQL. Quels signaux doivent-ils comparer avec les timings des requêtes ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Seul le nombre de principes de base de données"
+        },
+        {
+          "key": "B",
+          "label": "Corréliez les entrées de données, les entrées de journal et les métriques CPU avec les timings de requête"
+        },
+        {
+          "key": "C",
+          "label": "Le nombre de balises VM sur le serveur logique"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Corréliez les entrées de données, les entrées de journal et les métriques CPU avec les timings de requête",
+      "rationaleHtml": "Corréler les métriques de ressources avec la latence permet de distinguer un problème de saturation des ressources des problèmes spécifiques à la requête ou des problèmes de blocage.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/database/monitoring-tuning-index?view=azuresql\">Surveiller les ressources Azure SQL</a>",
+      "extraHtml": "Les comptages de principaux et les balises de ressources ne mesurent pas la latence d’entrées (E/S) ni la latence des requêtes."
+    },
+    {
+      "id": "dp300-b1ef0fc80200",
+      "examSlug": "dp300",
+      "domain": "MonitorConfigureOptimizeDatabaseResources",
+      "topic": "QueryTuning",
+      "tags": [
+        "DP-300",
+        "MonitorConfigureOptimizeDatabaseResources",
+        "QueryTuning"
+      ],
+      "promptHtml": "Un rapport du magasin de requêtes montre une requête avec des lectures logiques élevées mais un CPU faible. Quelle optimisation l’équipe doit-elle examiner en premier ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Réduire les lignes lues avec un chemin d’accès sélectif ou une réécriture de requête"
+        },
+        {
+          "key": "B",
+          "label": "Ajouter la capacité CPU comme seule réponse"
+        },
+        {
+          "key": "C",
+          "label": "Désactiver les permissions de base de données de la requête"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Réduire les lignes lues avec un chemin d’accès sélectif ou une réécriture de requête",
+      "rationaleHtml": "Des lectures logiques élevées indiquent un accès important aux pages du pool tampon ; examiner les prédicats, les index et la forme de la requête plutôt que de supposer que le CPU est le goulot d’étranglement.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/database/monitoring-tuning-index?view=azuresql\">Azure SQL performance tuning</a>",
+      "extraHtml": "L’ajout d’un processeur peut ne pas corriger l’accès excessif à la page. La suppression des autorisations empêche le travail plutôt que d’optimiser la requête."
+    },
+    {
+      "id": "dp300-6b3cff607385",
+      "examSlug": "dp300",
+      "domain": "ConfigureManageAutomationTasks",
+      "topic": "AgentSchedules",
+      "tags": [
+        "DP-300",
+        "ConfigureManageAutomationTasks",
+        "AgentSchedules"
+      ],
+      "promptHtml": "Une tâche de maintenance de l’agent SQL Server s’exécute en même temps qu’un lot métier et provoque des conflits de ressources. Que doit le DBA modifier en premier ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Déplacer la maintenance vers un planning non chevauchant"
+        },
+        {
+          "key": "B",
+          "label": "Activer une deuxième règle de pare-feu au niveau serveur"
+        },
+        {
+          "key": "C",
+          "label": "Forcer un plan de requête pour chaque instruction dans la base de données de maintenance"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Déplacer la maintenance vers un planning non chevauchant",
+      "rationaleHtml": "Les plannings de l’Agent SQL Server peuvent coordonner les tâches récurrentes avec les fenêtres de charge de travail et réduire la contention entre la maintenance et le traitement métier.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/ssms/agent/schedule-a-job?view=sql-server-ver17\">Planifier une tâche de l’agent SQL Server</a>",
+      "extraHtml": "Les règles de pare-feu affectent l’accès réseau. Forcer des plans de requête non liés ne résout pas une collision de calendrier."
+    },
+    {
+      "id": "dp300-eb0dd0702c22",
+      "examSlug": "dp300",
+      "domain": "ConfigureManageAutomationTasks",
+      "topic": "AgentAlerts",
+      "tags": [
+        "DP-300",
+        "ConfigureManageAutomationTasks",
+        "AgentAlerts"
+      ],
+      "promptHtml": "Une tâche SQL Server Agent échoue de manière intermittente et l’équipe des opérations a besoin d’une notification par e-mail lorsque la tâche échoue. Les paramètres de messagerie de base de données et de messagerie de l’agent sont déjà configurés. Que doit-on configurer ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Une configuration à périmètre de base de données qui réessaie toutes les instructions SQL"
+        },
+        {
+          "key": "B",
+          "label": "Un lien de géoréplication vers une base de données non liée"
+        },
+        {
+          "key": "C",
+          "label": "Configurez la page Notifications de la tâche pour envoyer un e-mail à un opérateur lorsque la tâche échoue"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Configurez la page Notifications de la tâche pour envoyer un e-mail à un opérateur lorsque la tâche échoue",
+      "rationaleHtml": "Les notifications de tâches de l’agent SQL Server peuvent envoyer un e-mail à un opérateur lorsque la tâche échoue. Une étape échouée doit entraîner un échec de la tâche pour déclencher cette notification.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/ssms/agent/notify-an-operator-of-job-status\">Notifier un opérateur de l’état du poste</a>",
+      "extraHtml": "Les paramètres à portée de base de données ne fournissent pas de notifications générales d’échec de tâche. La géoréplication est une fonctionnalité de continuité, pas un mécanisme de notification de tâches."
+    },
+    {
+      "id": "dp300-eda2803d4a3c",
+      "examSlug": "dp300",
+      "domain": "ConfigureManageAutomationTasks",
+      "topic": "AgentTroubleshooting",
+      "tags": [
+        "DP-300",
+        "ConfigureManageAutomationTasks",
+        "AgentTroubleshooting"
+      ],
+      "promptHtml": "Un travail de maintenance échoue, mais son planning est activé. Le DBA doit identifier quelle étape a renvoyé une erreur et quand. Quelles preuves doit-il vérifier ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Inspecter l’historique des tâches et la sortie de l’étape d’échec"
+        },
+        {
+          "key": "B",
+          "label": "Paramètres de conservation de la sauvegarde de la base de données Azure SQL"
+        },
+        {
+          "key": "C",
+          "label": "Adhésion au groupe Entra uniquement pour l’opérateur de messagerie du poste"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Inspecter l’historique des tâches et la sortie de l’étape d’échec",
+      "rationaleHtml": "L’historique des tâches de l’agent enregistre les exécutions et les résultats des étapes ; la relecture de ses détails d’erreur aide à isoler l’action échouée avant de modifier le planning.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/ssms/agent/view-job-activity?view=sql-server-ver17\">Afficher l’activité de tâche de l’agent SQL</a> Server",
+      "extraHtml": "Les paramètres de sauvegarde n’expliquent pas les erreurs d’étape de l’agent. L’appartenance à l’opérateur peut affecter les destinataires mais ne diagnostique pas la commande défaillante de la tâche."
+    },
+    {
+      "id": "dp300-71e36f61f988",
+      "examSlug": "dp300",
+      "domain": "ConfigureManageAutomationTasks",
+      "topic": "ResourceDeployment",
+      "tags": [
+        "DP-300",
+        "ConfigureManageAutomationTasks",
+        "ResourceDeployment"
+      ],
+      "promptHtml": "Une équipe installe des serveurs SQL et des bases de données dans plusieurs environnements et souhaite des définitions de ressources reproductibles dans le contrôle de versions. Quelle combinaison de déploiement est appropriée ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Création manuelle du portail suivie de captures d’écran comme seul enregistrement"
+        },
+        {
+          "key": "B",
+          "label": "Plannings de tâches de l’agent SQL qui créent des groupes de ressources à chaque exécution"
+        },
+        {
+          "key": "C",
+          "label": "Modèles ARM ou Biceps versionnés"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Modèles ARM ou Biceps versionnés",
+      "rationaleHtml": "Des modèles déclaratifs et un flux de travail de déploiement contrôlé rendent la configuration des ressources Azure répétable et vérifiable.<br><br>Référence : aperçu des <a href=\"https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/overview\">biceps</a>",
+      "extraHtml": "Les captures d’écran ne fournissent pas de configuration exécutable et répétable. SQL Agent fonctionne à l’intérieur de SQL Server et ne provisionne pas les groupes de ressources Azure."
+    },
+    {
+      "id": "dp300-b625de92609e",
+      "examSlug": "dp300",
+      "domain": "ConfigureManageAutomationTasks",
+      "topic": "DeploymentTroubleshooting",
+      "tags": [
+        "DP-300",
+        "ConfigureManageAutomationTasks",
+        "DeploymentTroubleshooting"
+      ],
+      "promptHtml": "Un déploiement échoue parce qu’un modèle fait référence à une propriété de ressource non prise en charge dans la région cible. Que doit inspecter l’opérateur pour détecter l’opération de déploiement défaillante ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Plans de magasin de requêtes pour la base de données cible"
+        },
+        {
+          "key": "B",
+          "label": "Détails des opérations de déploiement Azure"
+        },
+        {
+          "key": "C",
+          "label": "Plannings des tâches de l’agent SQL Server"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Détails des opérations de déploiement Azure",
+      "rationaleHtml": "Les détails des opérations de déploiement et le journal d’activité exposent l’erreur de validation ou de provisionnement du fournisseur de ressources pour un déploiement ARM.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/azure-resource-manager/templates/deployment-history\">Historique du déploiement</a>",
+      "extraHtml": "Le magasin de requêtes est destiné au comportement des charges de travail de base de données, et les plannings d’agent concernent les tâches SQL ; aucun des deux n’expose les erreurs d’opérations de déploiement ARM."
+    },
+    {
+      "id": "dp300-6502d858a469",
+      "examSlug": "dp300",
+      "domain": "ConfigureManageAutomationTasks",
+      "topic": "AzureCLI",
+      "tags": [
+        "DP-300",
+        "ConfigureManageAutomationTasks",
+        "AzureCLI"
+      ],
+      "promptHtml": "Un administrateur doit déployer une base de données Azure SQL et l’assigner à un serveur logique via Azure CLI dans un pipeline. Quelle approche est appropriée ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Exécuter un assistant SSMS local via une session de bureau non surveillée"
+        },
+        {
+          "key": "B",
+          "label": "Créer un job SQL Agent pour invoquer le portail Azure"
+        },
+        {
+          "key": "C",
+          "label": "Déploiement Azure CLI avec une identité de pipeline"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Déploiement Azure CLI avec une identité de pipeline",
+      "rationaleHtml": "Azure CLI peut automatiser le déploiement des ressources Azure dans un pipeline lorsque l’identité et les paramètres requis sont configurés de manière sécurisée.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/cli/azure/sql?view=azure-cli-latest\">Azure CLI SQL commands</a>",
+      "extraHtml": "Un assistant SSMS interactif n’est pas une méthode de déploiement de ressources sans tête répétable. SQL Agent ne gère pas le portail Azure."
+    },
+    {
+      "id": "dp300-f45a4fea87d5",
+      "examSlug": "dp300",
+      "domain": "ConfigureManageAutomationTasks",
+      "topic": "ElasticJobs",
+      "tags": [
+        "DP-300",
+        "ConfigureManageAutomationTasks",
+        "ElasticJobs"
+      ],
+      "promptHtml": "Une entreprise a besoin d’une opération T-SQL automatisée et récurrente sur de nombreuses bases de données Azure SQL, avec une planification et un statut d’exécution centralisés. Quelle fonctionnalité doit-elle utiliser ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Emplois élastiques avec un agent d’emploi et un groupe cible"
+        },
+        {
+          "key": "B",
+          "label": "Un agent SQL Server distinct installé dans chaque base de données Azure SQL"
+        },
+        {
+          "key": "C",
+          "label": "Un groupe de basculement avec le basculement automatique activé"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Emplois élastiques avec un agent d’emploi et un groupe cible",
+      "rationaleHtml": "Les tâches élastiques exécutent des T-SQL planifiés sur des bases de données cibles et fournissent des définitions de tâches centralisées ainsi qu’un historique d’exécution.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/database/elastic-jobs-overview?view=azuresql\">aperçu des emplois élastiques</a>",
+      "extraHtml": "Azure SQL Database n’héberge pas SQL Server Agent. Les groupes de basculement assurent la reprise après sinistre et ne planifient pas les tâches de base de données."
+    },
+    {
+      "id": "dp300-e21f592439de",
+      "examSlug": "dp300",
+      "domain": "ConfigureManageAutomationTasks",
+      "topic": "ElasticJobTargets",
+      "tags": [
+        "DP-300",
+        "ConfigureManageAutomationTasks",
+        "ElasticJobTargets"
+      ],
+      "promptHtml": "Un travail élastique doit s’exécuter sur toutes les bases de données locataires d’un ensemble défini et de nouvelles bases de données doivent être incluses en ciblant un pool. Que doit-on configurer ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Une règle de pare-feu qui énumère chaque nom de base de données"
+        },
+        {
+          "key": "B",
+          "label": "Un identifiant proxy d’agent SQL Server sur chaque base de données locataire"
+        },
+        {
+          "key": "C",
+          "label": "Groupe cible de tâches élastiques pour le pool"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Groupe cible de tâches élastiques pour le pool",
+      "rationaleHtml": "Les groupes cibles de tâches élastiques définissent les bases de données ou conteneurs sur lesquels les étapes de tâche s’exécutent, y compris le ciblage au niveau du pool pris en charge.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/database/elastic-jobs-overview?view=azuresql\">aperçu des emplois élastiques</a>",
+      "extraHtml": "Les règles de pare-feu régissent les sources de connexion, pas les cibles de tâches. Azure SQL Database ne dispose pas de proxy Agent par base de données pour définir ce périmètre."
+    },
+    {
+      "id": "dp300-5e8b88d01c3f",
+      "examSlug": "dp300",
+      "domain": "ConfigureManageAutomationTasks",
+      "topic": "TaskAlerts",
+      "tags": [
+        "DP-300",
+        "ConfigureManageAutomationTasks",
+        "TaskAlerts"
+      ],
+      "promptHtml": "Une tâche Azure SQL récurrente doit alerter l’équipe de garde lorsqu’une exécution échoue. Que doit configurer l’équipe en parallèle de son automatisation ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Un intervalle de bord de partition de table plus long"
+        },
+        {
+          "key": "B",
+          "label": "Un rôle de base de données avec l’autorisation SELECT pour le groupe d’astreinte"
+        },
+        {
+          "key": "C",
+          "label": "Alerte en cas d’échec des exécutions de tâches"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Alerte en cas d’échec des exécutions de tâches",
+      "rationaleHtml": "L’automatisation devrait inclure la surveillance et un chemin de notification pour les tirs ratés afin que les opérateurs puissent réagir aux échecs des tâches.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/database/elastic-jobs-overview?view=azuresql\">Surveiller les tâches élastiques</a>",
+      "extraHtml": "Les limites de partition affectent la disposition des données. L’autorisation de lecture seule ne prévient personne lorsqu’une tâche échoue."
+    },
+    {
+      "id": "dp300-7d4e2a7d12a3",
+      "examSlug": "dp300",
+      "domain": "ConfigureManageAutomationTasks",
+      "topic": "DeploymentTroubleshooting",
+      "tags": [
+        "DP-300",
+        "ConfigureManageAutomationTasks",
+        "DeploymentTroubleshooting"
+      ],
+      "promptHtml": "Un script de déploiement PowerShell se termine parfois alors qu’une ressource de base de données reste dans un état de provisionnement infailli. Quel contrôle le script doit-il inclure ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Supposons que la commande ait réussi si elle a renvoyé un identifiant de ressource"
+        },
+        {
+          "key": "B",
+          "label": "Vérifiez l’état final de provisionnement et signalez les erreurs"
+        },
+        {
+          "key": "C",
+          "label": "Supprimer l’historique de déploiement après chaque exécution"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Vérifiez l’état final de provisionnement et signalez les erreurs",
+      "rationaleHtml": "L’automatisation doit vérifier l’état final de déploiement et les erreurs du fournisseur de surface plutôt que de traiter la soumission comme une achèvement réussi.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/azure-resource-manager/templates/deployment-history\">Historique du déploiement</a>",
+      "extraHtml": "Un ID de ressource peut être retourné avant la fin du provisionnement. Supprimer l’historique supprime les preuves et ne valide pas le résultat."
+    },
+    {
+      "id": "dp300-fb980ffec03e",
+      "examSlug": "dp300",
+      "domain": "ConfigureManageAutomationTasks",
+      "topic": "AgentSecurity",
+      "tags": [
+        "DP-300",
+        "ConfigureManageAutomationTasks",
+        "AgentSecurity"
+      ],
+      "promptHtml": "Une étape de tâche doit s’exécuter avec des identifiants différents de ceux de son propriétaire sur SQL Server. Quel mécanisme d’agent doit être évalué pour un sous-système pris en charge ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Un proxy SQL Server Agent associé à une identifiante"
+        },
+        {
+          "key": "B",
+          "label": "Une règle de pare-feu de base de données portée au nom de la tâche"
+        },
+        {
+          "key": "C",
+          "label": "Un paramètre de calcul sans serveur pour le service Agent"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Un proxy SQL Server Agent associé à une identifiante",
+      "rationaleHtml": "Les proxies d’agent fournissent un contexte de sécurité contrôlé pour les étapes de travail dans les sous-systèmes pris en charge ; n’accordent que les identifiants et l’accès au sous-système requis.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/ssms/agent/create-a-sql-server-agent-proxy?view=sql-server-ver17\">Proxies de l’agent SQL</a> Server",
+      "extraHtml": "Les règles de pare-feu sont des contrôles réseau. Le calcul sans serveur Azure SQL ne fournit pas d’identité d’exécution d’agent."
+    },
+    {
+      "id": "dp300-e41ffcfbc0cc",
+      "examSlug": "dp300",
+      "domain": "ConfigureManageAutomationTasks",
+      "topic": "AgentSchedules",
+      "tags": [
+        "DP-300",
+        "ConfigureManageAutomationTasks",
+        "AgentSchedules"
+      ],
+      "promptHtml": "Un travail d’agent SQL doit s’exécuter chaque nuit sauf lors d’une date de maintenance prévue. Comment gérer le planning ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Calendrier récurrent de l’agent avec modifications de la fenêtre de maintenance"
+        },
+        {
+          "key": "B",
+          "label": "Créez manuellement un travail ponctuel pour chaque nuit suivante"
+        },
+        {
+          "key": "C",
+          "label": "Utilisez une règle d’audit de base de données pour mettre la tâche en pause automatiquement"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Calendrier récurrent de l’agent avec modifications de la fenêtre de maintenance",
+      "rationaleHtml": "Les plannings des agents supportent l’exécution récurrente et peuvent être gérés pour tenir compte des fenêtres de maintenance planifiées.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/ssms/agent/schedule-a-job?view=sql-server-ver17\">Planifier une tâche de l’agent SQL Server</a>",
+      "extraHtml": "Les tâches ponctuelles créent une surcharge opérationnelle inutile. L’audit enregistre les événements de la base de données et ne contrôle pas la planification des tâches."
+    },
+    {
+      "id": "dp300-1ca0a3afa7c5",
+      "examSlug": "dp300",
+      "domain": "ConfigureManageAutomationTasks",
+      "topic": "DatabaseDeployment",
+      "tags": [
+        "DP-300",
+        "ConfigureManageAutomationTasks",
+        "DatabaseDeployment"
+      ],
+      "promptHtml": "Un processus de déploiement doit exécuter un script de migration de base de données après que le serveur Azure SQL et les ressources de base de données ont été provisionnés. Quelle conception de pipeline est appropriée ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Mettre toutes les DDL dans un champ de description de règle de pare-feu"
+        },
+        {
+          "key": "B",
+          "label": "Provisionner l’infrastructure, puis exécuter le déploiement du schéma"
+        },
+        {
+          "key": "C",
+          "label": "Attendez une alerte Azure Monitor pour exécuter les modifications du schéma"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Provisionner l’infrastructure, puis exécuter le déploiement du schéma",
+      "rationaleHtml": "Provisionnez d’abord les ressources Azure, puis exécutez les modifications de schéma via une étape de déploiement contrôlé de base de données avec l’identité et l’ordre appropriés.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/database/deploy-database?view=azuresql\">Déployer une base de données Azure SQL</a>",
+      "extraHtml": "Les métadonnées du pare-feu n’exécutent pas DDL. Les alertes rapportent des conditions ; elles ne constituent pas un substitut sûr au déploiement ordonné du schéma."
+    },
+    {
+      "id": "dp300-735dbdb03bf8",
+      "examSlug": "dp300",
+      "domain": "ConfigureManageAutomationTasks",
+      "topic": "ElasticJobs",
+      "tags": [
+        "DP-300",
+        "ConfigureManageAutomationTasks",
+        "ElasticJobs"
+      ],
+      "promptHtml": "Un DBA souhaite automatiser la maintenance standard sur les cibles Azure SQL Database, là où SQL Server Agent n’est pas disponible. Quel service d’automatisation de base de données intégré convient ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Tâches d’agent SQL Server hébergées dans chaque base de données"
+        },
+        {
+          "key": "B",
+          "label": "Emplois élastiques"
+        },
+        {
+          "key": "C",
+          "label": "Groupes de disponibilité toujours activés"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Emplois élastiques",
+      "rationaleHtml": "Les tâches élastiques fournissent un agent de tâches gérées pour exécuter les tâches T-SQL sur les cibles Azure SQL Database sans l’agent SQL Server dans le service de base de données.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/database/elastic-jobs-overview?view=azuresql\">aperçu des emplois élastiques</a>",
+      "extraHtml": "SQL Server Agent n’est pas une fonctionnalité hébergée par Azure SQL Database. Les groupes de disponibilité assurent la continuité de la base de données, et non la maintenance planifiée."
+    },
+    {
+      "id": "dp300-0fe7437ede12",
+      "examSlug": "dp300",
+      "domain": "ConfigureManageAutomationTasks",
+      "topic": "DeploymentGovernance",
+      "tags": [
+        "DP-300",
+        "ConfigureManageAutomationTasks",
+        "DeploymentGovernance"
+      ],
+      "promptHtml": "Une organisation automatise la provisionnement des utilisateurs de bases de données et a besoin de reproductibilité et d’approbation avant les modifications de production. Quelle pratique doit-elle adopter ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Stocker un mot de passe administrateur dans un script partagé pour tous les environnements"
+        },
+        {
+          "key": "B",
+          "label": "Appliquer des subventions manuellement en production sans enregistrer les commandes"
+        },
+        {
+          "key": "C",
+          "label": "Examiner les scripts versionnés et déployer avec le moins de privilèges"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Examiner les scripts versionnés et déployer avec le moins de privilèges",
+      "rationaleHtml": "Des scripts reliés et répétables ainsi qu’une identité de déploiement étroitement autorisée améliorent la traçabilité et réduisent les changements de production non contrôlés.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/database/authentication-aad-configure?view=azuresql\">Configurer l’authentification Microsoft Entra</a>",
+      "extraHtml": "Un mot de passe administrateur partagé augmente l’exposition des identifiants et les privilèges. Les modifications manuelles non enregistrées sont difficiles à auditer et à reproduire."
+    },
+    {
+      "id": "dp300-a0b751220ed7",
+      "examSlug": "dp300",
+      "domain": "ConfigureManageAutomationTasks",
+      "topic": "AzurePowerShell",
+      "tags": [
+        "DP-300",
+        "ConfigureManageAutomationTasks",
+        "AzurePowerShell"
+      ],
+      "promptHtml": "Un pipeline de déploiement doit exécuter le provisionnement des ressources Azure avec PowerShell et signaler les échecs lorsqu’une opération de déploiement échoue. Quelle approche doit-il utiliser ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Invoquer les commandes de déploiement Azure PowerShell et inspecter le résultat de l’opération de déploiement"
+        },
+        {
+          "key": "B",
+          "label": "Exécutez une tâche d’agent SQL Server et considérez son heure de début comme terminée du déploiement"
+        },
+        {
+          "key": "C",
+          "label": "Utilisez le magasin de requêtes pour vérifier si la ressource de base de données existe"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Invoquer les commandes de déploiement Azure PowerShell et inspecter le résultat de l’opération de déploiement",
+      "rationaleHtml": "Azure PowerShell automatise le déploiement des ressources, et vérifier l’état final de l’opération expose des erreurs de provisionnement asynchrone.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/powershell/azure/overview?view=azps-15.5.0\">Azure PowerShell</a>",
+      "extraHtml": "Les métadonnées de tâches de l’agent et le magasin de requêtes sont des outils de charge de travail SQL ; aucun des deux ne rapporte l’état final d’un déploiement Azure Resource Manager."
+    },
+    {
+      "id": "dp300-0a1815e8a383",
+      "examSlug": "dp300",
+      "domain": "PlanConfigureHAandDREnvironment",
+      "topic": "RPOandRTO",
+      "tags": [
+        "DP-300",
+        "PlanConfigureHAandDREnvironment",
+        "RPOandRTO"
+      ],
+      "promptHtml": "Un système financier nécessite une perte de données quasi nulle et un temps de récupération court après une panne régionale. Quel design doit être évalué en premier pour Azure SQL Database ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Groupe géosecondaire ou de basculement avec un guide testé"
+        },
+        {
+          "key": "B",
+          "label": "Une sauvegarde complète hebdomadaire conservée pendant un mois seulement"
+        },
+        {
+          "key": "C",
+          "label": "Une réplique de zone de disponibilité locale comme seul contrôle interrégional"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Groupe géosecondaire ou de basculement avec un guide testé",
+      "rationaleHtml": "Les groupes de réplication et de basculement interrégionaux supportent les objectifs de récupération régionaux plus directement que les seules redondances locales ou les sauvegardes périodiques.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/database/auto-failover-group-sql-db?view=azuresql\">Groupes de basculement</a>",
+      "extraHtml": "Une sauvegarde hebdomadaire présente un grand écart de points de récupération. La redondance de zone protège à l’intérieur d’une région, et non contre une panne régionale."
+    },
+    {
+      "id": "dp300-0eade5846085",
+      "examSlug": "dp300",
+      "domain": "PlanConfigureHAandDREnvironment",
+      "topic": "AvailabilityGroups",
+      "tags": [
+        "DP-300",
+        "PlanConfigureHAandDREnvironment",
+        "AvailabilityGroups"
+      ],
+      "promptHtml": "Une base de données SQL Server nécessite une reprise régionale après sinistre et l’équipe peut accepter la réplication asynchrone avec un éventuel écart de données. Quel mode de groupe de disponibilité est approprié ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Commit synchrone entre régions éloignées indépendamment de la latence"
+        },
+        {
+          "key": "B",
+          "label": "Une instance locale de cluster de basculement avec stockage partagé uniquement"
+        },
+        {
+          "key": "C",
+          "label": "Validation asynchrone pour la réplique du groupe de disponibilité distante"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Validation asynchrone pour la réplique du groupe de disponibilité distante",
+      "rationaleHtml": "Le commit asynchrone évite d’attendre une reconnaissance à distance, ce qui le rend approprié pour des répliques éloignées où la latence compte, avec une perte potentielle de données lors d’un basculement forcé.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/sql/database-engine/availability-groups/windows/availability-modes-always-on-availability-groups?view=sql-server-ver17\">Modes de disponibilité</a>",
+      "extraHtml": "Le commit synchrone peut ajouter de la latence sur de longues distances. Un FCI local protège la disponibilité de l’instance mais ne fournit pas de réplique de base de données distante."
+    },
+    {
+      "id": "dp300-1a7166b8e87c",
+      "examSlug": "dp300",
+      "domain": "PlanConfigureHAandDREnvironment",
+      "topic": "FCI",
+      "tags": [
+        "DP-300",
+        "PlanConfigureHAandDREnvironment",
+        "FCI"
+      ],
+      "promptHtml": "Une charge de travail VM SQL Server nécessite une haute disponibilité locale au niveau de l’instance via le stockage partagé et le basculement automatique des instances. Quelle technologie l’équipe doit-elle configurer ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Instance de cluster de basculement toujours activée"
+        },
+        {
+          "key": "B",
+          "label": "Géo-réplication active de la base de données Azure SQL"
+        },
+        {
+          "key": "C",
+          "label": "Tâches élastiques Azure SQL"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Instance de cluster de basculement toujours activée",
+      "rationaleHtml": "Un FCI fournit une disponibilité au niveau de l’instance via le clustering de basculement Windows Server et l’architecture de stockage partagé prise en charge pour le déploiement.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/virtual-machines/windows/failover-cluster-instance-overview?view=azuresql\">SQL Server FCI sur les machines virtuelles Azure</a>",
+      "extraHtml": "La géo-réplication active est une fonctionnalité de base de données Azure SQL au niveau de la base de données. Les tâches élastiques automatisent T-SQL et ne fournissent pas de basculement."
+    },
+    {
+      "id": "dp300-26bc33f0493f",
+      "examSlug": "dp300",
+      "domain": "PlanConfigureHAandDREnvironment",
+      "topic": "AvailabilityGroups",
+      "tags": [
+        "DP-300",
+        "PlanConfigureHAandDREnvironment",
+        "AvailabilityGroups"
+      ],
+      "promptHtml": "Une solution VM SQL Server nécessite des répliques au niveau de la base de données, avec une seule réplique primaire et secondaire lisible pour certaines charges de travail sélectionnées. Quelle technologie est appropriée ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Une instance de cluster de basculement avec uniquement des disques partagés"
+        },
+        {
+          "key": "B",
+          "label": "Azure SQL elastic pools"
+        },
+        {
+          "key": "C",
+          "label": "Groupes de disponibilité SQL Server Always On"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Groupes de disponibilité SQL Server Always On",
+      "rationaleHtml": "Les groupes de disponibilité répliquent certaines bases de données vers des répliques secondaires et peuvent prendre en charge des charges de travail secondaires lisibles selon l’édition et la configuration.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/sql/database-engine/availability-groups/windows/overview-of-always-on-availability-groups-sql-server?view=sql-server-ver17\">Groupes de disponibilité toujours activés</a>",
+      "extraHtml": "Un FCI protège une instance et utilise un stockage partagé plutôt que des répliques lisibles au niveau de la base de données. Les pools élastiques partagent le calcul entre bases de données."
+    },
+    {
+      "id": "dp300-08bfd2315727",
+      "examSlug": "dp300",
+      "domain": "PlanConfigureHAandDREnvironment",
+      "topic": "LogShipping",
+      "tags": [
+        "DP-300",
+        "PlanConfigureHAandDREnvironment",
+        "LogShipping"
+      ],
+      "promptHtml": "Une VM SQL Server sur un site distant devrait recevoir périodiquement des sauvegardes du journal des transactions et les appliquer à une mise en veille chaude. Quelle fonctionnalité native convient ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Mise en pause automatique sans serveur Azure SQL Database"
+        },
+        {
+          "key": "B",
+          "label": "Expédition sur bois"
+        },
+        {
+          "key": "C",
+          "label": "Compression des données SQL Server"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Expédition sur bois",
+      "rationaleHtml": "L’expédition des logs automatise les étapes de sauvegarde, copie et restauration des logs pour maintenir une base de données d’attente chaude avec un délai configurable.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/sql/database-engine/log-shipping/about-log-shipping-sql-server?view=sql-server-ver17\">Transport à bord</a>",
+      "extraHtml": "La pause automatique contrôle le calcul pour une base de données Azure SQL. La compression réduit le stockage et ne maintient pas de mode veille."
+    },
+    {
+      "id": "dp300-4d472a52d44a",
+      "examSlug": "dp300",
+      "domain": "PlanConfigureHAandDREnvironment",
+      "topic": "PointInTimeRestore",
+      "tags": [
+        "DP-300",
+        "PlanConfigureHAandDREnvironment",
+        "PointInTimeRestore"
+      ],
+      "promptHtml": "Une base de données nécessite une récupération après suppression accidentelle jusqu’à un point plus tôt dans la journée, dans la fenêtre de conservation de sauvegarde configurée. Quelle opération de restauration doit être utilisée ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Basculez un secondaire régional et écrasez la source"
+        },
+        {
+          "key": "B",
+          "label": "Restauration à un moment donné vers une nouvelle base de données"
+        },
+        {
+          "key": "C",
+          "label": "Restaurez uniquement la dernière sauvegarde complète et omettez les journaux des transactions"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Restauration à un moment donné vers une nouvelle base de données",
+      "rationaleHtml": "La restauration au moment précis Azure SQL crée une base de données à partir de sauvegardes automatisées à un moment sélectionné au sein de la période de conservation disponible.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/database/recovery-using-backups?view=azuresql\">Restauration à l’aide de sauvegardes automatisées</a>",
+      "extraHtml": "Le basculement modifie la réplique active et n’est pas la bonne façon de récupérer un état logique antérieur. Une sauvegarde complète à elle seule peut ne pas atteindre le temps demandé."
+    },
+    {
+      "id": "dp300-685ceb020474",
+      "examSlug": "dp300",
+      "domain": "PlanConfigureHAandDREnvironment",
+      "topic": "LongTermRetention",
+      "tags": [
+        "DP-300",
+        "PlanConfigureHAandDREnvironment",
+        "LongTermRetention"
+      ],
+      "promptHtml": "Une base de données doit conserver des sauvegardes pendant sept ans pour assurer la conformité, au-delà de la fenêtre de restauration à court terme habituelle. Qu’est-ce qui doit être configuré ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Un paramètre de rétention de restauration à un point précis plus court"
+        },
+        {
+          "key": "B",
+          "label": "Un fichier de données plus volumineux avec une étiquette de conservation"
+        },
+        {
+          "key": "C",
+          "label": "Configurer la rétention de sauvegarde à long terme"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Configurer la rétention de sauvegarde à long terme",
+      "rationaleHtml": "La rétention à long terme conserve les sauvegardes sélectionnées pendant de longues périodes, jusqu’aux limites prises en charge, indépendamment de la rétention de restauration à court terme au moment précis.<br><br>Référence : Conservation de <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/database/long-term-retention-overview?view=azuresql\">sauvegarde à long terme</a>",
+      "extraHtml": "La rétention à court terme soutient la récupération récente, et non la conformité sur plusieurs années. La taille du fichier de base de données ne contrôle pas le cycle de vie de la sauvegarde."
+    },
+    {
+      "id": "dp300-153886d3f961",
+      "examSlug": "dp300",
+      "domain": "PlanConfigureHAandDREnvironment",
+      "topic": "NativeBackup",
+      "tags": [
+        "DP-300",
+        "PlanConfigureHAandDREnvironment",
+        "NativeBackup"
+      ],
+      "promptHtml": "Un administrateur SQL Server a besoin d’une sauvegarde complète portable en dehors des sauvegardes automatisées Azure SQL et souhaite la restaurer sur une instance SQL Server compatible. Quelle méthode doit être utilisée ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Sauvegarde et restauration native de SQL Server"
+        },
+        {
+          "key": "B",
+          "label": "Masquage dynamique des données et exportation de bases de données"
+        },
+        {
+          "key": "C",
+          "label": "Export du plan de Query Store et attachement de base de données"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Sauvegarde et restauration native de SQL Server",
+      "rationaleHtml": "La sauvegarde et la restauration native de SQL Server supportent le transfert complet de sauvegarde de base de données lorsque les fonctionnalités de la plateforme source et de destination sont compatibles.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/sql/relational-databases/backup-restore/backup-and-restore-of-sql-server-databases?view=sql-server-ver17\">Sauvegarde et restauration</a>",
+      "extraHtml": "Le masquage ne crée pas de sauvegarde de base de données. Le magasin de requêtes contient des métadonnées de performance, pas le contenu de la base de données."
+    },
+    {
+      "id": "dp300-889612262aed",
+      "examSlug": "dp300",
+      "domain": "PlanConfigureHAandDREnvironment",
+      "topic": "BackupToURL",
+      "tags": [
+        "DP-300",
+        "PlanConfigureHAandDREnvironment",
+        "BackupToURL"
+      ],
+      "promptHtml": "Une sauvegarde SQL Server doit être écrite sur Azure Blob Storage en utilisant la syntaxe native de la sauvegarde SQL. Quelle approche est requise ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "BACKUP TO URL avec Azure Blob credentials"
+        },
+        {
+          "key": "B",
+          "label": "Activez une règle de pare-feu de base de données publique et exécutez BACKUP TO FILE sur le client"
+        },
+        {
+          "key": "C",
+          "label": "Créez un groupe de basculement Azure SQL et exportez la sauvegarde depuis son écouteur"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "BACKUP TO URL avec Azure Blob credentials",
+      "rationaleHtml": "SQL Server supporte la sauvegarde native vers Azure Blob Storage via une destination URL et la configuration des identifiants requise.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/sql/relational-databases/backup-restore/sql-server-backup-to-url?view=sql-server-ver17\">Sauvegarde SQL Server vers URL</a>",
+      "extraHtml": "Les règles de pare-feu contrôlent les connexions clients, pas les destinations de sauvegarde. Un groupe de basculement n’exporte pas les fichiers de sauvegarde natifs."
+    },
+    {
+      "id": "dp300-bab98b79867f",
+      "examSlug": "dp300",
+      "domain": "PlanConfigureHAandDREnvironment",
+      "topic": "ActiveGeoReplication",
+      "tags": [
+        "DP-300",
+        "PlanConfigureHAandDREnvironment",
+        "ActiveGeoReplication"
+      ],
+      "promptHtml": "Une application utilise Azure SQL Database et nécessite un secondaire lisible dans une autre région pour la reprise après sinistre. Quelle fonctionnalité doit être configurée ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Géo-réplication active"
+        },
+        {
+          "key": "B",
+          "label": "L’expédition des logs de l’agent SQL Server depuis la base de données"
+        },
+        {
+          "key": "C",
+          "label": "Une configuration locale à périmètre de base de données"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Géo-réplication active",
+      "rationaleHtml": "La géo-réplication active crée une base de données secondaire dans une autre région pouvant être utilisée pour les charges de travail en lecture et le basculement en cas de reprise après sinistre.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/database/active-geo-replication-overview?view=azuresql\">Géo-réplication active</a>",
+      "extraHtml": "Azure SQL Database n’héberge pas l’expédition de logs de l’Agent SQL Server. Les paramètres à périmètre de base de données ne créent pas de réplique."
+    },
+    {
+      "id": "dp300-105e0db75d7d",
+      "examSlug": "dp300",
+      "domain": "PlanConfigureHAandDREnvironment",
+      "topic": "FailoverGroups",
+      "tags": [
+        "DP-300",
+        "PlanConfigureHAandDREnvironment",
+        "FailoverGroups"
+      ],
+      "promptHtml": "Un groupe de bases de données Azure SQL doit basculer ensemble et exposer un endpoint d’écouteur stable après le basculement régional. Quelle fonctionnalité est conçue pour cela ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Restauration indépendante à un moment donné pour chaque base de données"
+        },
+        {
+          "key": "B",
+          "label": "Administration multi-serveur de l’Agent SQL Server"
+        },
+        {
+          "key": "C",
+          "label": "Groupe de basculement Azure SQL"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Groupe de basculement Azure SQL",
+      "rationaleHtml": "Les groupes de basculement fournissent des points de réplication groupés et des points d’écoute que les applications peuvent utiliser lors du basculement géographique pour les services Azure SQL pris en charge.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/database/auto-failover-group-sql-db?view=azuresql\">Groupes de basculement</a>",
+      "extraHtml": "La restauration à un moment précis crée des copies de récupération et nécessite une redirection d’application. SQL Server Agent ne coordonne pas le basculement régional Azure SQL."
+    },
+    {
+      "id": "dp300-2dc5ea793994",
+      "examSlug": "dp300",
+      "domain": "PlanConfigureHAandDREnvironment",
+      "topic": "FailoverGroups",
+      "tags": [
+        "DP-300",
+        "PlanConfigureHAandDREnvironment",
+        "FailoverGroups"
+      ],
+      "promptHtml": "Un événement de maintenance régionale planifié nécessite de basculer un groupe de basculement Azure SQL vers sa région secondaire tout en minimisant la perte de données. Que doit utiliser l’opérateur ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Basculement forcé avant vérification de l’état secondaire"
+        },
+        {
+          "key": "B",
+          "label": "Une restauration à un moment donné de chaque base de données sur un horodatage arbitraire"
+        },
+        {
+          "key": "C",
+          "label": "Basculement planifié après vérifications de synchronisation"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Basculement planifié après vérifications de synchronisation",
+      "rationaleHtml": "Un basculement planifié synchronise les changements avant le changement de rôle, évitant ainsi le risque de perte de données associé au déclenchement du basculement.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/database/failover-group-sql-db?view=azuresql\">Basculer un groupe de basculement</a>",
+      "extraHtml": "Le basculement forcé priorise la disponibilité et peut perdre des données non synchronisées. Les restaurations arbitraires ne coordonnent pas les changements de rôle des groupes."
+    },
+    {
+      "id": "dp300-5e71160fcc69",
+      "examSlug": "dp300",
+      "domain": "PlanConfigureHAandDREnvironment",
+      "topic": "ManagedInstanceFailover",
+      "tags": [
+        "DP-300",
+        "PlanConfigureHAandDREnvironment",
+        "ManagedInstanceFailover"
+      ],
+      "promptHtml": "Une instance gérée Azure SQL doit disposer d’une récupération après sinistre interrégionale avec un minimum de modifications de connexion applicative. Quelle architecture doit être évaluée ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Pool élastique Azure SQL Database avec un serveur primaire"
+        },
+        {
+          "key": "B",
+          "label": "Groupe de basculement d’instances gérées avec un géo-secondaire"
+        },
+        {
+          "key": "C",
+          "label": "Tâches de l’agent SQL Server copiant périodiquement chaque table"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Groupe de basculement d’instances gérées avec un géo-secondaire",
+      "rationaleHtml": "Les groupes de basculement d’instances gérées fournissent un point de basculement géosecondaire et un point d’écoute pour supporter le basculement régional de l’instance.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/managed-instance/failover-group-sql-mi?view=azuresql\">Groupes de basculement d’instances gérées</a>",
+      "extraHtml": "Un pool élastique est une conception basée sur le partage de calcul, pas une réplique MI. Les copies du tableau périodique ne sont pas un mécanisme géré de HA/DR."
+    },
+    {
+      "id": "dp300-c1b5975fe60c",
+      "examSlug": "dp300",
+      "domain": "PlanConfigureHAandDREnvironment",
+      "topic": "DRTesting",
+      "tags": [
+        "DP-300",
+        "PlanConfigureHAandDREnvironment",
+        "DRTesting"
+      ],
+      "promptHtml": "Une entreprise a besoin de preuves HA/DR avant de déclarer une conception de récupération SQL prête à la production. Quel plan de test est le plus utile ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Confirmez que le nom de la base de données secondaire apparaît dans le portail"
+        },
+        {
+          "key": "B",
+          "label": "Testez uniquement une connexion réussie contre le principal"
+        },
+        {
+          "key": "C",
+          "label": "Tester le basculement/failback et mesurer les objectifs de récupération"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Tester le basculement/failback et mesurer les objectifs de récupération",
+      "rationaleHtml": "Les tests de récupération doivent valider l’ensemble du chemin de l’application et mesurer les objectifs de récupération, et non seulement la présence d’une réplique.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/well-architected/reliability/testing-strategy\">Stratégie de test de fiabilité</a>",
+      "extraHtml": "Un secondaire visible ne prouve ni la réplication ni la récupération de l’application. Une connexion uniquement primaire n’exerce jamais la récupération après sinistre."
+    },
+    {
+      "id": "dp300-911c4fb01ac5",
+      "examSlug": "dp300",
+      "domain": "PlanConfigureHAandDREnvironment",
+      "topic": "AutomaticFailover",
+      "tags": [
+        "DP-300",
+        "PlanConfigureHAandDREnvironment",
+        "AutomaticFailover"
+      ],
+      "promptHtml": "Un groupe de disponibilité VM SQL Server a une exigence de basculement automatique entre les répliques synchrones. Quel prérequis doit être vérifié avant d’activer le basculement automatique ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "La réplique distante est asynchrone et située sur un autre continent"
+        },
+        {
+          "key": "B",
+          "label": "La base de données utilise le masquage dynamique des données"
+        },
+        {
+          "key": "C",
+          "label": "Réplices synchrones saines avec basculement automatique"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Réplices synchrones saines avec basculement automatique",
+      "rationaleHtml": "Le basculement automatique nécessite une réplique synchrone éligible et une configuration appropriée ; validez les prérequis d’état du cluster et de la base de données.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/sql/database-engine/availability-groups/windows/automatic-failover-availability-group?view=sql-server-ver17\">Basculement automatique</a>",
+      "extraHtml": "Les répliques asynchrones à distance sont généralement utilisées pour la reprise après sinistre et ne peuvent pas fournir un basculement automatique sans perte de données. Le masquage n’est pas lié."
+    },
+    {
+      "id": "dp300-35d2c9705327",
+      "examSlug": "dp300",
+      "domain": "PlanConfigureHAandDREnvironment",
+      "topic": "BackupRedundancy",
+      "tags": [
+        "DP-300",
+        "PlanConfigureHAandDREnvironment",
+        "BackupRedundancy"
+      ],
+      "promptHtml": "Une conception de continuité d’activité Azure SQL Database nécessite des sauvegardes répliquées vers une autre région, de sorte que la restauration soit possible après une panne régionale, mais un basculement immédiat n’est pas requis. Que doit-on évaluer ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Une tâche d’agent SQL Server exécutée sur une base de données PaaS"
+        },
+        {
+          "key": "B",
+          "label": "Plan de stockage et de restauration de sauvegarde géo-redondants"
+        },
+        {
+          "key": "C",
+          "label": "Un calendrier de reconstruction d’index uniquement local"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Plan de stockage et de restauration de sauvegarde géo-redondants",
+      "rationaleHtml": "Le stockage de sauvegarde géo-redondant peut supporter la restauration dans une autre région, avec des caractéristiques de récupération distinctes d’un système secondaire répliqué continuellement.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/database/automated-backups-overview?view=azuresql\">Sauvegardes automatisées</a>",
+      "extraHtml": "Azure SQL Database n’exécute pas SQL Server Agent. La maintenance des index ne permet pas de récupération régionale."
+    },
+    {
+      "id": "dp300-ca203280da43",
+      "examSlug": "dp300",
+      "domain": "PlanConfigureHAandDREnvironment",
+      "topic": "BackupRestore",
+      "tags": [
+        "DP-300",
+        "PlanConfigureHAandDREnvironment",
+        "BackupRestore"
+      ],
+      "promptHtml": "Une équipe doit protéger une base de données SQL Server VM contre la perte accidentelle de fichiers et valider la récupération à un moment choisi. Quel plan est le plus fort ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Tester les sauvegardes de base de données et journaux par rapport au RPO"
+        },
+        {
+          "key": "B",
+          "label": "Ne vous fiez qu’au point de restauration hebdomadaire du système d’exploitation VM"
+        },
+        {
+          "key": "C",
+          "label": "Activer un second opérateur de l’agent SQL Server"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Tester les sauvegardes de base de données et journaux par rapport au RPO",
+      "rationaleHtml": "La stratégie de sauvegarde au niveau de la base de données et les tests de restauration déterminent la récupérabilité et le point de récupération atteignable, y compris la récupération à un moment précis lorsque les journaux sont disponibles.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/sql/relational-databases/backup-restore/backup-and-restore-of-sql-server-databases?view=sql-server-ver17\">Sauvegarde et restauration SQL Server</a>",
+      "extraHtml": "Les points de restauration VM seuls ne remplacent pas une stratégie de sauvegarde et de journal des transactions consciente de la base de données. Les opérateurs d’agents fournissent des notifications, pas la protection des données."
+    },
+    {
+      "id": "dp300-90f04368fb41",
+      "examSlug": "dp300",
+      "domain": "PlanConfigureHAandDREnvironment",
+      "topic": "DeletedDatabaseRestore",
+      "tags": [
+        "DP-300",
+        "PlanConfigureHAandDREnvironment",
+        "DeletedDatabaseRestore"
+      ],
+      "promptHtml": "Une base de données Azure SQL est accidentellement supprimée et l’administrateur a besoin d’une copie récupérable pendant la période de conservation. Qu’est-ce qui doit être vérifié en premier ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Un groupe cible de tâches élastiques non lié contient l’ancien nom"
+        },
+        {
+          "key": "B",
+          "label": "Restaurer la base de données supprimée à partir de sauvegardes automatisées"
+        },
+        {
+          "key": "C",
+          "label": "Si le magasin de requêtes de la base de données a un plan forcé"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Restaurer la base de données supprimée à partir de sauvegardes automatisées",
+      "rationaleHtml": "Azure SQL conserve les sauvegardes de base de données supprimées pendant la période de conservation applicable, permettant la restauration lorsque la base de données et les sauvegardes restent disponibles.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/database/recovery-using-backups?view=azuresql\">Restaurer une base de données supprimée</a>",
+      "extraHtml": "Les cibles de tâche ne conservent pas le contenu de la base de données. Les plans du magasin de requêtes ne peuvent pas restaurer une base de données supprimée."
+    },
+    {
+      "id": "dp300-50bd501802d6",
+      "examSlug": "dp300",
+      "domain": "PlanConfigureHAandDREnvironment",
+      "topic": "ForcedFailover",
+      "tags": [
+        "DP-300",
+        "PlanConfigureHAandDREnvironment",
+        "ForcedFailover"
+      ],
+      "promptHtml": "Un module secondaire de reprise après sinistre est asynchrone et présente un retard lors d’une panne. L’entreprise choisit de rétablir le service avant que tous les changements n’arrivent. Quelle est la conséquence clé du basculement forcé ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Aucune transaction ne peut être perdue car l’écouteur conserve le journal"
+        },
+        {
+          "key": "B",
+          "label": "Les transactions non synchronisées peuvent être perdues lors d’un basculement forcé"
+        },
+        {
+          "key": "C",
+          "label": "Seules les sauvegardes du secondaire sont supprimées"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Les transactions non synchronisées peuvent être perdues lors d’un basculement forcé",
+      "rationaleHtml": "Le basculement forcé peut favoriser un secondaire asynchrone sans attendre tous les changements, échangeant ainsi la perte de données potentielle contre une récupération plus rapide.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/database/failover-group-sql-db?view=azuresql\">Modes de basculement de groupe de basculement</a>",
+      "extraHtml": "Un auditeur redirige les connexions mais ne restaure pas les enregistrements de journal qui n’ont jamais atteint le secondaire. La suppression de sauvegarde n’est pas la conséquence déterminante."
+    },
+    {
+      "id": "dp300-3b785aca5a7c",
+      "examSlug": "dp300",
+      "domain": "PlanConfigureHAandDREnvironment",
+      "topic": "AvailabilityGroups",
+      "tags": [
+        "DP-300",
+        "PlanConfigureHAandDREnvironment",
+        "AvailabilityGroups"
+      ],
+      "promptHtml": "Un SQL Server sur une VM Azure utilise des groupes de disponibilité. Pour garantir la cohésion du contrôle des ressources après le basculement, que doit faire l’administrateur ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Configurez le Gestionnaire de ressources uniquement sur le principal actuel et supposez qu’il propage"
+        },
+        {
+          "key": "B",
+          "label": "Utilisez une règle de pare-feu de base de données pour répliquer les groupes de charges de travail"
+        },
+        {
+          "key": "C",
+          "label": "Ajuster les paramètres du Gestionnaire de ressources à travers les répliques SQL Server"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Ajuster les paramètres du Gestionnaire de ressources à travers les répliques SQL Server",
+      "rationaleHtml": "Sur SQL Server, la configuration du Gestionnaire de ressources est spécifique à chaque instance et ne se propage pas automatiquement avec un basculement de groupe de disponibilité.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/sql/relational-databases/resource-governor/resource-governor?view=sql-server-ver17\">Gestionnaire de ressources et groupes de disponibilité</a>",
+      "extraHtml": "La configuration au niveau d’instance d’un principal n’est pas répliquée vers des instances secondaires de SQL Server. Les règles de pare-feu ne répliquent pas les pools de ressources."
+    },
+    {
+      "id": "dp300-cd34694aed76",
+      "examSlug": "dp300",
+      "domain": "PlanImplementDataPlatformResources",
+      "topic": "ScalePerformance",
+      "tags": [
+        "DP-300",
+        "PlanImplementDataPlatformResources",
+        "ScalePerformance"
+      ],
+      "promptHtml": "Une instance gérée SQL à usage général présente une pression CPU soutenue et des écritures de logs lentes lors du traitement de fin de mois. Que devriez-vous modifier pour ajouter de la capacité ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Augmenter les vCores et le stockage de l’instance gérée dans le portail Azure"
+        },
+        {
+          "key": "B",
+          "label": "Ajoutez l’instance à un pool élastique avec une limite eDTU plus élevée"
+        },
+        {
+          "key": "C",
+          "label": "Activer la mise à l’échelle en lecture uniquement sur la réplique principale"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Augmenter les vCores et le stockage de l’instance gérée dans le portail Azure",
+      "rationaleHtml": "Le calcul et le stockage des instances gérées sont mis à l’échelle en modifiant les vCores et la taille de stockage réservée ; en mode General Purpose, le débit des logs et des données dépend également de la taille du fichier et de la configuration du stockage.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/managed-instance/resource-limits?view=azuresql\">Limites de ressources pour l’instance gérée SQL</a>",
+      "extraHtml": "Les pools élastiques s’appliquent à Azure SQL Database, pas à l’instance gérée. La lecture en échelle décharge les requêtes en lecture seule et n’ajoute pas de capacité principale d’écriture ou de log."
+    },
+    {
+      "id": "dp300-63007c64ddd0",
+      "examSlug": "dp300",
+      "domain": "PlanImplementDataPlatformResources",
+      "topic": "ScalePerformance",
+      "tags": [
+        "DP-300",
+        "PlanImplementDataPlatformResources",
+        "ScalePerformance"
+      ],
+      "promptHtml": "SQL Server sur une VM Azure a des fichiers de données et de fichiers journaux sur le même SSD Premium et affiche une latence d’écriture élevée. Quel changement suit les recommandations de performance de la VM Azure ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Placez les données et les fichiers journaux sur le lecteur temporaire D :"
+        },
+        {
+          "key": "B",
+          "label": "Déplacez le fichier journal vers un stockage premium séparé avec la mise en cache de lecture désactivée"
+        },
+        {
+          "key": "C",
+          "label": "Activez la mise en cache en lecture/écriture pour le disque journal"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Déplacez le fichier journal vers un stockage premium séparé avec la mise en cache de lecture désactivée",
+      "rationaleHtml": "Stockage séparé des données et des journaux, et n’utilisez aucune mise en cache hôte pour les disques journals ; la mise en cache en lecture seule est recommandée pour les disques de données.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/virtual-machines/windows/performance-guidelines-best-practices-storage?view=azuresql\">Stockage : Bonnes pratiques de performance pour SQL Server sur machines virtuelles Azure</a>",
+      "extraHtml": "Le disque temporaire est éphémère et perd des données lors de la réaffectation. La mise en cache en lecture/écriture sur les disques journals risque de perdre des données et n’est pas recommandée."
+    },
+    {
+      "id": "dp300-7dc51029002e",
+      "examSlug": "dp300",
+      "domain": "PlanImplementDataPlatformResources",
+      "topic": "HybridDeployment",
+      "tags": [
+        "DP-300",
+        "PlanImplementDataPlatformResources",
+        "HybridDeployment"
+      ],
+      "promptHtml": "Une organisation conserve les instances SQL Server sur site mais souhaite gérer leur inventaire, la protection Microsoft Defender et les licences depuis Azure. Que devriez-vous déployer ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Migrer chaque instance vers SQL Server sur une VM Azure"
+        },
+        {
+          "key": "B",
+          "label": "Configurer un lien d’instance gérée SQL pour chaque instance"
+        },
+        {
+          "key": "C",
+          "label": "SQL Server activé par Azure Arc"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "SQL Server activé par Azure Arc",
+      "rationaleHtml": "Azure Arc projette des instances SQL Server locales et multicloud dans Azure Resource Manager afin qu’elles puissent être gérées avec les services Azure sans migration.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/sql/sql-server/azure-arc/overview\">SQL Server activé par Azure Arc</a>",
+      "extraHtml": "La migration change l’endroit où la charge de travail s’exécute. Le lien Instance Gérée réplique les bases de données pour une DR hybride ou une migration ; il ne fournit pas de gestion des serveurs source."
+    },
+    {
+      "id": "dp300-9d721b506bcd",
+      "examSlug": "dp300",
+      "domain": "PlanImplementDataPlatformResources",
+      "topic": "MigrationTroubleshooting",
+      "tags": [
+        "DP-300",
+        "PlanImplementDataPlatformResources",
+        "MigrationTroubleshooting"
+      ],
+      "promptHtml": "Une migration en ligne vers Azure SQL Managed Instance avec Azure Database Migration Service s’arrête car les sauvegardes des logs ne sont pas restaurées. Que devriez-vous vérifier en premier ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Les sauvegardes de journaux source atteignent l’emplacement de stockage configuré"
+        },
+        {
+          "key": "B",
+          "label": "L’échelle de lecture est activée sur l’instance gérée cible"
+        },
+        {
+          "key": "C",
+          "label": "La base de données source est basculée vers le modèle de récupération SIMPLE"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Les sauvegardes de journaux source atteignent l’emplacement de stockage configuré",
+      "rationaleHtml": "La migration en ligne repose sur des sauvegardes complètes et de journaux téléchargées en continu ; les fichiers de sauvegarde manquants ou mal nommés dans l’emplacement configuré mettent fin à la chaîne de restauration.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/dms/known-issues-azure-sql-db-managed-instance-online\">Problèmes connus : Migrations en ligne vers l’instance gérée Azure SQL</a>",
+      "extraHtml": "Le scal-out de lecture n’est pas pertinent pour restaurer la chaîne de sauvegarde. La migration en ligne nécessite le modèle de récupération COMPLET, donc des sauvegardes de logs existent."
+    },
+    {
+      "id": "dp300-9555506310e4",
+      "examSlug": "dp300",
+      "domain": "ImplementSecureEnvironment",
+      "topic": "GraphicalPermissions",
+      "tags": [
+        "DP-300",
+        "ImplementSecureEnvironment",
+        "GraphicalPermissions"
+      ],
+      "promptHtml": "Un administrateur de base de données souhaite accorder à un utilisateur de base de données le SELECT sur un schéma en utilisant SQL Server Management Studio plutôt que d’écrire en T-SQL. Où l’autorisation doit-elle être définie ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Page des propriétés > sécurité du serveur pour l’instance"
+        },
+        {
+          "key": "B",
+          "label": "Propriétés de l’utilisateur de base de données > page Securables"
+        },
+        {
+          "key": "C",
+          "label": "Page des propriétés > options de la base de données"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Propriétés de l’utilisateur de base de données > page Securables",
+      "rationaleHtml": "Dans SSMS, la page Securables des propriétés d’un utilisateur de base de données vous permet d’ajouter un objet sécurisé tel qu’un schéma et d’accorder, accorder avec subvention ou refuser des autorisations explicites.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/sql/relational-databases/security/authentication-access/grant-a-permission-to-a-principal\">Accorder une autorisation à un principal</a>",
+      "extraHtml": "Propriétés du serveur contrôle l’authentification et l’audit au niveau de l’instance. Options de base de données configure des paramètres tels que le niveau de compatibilité, pas les permissions."
+    },
+    {
+      "id": "dp300-00bc02f61218",
+      "examSlug": "dp300",
+      "domain": "ImplementSecureEnvironment",
+      "topic": "TSQLAuthorization",
+      "tags": [
+        "DP-300",
+        "ImplementSecureEnvironment",
+        "TSQLAuthorization"
+      ],
+      "promptHtml": "Vous devez laisser un groupe Microsoft Entra lire les données dans une base de données Azure SQL en utilisant T-SQL. Quelles instructions devriez-vous exécuter dans la base de données utilisateur ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "CRÉER CONNEXION [DataReaders] DEPUIS WINDOWS ; puis ACCORDER LA SÉLECTION À [DataReaders] ;"
+        },
+        {
+          "key": "B",
+          "label": "ALTER SERVER ROLE sysadmin ADD MEMBER [DataReaders] ; dans la base de données principale"
+        },
+        {
+          "key": "C",
+          "label": "CRÉER USER [DataReaders] À PARTIR D’UN FOURNISSEUR EXTERNE ; puis l’ajouter à db_datareader"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "CRÉER USER [DataReaders] À PARTIR D’UN FOURNISSEUR EXTERNE ; puis l’ajouter à db_datareader",
+      "rationaleHtml": "Un utilisateur de base de données contenu associé à une identité Microsoft Entra est créé avec FROM EXTERNAL PROVIDER, et l’appartenance à un rôle accorde l’autorisation.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/database/authentication-aad-configure?view=azuresql\">Configurer l’authentification Microsoft Entra avec Azure SQL</a>",
+      "extraHtml": "FROM WINDOWS crée les identifiants Windows pour SQL Server, pas les principaux Entra dans Azure SQL Database. Azure SQL Database ne supporte pas l’ajout de membres à l’administrateur système, ce qui violerait le privilège le moindre d’usage."
+    },
+    {
+      "id": "dp300-0d1b199fa62b",
+      "examSlug": "dp300",
+      "domain": "ImplementSecureEnvironment",
+      "topic": "TroubleshootAuthentication",
+      "tags": [
+        "DP-300",
+        "ImplementSecureEnvironment",
+        "TroubleshootAuthentication"
+      ],
+      "promptHtml": "Un utilisateur de base de données contenue n’existe que dans une base de données utilisateur Azure SQL. Une connexion qui omet le catalogue initial passe par défaut à master et échoue avec l’erreur 18456. Quelle est la solution la plus probable ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Définissez la base de données utilisateur comme catalogue initial dans la connexion"
+        },
+        {
+          "key": "B",
+          "label": "Ajouter l’utilisateur au rôle sysadmin au niveau serveur dans le master"
+        },
+        {
+          "key": "C",
+          "label": "Désactiver les règles de pare-feu au niveau serveur pour le serveur logique"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Définissez la base de données utilisateur comme catalogue initial dans la connexion",
+      "rationaleHtml": "Les utilisateurs de base de données contenus existent uniquement dans leur base de données, donc la connexion doit cibler cette base de données ; la connexion au maître échoue l’authentification.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/troubleshoot/sql/database-engine/connect/login-failed-error-18456\">MSSQLSERVER_18456 connexion échouée</a>",
+      "extraHtml": "Les défaillances du pare-feu renvoient une erreur différente avant l’authentification. Sysadmin n’est pas disponible dans Azure SQL Database et ne corrigerait pas la mauvaise base de données cible."
+    },
+    {
+      "id": "dp300-fc7515680e22",
+      "examSlug": "dp300",
+      "domain": "MonitorConfigureOptimizeDatabaseResources",
+      "topic": "ServerConfiguration",
+      "tags": [
+        "DP-300",
+        "MonitorConfigureOptimizeDatabaseResources",
+        "ServerConfiguration"
+      ],
+      "promptHtml": "Sur SQL Server sur une VM Azure, de nombreuses petites requêtes ad hoc gonflent le cache du plan. Quel paramètre au niveau serveur réduit cette consommation de mémoire ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Réglez MAXDOP à 1 en utilisant une configuration à portée de base de données"
+        },
+        {
+          "key": "B",
+          "label": "Activer la capture des statistiques d’attente du magasin de requêtes pour la base de données"
+        },
+        {
+          "key": "C",
+          "label": "Activer l’option d’optimisation pour les charges de travail ad hoc de configuration du serveur"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Activer l’option d’optimisation pour les charges de travail ad hoc de configuration du serveur",
+      "rationaleHtml": "Optimiser pour les charges de travail ad hoc met en cache un petit stub de plan lors de la première exécution et met en cache l’intégralité du plan uniquement si la requête s’exécute à nouveau.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/sql/database-engine/configure-windows/optimize-for-ad-hoc-workloads-server-configuration-option\">Option de configuration du serveur Optimiser pour les charges de travail ad hoc</a>",
+      "extraHtml": "MAXDOP contrôle le parallélisme, pas la taille du cache planifié. Le magasin de requêtes capture l’historique des enregistrements et ne réduit pas le gonflement du cache du plan."
+    },
+    {
+      "id": "dp300-6658660c7f9d",
+      "examSlug": "dp300",
+      "domain": "MonitorConfigureOptimizeDatabaseResources",
+      "topic": "QueryStore",
+      "tags": [
+        "DP-300",
+        "MonitorConfigureOptimizeDatabaseResources",
+        "QueryStore"
+      ],
+      "promptHtml": "Le magasin de requêtes sur une base de données très active est passé à READ_ONLY. Quel changement de configuration aide à continuer de capturer les données ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Réglez QUERY_CAPTURE_MODE = ALL afin que chaque requête soit toujours capturée"
+        },
+        {
+          "key": "B",
+          "label": "Augmenter MAX_STORAGE_SIZE_MB et garder SIZE_BASED_CLEANUP_MODE = AUTO"
+        },
+        {
+          "key": "C",
+          "label": "Désactivez l’ajustement automatique pour qu’il cesse d’écrire dans le magasin de requêtes"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Augmenter MAX_STORAGE_SIZE_MB et garder SIZE_BASED_CLEANUP_MODE = AUTO",
+      "rationaleHtml": "Le magasin de requêtes devient en lecture seule lorsqu’il atteint sa taille maximale de stockage ; augmenter la limite et activer le nettoyage basé sur la taille lui permet de revenir à READ_WRITE.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/sql/relational-databases/performance/best-practice-with-the-query-store\">Bonnes pratiques pour la surveillance des charges de travail avec le Query Store</a>",
+      "extraHtml": "Le mode capture TOUTES enregistre plus de requêtes et remplit le stockage plus rapidement. L’ajustement automatique utilise les données du magasin de requêtes mais ne contrôle pas leur limite de stockage."
+    },
+    {
+      "id": "dp300-0f9403ca34f1",
+      "examSlug": "dp300",
+      "domain": "ConfigureManageAutomationTasks",
+      "topic": "ElasticJobTroubleshooting",
+      "tags": [
+        "DP-300",
+        "ConfigureManageAutomationTasks",
+        "ElasticJobTroubleshooting"
+      ],
+      "promptHtml": "Une étape de travail élastique échoue sur plusieurs bases de données cibles avec des erreurs de connexion après une rotation des identifiants. Où devriez-vous chercher en premier, et que devriez-vous corriger ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Vérifiez l’historique d’exécution des tâches dans la base de données des tâches et mettez à jour les identifiants du travail"
+        },
+        {
+          "key": "B",
+          "label": "Redémarrez le serveur logique qui héberge les bases de données cibles"
+        },
+        {
+          "key": "C",
+          "label": "Recréez l’agent de tâches élastique et la base de données de tâches dans une autre région"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Vérifiez l’historique d’exécution des tâches dans la base de données des tâches et mettez à jour les identifiants du travail",
+      "rationaleHtml": "L’historique d’exécution des tâches dans la base de données des tâches (par exemple, jobs.job_executions) montre des échecs par cible ; les erreurs d’authentification nécessitent la mise à jour des identifiants ou des autorisations utilisés pour se connecter aux cibles.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/database/elastic-jobs-overview?view=azuresql\">Tâches élastiques dans la base de données Azure SQL</a>",
+      "extraHtml": "Le redémarrage n’est pas disponible pour les serveurs logiques et ne changerait pas les identifiants. Recréer l’agent ne perd aucune cause racine et ne corrige pas l’authentification cible."
+    },
+    {
+      "id": "dp300-628f869a4c4a",
+      "examSlug": "dp300",
+      "domain": "PlanConfigureHAandDREnvironment",
+      "topic": "HybridHADR",
+      "tags": [
+        "DP-300",
+        "PlanConfigureHAandDREnvironment",
+        "HybridHADR"
+      ],
+      "promptHtml": "Une entreprise utilise SQL Server 2022 sur site et souhaite une copie de reprise après sinistre sous Azure avec une administration minimale, capable de basculer vers un service PaaS géré. Quelle approche convient ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Configurer l’expédition de logs qui écrit uniquement les sauvegardes sur Azure Blob Storage"
+        },
+        {
+          "key": "B",
+          "label": "Étendre une instance de cluster de basculement SQL Server entre le site et Azure"
+        },
+        {
+          "key": "C",
+          "label": "Utilisez le lien Instance gérée avec Azure SQL Managed Instance"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Utilisez le lien Instance gérée avec Azure SQL Managed Instance",
+      "rationaleHtml": "Le lien Instance Gérée utilise des groupes de disponibilité distribués pour répliquer des bases de données de SQL Server vers Azure SQL Managed Instance pour la gestion de données hybride et le basculement planifié ou forcé.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/managed-instance/managed-instance-link-feature-overview?view=azuresql\">Aperçu des fonctionnalités de lien Instance gérée</a>",
+      "extraHtml": "Le stockage blob conserve les sauvegardes mais n’est pas une réplique en cours d’exécution. Un FCI étiré nécessite un stockage partagé et une gestion IaaS plutôt qu’une cible DR gérée."
+    },
+    {
+      "id": "dp300-d5379c0be672",
+      "examSlug": "dp300",
+      "domain": "PlanConfigureHAandDREnvironment",
+      "topic": "TroubleshootHADR",
+      "tags": [
+        "DP-300",
+        "PlanConfigureHAandDREnvironment",
+        "TroubleshootHADR"
+      ],
+      "promptHtml": "Les utilisateurs signalent qu’un groupe de disponibilité Always On sur les VM Azure ne bascule pas vers la réplique secondaire. L’écouteur est injoignable après un basculement manuel. Que devriez-vous vérifier ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Le port de sonde de l’équilibreur de charge et le pool backend, ou utiliser un nom de réseau distribué"
+        },
+        {
+          "key": "B",
+          "label": "Si la réplique secondaire est configurée en mode validation asynchrone"
+        },
+        {
+          "key": "C",
+          "label": "Si les sauvegardes automatisées sont désactivées sur la réplique secondaire"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Le port de sonde de l’équilibreur de charge et le pool backend, ou utiliser un nom de réseau distribué",
+      "rationaleHtml": "Sur les machines virtuelles Azure, les connexions client à l’écouteur reposent sur un équilibreur de charge correctement configuré, ou un DNN ; un port de sonde ou un pool backend incorrect redirige le trafic vers un nœud en mauvaise santé.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/virtual-machines/windows/availability-group-vnn-azure-load-balancer-configure?view=azuresql\">Configurer un répartiteur de charge pour un écouteur VNN de groupe de disponibilité</a>",
+      "extraHtml": "Un commit asynchrone ne rend pas l’écouteur injoignable. Les paramètres de sauvegarde n’affectent pas le routage client."
+    },
+    {
+      "id": "dp300-becbf7b69291",
+      "examSlug": "dp300",
+      "domain": "PlanConfigureHAandDREnvironment",
+      "topic": "RestoreFromURL",
+      "tags": [
+        "DP-300",
+        "PlanConfigureHAandDREnvironment",
+        "RestoreFromURL"
+      ],
+      "promptHtml": "Vous devez restaurer une base de données SQL Server sur une VM Azure à partir d’une sauvegarde complète stockée dans Azure Blob Storage. Quelle instruction exécutez-vous après avoir créé les identifiants requis ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "RESTAURER LES VENTES DE BASE DE DONNÉES DEPUIS LE DISQUE = 'https://contoso.blob.core.windows.net/backups/sales.bak' ;"
+        },
+        {
+          "key": "B",
+          "label": "RESTAURER LES VENTES DE BASE DE DONNÉES À PARTIR DE L’URL = 'https://contoso.blob.core.windows.net/backups/sales.bak' ;"
+        },
+        {
+          "key": "C",
+          "label": "SAUVEGARDE DE LA BASE DE DONNÉES VENTES VERS L’ADRESSE = 'https://contoso.blob.core.windows.net/backups/sales.bak' ;"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "RESTAURER LES VENTES DE BASE DE DONNÉES À PARTIR DE L’URL = 'https://contoso.blob.core.windows.net/backups/sales.bak' ;",
+      "rationaleHtml": "RESTORE ... L’URLE DE FROM LIT LES SAUVEGARDES DIRECTEMENT DEPUIS Azure Blob Storage en utilisant une identifiante SQL Server, telle qu’une basée sur une signature d’accès partagée.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/sql/relational-databases/backup-restore/sql-server-backup-to-url\">Sauvegarde et restauration SQL Server avec Azure Blob Storage</a>",
+      "extraHtml": "FROM DISK attend un chemin local ou UNC. BACKUP TO URL crée une sauvegarde plutôt que de la restaurer."
+    }
+  ]
+}
