@@ -1,10 +1,10 @@
 # Exam date report
 
-Official English study guides checked at **2026-12-04T21:42:29.599Z**. Covers **18 exams** with local flashcard decks.
+Official English study guides checked at **2026-12-15T06:17:40.380Z**. Covers **18 exams** with local flashcard decks.
 
 | Exam / official study guide | Latest generation date / source CSV | Guide last updated | Published objective-effective date(s) | Notes |
 | --- | --- | --- | --- | --- |
-| [AB-100](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-100) - Agentic AI Business Solutions Architect | [2026-04-02](flashcards/ab100_flashcards_2026-04-02.csv) | 2026-10-21 | 2026-11-16 | - |
+| [AB-100](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-100) - Agentic AI Business Solutions Architect | [2026-04-02](flashcards/ab100_flashcards_2026-04-02.csv) | 2026-12-11 | 2027-01-11 (upcoming) | Upcoming objectives; current effective date may not be stated |
 | [AI-102](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ai-102) - Designing and Implementing a Microsoft Azure AI Solution | [2026-03-24](flashcards/ai102_flashcards_2026-03-24.csv) | 2025-12-23 | 2025-12-23 | - |
 | [AI-103](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ai-103) - Developing AI Apps and Agents on Azure | [2026-08-29](flashcards/ai103_flashcards_2026-08-29.csv) | 2026-10-31 | 2026-04-16 | - |
 | [AI-200](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ai-200) - Developing AI Cloud Solutions on Azure | [2026-12-04](flashcards/ai200_flashcards_2026-12-04.csv) | 2026-10-30 | Not stated | Objective-effective date not stated |
@@ -18,7 +18,7 @@ Official English study guides checked at **2026-12-04T21:42:29.599Z**. Covers **
 | [AZ-700](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-700) - Designing and Implementing Microsoft Azure Networking Solutions | [2026-04-02](flashcards/az700_flashcards_2026-04-02.csv) | 2026-06-29 | 2026-07-27 | - |
 | [AZ-900](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900) - Microsoft Azure Fundamentals | [2026-04-02](flashcards/az900_flashcards_2026-04-02.csv) | 2026-06-22 | 2026-07-20 | - |
 | [DP-300](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-300) - Administering Microsoft Azure SQL Solutions | [2026-12-04](flashcards/dp300_flashcards_2026-12-04.csv) | 2026-10-30 | 2026-10-27 | - |
-| [DP-700](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-700) - Implementing Data Engineering Solutions Using Microsoft Fabric | [2026-09-04](flashcards/dp700_flashcards_2026-09-04.csv) | 2026-10-30 | Not stated | Objective-effective date not stated |
+| [DP-700](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-700) - Implementing Data Engineering Solutions Using Microsoft Fabric | [2026-09-04](flashcards/dp700_flashcards_2026-09-04.csv) | 2026-12-08 | 2026-10-19 | - |
 | [DP-900](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-900) - Microsoft Azure Data Fundamentals | [2026-12-04](flashcards/dp900_flashcards_2026-12-04.csv) | 2026-11-13 | 2026-07-21 | - |
 | [GH-300](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/gh-300) - GitHub Copilot | [2026-08-28](flashcards/gh300_flashcards_2026-08-28.csv) | 2026-07-09 | 2026-08-07 | - |
 | [GH-900](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/gh-900) - GitHub Foundations | [2026-08-29](flashcards/gh900_flashcards_2026-08-29.csv) | 2026-02-19 | 2026-01 | Exact objective day not stated |
