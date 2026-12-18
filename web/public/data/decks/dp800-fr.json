@@ -2874,11 +2874,11 @@
       "options": [
         {
           "key": "A",
-          "label": "Limiter le texte récupéré comme preuve distincte des instructions fiables"
+          "label": "Délimiter le texte récupéré comme des éléments de preuve distincts des instructions fiables"
         },
         {
           "key": "B",
-          "label": "Considérez la fuite d’un personnage comme une preuve que le contenu est digne de confiance"
+          "label": "Considérer l’échappement des caractères comme une preuve que le contenu est digne de confiance"
         },
         {
           "key": "C",
@@ -2886,7 +2886,7 @@
         }
       ],
       "correctOption": "A",
-      "correctLabel": "Limiter le texte récupéré comme preuve distincte des instructions fiables",
+      "correctLabel": "Délimiter le texte récupéré comme des éléments de preuve distincts des instructions fiables",
       "rationaleHtml": "Séparer les données de la politique clarifie le rôle du texte récupéré ; cela ne rend pas le texte digne de confiance.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-800#design-and-implement-retrieval-augmented-generation-rag\">Microsoft Learn</a>",
       "extraHtml": "Limitez les permissions des outils et validez les sorties indépendamment de la façon dont l’invite est formatée."
     },
