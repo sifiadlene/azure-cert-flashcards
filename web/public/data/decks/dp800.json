@@ -225,7 +225,7 @@
       "extraHtml": "TDE protects data files at rest, whereas masking changes display rather than encrypting values."
     },
     {
-      "id": "dp800-75feb636d068",
+      "id": "dp800-ea7102e0de88",
       "examSlug": "dp800",
       "domain": "SecureOptimizeDeploy",
       "topic": "SecurityCompliance ObjectPermissions",
@@ -235,7 +235,7 @@
         "SecurityCompliance",
         "ObjectPermissions"
       ],
-      "promptHtml": "An application should execute one procedure and must not query the underlying schema directly. The procedure and tables have a valid ownership chain. What should the deployment grant?",
+      "promptHtml": "An application should execute one procedure and must not query the underlying schema directly. The procedure and tables have a valid ownership chain. What is the minimum permission the deployment should grant?",
       "options": [
         {
           "key": "A",
