@@ -506,6 +506,60 @@
       }
     },
     {
+      "code": "DP-800",
+      "guideUrl": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-800",
+      "guideUpdatedOn": "2026-12-15",
+      "deckVersion": "2026-12-18",
+      "reviewedOn": "2026-12-18",
+      "status": "gaps",
+      "reviewEvidence": {
+        "objectivesEffectiveOn": "2027-01-14",
+        "objectiveState": "upcoming",
+        "publishedDomainWeights": {
+          "DesignDevelop": "35–40%",
+          "SecureOptimizeDeploy": "35–40%",
+          "AICapabilities": "25–30%"
+        },
+        "verifiedChangeLog": [
+          "Microsoft marks the RAG skills group as a minor change for January 14, 2027; the published change log does not specify the exact objective edits."
+        ],
+        "deckCoverage": [
+          {
+            "domain": "DesignDevelop",
+            "cardCount": 36,
+            "topicTags": [
+              "DatabaseObjects",
+              "Programmability",
+              "AdvancedTSQL",
+              "AIAssistedTooling"
+            ]
+          },
+          {
+            "domain": "SecureOptimizeDeploy",
+            "cardCount": 37,
+            "topicTags": [
+              "SecurityCompliance",
+              "Performance",
+              "DatabaseProjectsCICD",
+              "AzureIntegration"
+            ]
+          },
+          {
+            "domain": "AICapabilities",
+            "cardCount": 27,
+            "topicTags": [
+              "ModelsEmbeddings",
+              "IntelligentSearch",
+              "RetrievalAugmentedGeneration"
+            ]
+          }
+        ],
+        "evidenceGaps": [
+          "The official guide shows only the upcoming January 14, 2027 English objectives. A complete official pre-January outline was not available for a current-version alignment review."
+        ]
+      }
+    },
+    {
       "code": "DP-900",
       "guideUrl": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-900",
       "guideUpdatedOn": "2026-11-13",

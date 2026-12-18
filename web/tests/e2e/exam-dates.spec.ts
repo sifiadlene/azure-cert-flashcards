@@ -5,6 +5,7 @@ import studyGuideReviews from '../../public/data/study-guide-reviews.json' with 
 const fixtureDates: Record<string, string> = {
   'GH-300': '2026-02-01',
   'AZ-104': '2026-03-02',
+  'DP-900': '2026-11-13',
 }
 const dateFixture = {
   ...studyGuideSnapshot,
@@ -37,10 +38,23 @@ const ab100Review = {
     status: 'gaps',
   }],
 }
+const dp900Review = {
+  schemaVersion: 1,
+  reviews: [{
+    code: 'DP-900',
+    guideUrl: 'https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-900',
+    guideUpdatedOn: '2026-11-13',
+    deckVersion: '2026-12-04',
+    reviewedOn: '2026-12-04',
+    status: 'aligned',
+  }],
+}
 
 test.use({ timezoneId: 'America/Los_Angeles' })
 
 test('shows DP-900 deck and guide review dates in both modes and languages', async ({ page }) => {
+  await page.route('**/data/study-guide-dates.json', (route) => route.fulfill({ json: dateFixture }))
+  await page.route('**/data/study-guide-reviews.json', (route) => route.fulfill({ json: dp900Review }))
   await page.goto('/')
   await page.getByLabel('Exam').selectOption('dp900')
 
@@ -61,6 +75,32 @@ test('shows DP-900 deck and guide review dates in both modes and languages', asy
   await expectDates('Alignement du jeu de cartes vérifié')
   await page.getByRole('button', { name: 'Passer en anglais' }).click()
   await expectDates('Deck alignment verified')
+})
+
+test('hides the DP-900 alignment review after the guide is updated', async ({ page }) => {
+  let revised = false
+  await page.route('**/data/study-guide-dates.json', (route) => route.fulfill({
+    json: revised
+      ? {
+          ...dateFixture,
+          exams: dateFixture.exams.map((exam) => exam.code === 'DP-900'
+            ? { ...exam, pageUpdatedOn: '2026-12-16' }
+            : exam),
+        }
+      : dateFixture,
+  }))
+  await page.route('**/data/study-guide-reviews.json', (route) => route.fulfill({ json: dp900Review }))
+  await page.goto('/')
+  await page.getByLabel('Exam').selectOption('dp900')
+  const dates = page.locator('.exam-dates')
+  await expect(dates.getByText('Deck alignment verified')).toBeVisible()
+
+  revised = true
+  await page.reload()
+  await page.getByLabel('Exam').selectOption('dp900')
+  await expect(dates.locator('time').nth(1)).toHaveAttribute('datetime', '2026-12-16')
+  await expect(dates.getByText('Deck alignment verified')).toHaveCount(0)
+  await expect(dates.locator('time')).toHaveCount(2)
 })
 
 test('loads the AI-200 deck and aligned dates in both languages and setup modes', async ({ page }) => {
