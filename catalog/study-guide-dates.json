@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "retrievedAt": "2026-12-15T06:17:40.380Z",
+  "retrievedAt": "2026-12-18T16:55:30.014Z",
   "exams": [
     {
       "code": "AB-100",
@@ -291,22 +291,42 @@
       ]
     },
     {
-      "code": "DP-900",
-      "title": "Microsoft Azure Data Fundamentals",
-      "guideUrl": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-900",
-      "pageUpdatedOn": "2026-11-13",
-      "pageUpdatedAt": "2026-11-13T22:38:00.000Z",
-      "metadataUpdatedAt": "2026-11-30T22:40:00Z",
-      "pageUpdateEvidence": "Last updated on 2026-11-13",
+      "code": "DP-800",
+      "title": "Developing AI-Enabled Database Solutions",
+      "guideUrl": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-800",
+      "pageUpdatedOn": "2026-12-15",
+      "pageUpdatedAt": "2026-12-15T21:17:00.000Z",
+      "metadataUpdatedAt": "2026-12-15T21:17:00Z",
+      "pageUpdateEvidence": "Last updated on 2026-12-15",
       "objectives": [
         {
-          "date": "2026-07-21",
+          "date": "2027-01-14",
           "precision": "day",
-          "evidence": "Skills measured as of July 21, 2026"
+          "evidence": "Skills measured as of January 14, 2027"
         }
       ],
       "objectiveEvidence": [
-        "Skills measured as of July 21, 2026",
+        "Skills measured as of January 14, 2027",
+        "Skills at a glance"
+      ]
+    },
+    {
+      "code": "DP-900",
+      "title": "Microsoft Azure Data Fundamentals",
+      "guideUrl": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-900",
+      "pageUpdatedOn": "2026-12-16",
+      "pageUpdatedAt": "2026-12-16T16:11:00.000Z",
+      "metadataUpdatedAt": "2026-12-16T16:11:00Z",
+      "pageUpdateEvidence": "Last updated on 2026-12-16",
+      "objectives": [
+        {
+          "date": "2027-01-15",
+          "precision": "day",
+          "evidence": "Skills measured as of January 15, 2027"
+        }
+      ],
+      "objectiveEvidence": [
+        "Skills measured as of January 15, 2027",
         "Skills at a glance"
       ]
     },

@@ -1,0 +1,3204 @@
+{
+  "exam": {
+    "slug": "dp800",
+    "code": "DP-800",
+    "title": "SQL AI Developer Associate",
+    "sourceFile": "dp800_flashcards_2026-12-18.csv",
+    "deckVersion": "2026-12-18",
+    "updatedOn": "2026-12-18",
+    "questionCount": 100,
+    "domains": [
+      "AICapabilities",
+      "DesignDevelop",
+      "SecureOptimizeDeploy"
+    ],
+    "topics": [
+      "AIAssistedTooling CopilotInFabric",
+      "AIAssistedTooling CopilotInstructions",
+      "AIAssistedTooling GitHubCopilot",
+      "AIAssistedTooling MCPConnections",
+      "AIAssistedTooling ModelAndMCPOptions",
+      "AIAssistedTooling SecurityImpact",
+      "AdvancedTSQL CTE",
+      "AdvancedTSQL CorrelatedQueries",
+      "AdvancedTSQL ErrorHandling",
+      "AdvancedTSQL FuzzyMatching",
+      "AdvancedTSQL GraphQueries",
+      "AdvancedTSQL JsonFunctions",
+      "AdvancedTSQL Regex",
+      "AdvancedTSQL WindowFunctions",
+      "AzureIntegration ApiFilteringCaching",
+      "AzureIntegration ApiPagination",
+      "AzureIntegration AzureMonitor",
+      "AzureIntegration ChangeEvents",
+      "AzureIntegration DataAPIBuilderConfig",
+      "AzureIntegration Deployment",
+      "AzureIntegration GraphQLRelationships",
+      "AzureIntegration StoredProcedureEndpoints",
+      "DatabaseObjects Columnstore",
+      "DatabaseObjects Constraints",
+      "DatabaseObjects JsonColumnsIndexes",
+      "DatabaseObjects SequencesPartitioning",
+      "DatabaseObjects SpecializedTables",
+      "DatabaseObjects UnicodeTypes",
+      "DatabaseProjectsCICD ConflictResolution",
+      "DatabaseProjectsCICD DACPACDeployment",
+      "DatabaseProjectsCICD DatabaseModels",
+      "DatabaseProjectsCICD PipelineControls",
+      "DatabaseProjectsCICD ReferenceData",
+      "DatabaseProjectsCICD SchemaDrift",
+      "DatabaseProjectsCICD SecretsManagement",
+      "DatabaseProjectsCICD SourceControl",
+      "DatabaseProjectsCICD TestStrategy",
+      "IntelligentSearch ApproximateVectorSearch",
+      "IntelligentSearch FullTextSearch",
+      "IntelligentSearch HybridRetrieval",
+      "IntelligentSearch NearestNeighbors",
+      "IntelligentSearch ReciprocalRankFusion",
+      "IntelligentSearch SearchPerformance",
+      "IntelligentSearch SearchSelection",
+      "IntelligentSearch VectorDataType",
+      "IntelligentSearch VectorDistance",
+      "IntelligentSearch VectorIndexes",
+      "IntelligentSearch VectorNormalize",
+      "IntelligentSearch VectorProperties",
+      "ModelsEmbeddings Chunking",
+      "ModelsEmbeddings EmbeddingColumns",
+      "ModelsEmbeddings EmbeddingGeneration",
+      "ModelsEmbeddings EmbeddingMaintenance",
+      "ModelsEmbeddings ExternalModels",
+      "ModelsEmbeddings ModelSelection",
+      "Performance Concurrency",
+      "Performance DMVs",
+      "Performance DatabaseConfiguration",
+      "Performance Deadlocks",
+      "Performance ExecutionPlans",
+      "Performance Isolation",
+      "Performance QueryPerformanceInsight",
+      "Performance QueryStore",
+      "Programmability ScalarFunctions",
+      "Programmability StoredProcedures",
+      "Programmability TableValuedFunctions",
+      "Programmability Triggers",
+      "Programmability Views",
+      "RetrievalAugmentedGeneration ExternalRestCall",
+      "RetrievalAugmentedGeneration PromptConstruction",
+      "RetrievalAugmentedGeneration RagUseCases",
+      "RetrievalAugmentedGeneration RequestBudget",
+      "RetrievalAugmentedGeneration ResponseExtraction",
+      "RetrievalAugmentedGeneration ResponseHandling",
+      "RetrievalAugmentedGeneration SqlToJson",
+      "SecurityCompliance AlwaysEncrypted",
+      "SecurityCompliance Auditing",
+      "SecurityCompliance ColumnEncryption",
+      "SecurityCompliance DynamicDataMasking",
+      "SecurityCompliance EndpointAuthorization",
+      "SecurityCompliance ModelEndpoints",
+      "SecurityCompliance ObjectPermissions",
+      "SecurityCompliance PasswordlessAccess",
+      "SecurityCompliance RowLevelSecurity"
+    ]
+  },
+  "questions": [
+    {
+      "id": "dp800-d038dae5e816",
+      "examSlug": "dp800",
+      "domain": "SecureOptimizeDeploy",
+      "topic": "SecurityCompliance ModelEndpoints",
+      "tags": [
+        "DP-800",
+        "SecureOptimizeDeploy",
+        "SecurityCompliance",
+        "ModelEndpoints"
+      ],
+      "promptHtml": "Azure SQL will call a compatible model endpoint that accepts Microsoft Entra access tokens. The team must avoid storing a model API key. Which credential pattern fits?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Use a SQL password as the model endpoint credential"
+        },
+        {
+          "key": "B",
+          "label": "Configure a managed identity and authorize it on the endpoint"
+        },
+        {
+          "key": "C",
+          "label": "Share the deployment API key with every database user"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Configure a managed identity and authorize it on the endpoint",
+      "rationaleHtml": "An authorized managed identity can obtain an access token for a supported endpoint.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/sql/t-sql/statements/create-external-model-transact-sql\">Microsoft Learn</a>",
+      "extraHtml": "Grant the role on the model resource as well as configuring the database-side identity or credential where required."
+    },
+    {
+      "id": "dp800-e8af665ad32d",
+      "examSlug": "dp800",
+      "domain": "DesignDevelop",
+      "topic": "DatabaseObjects SequencesPartitioning",
+      "tags": [
+        "DP-800",
+        "DesignDevelop",
+        "DatabaseObjects",
+        "SequencesPartitioning"
+      ],
+      "promptHtml": "Two tables share a ticket-number stream, and old rows in a large fact table must be retired by month. Which design addresses both needs?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Use separate identity columns and daily indexes"
+        },
+        {
+          "key": "B",
+          "label": "Use a shared sequence and date-aligned partitions"
+        },
+        {
+          "key": "C",
+          "label": "Use a GUID default and a date-filtered view"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Use a shared sequence and date-aligned partitions",
+      "rationaleHtml": "A sequence can be shared across tables; monthly aligned partitions support coordinated sliding-window maintenance.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/sql/relational-databases/partitions/partitioned-tables-and-indexes\">Microsoft Learn</a>",
+      "extraHtml": "Sequences can have gaps. Choose matching partition boundaries before planning a partition switch."
+    },
+    {
+      "id": "dp800-4a29f26e0086",
+      "examSlug": "dp800",
+      "domain": "DesignDevelop",
+      "topic": "AdvancedTSQL ErrorHandling",
+      "tags": [
+        "DP-800",
+        "DesignDevelop",
+        "AdvancedTSQL",
+        "ErrorHandling"
+      ],
+      "promptHtml": "A CATCH handler must roll back a failed owned transaction and propagate the original SQL error to the caller. What should it do?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Use XACT_STATE, ROLLBACK and THROW"
+        },
+        {
+          "key": "B",
+          "label": "Check @@TRANCOUNT, commit as needed, and PRINT"
+        },
+        {
+          "key": "C",
+          "label": "Check @@ROWCOUNT, commit as needed, and RETURN"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Use XACT_STATE, ROLLBACK and THROW",
+      "rationaleHtml": "XACT_STATE shows whether a transaction is active or uncommittable, and bare THROW rethrows from CATCH.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/sql/t-sql/language-elements/try-catch-transact-sql\">Microsoft Learn</a>",
+      "extraHtml": "Do not attempt to commit a doomed transaction. Be explicit about ownership when callers can supply a transaction."
+    },
+    {
+      "id": "dp800-220285c40e1c",
+      "examSlug": "dp800",
+      "domain": "SecureOptimizeDeploy",
+      "topic": "SecurityCompliance AlwaysEncrypted",
+      "tags": [
+        "DP-800",
+        "SecureOptimizeDeploy",
+        "SecurityCompliance",
+        "AlwaysEncrypted"
+      ],
+      "promptHtml": "An Azure SQL app must decrypt sensitive account IDs while the database operators cannot see the plaintext. Which feature establishes that separation?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Use Transparent Data Encryption with managed keys"
+        },
+        {
+          "key": "B",
+          "label": "Use Always Encrypted with client-controlled keys"
+        },
+        {
+          "key": "C",
+          "label": "Use Dynamic Data Masking with restricted roles"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Use Always Encrypted with client-controlled keys",
+      "rationaleHtml": "Always Encrypted keeps the encryption keys outside the Database Engine and exposes plaintext to authorized clients.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/sql/relational-databases/security/encryption/always-encrypted-database-engine\">Microsoft Learn</a>",
+      "extraHtml": "TDE protects data files at rest, whereas masking changes display rather than encrypting values."
+    },
+    {
+      "id": "dp800-75feb636d068",
+      "examSlug": "dp800",
+      "domain": "SecureOptimizeDeploy",
+      "topic": "SecurityCompliance ObjectPermissions",
+      "tags": [
+        "DP-800",
+        "SecureOptimizeDeploy",
+        "SecurityCompliance",
+        "ObjectPermissions"
+      ],
+      "promptHtml": "An application should execute one procedure and must not query the underlying schema directly. The procedure and tables have a valid ownership chain. What should the deployment grant?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Grant EXECUTE on the procedure to the app role"
+        },
+        {
+          "key": "B",
+          "label": "Grant SELECT on the schema to the app role"
+        },
+        {
+          "key": "C",
+          "label": "Grant CONTROL on the procedure to the app role"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Grant EXECUTE on the procedure to the app role",
+      "rationaleHtml": "Object-level EXECUTE lets the app call the procedure without exposing independent table access.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/sql/t-sql/statements/grant-object-permissions-transact-sql\">Microsoft Learn</a>",
+      "extraHtml": "Check ownership and dynamic SQL separately because they can change permission checks."
+    },
+    {
+      "id": "dp800-b5e80872837e",
+      "examSlug": "dp800",
+      "domain": "DesignDevelop",
+      "topic": "AIAssistedTooling ModelAndMCPOptions",
+      "tags": [
+        "DP-800",
+        "DesignDevelop",
+        "AIAssistedTooling",
+        "ModelAndMCPOptions"
+      ],
+      "promptHtml": "A GitHub Copilot chat task only needs schema metadata. A connected tool list also includes state-changing operations. What is the safest session setup?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Enable every tool with a smaller model"
+        },
+        {
+          "key": "B",
+          "label": "Enable only the needed read-only tools"
+        },
+        {
+          "key": "C",
+          "label": "Change the model and keep all tools enabled"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Enable only the needed read-only tools",
+      "rationaleHtml": "Tool selection limits which actions are available to the chat session independently of model choice.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-800#design-and-implement-sql-solutions-by-using-ai-assisted-tools\">Microsoft Learn</a>",
+      "extraHtml": "Also grant least privilege at the server; session filtering is not an authorization boundary."
+    },
+    {
+      "id": "dp800-96fa5a936edc",
+      "examSlug": "dp800",
+      "domain": "SecureOptimizeDeploy",
+      "topic": "AzureIntegration StoredProcedureEndpoints",
+      "tags": [
+        "DP-800",
+        "SecureOptimizeDeploy",
+        "AzureIntegration",
+        "StoredProcedureEndpoints"
+      ],
+      "promptHtml": "An existing SQL stored procedure returns a filtered report and must be callable through DAB. What should the team expose?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Configure an entity backed by an unrelated table"
+        },
+        {
+          "key": "B",
+          "label": "Enable GraphQL introspection and let it discover procedures"
+        },
+        {
+          "key": "C",
+          "label": "Configure an entity backed by the stored procedure"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Configure an entity backed by the stored procedure",
+      "rationaleHtml": "DAB supports explicit entity mappings to stored procedures.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/data-api-builder/configuration/entities\">Microsoft Learn</a>",
+      "extraHtml": "Give callers only the required action and verify the chosen API operation supports the procedure's parameters."
+    },
+    {
+      "id": "dp800-4e9daef0e084",
+      "examSlug": "dp800",
+      "domain": "AICapabilities",
+      "topic": "RetrievalAugmentedGeneration SqlToJson",
+      "tags": [
+        "DP-800",
+        "AICapabilities",
+        "RetrievalAugmentedGeneration",
+        "SqlToJson"
+      ],
+      "promptHtml": "A RAG routine must send a rowset with named properties as an array of objects to a model API. Which SQL clause serializes the rowset?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Use JSON_VALUE to build the array from rows"
+        },
+        {
+          "key": "B",
+          "label": "Serialize the rowset with FOR JSON PATH"
+        },
+        {
+          "key": "C",
+          "label": "Use OPENJSON to expand the rowset into JSON"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Serialize the rowset with FOR JSON PATH",
+      "rationaleHtml": "FOR JSON PATH formats query results into JSON with control over property layout.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/sql/relational-databases/json/format-query-results-as-json-with-for-json-sql-server\">Microsoft Learn</a>",
+      "extraHtml": "Use a bounded rowset and validate escaping when the serialized result is nested in an outer request."
+    },
+    {
+      "id": "dp800-d2a09ef2d992",
+      "examSlug": "dp800",
+      "domain": "AICapabilities",
+      "topic": "ModelsEmbeddings ExternalModels",
+      "tags": [
+        "DP-800",
+        "AICapabilities",
+        "ModelsEmbeddings",
+        "ExternalModels"
+      ],
+      "promptHtml": "A supported SQL platform must generate embeddings through a named model configuration that can be reused by SQL statements. Which database object fits?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Create an external table for the embedding endpoint"
+        },
+        {
+          "key": "B",
+          "label": "Create a vector index over the embedding endpoint"
+        },
+        {
+          "key": "C",
+          "label": "Create an external model for the embedding endpoint"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Create an external model for the embedding endpoint",
+      "rationaleHtml": "An external model describes a reusable endpoint and model configuration for supported SQL AI operations.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/sql/t-sql/statements/create-external-model-transact-sql\">Microsoft Learn</a>",
+      "extraHtml": "Keep the deployment, authentication, API support and expected output dimensions documented."
+    },
+    {
+      "id": "dp800-b8e8d4ce1a3f",
+      "examSlug": "dp800",
+      "domain": "DesignDevelop",
+      "topic": "Programmability ScalarFunctions",
+      "tags": [
+        "DP-800",
+        "DesignDevelop",
+        "Programmability",
+        "ScalarFunctions"
+      ],
+      "promptHtml": "Multiple SELECT statements need to call one deterministic pricing formula per row and receive one decimal value. Which object fits?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Create an inline table-valued function"
+        },
+        {
+          "key": "B",
+          "label": "Create a procedure with a return code"
+        },
+        {
+          "key": "C",
+          "label": "Create a scalar-valued function"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Create a scalar-valued function",
+      "rationaleHtml": "A scalar UDF returns a single value and can be called within an expression.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/sql/t-sql/statements/create-function-transact-sql\">Microsoft Learn</a>",
+      "extraHtml": "A procedure's integer return code is for status, not a decimal pricing result."
+    },
+    {
+      "id": "dp800-ca26f34dd506",
+      "examSlug": "dp800",
+      "domain": "AICapabilities",
+      "topic": "ModelsEmbeddings EmbeddingGeneration",
+      "tags": [
+        "DP-800",
+        "AICapabilities",
+        "ModelsEmbeddings",
+        "EmbeddingGeneration"
+      ],
+      "promptHtml": "A system changes its embedding deployment to a different model with the same output dimension. How should it keep similarity comparisons valid?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Re-embed stored content and queries with the same new model"
+        },
+        {
+          "key": "B",
+          "label": "Re-embed only queries and keep the old stored vectors"
+        },
+        {
+          "key": "C",
+          "label": "Use the old query model against newly embedded content"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Re-embed stored content and queries with the same new model",
+      "rationaleHtml": "Similar dimensionality does not guarantee a shared representation space across models.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/sql/sql-server/ai/vectors\">Microsoft Learn</a>",
+      "extraHtml": "Version embeddings and plan a coordinated index cutover or backfill to avoid mixing incompatible vectors."
+    },
+    {
+      "id": "dp800-5d9d5ddf1088",
+      "examSlug": "dp800",
+      "domain": "DesignDevelop",
+      "topic": "AIAssistedTooling SecurityImpact",
+      "tags": [
+        "DP-800",
+        "DesignDevelop",
+        "AIAssistedTooling",
+        "SecurityImpact"
+      ],
+      "promptHtml": "A team wants Copilot to debug a query against confidential customer records. What context should the developer provide first?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Copy production connection details into the prompt"
+        },
+        {
+          "key": "B",
+          "label": "Attach the production row export to the chat"
+        },
+        {
+          "key": "C",
+          "label": "Use a sanitized schema and synthetic sample rows"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Use a sanitized schema and synthetic sample rows",
+      "rationaleHtml": "Sanitized context can demonstrate the issue without exposing production customer data or credentials.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-800#design-and-implement-sql-solutions-by-using-ai-assisted-tools\">Microsoft Learn</a>",
+      "extraHtml": "Review generated SQL before running it and use a least-privilege nonproduction connection for validation."
+    },
+    {
+      "id": "dp800-ac35d74a2a1d",
+      "examSlug": "dp800",
+      "domain": "AICapabilities",
+      "topic": "IntelligentSearch VectorDataType",
+      "tags": [
+        "DP-800",
+        "AICapabilities",
+        "IntelligentSearch",
+        "VectorDataType"
+      ],
+      "promptHtml": "An embedding model returns 768 coordinates, and a supported SQL vector column must store them without truncation. Which type matches?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Use VECTOR(1024) without changing the model output"
+        },
+        {
+          "key": "B",
+          "label": "Use VECTOR(768) for the embeddings"
+        },
+        {
+          "key": "C",
+          "label": "Use VECTOR(384) and keep half the values"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Use VECTOR(768) for the embeddings",
+      "rationaleHtml": "The vector dimension must match the generated embedding shape.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/sql/t-sql/data-types/vector-data-type\">Microsoft Learn</a>",
+      "extraHtml": "Query vectors must also be compatible. Dimension changes generally require migrating stored vectors."
+    },
+    {
+      "id": "dp800-181ae52df431",
+      "examSlug": "dp800",
+      "domain": "DesignDevelop",
+      "topic": "AdvancedTSQL CTE",
+      "tags": [
+        "DP-800",
+        "DesignDevelop",
+        "AdvancedTSQL",
+        "CTE"
+      ],
+      "promptHtml": "A department tree uses an adjacency list. The query must return all indirect descendants of a manager with unknown depth. Which query structure fits?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Use a recursive CTE with an anchor"
+        },
+        {
+          "key": "B",
+          "label": "Use a CTE containing one self-join"
+        },
+        {
+          "key": "C",
+          "label": "Use a window function partitioned by manager"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Use a recursive CTE with an anchor",
+      "rationaleHtml": "A recursive CTE walks parent-child relationships until the recursive term returns no more rows.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/sql/t-sql/queries/recursive-common-table-expression-transact-sql\">Microsoft Learn</a>",
+      "extraHtml": "Set recursion safeguards and validate whether the data can contain cycles."
+    },
+    {
+      "id": "dp800-e2e9b90ffbe9",
+      "examSlug": "dp800",
+      "domain": "SecureOptimizeDeploy",
+      "topic": "Performance DatabaseConfiguration",
+      "tags": [
+        "DP-800",
+        "SecureOptimizeDeploy",
+        "Performance",
+        "DatabaseConfiguration"
+      ],
+      "promptHtml": "An Azure SQL workload is steady and must avoid any cold start caused by compute auto-pause. Which configuration is the clearest fit?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Choose serverless with the shortest auto-pause delay"
+        },
+        {
+          "key": "B",
+          "label": "Choose provisioned compute for the database"
+        },
+        {
+          "key": "C",
+          "label": "Choose serverless compute with auto-pause enabled"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Choose provisioned compute for the database",
+      "rationaleHtml": "Provisioned compute does not use the serverless auto-pause mechanism.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/database/serverless-tier-overview\">Microsoft Learn</a>",
+      "extraHtml": "Serverless can work when its scaling and pause behavior match workload requirements."
+    },
+    {
+      "id": "dp800-391be58de06a",
+      "examSlug": "dp800",
+      "domain": "SecureOptimizeDeploy",
+      "topic": "Performance Isolation",
+      "tags": [
+        "DP-800",
+        "SecureOptimizeDeploy",
+        "Performance",
+        "Isolation"
+      ],
+      "promptHtml": "A read-heavy SQL workload needs statement-level consistency without shared data locks blocking concurrent writes. Which option changes normal READ COMMITTED reads to use row versions?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Enable ALLOW_SNAPSHOT_ISOLATION only"
+        },
+        {
+          "key": "B",
+          "label": "Change readers to READ UNCOMMITTED"
+        },
+        {
+          "key": "C",
+          "label": "Enable READ_COMMITTED_SNAPSHOT"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Enable READ_COMMITTED_SNAPSHOT",
+      "rationaleHtml": "READ_COMMITTED_SNAPSHOT makes READ COMMITTED reads observe statement-level snapshots.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/sql/t-sql/statements/set-transaction-isolation-level-transact-sql\">Microsoft Learn</a>",
+      "extraHtml": "Enabling SNAPSHOT isolation alone does not change ordinary READ COMMITTED behavior."
+    },
+    {
+      "id": "dp800-3f1c88cc8dfe",
+      "examSlug": "dp800",
+      "domain": "AICapabilities",
+      "topic": "IntelligentSearch ApproximateVectorSearch",
+      "tags": [
+        "DP-800",
+        "AICapabilities",
+        "IntelligentSearch",
+        "ApproximateVectorSearch"
+      ],
+      "promptHtml": "A very large corpus can tolerate some missed neighbors in exchange for much lower latency. Which SQL search design addresses that constraint?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Use VECTOR_DISTANCE to exhaustively score all rows"
+        },
+        {
+          "key": "B",
+          "label": "Use approximate VECTOR_SEARCH with a compatible vector index"
+        },
+        {
+          "key": "C",
+          "label": "Use a full-text index instead of comparing vector distances"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Use approximate VECTOR_SEARCH with a compatible vector index",
+      "rationaleHtml": "Index-assisted ANN trades some recall for speed when supported by the SQL platform and index.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/sql/t-sql/functions/vector-search-transact-sql\">Microsoft Learn</a>",
+      "extraHtml": "Check syntax for the precise engine and index version, and measure recall against an exact baseline."
+    },
+    {
+      "id": "dp800-9c23bb604297",
+      "examSlug": "dp800",
+      "domain": "AICapabilities",
+      "topic": "IntelligentSearch VectorIndexes",
+      "tags": [
+        "DP-800",
+        "AICapabilities",
+        "IntelligentSearch",
+        "VectorIndexes"
+      ],
+      "promptHtml": "A supported vector index uses cosine distance. New approximate queries must be able to use that index. What should remain aligned?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Use the indexed column with a different distance metric"
+        },
+        {
+          "key": "B",
+          "label": "Use the indexed vector column and matching cosine metric"
+        },
+        {
+          "key": "C",
+          "label": "Use an unindexed vector column with the same dimensions"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Use the indexed vector column and matching cosine metric",
+      "rationaleHtml": "The approximate search path requires a compatible indexed column and metric.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/sql/t-sql/functions/vector-search-transact-sql\">Microsoft Learn</a>",
+      "extraHtml": "Check actual execution behavior; unsupported syntax, platform differences or metric mismatch can change the plan."
+    },
+    {
+      "id": "dp800-407033c8dac0",
+      "examSlug": "dp800",
+      "domain": "DesignDevelop",
+      "topic": "AdvancedTSQL WindowFunctions",
+      "tags": [
+        "DP-800",
+        "DesignDevelop",
+        "AdvancedTSQL",
+        "WindowFunctions"
+      ],
+      "promptHtml": "A finance export must show a per-account running balance while retaining every transaction row, including tied timestamps. What query pattern fits?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Use SUM OVER with only PARTITION BY account"
+        },
+        {
+          "key": "B",
+          "label": "Use SUM with GROUP BY account and date"
+        },
+        {
+          "key": "C",
+          "label": "Use SUM OVER with an ordered ROWS frame"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Use SUM OVER with an ordered ROWS frame",
+      "rationaleHtml": "An ordered ROWS frame accumulates values through the current physical sort position.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/sql/t-sql/queries/select-over-clause-transact-sql\">Microsoft Learn</a>",
+      "extraHtml": "Include a unique transaction key in the ordering so tied timestamps do not change the running result."
+    },
+    {
+      "id": "dp800-14d7c807e7b6",
+      "examSlug": "dp800",
+      "domain": "SecureOptimizeDeploy",
+      "topic": "AzureIntegration ApiPagination",
+      "tags": [
+        "DP-800",
+        "SecureOptimizeDeploy",
+        "AzureIntegration",
+        "ApiPagination"
+      ],
+      "promptHtml": "A DAB REST client retrieves a large result set and receives a continuation token. How should it get the next page without re-reading all rows?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Use repeated requests with the original page URL"
+        },
+        {
+          "key": "B",
+          "label": "Follow the continuation using the returned next link"
+        },
+        {
+          "key": "C",
+          "label": "Increase the first page size for every successive request"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Follow the continuation using the returned next link",
+      "rationaleHtml": "The response's next link carries the continuation for the next page.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/data-api-builder/concept/rest/overview\">Microsoft Learn</a>",
+      "extraHtml": "Keep the requested filters and ordering stable; do not treat the continuation as a row count."
+    },
+    {
+      "id": "dp800-7cc187e369fb",
+      "examSlug": "dp800",
+      "domain": "DesignDevelop",
+      "topic": "AdvancedTSQL GraphQueries",
+      "tags": [
+        "DP-800",
+        "DesignDevelop",
+        "AdvancedTSQL",
+        "GraphQueries"
+      ],
+      "promptHtml": "A SQL graph contains Customer and Merchant nodes connected by Purchase edges. The query must explicitly express the direction of traversal. Which syntax fits?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Use MATCH with only a node filter"
+        },
+        {
+          "key": "B",
+          "label": "Use a directed MATCH pattern"
+        },
+        {
+          "key": "C",
+          "label": "Use a recursive CTE over node names"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Use a directed MATCH pattern",
+      "rationaleHtml": "MATCH describes a path between node aliases and the edge alias in the specified direction.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/sql/t-sql/queries/match-sql-graph\">Microsoft Learn</a>",
+      "extraHtml": "Test direction with asymmetric data; reversing edge arrows can change the result."
+    },
+    {
+      "id": "dp800-d00e7dd24fd0",
+      "examSlug": "dp800",
+      "domain": "DesignDevelop",
+      "topic": "DatabaseObjects JsonColumnsIndexes",
+      "tags": [
+        "DP-800",
+        "DesignDevelop",
+        "DatabaseObjects",
+        "JsonColumnsIndexes"
+      ],
+      "promptHtml": "A SQL Server 2022 table stores order metadata in nvarchar. Queries repeatedly filter on a short scalar customer code inside it. How can you index this predicate?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Index the entire nvarchar(max) document as a key"
+        },
+        {
+          "key": "B",
+          "label": "Index an unrelated column and include the document"
+        },
+        {
+          "key": "C",
+          "label": "Index a computed column extracting the code"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Index a computed column extracting the code",
+      "rationaleHtml": "An indexed computed column can expose the JSON_VALUE expression as an indexable scalar.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/sql/relational-databases/json/index-json-data\">Microsoft Learn</a>",
+      "extraHtml": "Use the matching expression in the query and cast to a suitable bounded key type."
+    },
+    {
+      "id": "dp800-3d2a745c2a02",
+      "examSlug": "dp800",
+      "domain": "DesignDevelop",
+      "topic": "Programmability Triggers",
+      "tags": [
+        "DP-800",
+        "DesignDevelop",
+        "Programmability",
+        "Triggers"
+      ],
+      "promptHtml": "An AFTER UPDATE trigger works for single-row edits but logs only one row for a batch update. What change fixes the audit logic?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Assign one inserted value to a variable"
+        },
+        {
+          "key": "B",
+          "label": "Insert audit rows from inserted"
+        },
+        {
+          "key": "C",
+          "label": "Read the latest row from the base table"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Insert audit rows from inserted",
+      "rationaleHtml": "A trigger fires per statement and inserted can contain all updated rows.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/sql/relational-databases/triggers/create-dml-triggers-to-handle-multiple-rows-of-data\">Microsoft Learn</a>",
+      "extraHtml": "Join deleted to inserted by a stable key when the audit needs both prior and new values."
+    },
+    {
+      "id": "dp800-28abd3efaa93",
+      "examSlug": "dp800",
+      "domain": "SecureOptimizeDeploy",
+      "topic": "Performance Concurrency",
+      "tags": [
+        "DP-800",
+        "SecureOptimizeDeploy",
+        "Performance",
+        "Concurrency"
+      ],
+      "promptHtml": "Two API users can edit the same record; a stale form must not silently overwrite a more recent change. What should the UPDATE predicate check?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Match the row ID and original rowversion"
+        },
+        {
+          "key": "B",
+          "label": "Match the row ID and a fresh rowversion read immediately before write"
+        },
+        {
+          "key": "C",
+          "label": "Match the row ID and the original operation name"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Match the row ID and original rowversion",
+      "rationaleHtml": "Checking the originally read rowversion makes a stale write affect zero rows.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/sql/t-sql/data-types/rowversion-transact-sql\">Microsoft Learn</a>",
+      "extraHtml": "Return a conflict to the client and ask it to reload. rowversion is not a date or time."
+    },
+    {
+      "id": "dp800-aa5f59dcd27b",
+      "examSlug": "dp800",
+      "domain": "DesignDevelop",
+      "topic": "AdvancedTSQL Regex",
+      "tags": [
+        "DP-800",
+        "DesignDevelop",
+        "AdvancedTSQL",
+        "Regex"
+      ],
+      "promptHtml": "On a supported engine, a category column contains delimiter patterns with varying whitespace. How can you return one row per token?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Use REGEXP_COUNT to count matching delimiters"
+        },
+        {
+          "key": "B",
+          "label": "Use REGEXP_SPLIT_TO_TABLE"
+        },
+        {
+          "key": "C",
+          "label": "Use REGEXP_MATCHES to return matching delimiters"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Use REGEXP_SPLIT_TO_TABLE",
+      "rationaleHtml": "REGEXP_SPLIT_TO_TABLE splits on the pattern and returns a row set of tokens.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/sql/t-sql/functions/regular-expressions-functions-transact-sql\">Microsoft Learn</a>",
+      "extraHtml": "REGEXP_INSTR and REGEXP_COUNT give positions or counts, while REGEXP_REPLACE rewrites the text."
+    },
+    {
+      "id": "dp800-169e79562f50",
+      "examSlug": "dp800",
+      "domain": "DesignDevelop",
+      "topic": "DatabaseObjects UnicodeTypes",
+      "tags": [
+        "DP-800",
+        "DesignDevelop",
+        "DatabaseObjects",
+        "UnicodeTypes"
+      ],
+      "promptHtml": "A catalog must store variable-length multilingual names regardless of the database's non-UTF-8 collation. Which column type fits?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Use a bounded varbinary column"
+        },
+        {
+          "key": "B",
+          "label": "Use a bounded nvarchar column"
+        },
+        {
+          "key": "C",
+          "label": "Use a bounded varchar column"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Use a bounded nvarchar column",
+      "rationaleHtml": "nvarchar stores Unicode text without relying on a UTF-8 collation.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/sql/t-sql/data-types/nchar-and-nvarchar-transact-sql\">Microsoft Learn</a>",
+      "extraHtml": "Choose the declared length from data requirements; binary storage removes normal string semantics."
+    },
+    {
+      "id": "dp800-3aea8a8dca19",
+      "examSlug": "dp800",
+      "domain": "AICapabilities",
+      "topic": "RetrievalAugmentedGeneration ExternalRestCall",
+      "tags": [
+        "DP-800",
+        "AICapabilities",
+        "RetrievalAugmentedGeneration",
+        "ExternalRestCall"
+      ],
+      "promptHtml": "A compatible SQL Database Engine must POST JSON to an allowed HTTPS model endpoint and receive its response inside T-SQL. Which procedure is made for this?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Call sp_executesql to send a network request instead"
+        },
+        {
+          "key": "B",
+          "label": "Call sp_invoke_external_rest_endpoint"
+        },
+        {
+          "key": "C",
+          "label": "Call OPENJSON with the endpoint URL as input"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Call sp_invoke_external_rest_endpoint",
+      "rationaleHtml": "The external REST procedure invokes a compatible endpoint and can capture the response in an output parameter.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/sql/relational-databases/system-stored-procedures/sp-invoke-external-rest-endpoint-transact-sql\">Microsoft Learn</a>",
+      "extraHtml": "Verify endpoint eligibility, permissions and authentication for the particular platform before making the call."
+    },
+    {
+      "id": "dp800-501e2d4d630e",
+      "examSlug": "dp800",
+      "domain": "SecureOptimizeDeploy",
+      "topic": "SecurityCompliance EndpointAuthorization",
+      "tags": [
+        "DP-800",
+        "SecureOptimizeDeploy",
+        "SecurityCompliance",
+        "EndpointAuthorization"
+      ],
+      "promptHtml": "A Data API builder GraphQL endpoint exposes customer data. Guest users may read public fields but staff may update a defined entity. Where should the operations be separated?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Rely on shared SQL credentials and hide client controls"
+        },
+        {
+          "key": "B",
+          "label": "Rely on TLS and expose all entity operations"
+        },
+        {
+          "key": "C",
+          "label": "Configure distinct role permissions on the DAB entities"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Configure distinct role permissions on the DAB entities",
+      "rationaleHtml": "Entity permissions enforce allowed actions for each authenticated role at the API boundary.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/data-api-builder/configuration/entities\">Microsoft Learn</a>",
+      "extraHtml": "TLS protects transport, not authorization. Verify denied actions with a guest identity."
+    },
+    {
+      "id": "dp800-735f886c9717",
+      "examSlug": "dp800",
+      "domain": "AICapabilities",
+      "topic": "ModelsEmbeddings EmbeddingColumns",
+      "tags": [
+        "DP-800",
+        "AICapabilities",
+        "ModelsEmbeddings",
+        "EmbeddingColumns"
+      ],
+      "promptHtml": "A support system must retrieve tickets by issue meaning. Each record also includes private routing identifiers and billing data unrelated to retrieval. What should be embedded?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Embed only record IDs and filter by raw ticket text later"
+        },
+        {
+          "key": "B",
+          "label": "Embed every field to avoid choosing a content schema"
+        },
+        {
+          "key": "C",
+          "label": "Embed relevant issue text and keep unrelated fields separate"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Embed relevant issue text and keep unrelated fields separate",
+      "rationaleHtml": "Semantic retrieval should encode the text that carries the meaning of the query target.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-800#design-and-implement-models-and-embeddings\">Microsoft Learn</a>",
+      "extraHtml": "Keep useful metadata for filtering separately, and avoid sending unnecessary private fields to model endpoints."
+    },
+    {
+      "id": "dp800-d67e03056da8",
+      "examSlug": "dp800",
+      "domain": "AICapabilities",
+      "topic": "IntelligentSearch SearchSelection",
+      "tags": [
+        "DP-800",
+        "AICapabilities",
+        "IntelligentSearch",
+        "SearchSelection"
+      ],
+      "promptHtml": "A product search should handle exact error codes and also retrieve semantically related troubleshooting descriptions. Which design uses both signals?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Use only full-text matching for every query"
+        },
+        {
+          "key": "B",
+          "label": "Use only vector similarity over every error code"
+        },
+        {
+          "key": "C",
+          "label": "Combine full-text and vector results in a hybrid search"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Combine full-text and vector results in a hybrid search",
+      "rationaleHtml": "Hybrid search can retain strong lexical matches while adding semantic recall.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/sql/sql-server/ai/vectors\">Microsoft Learn</a>",
+      "extraHtml": "Evaluate on both identifier and natural-language queries rather than tuning to only one class of query."
+    },
+    {
+      "id": "dp800-9126c323daba",
+      "examSlug": "dp800",
+      "domain": "SecureOptimizeDeploy",
+      "topic": "SecurityCompliance RowLevelSecurity",
+      "tags": [
+        "DP-800",
+        "SecureOptimizeDeploy",
+        "SecurityCompliance",
+        "RowLevelSecurity"
+      ],
+      "promptHtml": "Tenants share a table. Reads must hide other tenant rows and writes must not assign a row to the wrong tenant. Which SQL feature can enforce both?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Use RLS filter and block predicates"
+        },
+        {
+          "key": "B",
+          "label": "Use a partition function and views by tenant"
+        },
+        {
+          "key": "C",
+          "label": "Use a masked column and restricted UNMASK"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Use RLS filter and block predicates",
+      "rationaleHtml": "Filter predicates limit row visibility; block predicates can reject prohibited writes.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/sql/relational-databases/security/row-level-security\">Microsoft Learn</a>",
+      "extraHtml": "Design and test the policy for each relevant operation and execution identity."
+    },
+    {
+      "id": "dp800-7e2237002020",
+      "examSlug": "dp800",
+      "domain": "DesignDevelop",
+      "topic": "AIAssistedTooling MCPConnections",
+      "tags": [
+        "DP-800",
+        "DesignDevelop",
+        "AIAssistedTooling",
+        "MCPConnections"
+      ],
+      "promptHtml": "A chat session should inspect Fabric lakehouse metadata without using an unrelated SQL Server endpoint. How should you confirm the integration?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Select any SQL endpoint and infer the workspace from a table name"
+        },
+        {
+          "key": "B",
+          "label": "Select the endpoint exposing the most tools and run a test write"
+        },
+        {
+          "key": "C",
+          "label": "Select the trusted Fabric endpoint and verify a read-only metadata result"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Select the trusted Fabric endpoint and verify a read-only metadata result",
+      "rationaleHtml": "The intended endpoint and a bounded read verify the correct resource scope without modifying data.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-800#design-and-implement-sql-solutions-by-using-ai-assisted-tools\">Microsoft Learn</a>",
+      "extraHtml": "A successful connection alone does not establish that the workspace or lakehouse is the intended one."
+    },
+    {
+      "id": "dp800-b8fd63aab04d",
+      "examSlug": "dp800",
+      "domain": "DesignDevelop",
+      "topic": "Programmability Views",
+      "tags": [
+        "DP-800",
+        "DesignDevelop",
+        "Programmability",
+        "Views"
+      ],
+      "promptHtml": "An ETL job currently inserts through a single-table view filtered to active rows. Inserts must not make new rows invisible through it. What should the view specify?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Add WITH CHECK OPTION to the view"
+        },
+        {
+          "key": "B",
+          "label": "Add WITH VIEW_METADATA to the view"
+        },
+        {
+          "key": "C",
+          "label": "Add WITH SCHEMABINDING to the view"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Add WITH CHECK OPTION to the view",
+      "rationaleHtml": "WITH CHECK OPTION prevents qualifying modifications through the view from producing rows outside its predicate.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/sql/t-sql/statements/create-view-transact-sql\">Microsoft Learn</a>",
+      "extraHtml": "The option governs writes through this view, not direct writes to the base table."
+    },
+    {
+      "id": "dp800-af8437525b0b",
+      "examSlug": "dp800",
+      "domain": "SecureOptimizeDeploy",
+      "topic": "AzureIntegration GraphQLRelationships",
+      "tags": [
+        "DP-800",
+        "SecureOptimizeDeploy",
+        "AzureIntegration",
+        "GraphQLRelationships"
+      ],
+      "promptHtml": "A GraphQL consumer needs a customer and their orders in one nested response. What should be configured in DAB?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Configure an entity relationship using the linking fields"
+        },
+        {
+          "key": "B",
+          "label": "Configure a shared cache key for both entity queries"
+        },
+        {
+          "key": "C",
+          "label": "Configure unrelated entities with the same REST path"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Configure an entity relationship using the linking fields",
+      "rationaleHtml": "An entity relationship describes how the GraphQL query can traverse linked data.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/data-api-builder/configuration/entities\">Microsoft Learn</a>",
+      "extraHtml": "Authorize each entity separately; defining a relationship does not make all related data public."
+    },
+    {
+      "id": "dp800-09639f952b92",
+      "examSlug": "dp800",
+      "domain": "AICapabilities",
+      "topic": "ModelsEmbeddings ModelSelection",
+      "tags": [
+        "DP-800",
+        "AICapabilities",
+        "ModelsEmbeddings",
+        "ModelSelection"
+      ],
+      "promptHtml": "Users submit product photos and text descriptions. The index must support cross-modal retrieval in one vector space. Which model property matters most?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Provide independent image labels and text token counts"
+        },
+        {
+          "key": "B",
+          "label": "Support image and text embeddings in a shared space"
+        },
+        {
+          "key": "C",
+          "label": "Provide text-only embeddings of a larger dimension"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Support image and text embeddings in a shared space",
+      "rationaleHtml": "A compatible multimodal embedding model represents both inputs in a comparable space.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-800#design-and-implement-models-and-embeddings\">Microsoft Learn</a>",
+      "extraHtml": "Test actual cross-modal relevance and ensure the database vector type can hold the output dimension."
+    },
+    {
+      "id": "dp800-7b1aa02b5237",
+      "examSlug": "dp800",
+      "domain": "AICapabilities",
+      "topic": "IntelligentSearch VectorNormalize",
+      "tags": [
+        "DP-800",
+        "AICapabilities",
+        "IntelligentSearch",
+        "VectorNormalize"
+      ],
+      "promptHtml": "A pipeline needs to scale each nonzero embedding to unit length while preserving direction before a downstream comparison. Which operation fits?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Use VECTORPROPERTY to inspect the vector dimensions"
+        },
+        {
+          "key": "B",
+          "label": "Use VECTOR_NORMALIZE on supported SQL versions"
+        },
+        {
+          "key": "C",
+          "label": "Use VECTOR_DISTANCE between the vector and itself"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Use VECTOR_NORMALIZE on supported SQL versions",
+      "rationaleHtml": "Normalization produces an appropriately scaled vector rather than comparison or metadata output.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/sql/t-sql/functions/vector-normalize-transact-sql\">Microsoft Learn</a>",
+      "extraHtml": "Keep normalization consistent between stored and query inputs wherever the comparison requires it."
+    },
+    {
+      "id": "dp800-e16d835e0ed9",
+      "examSlug": "dp800",
+      "domain": "DesignDevelop",
+      "topic": "AdvancedTSQL JsonFunctions",
+      "tags": [
+        "DP-800",
+        "DesignDevelop",
+        "AdvancedTSQL",
+        "JsonFunctions"
+      ],
+      "promptHtml": "A payload must return one JSON object per order, containing a JSON array aggregated from its detail rows. Which functions match those two roles?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Use JSON_ARRAY with JSON_VALUE for details"
+        },
+        {
+          "key": "B",
+          "label": "Use OPENJSON with JSON_CONTAINS for details"
+        },
+        {
+          "key": "C",
+          "label": "Use JSON_OBJECT and JSON_ARRAYAGG"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Use JSON_OBJECT and JSON_ARRAYAGG",
+      "rationaleHtml": "JSON_OBJECT constructs named properties and JSON_ARRAYAGG constructs an array from multiple inputs.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/sql/t-sql/functions/json-functions-transact-sql\">Microsoft Learn</a>",
+      "extraHtml": "JSON_ARRAY builds from explicit expressions; it does not itself aggregate a set of detail rows."
+    },
+    {
+      "id": "dp800-b5c57ef9ed40",
+      "examSlug": "dp800",
+      "domain": "AICapabilities",
+      "topic": "RetrievalAugmentedGeneration ResponseHandling",
+      "tags": [
+        "DP-800",
+        "AICapabilities",
+        "RetrievalAugmentedGeneration",
+        "ResponseHandling"
+      ],
+      "promptHtml": "A RAG endpoint is rate-limited and sometimes returns an error body. The caller must not store that body as an answer. What should it do?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Store the body first and classify failures by its length"
+        },
+        {
+          "key": "B",
+          "label": "Extract the first JSON property regardless of response status"
+        },
+        {
+          "key": "C",
+          "label": "Check the response status before extracting and validating output"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Check the response status before extracting and validating output",
+      "rationaleHtml": "Gating extraction on a successful response and expected schema keeps errors out of stored answers.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/sql/relational-databases/system-stored-procedures/sp-invoke-external-rest-endpoint-transact-sql\">Microsoft Learn</a>",
+      "extraHtml": "Handle retryable status codes with bounded backoff and separate failures from incomplete model output."
+    },
+    {
+      "id": "dp800-5479d00498ae",
+      "examSlug": "dp800",
+      "domain": "SecureOptimizeDeploy",
+      "topic": "SecurityCompliance EndpointAuthorization",
+      "tags": [
+        "DP-800",
+        "SecureOptimizeDeploy",
+        "SecurityCompliance",
+        "EndpointAuthorization"
+      ],
+      "promptHtml": "A REST API must reject callers who present a valid token intended for a different API. Which validation is directly relevant?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Validate issuer and ignore the audience claim"
+        },
+        {
+          "key": "B",
+          "label": "Validate the audience against this API's identifier"
+        },
+        {
+          "key": "C",
+          "label": "Validate token expiration and accept any audience"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Validate the audience against this API's identifier",
+      "rationaleHtml": "The audience claim identifies the intended recipient of the token.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/entra/identity-platform/access-token-claims-reference\">Microsoft Learn</a>",
+      "extraHtml": "Validate issuer, signature, expiration and authorization as well. A valid signature alone is not enough."
+    },
+    {
+      "id": "dp800-e792f4c85054",
+      "examSlug": "dp800",
+      "domain": "DesignDevelop",
+      "topic": "AdvancedTSQL JsonFunctions",
+      "tags": [
+        "DP-800",
+        "DesignDevelop",
+        "AdvancedTSQL",
+        "JsonFunctions"
+      ],
+      "promptHtml": "On a SQL engine supporting JSON_CONTAINS, an eligibility filter must test whether a JSON array contains a supplied scalar, not a matching substring. Which approach fits?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Use JSON_CONTAINS on the array"
+        },
+        {
+          "key": "B",
+          "label": "Use JSON_ARRAY around the supplied scalar"
+        },
+        {
+          "key": "C",
+          "label": "Use JSON_VALUE targeting the array path"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Use JSON_CONTAINS on the array",
+      "rationaleHtml": "JSON_CONTAINS checks whether the specified JSON input contains the searched value.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/sql/t-sql/functions/json-contains-transact-sql\">Microsoft Learn</a>",
+      "extraHtml": "Use the platform's documented path and value types. JSON_VALUE does not expand arrays."
+    },
+    {
+      "id": "dp800-94e31f05ccfe",
+      "examSlug": "dp800",
+      "domain": "AICapabilities",
+      "topic": "IntelligentSearch VectorProperties",
+      "tags": [
+        "DP-800",
+        "AICapabilities",
+        "IntelligentSearch",
+        "VectorProperties"
+      ],
+      "promptHtml": "Before ingesting an embedding, a supported SQL tool needs to inspect a property of the vector itself, not compare it with another vector. Which function fits?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Use VECTORPROPERTY to read the vector property"
+        },
+        {
+          "key": "B",
+          "label": "Use VECTOR_DISTANCE to evaluate a pair of vectors"
+        },
+        {
+          "key": "C",
+          "label": "Use VECTOR_SEARCH to retrieve nearest rows"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Use VECTORPROPERTY to read the vector property",
+      "rationaleHtml": "VECTORPROPERTY returns documented metadata for the supplied vector value.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/sql/t-sql/functions/vectorproperty-transact-sql\">Microsoft Learn</a>",
+      "extraHtml": "When storing data, also validate output shape at the model boundary instead of relying on search failures."
+    },
+    {
+      "id": "dp800-50b88fbe3131",
+      "examSlug": "dp800",
+      "domain": "DesignDevelop",
+      "topic": "AdvancedTSQL WindowFunctions",
+      "tags": [
+        "DP-800",
+        "DesignDevelop",
+        "AdvancedTSQL",
+        "WindowFunctions"
+      ],
+      "promptHtml": "A reporting query must choose exactly one latest invoice per customer. Multiple invoices can share a timestamp. Which clause makes selection reproducible?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Use RANK ordered by timestamp without a tie-breaker"
+        },
+        {
+          "key": "B",
+          "label": "Use ROW_NUMBER ordered only by timestamp within each customer"
+        },
+        {
+          "key": "C",
+          "label": "Use ROW_NUMBER ordered by timestamp and unique invoice ID"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Use ROW_NUMBER ordered by timestamp and unique invoice ID",
+      "rationaleHtml": "ROW_NUMBER with a unique sort key assigns a deterministic first row in each customer partition.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/sql/t-sql/functions/row-number-transact-sql\">Microsoft Learn</a>",
+      "extraHtml": "Use descending sort for latest-first selection and filter to row 1 in an outer query."
+    },
+    {
+      "id": "dp800-0e62ca774e7e",
+      "examSlug": "dp800",
+      "domain": "AICapabilities",
+      "topic": "IntelligentSearch ReciprocalRankFusion",
+      "tags": [
+        "DP-800",
+        "AICapabilities",
+        "IntelligentSearch",
+        "ReciprocalRankFusion"
+      ],
+      "promptHtml": "A full-text retriever and a vector retriever return scores with incompatible ranges. The team wants a common ranking without calibrating scores. How does RRF combine results?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Sum the two raw retrieval scores for each result"
+        },
+        {
+          "key": "B",
+          "label": "Average vector distances with the full-text rank values"
+        },
+        {
+          "key": "C",
+          "label": "Sum reciprocal contributions from each result's rank"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Sum reciprocal contributions from each result's rank",
+      "rationaleHtml": "RRF combines positions within ranked lists rather than raw scores.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/search/hybrid-search-ranking\">Microsoft Learn</a>",
+      "extraHtml": "Deduplicate by document key and decide how deep to retrieve from each list before fusing."
+    },
+    {
+      "id": "dp800-ff82db4f2ad0",
+      "examSlug": "dp800",
+      "domain": "SecureOptimizeDeploy",
+      "topic": "DatabaseProjectsCICD TestStrategy",
+      "tags": [
+        "DP-800",
+        "SecureOptimizeDeploy",
+        "DatabaseProjectsCICD",
+        "TestStrategy"
+      ],
+      "promptHtml": "A pipeline needs to catch a procedure's business-rule faults and whether its migrations work on SQL Server. Which test mix fits?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Check SQL formatting and reuse one permanent production database"
+        },
+        {
+          "key": "B",
+          "label": "Compare script filenames and validate only the application build"
+        },
+        {
+          "key": "C",
+          "label": "Test procedure rules and deploy to a disposable SQL instance"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Test procedure rules and deploy to a disposable SQL instance",
+      "rationaleHtml": "Isolated behavior tests cover rules while a real temporary database exercises deployment and integration.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-800#implement-cicd-by-using-sql-database-projects\">Microsoft Learn</a>",
+      "extraHtml": "Test both clean installations and upgrades from a representative prior schema."
+    },
+    {
+      "id": "dp800-349cfd424b86",
+      "examSlug": "dp800",
+      "domain": "AICapabilities",
+      "topic": "RetrievalAugmentedGeneration RagUseCases",
+      "tags": [
+        "DP-800",
+        "AICapabilities",
+        "RetrievalAugmentedGeneration",
+        "RagUseCases"
+      ],
+      "promptHtml": "HR policies change weekly and a help bot must cite the latest approved text without retraining its model weekly. Which architecture fits?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Maintain a static system prompt with old policy examples"
+        },
+        {
+          "key": "B",
+          "label": "Retrieve current policy passages and ground each answer"
+        },
+        {
+          "key": "C",
+          "label": "Fine-tune a model once and keep it isolated from updates"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Retrieve current policy passages and ground each answer",
+      "rationaleHtml": "Retrieval supplies fresh, source-specific evidence to the model at request time.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-800#design-and-implement-retrieval-augmented-generation-rag\">Microsoft Learn</a>",
+      "extraHtml": "Attach document IDs and versions so readers and operators can verify the response."
+    },
+    {
+      "id": "dp800-6f60c0e69590",
+      "examSlug": "dp800",
+      "domain": "AICapabilities",
+      "topic": "IntelligentSearch VectorDistance",
+      "tags": [
+        "DP-800",
+        "AICapabilities",
+        "IntelligentSearch",
+        "VectorDistance"
+      ],
+      "promptHtml": "A support app uses an exact scan and cosine distance to choose the nearest descriptions. How should it sort the returned distances?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Sort the vector dimensions ascending"
+        },
+        {
+          "key": "B",
+          "label": "Sort VECTOR_DISTANCE ascending"
+        },
+        {
+          "key": "C",
+          "label": "Sort VECTOR_DISTANCE descending"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Sort VECTOR_DISTANCE ascending",
+      "rationaleHtml": "Smaller distance indicates a closer vector under the chosen distance metric.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/sql/t-sql/functions/vector-distance-transact-sql\">Microsoft Learn</a>",
+      "extraHtml": "Use a deterministic tie-breaker if stable ordering is important, and consider ANN if an exact scan is too costly."
+    },
+    {
+      "id": "dp800-920857faa60b",
+      "examSlug": "dp800",
+      "domain": "SecureOptimizeDeploy",
+      "topic": "AzureIntegration ApiFilteringCaching",
+      "tags": [
+        "DP-800",
+        "SecureOptimizeDeploy",
+        "AzureIntegration",
+        "ApiFilteringCaching"
+      ],
+      "promptHtml": "A DAB endpoint serves read-heavy catalog queries. Clients need filtered results, and short-lived stale results are acceptable. Which approach fits?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Use a shared database admin and disable endpoint filters"
+        },
+        {
+          "key": "B",
+          "label": "Use supported filters and configure caching for eligible reads"
+        },
+        {
+          "key": "C",
+          "label": "Use a single unfiltered response and cache all mutation requests"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Use supported filters and configure caching for eligible reads",
+      "rationaleHtml": "Filters preserve request-level selection while configured read caching reduces repeat work.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/data-api-builder/configuration/entities\">Microsoft Learn</a>",
+      "extraHtml": "Define cache lifetime to match freshness needs and verify the feature is supported in the deployment."
+    },
+    {
+      "id": "dp800-8e7a7080ae15",
+      "examSlug": "dp800",
+      "domain": "AICapabilities",
+      "topic": "IntelligentSearch SearchPerformance",
+      "tags": [
+        "DP-800",
+        "AICapabilities",
+        "IntelligentSearch",
+        "SearchPerformance"
+      ],
+      "promptHtml": "A team wants to justify switching from exact to approximate vector search. Which evaluation best captures the trade-off?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Measure recall at k and tail latency against exact results"
+        },
+        {
+          "key": "B",
+          "label": "Measure only storage size after creating the new index"
+        },
+        {
+          "key": "C",
+          "label": "Measure only average latency for one successful query"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Measure recall at k and tail latency against exact results",
+      "rationaleHtml": "Recall at k measures result loss relative to exact search, while tail latency captures slower requests.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/sql/sql-server/ai/vectors\">Microsoft Learn</a>",
+      "extraHtml": "Use representative queries and filters; budget separately for index maintenance and memory."
+    },
+    {
+      "id": "dp800-2513b3b76b03",
+      "examSlug": "dp800",
+      "domain": "AICapabilities",
+      "topic": "ModelsEmbeddings ModelSelection",
+      "tags": [
+        "DP-800",
+        "AICapabilities",
+        "ModelsEmbeddings",
+        "ModelSelection"
+      ],
+      "promptHtml": "A service must store model responses as objects with required typed fields. Where the model API supports it, what should the integration request?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Request prose with the fields mentioned in examples"
+        },
+        {
+          "key": "B",
+          "label": "Request JSON mode without validating the required fields"
+        },
+        {
+          "key": "C",
+          "label": "Request schema-constrained structured output"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Request schema-constrained structured output",
+      "rationaleHtml": "Structured output can constrain the response to a supplied schema on a supported model and endpoint.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/openai/how-to/structured-outputs\">Microsoft Learn</a>",
+      "extraHtml": "Still handle refusals and incomplete responses before writing data to SQL."
+    },
+    {
+      "id": "dp800-bae6efe23738",
+      "examSlug": "dp800",
+      "domain": "SecureOptimizeDeploy",
+      "topic": "DatabaseProjectsCICD ConflictResolution",
+      "tags": [
+        "DP-800",
+        "SecureOptimizeDeploy",
+        "DatabaseProjectsCICD",
+        "ConflictResolution"
+      ],
+      "promptHtml": "Two branches modify the same stored procedure for different requirements. What should happen before approving the merge?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Deploy both procedure definitions and retain both under the same name"
+        },
+        {
+          "key": "B",
+          "label": "Accept whichever branch generated the newer DACPAC"
+        },
+        {
+          "key": "C",
+          "label": "Reconcile both changes in one definition and rerun behavior tests"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Reconcile both changes in one definition and rerun behavior tests",
+      "rationaleHtml": "A coherent merged definition preserves both intentions and is testable.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-800#implement-cicd-by-using-sql-database-projects\">Microsoft Learn</a>",
+      "extraHtml": "Use PR review and CI on the merged result to catch semantic conflicts that Git cannot detect."
+    },
+    {
+      "id": "dp800-ce06088af009",
+      "examSlug": "dp800",
+      "domain": "SecureOptimizeDeploy",
+      "topic": "Performance Isolation",
+      "tags": [
+        "DP-800",
+        "SecureOptimizeDeploy",
+        "Performance",
+        "Isolation"
+      ],
+      "promptHtml": "A transaction runs two reports and both must see the same versioned database state despite writes between SELECTs. What should it use where enabled?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Use transaction-level SNAPSHOT"
+        },
+        {
+          "key": "B",
+          "label": "Use READ UNCOMMITTED for both statements"
+        },
+        {
+          "key": "C",
+          "label": "Use READ COMMITTED with row versioning"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Use transaction-level SNAPSHOT",
+      "rationaleHtml": "SNAPSHOT provides transaction-level rather than statement-level version consistency.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/sql/t-sql/statements/set-transaction-isolation-level-transact-sql\">Microsoft Learn</a>",
+      "extraHtml": "Enable ALLOW_SNAPSHOT_ISOLATION before using it. Update conflicts still need handling."
+    },
+    {
+      "id": "dp800-80eb8631d1e1",
+      "examSlug": "dp800",
+      "domain": "SecureOptimizeDeploy",
+      "topic": "DatabaseProjectsCICD SourceControl",
+      "tags": [
+        "DP-800",
+        "SecureOptimizeDeploy",
+        "DatabaseProjectsCICD",
+        "SourceControl"
+      ],
+      "promptHtml": "A schema repository uses a declarative SQL project. Code reviewers need useful diffs for procedures and tables. What belongs in source control?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Track object definitions and the project configuration"
+        },
+        {
+          "key": "B",
+          "label": "Track only the binary DACPAC produced by CI"
+        },
+        {
+          "key": "C",
+          "label": "Track only a connection profile and server name"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Track object definitions and the project configuration",
+      "rationaleHtml": "The source files are the reviewable inputs used to rebuild the artifact.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/sql/tools/sql-database-projects/sql-database-projects\">Microsoft Learn</a>",
+      "extraHtml": "Publish compiled artifacts through CI, and keep machine-specific secrets out of the repository."
+    },
+    {
+      "id": "dp800-45cce9d15c41",
+      "examSlug": "dp800",
+      "domain": "SecureOptimizeDeploy",
+      "topic": "AzureIntegration Deployment",
+      "tags": [
+        "DP-800",
+        "SecureOptimizeDeploy",
+        "AzureIntegration",
+        "Deployment"
+      ],
+      "promptHtml": "A containerized DAB API needs environment-specific SQL targets without committing connection secrets. Which deployment design fits?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Inject connection settings at deployment"
+        },
+        {
+          "key": "B",
+          "label": "Store the connection secret in a public image layer"
+        },
+        {
+          "key": "C",
+          "label": "Commit one config with embedded credentials per environment"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Inject connection settings at deployment",
+      "rationaleHtml": "The same deployable configuration can reference runtime-provided values.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/data-api-builder/configuration/data-source\">Microsoft Learn</a>",
+      "extraHtml": "Use the deployment platform's secret mechanism or managed identity where supported."
+    },
+    {
+      "id": "dp800-860742b56b1c",
+      "examSlug": "dp800",
+      "domain": "AICapabilities",
+      "topic": "ModelsEmbeddings ModelSelection",
+      "tags": [
+        "DP-800",
+        "AICapabilities",
+        "ModelsEmbeddings",
+        "ModelSelection"
+      ],
+      "promptHtml": "A multilingual knowledge base accepts Spanish queries for French documents. The team must compare them directly without a translation stage. What should it evaluate?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Separate monolingual models with equal vector dimensions"
+        },
+        {
+          "key": "B",
+          "label": "A French-only embedding model on token count alone"
+        },
+        {
+          "key": "C",
+          "label": "A multilingual embedding model on cross-language relevance"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "A multilingual embedding model on cross-language relevance",
+      "rationaleHtml": "Language coverage and measured cross-language retrieval quality matter more than equal dimension alone.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-800#design-and-implement-models-and-embeddings\">Microsoft Learn</a>",
+      "extraHtml": "Test representative multilingual query-document pairs rather than relying solely on a vendor language list."
+    },
+    {
+      "id": "dp800-6f61507f7c41",
+      "examSlug": "dp800",
+      "domain": "DesignDevelop",
+      "topic": "AIAssistedTooling CopilotInFabric",
+      "tags": [
+        "DP-800",
+        "DesignDevelop",
+        "AIAssistedTooling",
+        "CopilotInFabric"
+      ],
+      "promptHtml": "A Fabric administrator wants workspace users to use Copilot. Users already have workspace access, but the tenant has not enabled the feature. What should be checked first?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Check GitHub Copilot seats and branch protection"
+        },
+        {
+          "key": "B",
+          "label": "Check the Fabric tenant setting and eligible capacity"
+        },
+        {
+          "key": "C",
+          "label": "Check SQL compatibility and the workspace query timeout"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Check the Fabric tenant setting and eligible capacity",
+      "rationaleHtml": "Fabric Copilot depends on its tenant configuration and supported capacity.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/fabric/fundamentals/copilot-fabric-overview\">Microsoft Learn</a>",
+      "extraHtml": "A GitHub Copilot seat does not enable Copilot in a Fabric tenant."
+    },
+    {
+      "id": "dp800-e57d61e80492",
+      "examSlug": "dp800",
+      "domain": "AICapabilities",
+      "topic": "RetrievalAugmentedGeneration ResponseExtraction",
+      "tags": [
+        "DP-800",
+        "AICapabilities",
+        "RetrievalAugmentedGeneration",
+        "ResponseExtraction"
+      ],
+      "promptHtml": "A SQL routine receives a successful JSON response with a short scalar status at a known path. Which function extracts the status without returning a JSON object?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Use JSON_QUERY on the scalar path"
+        },
+        {
+          "key": "B",
+          "label": "Use JSON_OBJECT with the response path as a key"
+        },
+        {
+          "key": "C",
+          "label": "Use JSON_VALUE on the scalar path"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Use JSON_VALUE on the scalar path",
+      "rationaleHtml": "JSON_VALUE extracts a scalar value; JSON_QUERY is for objects or arrays.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/sql/t-sql/functions/json-value-transact-sql\">Microsoft Learn</a>",
+      "extraHtml": "Check the actual endpoint response shape and use OPENJSON if the extraction needs a typed rowset or long text."
+    },
+    {
+      "id": "dp800-22070ab3eb05",
+      "examSlug": "dp800",
+      "domain": "SecureOptimizeDeploy",
+      "topic": "AzureIntegration DataAPIBuilderConfig",
+      "tags": [
+        "DP-800",
+        "SecureOptimizeDeploy",
+        "AzureIntegration",
+        "DataAPIBuilderConfig"
+      ],
+      "promptHtml": "A Data API builder service must expose one database view as a read-only entity. Where should the team define the mapping and rights?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Define the view source and role actions in the DAB config"
+        },
+        {
+          "key": "B",
+          "label": "Define the view only in the database and rely on discovery"
+        },
+        {
+          "key": "C",
+          "label": "Define the entity name and enable every role action"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Define the view source and role actions in the DAB config",
+      "rationaleHtml": "DAB maps configured entities to database objects and uses entity permissions to restrict actions.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/data-api-builder/configuration/entities\">Microsoft Learn</a>",
+      "extraHtml": "Assign only read permission and keep the data-source identity scoped to the required objects."
+    },
+    {
+      "id": "dp800-c43106a7443f",
+      "examSlug": "dp800",
+      "domain": "SecureOptimizeDeploy",
+      "topic": "AzureIntegration AzureMonitor",
+      "tags": [
+        "DP-800",
+        "SecureOptimizeDeploy",
+        "AzureIntegration",
+        "AzureMonitor"
+      ],
+      "promptHtml": "Operators need both API request traces and queryable Azure resource logs. Which configuration separates these needs appropriately?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Use only a storage account for application correlation and resource queries"
+        },
+        {
+          "key": "B",
+          "label": "Use only Activity Log for request traces and database query diagnostics"
+        },
+        {
+          "key": "C",
+          "label": "Use Application Insights for application telemetry and send resource logs to Log Analytics"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Use Application Insights for application telemetry and send resource logs to Log Analytics",
+      "rationaleHtml": "Application Insights captures application telemetry; a Log Analytics workspace supports log collection and KQL queries.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/azure-monitor/app/app-insights-overview\">Microsoft Learn</a>",
+      "extraHtml": "Propagate correlation identifiers and configure appropriate diagnostic settings on the target resources."
+    },
+    {
+      "id": "dp800-b94af17edd65",
+      "examSlug": "dp800",
+      "domain": "DesignDevelop",
+      "topic": "DatabaseObjects Columnstore",
+      "tags": [
+        "DP-800",
+        "DesignDevelop",
+        "DatabaseObjects",
+        "Columnstore"
+      ],
+      "promptHtml": "A fact table is mostly appended to and queried through large aggregates over a few columns. Which primary storage format suits it?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Use a nonclustered hash index"
+        },
+        {
+          "key": "B",
+          "label": "Use a clustered rowstore index"
+        },
+        {
+          "key": "C",
+          "label": "A clustered columnstore"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "A clustered columnstore",
+      "rationaleHtml": "Columnstore storage compresses columns and supports efficient analytical scans.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/sql/relational-databases/indexes/columnstore-indexes-overview\">Microsoft Learn</a>",
+      "extraHtml": "Keep selective point-lookups in mind before replacing row-based storage on an OLTP table."
+    },
+    {
+      "id": "dp800-1e4aa731bc56",
+      "examSlug": "dp800",
+      "domain": "AICapabilities",
+      "topic": "IntelligentSearch NearestNeighbors",
+      "tags": [
+        "DP-800",
+        "AICapabilities",
+        "IntelligentSearch",
+        "NearestNeighbors"
+      ],
+      "promptHtml": "A small benchmark needs guaranteed nearest neighbors to measure recall of an approximate search. Which baseline fits?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Compute exact distance for all eligible rows and sort"
+        },
+        {
+          "key": "B",
+          "label": "Sample a subset and use exact distance inside it"
+        },
+        {
+          "key": "C",
+          "label": "Run the same approximate search twice and compare"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Compute exact distance for all eligible rows and sort",
+      "rationaleHtml": "Exhaustive exact search provides the ground-truth nearest eligible rows for the recall test.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/sql/sql-server/ai/vectors\">Microsoft Learn</a>",
+      "extraHtml": "Microsoft documentation also calls this exact kNN or ENN. A sampled subset is not a full reference set."
+    },
+    {
+      "id": "dp800-778238c9d23a",
+      "examSlug": "dp800",
+      "domain": "AICapabilities",
+      "topic": "ModelsEmbeddings EmbeddingMaintenance",
+      "tags": [
+        "DP-800",
+        "AICapabilities",
+        "ModelsEmbeddings",
+        "EmbeddingMaintenance"
+      ],
+      "promptHtml": "An embedding API is slow and sometimes returns throttling errors. Orders must commit promptly, with embeddings refreshed shortly afterward. Which design fits?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Process committed changes asynchronously with the Azure Functions SQL trigger"
+        },
+        {
+          "key": "B",
+          "label": "Rebuild the entire embedding index from the client after each order"
+        },
+        {
+          "key": "C",
+          "label": "Invoke the embedding endpoint synchronously in each write transaction"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Process committed changes asynchronously with the Azure Functions SQL trigger",
+      "rationaleHtml": "An asynchronous trigger can process changed data without putting model latency in the write path.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/azure-functions/functions-bindings-azure-sql-trigger\">Microsoft Learn</a>",
+      "extraHtml": "Make the updater idempotent and monitor lag or throttling rather than assuming every change succeeds immediately."
+    },
+    {
+      "id": "dp800-5aa1cd7c0a1b",
+      "examSlug": "dp800",
+      "domain": "SecureOptimizeDeploy",
+      "topic": "DatabaseProjectsCICD PipelineControls",
+      "tags": [
+        "DP-800",
+        "SecureOptimizeDeploy",
+        "DatabaseProjectsCICD",
+        "PipelineControls"
+      ],
+      "promptHtml": "A regulated team wants SQL changes reviewed by code owners before merge and a human approval before production deployment. Which combination fits?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Use a production approval while disabling branch review requirements"
+        },
+        {
+          "key": "B",
+          "label": "Require code-owner review and a protected deployment environment"
+        },
+        {
+          "key": "C",
+          "label": "Use a CODEOWNERS file and allow direct pushes to production"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Require code-owner review and a protected deployment environment",
+      "rationaleHtml": "Branch protection enforces review, while environment protection gates production jobs.<br><br>Reference: <a href=\"https://docs.github.com/en/actions/how-tos/deploy/configure-and-manage-deployments/manage-environments\">GitHub Docs</a>",
+      "extraHtml": "Use required status checks and limit which branches may deploy to the environment."
+    },
+    {
+      "id": "dp800-e1ce302d6136",
+      "examSlug": "dp800",
+      "domain": "SecureOptimizeDeploy",
+      "topic": "Performance QueryStore",
+      "tags": [
+        "DP-800",
+        "SecureOptimizeDeploy",
+        "Performance",
+        "QueryStore"
+      ],
+      "promptHtml": "A query started regressing after a plan change. The team must compare old and new plan runtimes after the original plan left cache. What should it use?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Inspect only the current procedure cache"
+        },
+        {
+          "key": "B",
+          "label": "Inspect Query Store plan and runtime history"
+        },
+        {
+          "key": "C",
+          "label": "Inspect only the current index usage counters"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Inspect Query Store plan and runtime history",
+      "rationaleHtml": "Query Store can persist plan and runtime history beyond the plan cache lifetime.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/sql/relational-databases/performance/monitoring-performance-by-using-the-query-store\">Microsoft Learn</a>",
+      "extraHtml": "Plan forcing can mitigate a regression temporarily, but investigate why optimizer estimates changed."
+    },
+    {
+      "id": "dp800-02e541027aa4",
+      "examSlug": "dp800",
+      "domain": "DesignDevelop",
+      "topic": "AdvancedTSQL Regex",
+      "tags": [
+        "DP-800",
+        "DesignDevelop",
+        "AdvancedTSQL",
+        "Regex"
+      ],
+      "promptHtml": "On a supported SQL engine, a validation query needs only a true-or-false test for a fixed identifier pattern. Which function fits?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Use REGEXP_SUBSTR to return a match"
+        },
+        {
+          "key": "B",
+          "label": "Use REGEXP_LIKE for a predicate"
+        },
+        {
+          "key": "C",
+          "label": "Use REGEXP_REPLACE to rewrite a match"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Use REGEXP_LIKE for a predicate",
+      "rationaleHtml": "REGEXP_LIKE evaluates a regular-expression predicate without returning or changing the text.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/sql/t-sql/functions/regular-expressions-functions-transact-sql\">Microsoft Learn</a>",
+      "extraHtml": "Anchor the expression when it must validate the entire identifier instead of a matching fragment."
+    },
+    {
+      "id": "dp800-7afe2535dba0",
+      "examSlug": "dp800",
+      "domain": "SecureOptimizeDeploy",
+      "topic": "SecurityCompliance ColumnEncryption",
+      "tags": [
+        "DP-800",
+        "SecureOptimizeDeploy",
+        "SecurityCompliance",
+        "ColumnEncryption"
+      ],
+      "promptHtml": "A SQL Server design requires approved T-SQL routines to decrypt a selected column inside the Database Engine. Which approach allows that?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Use a symmetric key and DECRYPTBYKEY"
+        },
+        {
+          "key": "B",
+          "label": "Use Always Encrypted and a normal server expression"
+        },
+        {
+          "key": "C",
+          "label": "Use Transparent Data Encryption and an unmasked view"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Use a symmetric key and DECRYPTBYKEY",
+      "rationaleHtml": "DECRYPTBYKEY can decrypt column ciphertext in SQL when the symmetric key is open.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/sql/t-sql/functions/decryptbykey-transact-sql\">Microsoft Learn</a>",
+      "extraHtml": "This places authorized decryption inside the engine, unlike client-side Always Encrypted."
+    },
+    {
+      "id": "dp800-30cf24596bad",
+      "examSlug": "dp800",
+      "domain": "SecureOptimizeDeploy",
+      "topic": "DatabaseProjectsCICD SecretsManagement",
+      "tags": [
+        "DP-800",
+        "SecureOptimizeDeploy",
+        "DatabaseProjectsCICD",
+        "SecretsManagement"
+      ],
+      "promptHtml": "A GitHub Actions SQL deployment must avoid long-lived Azure credentials persisted in repository variables. What should the pipeline prefer where supported?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Use a service principal password committed in a profile"
+        },
+        {
+          "key": "B",
+          "label": "Use OIDC federation and scoped workload permissions"
+        },
+        {
+          "key": "C",
+          "label": "Use a shared SQL admin password encoded in a variable"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Use OIDC federation and scoped workload permissions",
+      "rationaleHtml": "OIDC federation obtains short-lived Azure tokens without storing a long-lived Azure client secret.<br><br>Reference: <a href=\"https://docs.github.com/en/actions/security-for-github-actions/security-hardening-your-deployments/configuring-openid-connect-in-azure\">GitHub Docs</a>",
+      "extraHtml": "Restrict federated subjects and SQL grants to the intended deployment environment."
+    },
+    {
+      "id": "dp800-08f4934b5aa3",
+      "examSlug": "dp800",
+      "domain": "DesignDevelop",
+      "topic": "AIAssistedTooling GitHubCopilot",
+      "tags": [
+        "DP-800",
+        "DesignDevelop",
+        "AIAssistedTooling",
+        "GitHubCopilot"
+      ],
+      "promptHtml": "Two developers can use GitHub Copilot but a new organization member cannot. The organization manages Copilot licenses. What should be verified before reinstalling anything?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Verify the Azure subscription owner role and resource locks"
+        },
+        {
+          "key": "B",
+          "label": "Verify the database owner role and database compatibility level"
+        },
+        {
+          "key": "C",
+          "label": "Verify the user's seat assignment and organization policy"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Verify the user's seat assignment and organization policy",
+      "rationaleHtml": "Copilot access depends on the signed-in GitHub user's entitlement and applicable policy.<br><br>Reference: <a href=\"https://docs.github.com/en/copilot/how-tos/administer-copilot/manage-for-organization/manage-access\">GitHub Docs</a>",
+      "extraHtml": "Database permissions matter for connecting to SQL, not for whether the GitHub Copilot seat is enabled."
+    },
+    {
+      "id": "dp800-8cc287bb0a5d",
+      "examSlug": "dp800",
+      "domain": "DesignDevelop",
+      "topic": "DatabaseObjects Constraints",
+      "tags": [
+        "DP-800",
+        "DesignDevelop",
+        "DatabaseObjects",
+        "Constraints"
+      ],
+      "promptHtml": "An order table needs a unique external reference, a valid customer, positive quantities, and a fallback status for omitted input. Which rules fit those four fields?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Use UNIQUE, FOREIGN KEY, CHECK, and DEFAULT"
+        },
+        {
+          "key": "B",
+          "label": "Use CHECK, UNIQUE, FOREIGN KEY, and DEFAULT"
+        },
+        {
+          "key": "C",
+          "label": "Use PRIMARY KEY, CHECK, DEFAULT, and UNIQUE"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Use UNIQUE, FOREIGN KEY, CHECK, and DEFAULT",
+      "rationaleHtml": "The four constraints enforce uniqueness, referential integrity, a predicate, and a default respectively.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/sql/t-sql/statements/create-table-transact-sql\">Microsoft Learn</a>",
+      "extraHtml": "Keep the existing primary key; a DEFAULT does not validate explicit values. Use NOT NULL if the quantity is required."
+    },
+    {
+      "id": "dp800-1e763dc04a4f",
+      "examSlug": "dp800",
+      "domain": "AICapabilities",
+      "topic": "IntelligentSearch HybridRetrieval",
+      "tags": [
+        "DP-800",
+        "AICapabilities",
+        "IntelligentSearch",
+        "HybridRetrieval"
+      ],
+      "promptHtml": "A document may be found only by the lexical or only by the vector branch. The ranking step must consider these one-branch candidates too. What should the query do?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Merge candidates from both branches by document key"
+        },
+        {
+          "key": "B",
+          "label": "Inner join the two branch rankings by document key"
+        },
+        {
+          "key": "C",
+          "label": "Keep only rows that have identical rank in both lists"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Merge candidates from both branches by document key",
+      "rationaleHtml": "Combining both candidate sets preserves results found by either retriever.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/search/hybrid-search-overview\">Microsoft Learn</a>",
+      "extraHtml": "Deduplicate shared documents before presenting final results; an inner join drops single-branch hits."
+    },
+    {
+      "id": "dp800-7c7112fb78a0",
+      "examSlug": "dp800",
+      "domain": "DesignDevelop",
+      "topic": "DatabaseObjects SpecializedTables",
+      "tags": [
+        "DP-800",
+        "DesignDevelop",
+        "DatabaseObjects",
+        "SpecializedTables"
+      ],
+      "promptHtml": "A compatible SQL deployment uses PolyBase and must query files through a table name without importing their rows. Which object fits?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Create a staging heap table"
+        },
+        {
+          "key": "B",
+          "label": "Create a partitioned table"
+        },
+        {
+          "key": "C",
+          "label": "Create an external table"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Create an external table",
+      "rationaleHtml": "An external table presents schema over data outside the database without materializing it locally.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/sql/t-sql/statements/create-external-table-transact-sql\">Microsoft Learn</a>",
+      "extraHtml": "Define the external source and file format where required; a staging table would need ingestion."
+    },
+    {
+      "id": "dp800-2c89cb0032b3",
+      "examSlug": "dp800",
+      "domain": "DesignDevelop",
+      "topic": "AIAssistedTooling CopilotInstructions",
+      "tags": [
+        "DP-800",
+        "DesignDevelop",
+        "AIAssistedTooling",
+        "CopilotInstructions"
+      ],
+      "promptHtml": "Every contributor using Copilot should see the same repo-wide SQL naming and migration guidance in supported clients. Where should it live?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Place guidance in the database connection string"
+        },
+        {
+          "key": "B",
+          "label": "Place guidance in .github/copilot-instructions.md"
+        },
+        {
+          "key": "C",
+          "label": "Place guidance in each user's local shell profile"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Place guidance in .github/copilot-instructions.md",
+      "rationaleHtml": "A repo-wide Copilot instructions file is versioned alongside the code and applies across supported requests.<br><br>Reference: <a href=\"https://docs.github.com/en/copilot/how-tos/configure-custom-instructions/add-repository-instructions\">GitHub Docs</a>",
+      "extraHtml": "Target narrower paths with scoped instructions if only part of the repository follows different conventions."
+    },
+    {
+      "id": "dp800-b2c95c068c26",
+      "examSlug": "dp800",
+      "domain": "DesignDevelop",
+      "topic": "Programmability StoredProcedures",
+      "tags": [
+        "DP-800",
+        "DesignDevelop",
+        "Programmability",
+        "StoredProcedures"
+      ],
+      "promptHtml": "A client must request a single parameterized operation that updates orders and writes audit rows in one explicit transaction. Which object should expose it?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Create a stored procedure"
+        },
+        {
+          "key": "B",
+          "label": "Create an inline table-valued function"
+        },
+        {
+          "key": "C",
+          "label": "Create a scalar-valued function"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Create a stored procedure",
+      "rationaleHtml": "A stored procedure can execute multiple DML statements and manage a transaction.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/sql/t-sql/statements/create-procedure-transact-sql\">Microsoft Learn</a>",
+      "extraHtml": "Use parameters for incoming values and define behavior for failures that need rollback."
+    },
+    {
+      "id": "dp800-35fd961dde71",
+      "examSlug": "dp800",
+      "domain": "DesignDevelop",
+      "topic": "Programmability Triggers",
+      "tags": [
+        "DP-800",
+        "DesignDevelop",
+        "Programmability",
+        "Triggers"
+      ],
+      "promptHtml": "An existing view joins two SQL Server tables. A legacy client needs INSERTs through the view routed into both tables. Which trigger can replace the default write?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Use an AFTER INSERT trigger on the view"
+        },
+        {
+          "key": "B",
+          "label": "Use an INSTEAD OF INSERT trigger"
+        },
+        {
+          "key": "C",
+          "label": "Use an AFTER UPDATE trigger on a base table"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Use an INSTEAD OF INSERT trigger",
+      "rationaleHtml": "An INSTEAD OF trigger can define how a write to the view is handled.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/sql/t-sql/statements/create-trigger-transact-sql\">Microsoft Learn</a>",
+      "extraHtml": "Validate and route every row from inserted; do not assume one request inserts one row."
+    },
+    {
+      "id": "dp800-4542a8d95694",
+      "examSlug": "dp800",
+      "domain": "DesignDevelop",
+      "topic": "AdvancedTSQL JsonFunctions",
+      "tags": [
+        "DP-800",
+        "DesignDevelop",
+        "AdvancedTSQL",
+        "JsonFunctions"
+      ],
+      "promptHtml": "A batch sends an array of order objects. Each object must become a typed row with quantity and SKU columns. What should the query use?",
+      "options": [
+        {
+          "key": "A",
+          "label": "OPENJSON with a typed WITH clause"
+        },
+        {
+          "key": "B",
+          "label": "Use JSON_ARRAYAGG over the document"
+        },
+        {
+          "key": "C",
+          "label": "Use JSON_VALUE for each array element"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "OPENJSON with a typed WITH clause",
+      "rationaleHtml": "OPENJSON expands the array and the WITH clause supplies paths and target types.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/sql/t-sql/functions/openjson-transact-sql\">Microsoft Learn</a>",
+      "extraHtml": "JSON_VALUE extracts a scalar at a path; it does not expose a set of rows."
+    },
+    {
+      "id": "dp800-eb71ee428c10",
+      "examSlug": "dp800",
+      "domain": "AICapabilities",
+      "topic": "ModelsEmbeddings Chunking",
+      "tags": [
+        "DP-800",
+        "AICapabilities",
+        "ModelsEmbeddings",
+        "Chunking"
+      ],
+      "promptHtml": "A product manual is longer than the model's input limit, and answers often span adjacent paragraphs. How should the team prepare it for ingestion?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Split into isolated tokens without context or stable IDs"
+        },
+        {
+          "key": "B",
+          "label": "Keep each manual whole and discard text above the limit"
+        },
+        {
+          "key": "C",
+          "label": "Split by meaningful sections with bounded overlap"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Split by meaningful sections with bounded overlap",
+      "rationaleHtml": "Bounded overlapping chunks retain nearby context while staying inside model limits.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-800#design-and-implement-models-and-embeddings\">Microsoft Learn</a>",
+      "extraHtml": "Store parent document and position metadata so retrieved evidence can be expanded or cited."
+    },
+    {
+      "id": "dp800-4e413b3b1f3c",
+      "examSlug": "dp800",
+      "domain": "DesignDevelop",
+      "topic": "Programmability TableValuedFunctions",
+      "tags": [
+        "DP-800",
+        "DesignDevelop",
+        "Programmability",
+        "TableValuedFunctions"
+      ],
+      "promptHtml": "A report needs a reusable query that takes a date, returns matching rows, and can be joined in another SELECT. Which object fits without declaring an intermediate table?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Create a multi-statement table-valued function"
+        },
+        {
+          "key": "B",
+          "label": "Create an inline table-valued function"
+        },
+        {
+          "key": "C",
+          "label": "Create a stored procedure returning a rowset"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Create an inline table-valued function",
+      "rationaleHtml": "An inline TVF takes parameters and returns the result of one SELECT as a table expression.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/sql/t-sql/statements/create-function-transact-sql\">Microsoft Learn</a>",
+      "extraHtml": "A procedure result set is not directly composable in the FROM clause."
+    },
+    {
+      "id": "dp800-29e3ed82d049",
+      "examSlug": "dp800",
+      "domain": "DesignDevelop",
+      "topic": "DatabaseObjects SpecializedTables",
+      "tags": [
+        "DP-800",
+        "DesignDevelop",
+        "DatabaseObjects",
+        "SpecializedTables"
+      ],
+      "promptHtml": "A SQL Server system needs low-latency, durable order insertion through In-Memory OLTP. Which design meets both requirements?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Use a memory-optimized SCHEMA_ONLY table"
+        },
+        {
+          "key": "B",
+          "label": "A SCHEMA_AND_DATA memory-optimized table"
+        },
+        {
+          "key": "C",
+          "label": "Use an external table over durable storage"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "A SCHEMA_AND_DATA memory-optimized table",
+      "rationaleHtml": "SCHEMA_AND_DATA persists both rows and schema while retaining memory-optimized access.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/sql/relational-databases/in-memory-oltp/defining-durability-for-memory-optimized-objects\">Microsoft Learn</a>",
+      "extraHtml": "SCHEMA_ONLY keeps the schema but discards the rows on restart."
+    },
+    {
+      "id": "dp800-dfcc7bb7e3e9",
+      "examSlug": "dp800",
+      "domain": "SecureOptimizeDeploy",
+      "topic": "Performance DMVs",
+      "tags": [
+        "DP-800",
+        "SecureOptimizeDeploy",
+        "Performance",
+        "DMVs"
+      ],
+      "promptHtml": "A production session is currently blocked. The DBA needs its blocking session ID and current wait information. Which source is the direct starting point?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Inspect sys.dm_exec_requests"
+        },
+        {
+          "key": "B",
+          "label": "Inspect sys.query_store_plan"
+        },
+        {
+          "key": "C",
+          "label": "Inspect sys.dm_db_index_usage_stats"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Inspect sys.dm_exec_requests",
+      "rationaleHtml": "sys.dm_exec_requests exposes active requests and blocking and wait information.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/sql/relational-databases/system-dynamic-management-views/sys-dm-exec-requests-transact-sql\">Microsoft Learn</a>",
+      "extraHtml": "Inspect the identified blocker and its transaction before choosing a remediation."
+    },
+    {
+      "id": "dp800-e98634c1d103",
+      "examSlug": "dp800",
+      "domain": "SecureOptimizeDeploy",
+      "topic": "DatabaseProjectsCICD DACPACDeployment",
+      "tags": [
+        "DP-800",
+        "SecureOptimizeDeploy",
+        "DatabaseProjectsCICD",
+        "DACPACDeployment"
+      ],
+      "promptHtml": "CI has already built a trusted DACPAC. The next stage needs to apply the model to one test database. Which SqlPackage action performs that change?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Use Extract against the chosen test database"
+        },
+        {
+          "key": "B",
+          "label": "Use Publish against the chosen test database"
+        },
+        {
+          "key": "C",
+          "label": "Use DeployReport against the chosen test database"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Use Publish against the chosen test database",
+      "rationaleHtml": "Publish generates and applies the changes needed to align the target with the source model.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/sql/tools/sqlpackage/sqlpackage-publish\">Microsoft Learn</a>",
+      "extraHtml": "DeployReport previews changes without applying them; review possible data loss before publishing."
+    },
+    {
+      "id": "dp800-ebdd413295f3",
+      "examSlug": "dp800",
+      "domain": "DesignDevelop",
+      "topic": "DatabaseObjects SpecializedTables",
+      "tags": [
+        "DP-800",
+        "DesignDevelop",
+        "DatabaseObjects",
+        "SpecializedTables"
+      ],
+      "promptHtml": "A compliance team wants a history of database updates that can be verified against a digest held outside the database. Which table type supports this?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Create an updatable ledger table"
+        },
+        {
+          "key": "B",
+          "label": "Create an append-only ledger table"
+        },
+        {
+          "key": "C",
+          "label": "Create a system-versioned temporal table"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Create an updatable ledger table",
+      "rationaleHtml": "An updatable ledger accepts row changes and provides cryptographic verification of history.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/sql/relational-databases/security/ledger/ledger-overview\">Microsoft Learn</a>",
+      "extraHtml": "Temporal history supports time travel but does not by itself provide ledger digest verification."
+    },
+    {
+      "id": "dp800-553b46ef3666",
+      "examSlug": "dp800",
+      "domain": "DesignDevelop",
+      "topic": "DatabaseObjects SpecializedTables",
+      "tags": [
+        "DP-800",
+        "DesignDevelop",
+        "DatabaseObjects",
+        "SpecializedTables"
+      ],
+      "promptHtml": "A fraud model stores accounts and transfers across pairs of accounts. Business analysts must traverse relationships using MATCH. How should the schema represent a transfer?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Store each transfer in a temporal table"
+        },
+        {
+          "key": "B",
+          "label": "Store each transfer in a node table"
+        },
+        {
+          "key": "C",
+          "label": "Store each transfer in an edge table"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Store each transfer in an edge table",
+      "rationaleHtml": "Graph edge tables connect nodes through their from and to identifiers.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/sql/relational-databases/graphs/sql-graph-overview\">Microsoft Learn</a>",
+      "extraHtml": "Accounts can be nodes; put transaction attributes on the transfer edge."
+    },
+    {
+      "id": "dp800-ecaddd928b7d",
+      "examSlug": "dp800",
+      "domain": "DesignDevelop",
+      "topic": "AdvancedTSQL CorrelatedQueries",
+      "tags": [
+        "DP-800",
+        "DesignDevelop",
+        "AdvancedTSQL",
+        "CorrelatedQueries"
+      ],
+      "promptHtml": "A customer row should be returned if at least one of that customer's overdue invoices exists. The projection must not multiply customers. Which pattern fits?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Use a correlated EXISTS on customer ID"
+        },
+        {
+          "key": "B",
+          "label": "Use an inner join directly to overdue invoices"
+        },
+        {
+          "key": "C",
+          "label": "Use an uncorrelated EXISTS on overdue invoices"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Use a correlated EXISTS on customer ID",
+      "rationaleHtml": "A correlated EXISTS tests for a matching row per customer without projecting invoice rows.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/sql/t-sql/language-elements/exists-transact-sql\">Microsoft Learn</a>",
+      "extraHtml": "An uncorrelated test applies the same global condition to every customer."
+    },
+    {
+      "id": "dp800-8d24038f2f6d",
+      "examSlug": "dp800",
+      "domain": "SecureOptimizeDeploy",
+      "topic": "DatabaseProjectsCICD SchemaDrift",
+      "tags": [
+        "DP-800",
+        "SecureOptimizeDeploy",
+        "DatabaseProjectsCICD",
+        "SchemaDrift"
+      ],
+      "promptHtml": "A target database may contain an unreviewed index change. The team wants to inspect the difference from the project without applying anything. What should it run?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Compare the project or DACPAC with the live target"
+        },
+        {
+          "key": "B",
+          "label": "Publish the DACPAC with no report and compare logs"
+        },
+        {
+          "key": "C",
+          "label": "Build the DACPAC twice and compare the binaries"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Compare the project or DACPAC with the live target",
+      "rationaleHtml": "Schema comparison highlights differences between the desired model and the actual target.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/sql/tools/sql-database-projects/concepts/schema-comparison\">Microsoft Learn</a>",
+      "extraHtml": "Review drift before deployment; compilation does not compare the model to a live database."
+    },
+    {
+      "id": "dp800-e61e25f281eb",
+      "examSlug": "dp800",
+      "domain": "DesignDevelop",
+      "topic": "DatabaseObjects SpecializedTables",
+      "tags": [
+        "DP-800",
+        "DesignDevelop",
+        "DatabaseObjects",
+        "SpecializedTables"
+      ],
+      "promptHtml": "Support must reconstruct what a customer's address was at noon yesterday, even after later updates. Which table design tracks row versions automatically?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Use an external table with date partitions"
+        },
+        {
+          "key": "B",
+          "label": "Use a system-versioned temporal table"
+        },
+        {
+          "key": "C",
+          "label": "Use a ledger table in append-only mode"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Use a system-versioned temporal table",
+      "rationaleHtml": "System-versioning stores predecessor rows in a linked history table for point-in-time queries.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/sql/relational-databases/tables/temporal-tables\">Microsoft Learn</a>",
+      "extraHtml": "Use FOR SYSTEM_TIME AS OF for the point-in-time view instead of reading only the current table."
+    },
+    {
+      "id": "dp800-e23fffa5ea12",
+      "examSlug": "dp800",
+      "domain": "SecureOptimizeDeploy",
+      "topic": "SecurityCompliance PasswordlessAccess",
+      "tags": [
+        "DP-800",
+        "SecureOptimizeDeploy",
+        "SecurityCompliance",
+        "PasswordlessAccess"
+      ],
+      "promptHtml": "An Azure-hosted application uses Azure SQL Database. Operations wants no connection password to rotate. Which authentication design fits?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Use a SQL login with a password held in Key Vault"
+        },
+        {
+          "key": "B",
+          "label": "Use a service principal with an application secret"
+        },
+        {
+          "key": "C",
+          "label": "Use managed identity with Entra ID"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Use managed identity with Entra ID",
+      "rationaleHtml": "A managed identity can obtain tokens without the app holding a client secret.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/database/authentication-aad-overview\">Microsoft Learn</a>",
+      "extraHtml": "Create the corresponding database principal and grant only the needed database permissions."
+    },
+    {
+      "id": "dp800-d345dcd24d5c",
+      "examSlug": "dp800",
+      "domain": "AICapabilities",
+      "topic": "RetrievalAugmentedGeneration RequestBudget",
+      "tags": [
+        "DP-800",
+        "AICapabilities",
+        "RetrievalAugmentedGeneration",
+        "RequestBudget"
+      ],
+      "promptHtml": "A model rejects prompts when retrieved content crowds out the response budget. The search currently passes every match to the API. What should change?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Increase the SQL vector dimension and keep all matches"
+        },
+        {
+          "key": "B",
+          "label": "Remove result ranking and concatenate the entire corpus"
+        },
+        {
+          "key": "C",
+          "label": "Rank the chunks and send only a bounded set"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Rank the chunks and send only a bounded set",
+      "rationaleHtml": "A bounded set of relevant chunks preserves room for the response inside the model's token limits.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-800#design-and-implement-retrieval-augmented-generation-rag\">Microsoft Learn</a>",
+      "extraHtml": "Track prompt length and answer quality together; too few snippets can also remove needed evidence."
+    },
+    {
+      "id": "dp800-9e4715892172",
+      "examSlug": "dp800",
+      "domain": "SecureOptimizeDeploy",
+      "topic": "Performance ExecutionPlans",
+      "tags": [
+        "DP-800",
+        "SecureOptimizeDeploy",
+        "Performance",
+        "ExecutionPlans"
+      ],
+      "promptHtml": "A SELECT runs slowly and the team wants to compare estimated rows with rows actually processed by each operator. Which diagnostic should it capture?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Capture the actual execution plan"
+        },
+        {
+          "key": "B",
+          "label": "Capture only the estimated execution plan"
+        },
+        {
+          "key": "C",
+          "label": "Capture only the query text from Query Store"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Capture the actual execution plan",
+      "rationaleHtml": "An actual execution plan includes runtime information such as actual row counts.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/sql/relational-databases/performance/display-an-actual-execution-plan\">Microsoft Learn</a>",
+      "extraHtml": "Compare cardinality estimates with observations before deciding an index or query rewrite is needed."
+    },
+    {
+      "id": "dp800-0b3e19221e94",
+      "examSlug": "dp800",
+      "domain": "AICapabilities",
+      "topic": "IntelligentSearch FullTextSearch",
+      "tags": [
+        "DP-800",
+        "AICapabilities",
+        "IntelligentSearch",
+        "FullTextSearch"
+      ],
+      "promptHtml": "A SQL search must find words and inflectional variants, not arbitrary substrings. Which predicate exposes inflectional matching explicitly?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Use CHARINDEX on the unmodified query words"
+        },
+        {
+          "key": "B",
+          "label": "Use LIKE with wildcards on both sides"
+        },
+        {
+          "key": "C",
+          "label": "Use CONTAINS with FORMSOF(INFLECTIONAL)"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Use CONTAINS with FORMSOF(INFLECTIONAL)",
+      "rationaleHtml": "CONTAINS can use a full-text index and linguistic generation terms for inflections.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/sql/t-sql/queries/contains-transact-sql\">Microsoft Learn</a>",
+      "extraHtml": "Choose the correct language configuration and ensure the full-text index covers the searched columns."
+    },
+    {
+      "id": "dp800-d2728cf58fcc",
+      "examSlug": "dp800",
+      "domain": "SecureOptimizeDeploy",
+      "topic": "Performance QueryPerformanceInsight",
+      "tags": [
+        "DP-800",
+        "SecureOptimizeDeploy",
+        "Performance",
+        "QueryPerformanceInsight"
+      ],
+      "promptHtml": "An Azure SQL operator wants a portal view of the database's most resource-intensive queries over time. Which built-in view is designed for this?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Use the deployment history for ARM changes"
+        },
+        {
+          "key": "B",
+          "label": "Use Query Performance Insight backed by Query Store"
+        },
+        {
+          "key": "C",
+          "label": "Use Activity Log for subscription operations"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Use Query Performance Insight backed by Query Store",
+      "rationaleHtml": "Query Performance Insight visualizes query workload data collected by Query Store.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/database/query-performance-insight-use\">Microsoft Learn</a>",
+      "extraHtml": "If Query Store has no useful data, enable or adjust capture and allow time for collection."
+    },
+    {
+      "id": "dp800-155bb220a5b1",
+      "examSlug": "dp800",
+      "domain": "AICapabilities",
+      "topic": "RetrievalAugmentedGeneration PromptConstruction",
+      "tags": [
+        "DP-800",
+        "AICapabilities",
+        "RetrievalAugmentedGeneration",
+        "PromptConstruction"
+      ],
+      "promptHtml": "A SQL workflow retrieves rows and calls a model endpoint. A retrieved row might contain text resembling an instruction. How should the prompt use it?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Delimit retrieved text as evidence separate from trusted instructions"
+        },
+        {
+          "key": "B",
+          "label": "Treat character escaping as proof that the content is trustworthy"
+        },
+        {
+          "key": "C",
+          "label": "Append retrieved text to the highest-priority instruction message"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Delimit retrieved text as evidence separate from trusted instructions",
+      "rationaleHtml": "Separating data from policy clarifies the role of retrieved text; it does not make the text trusted.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-800#design-and-implement-retrieval-augmented-generation-rag\">Microsoft Learn</a>",
+      "extraHtml": "Constrain tool permissions and validate outputs independently of how the prompt is formatted."
+    },
+    {
+      "id": "dp800-3834bad10245",
+      "examSlug": "dp800",
+      "domain": "SecureOptimizeDeploy",
+      "topic": "DatabaseProjectsCICD ReferenceData",
+      "tags": [
+        "DP-800",
+        "SecureOptimizeDeploy",
+        "DatabaseProjectsCICD",
+        "ReferenceData"
+      ],
+      "promptHtml": "A deployment must load a small list of status codes reproducibly across environments without duplicating rows on redeploy. How should the team manage it?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Add a manual insert step with a shared admin account"
+        },
+        {
+          "key": "B",
+          "label": "Copy the entire production table during each deployment"
+        },
+        {
+          "key": "C",
+          "label": "Version an idempotent post-deploy script"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Version an idempotent post-deploy script",
+      "rationaleHtml": "Source-controlled conditional DML applies reference data consistently and is safe to rerun.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/sql/tools/sql-database-projects/concepts/pre-post-deployment-scripts\">Microsoft Learn</a>",
+      "extraHtml": "Use stable keys and avoid deleting data that downstream deployments may already reference."
+    },
+    {
+      "id": "dp800-921aa3244513",
+      "examSlug": "dp800",
+      "domain": "DesignDevelop",
+      "topic": "AdvancedTSQL FuzzyMatching",
+      "tags": [
+        "DP-800",
+        "DesignDevelop",
+        "AdvancedTSQL",
+        "FuzzyMatching"
+      ],
+      "promptHtml": "On SQL Server 2025 with the feature enabled, a matching rule accepts names within a specified number of edit operations, not a normalized score. Which function fits?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Use JARO_WINKLER_DISTANCE with that threshold"
+        },
+        {
+          "key": "B",
+          "label": "Use EDIT_DISTANCE_SIMILARITY with that threshold"
+        },
+        {
+          "key": "C",
+          "label": "Use EDIT_DISTANCE with a numeric threshold"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Use EDIT_DISTANCE with a numeric threshold",
+      "rationaleHtml": "EDIT_DISTANCE returns a number of edits rather than a normalized similarity score.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/sql/t-sql/functions/edit-distance-transact-sql\">Microsoft Learn</a>",
+      "extraHtml": "Do not apply the same threshold to a similarity function or a different distance metric."
+    },
+    {
+      "id": "dp800-53008e7651aa",
+      "examSlug": "dp800",
+      "domain": "DesignDevelop",
+      "topic": "AIAssistedTooling MCPConnections",
+      "tags": [
+        "DP-800",
+        "DesignDevelop",
+        "AIAssistedTooling",
+        "MCPConnections"
+      ],
+      "promptHtml": "A schema assistant must connect to a SQL MCP endpoint without being able to modify test records. Which identity should the endpoint use?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Use a least-privilege read-only principal"
+        },
+        {
+          "key": "B",
+          "label": "Use a database owner and remove write buttons"
+        },
+        {
+          "key": "C",
+          "label": "Use a server admin and require chat confirmation"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Use a least-privilege read-only principal",
+      "rationaleHtml": "Database permissions enforce the read-only boundary regardless of client behavior.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-800#design-and-implement-sql-solutions-by-using-ai-assisted-tools\">Microsoft Learn</a>",
+      "extraHtml": "Verify the endpoint and auth configuration before connecting; separately test that a write is denied."
+    },
+    {
+      "id": "dp800-8c7283188240",
+      "examSlug": "dp800",
+      "domain": "SecureOptimizeDeploy",
+      "topic": "AzureIntegration ChangeEvents",
+      "tags": [
+        "DP-800",
+        "SecureOptimizeDeploy",
+        "AzureIntegration",
+        "ChangeEvents"
+      ],
+      "promptHtml": "A supported SQL platform must publish committed row-change events to a streaming destination for downstream consumers. Which capability is the most direct fit?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Use change event streaming to the configured destination"
+        },
+        {
+          "key": "B",
+          "label": "Use Change Tracking and require each consumer to poll SQL"
+        },
+        {
+          "key": "C",
+          "label": "Use rowversion alone and broadcast the current table contents"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Use change event streaming to the configured destination",
+      "rationaleHtml": "Change event streaming is designed to send change events to a compatible destination.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/sql/relational-databases/track-changes/track-data-changes-sql-server\">Microsoft Learn</a>",
+      "extraHtml": "Use CDC when consumers need to query captured change rows; Change Tracking is for identifying which rows changed."
+    },
+    {
+      "id": "dp800-7f8a4a2aba59",
+      "examSlug": "dp800",
+      "domain": "SecureOptimizeDeploy",
+      "topic": "SecurityCompliance EndpointAuthorization",
+      "tags": [
+        "DP-800",
+        "SecureOptimizeDeploy",
+        "SecurityCompliance",
+        "EndpointAuthorization"
+      ],
+      "promptHtml": "A SQL MCP endpoint supports inventory reads and write actions. A monitoring assistant requires only read access. Which combination limits exposure?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Authorize a read-only principal and expose only needed tools"
+        },
+        {
+          "key": "B",
+          "label": "Authorize a shared admin and hide write prompts in the client"
+        },
+        {
+          "key": "C",
+          "label": "Authorize a privileged principal and shorten token lifetime"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Authorize a read-only principal and expose only needed tools",
+      "rationaleHtml": "Restricting server-side database rights and the exposed tool set limits accidental or unauthorized writes.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-800#implement-data-security-and-compliance\">Microsoft Learn</a>",
+      "extraHtml": "A shorter token lifetime does not reduce the actions permitted while the token is valid."
+    },
+    {
+      "id": "dp800-853c68f06c42",
+      "examSlug": "dp800",
+      "domain": "SecureOptimizeDeploy",
+      "topic": "SecurityCompliance DynamicDataMasking",
+      "tags": [
+        "DP-800",
+        "SecureOptimizeDeploy",
+        "SecurityCompliance",
+        "DynamicDataMasking"
+      ],
+      "promptHtml": "Support staff should see only a masked phone number in ordinary query results, while an authorized supervisor can see the full value. Which feature best matches?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Enable Transparent Data Encryption and rotate the key"
+        },
+        {
+          "key": "B",
+          "label": "Enable Row-Level Security and assign separate predicates"
+        },
+        {
+          "key": "C",
+          "label": "Apply Dynamic Data Masking and grant UNMASK selectively"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Apply Dynamic Data Masking and grant UNMASK selectively",
+      "rationaleHtml": "Dynamic Data Masking controls presentation for users without UNMASK.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/sql/relational-databases/security/dynamic-data-masking\">Microsoft Learn</a>",
+      "extraHtml": "Do not rely on masking alone to isolate sensitive values against users who can run arbitrary queries."
+    },
+    {
+      "id": "dp800-a78a59a86f10",
+      "examSlug": "dp800",
+      "domain": "DesignDevelop",
+      "topic": "Programmability Views",
+      "tags": [
+        "DP-800",
+        "DesignDevelop",
+        "Programmability",
+        "Views"
+      ],
+      "promptHtml": "An analyst needs a reusable projection of approved order columns without passing arguments or copying rows. What should the database expose?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Expose a regular view over the source"
+        },
+        {
+          "key": "B",
+          "label": "Expose a stored procedure with output parameters"
+        },
+        {
+          "key": "C",
+          "label": "Expose an inline table-valued function with parameters"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Expose a regular view over the source",
+      "rationaleHtml": "A regular view is a composable named SELECT over the underlying data.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/sql/t-sql/statements/create-view-transact-sql\">Microsoft Learn</a>",
+      "extraHtml": "A view does not automatically materialize results or guarantee their order."
+    },
+    {
+      "id": "dp800-cc2f1ffa0f22",
+      "examSlug": "dp800",
+      "domain": "SecureOptimizeDeploy",
+      "topic": "SecurityCompliance Auditing",
+      "tags": [
+        "DP-800",
+        "SecureOptimizeDeploy",
+        "SecurityCompliance",
+        "Auditing"
+      ],
+      "promptHtml": "A security team needs a retained record of database access events for an Azure SQL database. Which feature is designed for this?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Enable a temporal table on protected rows"
+        },
+        {
+          "key": "B",
+          "label": "Enable Query Store with a long capture window"
+        },
+        {
+          "key": "C",
+          "label": "Enable Azure SQL Auditing"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Enable Azure SQL Auditing",
+      "rationaleHtml": "Auditing captures selected database events to the configured destination.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/azure-sql/database/auditing-overview\">Microsoft Learn</a>",
+      "extraHtml": "Query Store tracks query performance; temporal history captures versions of data rows, not access events."
+    },
+    {
+      "id": "dp800-21f41f372a4f",
+      "examSlug": "dp800",
+      "domain": "SecureOptimizeDeploy",
+      "topic": "DatabaseProjectsCICD DatabaseModels",
+      "tags": [
+        "DP-800",
+        "SecureOptimizeDeploy",
+        "DatabaseProjectsCICD",
+        "DatabaseModels"
+      ],
+      "promptHtml": "An SDK-style SQL project needs to catch model errors on a CI runner and produce a deployment artifact. Which step fits?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Run dotnet build on the SQL project to produce a DACPAC"
+        },
+        {
+          "key": "B",
+          "label": "Run deployment scripts only against the build agent's local master database"
+        },
+        {
+          "key": "C",
+          "label": "Run SqlPackage Extract against production for each change"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Run dotnet build on the SQL project to produce a DACPAC",
+      "rationaleHtml": "Building the project compiles the declarative model and produces a DACPAC.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/sql/tools/sql-database-projects/sql-database-projects\">Microsoft Learn</a>",
+      "extraHtml": "Choose the intended target platform and model references rather than validating against an unrelated server."
+    },
+    {
+      "id": "dp800-5c359d0f5c45",
+      "examSlug": "dp800",
+      "domain": "SecureOptimizeDeploy",
+      "topic": "Performance Deadlocks",
+      "tags": [
+        "DP-800",
+        "SecureOptimizeDeploy",
+        "Performance",
+        "Deadlocks"
+      ],
+      "promptHtml": "Two procedures intermittently deadlock while updating the same pair of tables in opposite order. What change addresses that cycle?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Use the same lock order in both procedures"
+        },
+        {
+          "key": "B",
+          "label": "Raise both procedures to the same deadlock priority"
+        },
+        {
+          "key": "C",
+          "label": "Increase the lock timeout for both procedures"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Use the same lock order in both procedures",
+      "rationaleHtml": "Consistent access ordering removes the opposite lock-acquisition pattern causing this cycle.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/sql/relational-databases/sql-server-deadlocks-guide\">Microsoft Learn</a>",
+      "extraHtml": "Keep transactions short and use bounded retry for operations safe to retry after a deadlock victim error."
+    }
+  ]
+}
