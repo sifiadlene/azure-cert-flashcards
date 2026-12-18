@@ -1,7 +1,7 @@
 ---
 title: Azure and GitHub Certification Flashcards
 description: Anki-compatible and browser-based practice decks for Azure and GitHub certification exams
-ms.date: 2026-11-20
+ms.date: 2026-12-18
 ---
 
 ## Overview
@@ -17,7 +17,7 @@ All source decks live in [flashcards](flashcards):
 - AB-100: Agentic AI Business Solutions Architect
 - AI-102: Microsoft Azure AI Engineer Associate
 - AI-103: Developing AI Apps and Agents on Azure
-- AI-200: Azure AI Cloud Developer Associate
+- AI-200: Developing AI Cloud Solutions on Azure
 - AI-300: Operationalizing Machine Learning and Generative AI Solutions
 - AI-900: Microsoft Azure AI Fundamentals
 - AZ-104: Microsoft Azure Administrator
@@ -27,7 +27,9 @@ All source decks live in [flashcards](flashcards):
 - AZ-500: Microsoft Azure Security Technologies
 - AZ-700: Designing and Implementing Microsoft Azure Networking Solutions
 - AZ-900: Microsoft Azure Fundamentals
+- DP-300: Administering Microsoft Azure SQL Solutions
 - DP-700: Implementing Data Engineering Solutions Using Microsoft Fabric
+- DP-900: Microsoft Azure Data Fundamentals
 - GH-300: GitHub Copilot
 - GH-900: GitHub Foundations
 
@@ -282,5 +284,4 @@ This project is provided as-is for educational purposes.
 ## Disclaimer
 
 These flashcards are study aids and should be used alongside official Microsoft certification materials. They are not affiliated with or endorsed by Microsoft Corporation or GitHub.
-
 
