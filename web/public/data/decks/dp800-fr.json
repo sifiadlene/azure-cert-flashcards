@@ -2715,7 +2715,7 @@
         "SecurityCompliance",
         "PasswordlessAccess"
       ],
-      "promptHtml": "Une application hébergée sur Azure utilise Azure SQL Database. Operations ne demande qu’aucun mot de passe de connexion ne soit modifié. Quel design d’authentification convient ?",
+      "promptHtml": "Une application hébergée sur Azure utilise Azure SQL Database. L’équipe d’exploitation souhaite éviter tout mot de passe de connexion à renouveler. Quelle conception d’authentification convient ?",
       "options": [
         {
           "key": "A",
