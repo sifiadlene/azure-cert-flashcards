@@ -20,6 +20,23 @@ const dateFixture = {
       : exam
   }),
 }
+const ab100ReviewedDates = {
+  ...studyGuideSnapshot,
+  exams: studyGuideSnapshot.exams.map((exam) => exam.code === 'AB-100'
+    ? { ...exam, pageUpdatedOn: '2026-10-21' }
+    : exam),
+}
+const ab100Review = {
+  schemaVersion: 1,
+  reviews: [{
+    code: 'AB-100',
+    guideUrl: 'https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-100',
+    guideUpdatedOn: '2026-10-21',
+    deckVersion: '2026-04-02',
+    reviewedOn: '2026-11-16',
+    status: 'gaps',
+  }],
+}
 
 test.use({ timezoneId: 'America/Los_Angeles' })
 
@@ -218,7 +235,9 @@ test('shows the current AZ-305 review with gaps in English and French solo and c
   await expect(challengeDates.locator('time').nth(2)).toHaveAttribute('datetime', '2026-11-21')
 })
 
-test('shows the current AB-100 review with gaps in English and French solo and challenge setup', async ({ page }) => {
+test('shows a matching AB-100 review with gaps in English and French solo and challenge setup', async ({ page }) => {
+  await page.route('**/data/study-guide-dates.json', (route) => route.fulfill({ json: ab100ReviewedDates }))
+  await page.route('**/data/study-guide-reviews.json', (route) => route.fulfill({ json: ab100Review }))
   await page.goto('/')
   await page.getByLabel('Exam').selectOption('ab100')
 
@@ -243,6 +262,32 @@ test('shows the current AB-100 review with gaps in English and French solo and c
   await expect(challengeDates.getByText('Review complete; coverage gaps remain')).toBeVisible()
   await expect(challengeDates.locator('time').nth(1)).toHaveAttribute('datetime', '2026-10-21')
   await expect(challengeDates.locator('time').nth(2)).toHaveAttribute('datetime', '2026-11-16')
+})
+
+test('hides an AB-100 review when the guide has a newer revision', async ({ page }) => {
+  let revised = false
+  await page.route('**/data/study-guide-dates.json', (route) => route.fulfill({
+    json: revised
+      ? {
+          ...ab100ReviewedDates,
+          exams: ab100ReviewedDates.exams.map((exam) => exam.code === 'AB-100'
+            ? { ...exam, pageUpdatedOn: '2026-12-11' }
+            : exam),
+        }
+      : ab100ReviewedDates,
+  }))
+  await page.route('**/data/study-guide-reviews.json', (route) => route.fulfill({ json: ab100Review }))
+  await page.goto('/')
+  await page.getByLabel('Exam').selectOption('ab100')
+  const dates = page.locator('.exam-dates')
+  await expect(dates.getByText('Review complete; coverage gaps remain')).toBeVisible()
+
+  revised = true
+  await page.reload()
+  await page.getByLabel('Exam').selectOption('ab100')
+  await expect(dates.locator('time').nth(1)).toHaveAttribute('datetime', '2026-12-11')
+  await expect(dates.getByText('Review complete; coverage gaps remain')).toHaveCount(0)
+  await expect(dates.locator('time')).toHaveCount(2)
 })
 
 test('does not show current review status when the study-guide revision has changed', async ({ page }) => {
