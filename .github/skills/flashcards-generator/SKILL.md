@@ -37,7 +37,7 @@ Copy this checklist and tick items off as you go:
 - [ ] 4. node tools/validate-flashcard-quality.mjs --file flashcards/{file}.csv  → 0 errors
 - [ ] 5. cd web && npm run build:data
 - [ ] 6. New slug only: add a friendly title to titleMap in web/scripts/buildFlashcardData.mjs and rebuild
-- [ ] 7. French deck: node tools/translate-decks.mjs --deck {slug}
+- [ ] 7. French deck: node tools/translate-decks.mjs --deck {slug}, then --check and a bilingual review of every new or changed card
 - [ ] 8. Supported exam codes and API data checks
 - [ ] 9. Study-guide dates and exam date report
 - [ ] 10. Full validation (exam data, API and web tests)

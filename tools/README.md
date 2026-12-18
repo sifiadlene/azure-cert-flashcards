@@ -378,8 +378,11 @@ node tools/translate-decks.mjs --key your_key --region eastus
 # Translate only a single deck
 node tools/translate-decks.mjs --key your_key --region eastus --deck ai900
 
-# Re-translate existing files (overwrite)
+# Re-translate existing files (overwrite, including hand-reviewed corrections)
 node tools/translate-decks.mjs --key your_key --region eastus --force
+
+# Check committed French decks for lost technical literals and mismatched answers (no credentials)
+node tools/translate-decks.mjs --check --deck ai900
 ```
 
 ### Output
@@ -401,11 +404,13 @@ The French JSON files have the same schema as the English originals. All transla
 |-------|------|-----------|
 | `exam.title` | plain text | ✅ |
 | `promptHtml` | HTML | ✅ (tags preserved) |
-| `options[].label` | plain text | ✅ |
-| `correctLabel` | plain text | ✅ |
+| `options[].label` | plain text, sent as escaped HTML | ✅ |
+| `correctLabel` | plain text | copied from the translated option keyed by `correctOption` |
 | `rationaleHtml` | HTML | ✅ (tags preserved) |
 | `extraHtml` | HTML | ✅ (tags preserved) |
 | `id`, `domain`, `topic`, `tags`, `correctOption` | identifiers | ❌ (kept as-is) |
+
+Technical literals in text (all-caps SQL keywords, identifiers with underscores or inner capitals, and common SQL type names) are wrapped in `<span class="notranslate">` so the translator keeps them verbatim (see `tools/translation-literals.mjs`). The script refuses to write a deck that loses a literal or whose `correctLabel` doesn't match its option. It doesn't check meaning, so review every new or changed French card before committing.
 
 ### Cost Estimate
 

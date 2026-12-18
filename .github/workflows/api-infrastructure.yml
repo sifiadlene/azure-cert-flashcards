@@ -37,7 +37,7 @@ jobs:
         run: node --test tools/exam-date-report.test.mjs
 
       - name: Test flashcard quality checker, skill references and monitoring issues
-        run: node --test tools/validate-flashcard-quality.test.mjs tools/skill-references.test.mjs tools/exam-report-issues.test.mjs
+        run: node --test tools/validate-flashcard-quality.test.mjs tools/skill-references.test.mjs tools/exam-report-issues.test.mjs tools/translate-decks.test.mjs
 
       - name: Check flashcard deck quality
         env:
