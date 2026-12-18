@@ -1,0 +1,3121 @@
+{
+  "exam": {
+    "slug": "ai200",
+    "code": "AI-200",
+    "title": "Azure AI Cloud Developer Associate",
+    "sourceFile": "ai200_flashcards_2026-12-04.csv",
+    "deckVersion": "2026-12-04",
+    "updatedOn": "2026-12-04",
+    "questionCount": 100,
+    "domains": [
+      "AIDataManagement",
+      "ConnectConsumeServices",
+      "ContainerizedSolutions",
+      "SecureMonitorTroubleshoot"
+    ],
+    "topics": [
+      "ACRMultiStepTasks",
+      "ACRTaskScheduling",
+      "ACRTaskTriggers",
+      "ACRTasks",
+      "AKSConnectivity",
+      "AKSDeploymentManifest",
+      "AKSReadiness",
+      "AKSServiceManifest",
+      "AKSStartupTroubleshooting",
+      "AppConfigurationAuthorization",
+      "AppConfigurationKeyVaultReferences",
+      "AppConfigurationLabels",
+      "AppConfigurationRefresh",
+      "AppConfigurationSentinel",
+      "AppConfigurationSettings",
+      "AppServiceContainerPort",
+      "AppServiceEnvironmentVariables",
+      "AppServiceImagePull",
+      "AppServiceSecrets",
+      "ContainerAppsEnvironment",
+      "ContainerAppsLogs",
+      "ContainerAppsRevisions",
+      "ContainerAppsRollback",
+      "ContainerAppsTrafficSplitting",
+      "ContainerImageRetention",
+      "ContainerImageVersioning",
+      "CosmosChangeFeedLeases",
+      "CosmosChangeFeedProcessing",
+      "CosmosCompositeIndexes",
+      "CosmosConsistency",
+      "CosmosIndexingPolicy",
+      "CosmosReadRUs",
+      "CosmosSDKPointReads",
+      "CosmosSDKQueries",
+      "CosmosVectorFiltering",
+      "CosmosVectorPolicy",
+      "EventGridAdvancedFilters",
+      "EventGridCustomEvents",
+      "EventGridDeadLettering",
+      "EventGridRetries",
+      "EventGridSubjectFilters",
+      "FunctionsAppSettings",
+      "FunctionsBindings",
+      "FunctionsDependencies",
+      "FunctionsDeploymentConfiguration",
+      "FunctionsEventGridTrigger",
+      "FunctionsHTTPTrigger",
+      "FunctionsHostConfiguration",
+      "FunctionsPythonModel",
+      "FunctionsRetrySafety",
+      "FunctionsTimerTrigger",
+      "KEDAQueueScaling",
+      "KEDAReplicaLimits",
+      "KEDAScaleToZero",
+      "KQLDynamicProperties",
+      "KQLFailureRanking",
+      "KQLLatencyPercentiles",
+      "KQLMetricsAggregation",
+      "KQLTimeFiltering",
+      "KQLTraceCorrelation",
+      "KeyVaultAuthorization",
+      "KeyVaultRotationEvents",
+      "KeyVaultSecretHandling",
+      "KeyVaultSecretRetrieval",
+      "KeyVaultSecretRotation",
+      "KeyVaultSecretVersions",
+      "ManagedRedisCacheAside",
+      "ManagedRedisExpiration",
+      "ManagedRedisInvalidation",
+      "ManagedRedisVectorFiltering",
+      "ManagedRedisVectorIndex",
+      "ManagedRedisVectorSchema",
+      "OpenTelemetryContext",
+      "OpenTelemetryCustomSpans",
+      "OpenTelemetryExceptions",
+      "OpenTelemetryExport",
+      "OpenTelemetryResources",
+      "OpenTelemetrySampling",
+      "PostgreSQLConnectionPooling",
+      "PostgreSQLCosineDistance",
+      "PostgreSQLPoolingSemantics",
+      "PostgreSQLRAGMetadata",
+      "PostgreSQLSDKQueries",
+      "PostgreSQLSchemaIndexing",
+      "PostgreSQLVectorExtension",
+      "PostgreSQLVectorIndexMetric",
+      "PostgreSQLVectorMemory",
+      "PostgreSQLVectorQueryPlan",
+      "PostgreSQLVectorRecall",
+      "PostgreSQLVectorSchema",
+      "PostgreSQLVectorStorage",
+      "ServiceBusDLQReplay",
+      "ServiceBusDeadLetters",
+      "ServiceBusIdempotency",
+      "ServiceBusLockRenewal",
+      "ServiceBusQueues",
+      "ServiceBusSessions",
+      "ServiceBusSettlement",
+      "ServiceBusSubscriptionFilters",
+      "ServiceBusTopicsSubscriptions"
+    ]
+  },
+  "questions": [
+    {
+      "id": "ai200-768e9b70d47c",
+      "examSlug": "ai200",
+      "domain": "ContainerizedSolutions",
+      "topic": "ContainerImageVersioning",
+      "tags": [
+        "AI-200",
+        "ContainerizedSolutions",
+        "ContainerImageVersioning"
+      ],
+      "promptHtml": "A Python inference API must be promoted from staging to production with exactly the image bytes tested in staging. Tags can be reassigned. Which image reference is most reproducible?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Reference the image by a reusable release tag"
+        },
+        {
+          "key": "B",
+          "label": "Reference the image by the shared latest tag"
+        },
+        {
+          "key": "C",
+          "label": "Reference the image by its immutable digest"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Reference the image by its immutable digest",
+      "rationaleHtml": "A digest identifies image content rather than a mutable tag assignment.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/container-registry/container-registry-concepts\">Microsoft Learn</a>",
+      "extraHtml": "Version tags are convenient names, but pinning a digest prevents a later tag update from changing the deployed artifact."
+    },
+    {
+      "id": "ai200-db8803462b70",
+      "examSlug": "ai200",
+      "domain": "ContainerizedSolutions",
+      "topic": "ACRTasks",
+      "tags": [
+        "AI-200",
+        "ContainerizedSolutions",
+        "ACRTasks"
+      ],
+      "promptHtml": "A build agent has source files and Azure CLI but no Docker daemon. It must build an image and publish it to Azure Container Registry. What should it run?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Use docker build with a remote registry tag"
+        },
+        {
+          "key": "B",
+          "label": "Use az acr import with the source directory"
+        },
+        {
+          "key": "C",
+          "label": "Use az acr build with the source directory"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Use az acr build with the source directory",
+      "rationaleHtml": "An ACR quick task builds the submitted context in Azure and pushes the image to the registry.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/container-registry/container-registry-tasks-overview\">Microsoft Learn</a>",
+      "extraHtml": "Import transfers existing images; it does not compile a Dockerfile context. Local docker build needs access to a Docker engine."
+    },
+    {
+      "id": "ai200-1db86af29549",
+      "examSlug": "ai200",
+      "domain": "ContainerizedSolutions",
+      "topic": "ACRTaskTriggers",
+      "tags": [
+        "AI-200",
+        "ContainerizedSolutions",
+        "ACRTaskTriggers"
+      ],
+      "promptHtml": "Several Python services inherit an internally maintained base image. Their images must be rebuilt when that base image is patched. Which ACR capability fits?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Configure a task with only a weekly timer trigger"
+        },
+        {
+          "key": "B",
+          "label": "Configure a task with only a source-commit trigger"
+        },
+        {
+          "key": "C",
+          "label": "Configure a task with a base-image update trigger"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Configure a task with a base-image update trigger",
+      "rationaleHtml": "ACR Tasks can track base-image dependencies and trigger rebuilds when those dependencies change.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/container-registry/container-registry-tasks-overview\">Microsoft Learn</a>",
+      "extraHtml": "A source-commit trigger handles application repository changes, not a base-image update when application code is unchanged. A timer does not react to the dependency update itself."
+    },
+    {
+      "id": "ai200-ee7e17cfb07e",
+      "examSlug": "ai200",
+      "domain": "ContainerizedSolutions",
+      "topic": "ACRMultiStepTasks",
+      "tags": [
+        "AI-200",
+        "ContainerizedSolutions",
+        "ACRMultiStepTasks"
+      ],
+      "promptHtml": "A container pipeline must build an image, run integration tests against it, and push it only when those tests pass. Which ACR feature models these dependent operations?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Define an ACR multi-step task with dependencies"
+        },
+        {
+          "key": "B",
+          "label": "Run a quick build that pushes before tests are run"
+        },
+        {
+          "key": "C",
+          "label": "Run independent build and push tasks concurrently"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Define an ACR multi-step task with dependencies",
+      "rationaleHtml": "Multi-step tasks express build, test, and push operations with explicit dependencies.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/container-registry/container-registry-tasks-overview\">Microsoft Learn</a>",
+      "extraHtml": "A default quick build publishes its result without your integration-test gate. Independent concurrent operations do not enforce test-before-push ordering."
+    },
+    {
+      "id": "ai200-f667d3747c13",
+      "examSlug": "ai200",
+      "domain": "ContainerizedSolutions",
+      "topic": "AppServiceEnvironmentVariables",
+      "tags": [
+        "AI-200",
+        "ContainerizedSolutions",
+        "AppServiceEnvironmentVariables"
+      ],
+      "promptHtml": "An App Service Linux container needs a different nonsecret API endpoint in each environment without rebuilding the image. Where should the endpoint be configured?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Set the endpoint in a configuration file in the image"
+        },
+        {
+          "key": "B",
+          "label": "Set an App Service application setting for the endpoint"
+        },
+        {
+          "key": "C",
+          "label": "Set a Dockerfile environment variable for production"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Set an App Service application setting for the endpoint",
+      "rationaleHtml": "App Service injects application settings into the container runtime environment.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/app-service/configure-custom-container\">Microsoft Learn</a>",
+      "extraHtml": "Dockerfile defaults and image-contained files are baked into the artifact. Runtime settings let one tested image run with environment-specific values."
+    },
+    {
+      "id": "ai200-a02ddfac31b9",
+      "examSlug": "ai200",
+      "domain": "ContainerizedSolutions",
+      "topic": "AppServiceSecrets",
+      "tags": [
+        "AI-200",
+        "ContainerizedSolutions",
+        "AppServiceSecrets"
+      ],
+      "promptHtml": "An App Service container must read a third-party API secret as an app setting while keeping its value in Key Vault. Which configuration is appropriate?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Use an ordinary app setting containing the secret value"
+        },
+        {
+          "key": "B",
+          "label": "Use a Key Vault reference but grant only vault management access"
+        },
+        {
+          "key": "C",
+          "label": "Use a Key Vault reference and grant the app identity secret access"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Use a Key Vault reference and grant the app identity secret access",
+      "rationaleHtml": "A Key Vault reference lets App Service resolve a vault secret using the configured identity.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/app-service/app-service-key-vault-references\">Microsoft Learn</a>",
+      "extraHtml": "The identity needs secret data-plane permission and network reachability. Registry permissions alone cannot authorize retrieval of a vault secret."
+    },
+    {
+      "id": "ai200-eb81d1055a33",
+      "examSlug": "ai200",
+      "domain": "ContainerizedSolutions",
+      "topic": "AppServiceImagePull",
+      "tags": [
+        "AI-200",
+        "ContainerizedSolutions",
+        "AppServiceImagePull"
+      ],
+      "promptHtml": "A Linux App Service container image in private ACR cannot be pulled after registry admin credentials are disabled. The app has a managed identity. What should you configure?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Enable the registry firewall without granting image-pull permission"
+        },
+        {
+          "key": "B",
+          "label": "Grant registry management Reader without image-pull permission"
+        },
+        {
+          "key": "C",
+          "label": "Authorize the identity for image pulls and enable identity-based pulls"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Authorize the identity for image pulls and enable identity-based pulls",
+      "rationaleHtml": "App Service supports managed identity authentication to ACR when image-pull permissions and configuration are in place.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/app-service/configure-custom-container\">Microsoft Learn</a>",
+      "extraHtml": "Use the registry permission model appropriate to that registry, such as AcrPull where applicable. Runtime app settings do not repair an unauthorized image pull."
+    },
+    {
+      "id": "ai200-f7be0155d72a",
+      "examSlug": "ai200",
+      "domain": "ContainerizedSolutions",
+      "topic": "AppServiceContainerPort",
+      "tags": [
+        "AI-200",
+        "ContainerizedSolutions",
+        "AppServiceContainerPort"
+      ],
+      "promptHtml": "An App Service container logs that it is listening on port 8000, but a legacy non-sidecar deployment is configured for the default container port. What should you change?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Increase WEBSITES_CONTAINER_START_TIME_LIMIT without changing ports"
+        },
+        {
+          "key": "B",
+          "label": "Set WEBSITES_PORT to the actual container listening port"
+        },
+        {
+          "key": "C",
+          "label": "Change only the health-check path to the model readiness route"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Set WEBSITES_PORT to the actual container listening port",
+      "rationaleHtml": "For this App Service container model, WEBSITES_PORT tells the platform which container port receives traffic.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/app-service/configure-custom-container\">Microsoft Learn</a>",
+      "extraHtml": "A longer startup timeout or a different health-check route cannot repair a port mismatch. Sidecar-enabled App Service uses target-port configuration instead of this legacy setting."
+    },
+    {
+      "id": "ai200-0105c050badf",
+      "examSlug": "ai200",
+      "domain": "ContainerizedSolutions",
+      "topic": "ContainerImageRetention",
+      "tags": [
+        "AI-200",
+        "ContainerizedSolutions",
+        "ContainerImageRetention"
+      ],
+      "promptHtml": "A team must retain distinct versions of an inference image in ACR so a failed deployment can be rolled back. What is the best artifact-management approach?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Retain the Dockerfiles but purge every previously built image digest"
+        },
+        {
+          "key": "B",
+          "label": "Push uniquely versioned tags and retain the referenced image digests"
+        },
+        {
+          "key": "C",
+          "label": "Overwrite a single release tag and remove all earlier image digests"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Push uniquely versioned tags and retain the referenced image digests",
+      "rationaleHtml": "Versioned artifacts with retained digests allow the team to redeploy a known earlier image.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/container-registry/container-registry-concepts\">Microsoft Learn</a>",
+      "extraHtml": "A tag is not a backup if its previous image has been deleted. Rebuilding an old Dockerfile can resolve different dependencies rather than reproduce the tested artifact."
+    },
+    {
+      "id": "ai200-3e83365b7d29",
+      "examSlug": "ai200",
+      "domain": "ContainerizedSolutions",
+      "topic": "ACRTaskScheduling",
+      "tags": [
+        "AI-200",
+        "ContainerizedSolutions",
+        "ACRTaskScheduling"
+      ],
+      "promptHtml": "An ACR task should rebuild and validate an image every night even when neither source nor base image changes. What should initiate the task?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Add a source trigger for the unchanged branch"
+        },
+        {
+          "key": "B",
+          "label": "Add a base-image trigger for the unchanged parent"
+        },
+        {
+          "key": "C",
+          "label": "Add a timer trigger with the required schedule"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Add a timer trigger with the required schedule",
+      "rationaleHtml": "ACR Tasks supports scheduled timer triggers independently of source and base-image changes.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/container-registry/container-registry-tasks-overview\">Microsoft Learn</a>",
+      "extraHtml": "Select the trigger matching the event: source changes, dependency changes, or a schedule. An unchanged dependency cannot supply a nightly event."
+    },
+    {
+      "id": "ai200-2cd80ad1d0a7",
+      "examSlug": "ai200",
+      "domain": "ContainerizedSolutions",
+      "topic": "ContainerAppsEnvironment",
+      "tags": [
+        "AI-200",
+        "ContainerizedSolutions",
+        "ContainerAppsEnvironment"
+      ],
+      "promptHtml": "Two Container Apps need shared networking and a common logging destination within a logical deployment boundary. Which resource provides that boundary?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Place both apps in the same revision of one container app"
+        },
+        {
+          "key": "B",
+          "label": "Place both apps in the same Container Apps environment"
+        },
+        {
+          "key": "C",
+          "label": "Place both apps in the same container image repository"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Place both apps in the same Container Apps environment",
+      "rationaleHtml": "A Container Apps environment groups apps that share environmental infrastructure such as networking and logging.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/container-apps/environment\">Microsoft Learn</a>",
+      "extraHtml": "An ACR repository stores images. A revision is a versioned snapshot of one application, not a shared environment for separate apps."
+    },
+    {
+      "id": "ai200-2604ed26d4ac",
+      "examSlug": "ai200",
+      "domain": "ContainerizedSolutions",
+      "topic": "ContainerAppsRevisions",
+      "tags": [
+        "AI-200",
+        "ContainerizedSolutions",
+        "ContainerAppsRevisions"
+      ],
+      "promptHtml": "A Container App needs a new container image while retaining an identifiable snapshot of the previous deployment. How should the update be represented?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Edit the existing immutable revision image in place"
+        },
+        {
+          "key": "B",
+          "label": "Deploy a new revision with the updated container image"
+        },
+        {
+          "key": "C",
+          "label": "Change only the environment logging destination setting"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Deploy a new revision with the updated container image",
+      "rationaleHtml": "Container Apps creates immutable revisions for revision-scoped changes such as a new image.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/container-apps/revisions\">Microsoft Learn</a>",
+      "extraHtml": "Application-scope configuration changes and revision-scope changes differ. The image is part of the revision snapshot."
+    },
+    {
+      "id": "ai200-dba941985fed",
+      "examSlug": "ai200",
+      "domain": "ContainerizedSolutions",
+      "topic": "ContainerAppsTrafficSplitting",
+      "tags": [
+        "AI-200",
+        "ContainerizedSolutions",
+        "ContainerAppsTrafficSplitting"
+      ],
+      "promptHtml": "A public Container App must send 10% of HTTP requests to a candidate release and 90% to the stable release. Which setup supports this?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Enable internal ingress and set its target container port to 90"
+        },
+        {
+          "key": "B",
+          "label": "Enable one revision and set its minimum replica count to 10"
+        },
+        {
+          "key": "C",
+          "label": "Enable multiple revisions and set traffic weights to 10 and 90"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Enable multiple revisions and set traffic weights to 10 and 90",
+      "rationaleHtml": "Multiple revision mode supports assigning traffic percentages across active revisions.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/container-apps/revisions\">Microsoft Learn</a>",
+      "extraHtml": "Replica counts control capacity, not release traffic allocation. Ingress visibility and target ports do not express a canary percentage."
+    },
+    {
+      "id": "ai200-5ca2b6d66751",
+      "examSlug": "ai200",
+      "domain": "ContainerizedSolutions",
+      "topic": "ContainerAppsRollback",
+      "tags": [
+        "AI-200",
+        "ContainerizedSolutions",
+        "ContainerAppsRollback"
+      ],
+      "promptHtml": "A candidate Container Apps revision has a high error rate during a canary rollout. The previous healthy revision is still active. How can you quickly remove candidate traffic?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Restart all candidate replicas while keeping their traffic share"
+        },
+        {
+          "key": "B",
+          "label": "Increase the maximum replicas for the candidate revision"
+        },
+        {
+          "key": "C",
+          "label": "Route all traffic back to the healthy revision"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Route all traffic back to the healthy revision",
+      "rationaleHtml": "Traffic weights can redirect requests to an already active healthy revision without rebuilding its image.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/container-apps/revisions\">Microsoft Learn</a>",
+      "extraHtml": "More replicas do not fix a deterministic application error. Keep a known-good revision available during rollout to support rapid traffic rollback."
+    },
+    {
+      "id": "ai200-e8a73ece489a",
+      "examSlug": "ai200",
+      "domain": "ContainerizedSolutions",
+      "topic": "KEDAQueueScaling",
+      "tags": [
+        "AI-200",
+        "ContainerizedSolutions",
+        "KEDAQueueScaling"
+      ],
+      "promptHtml": "A Container Apps worker has no HTTP ingress and must scale with the backlog in a Service Bus queue. What should drive scaling?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Configure a Service Bus KEDA rule with queue authentication"
+        },
+        {
+          "key": "B",
+          "label": "Configure a revision traffic weight with a fixed percentage"
+        },
+        {
+          "key": "C",
+          "label": "Configure an HTTP concurrency rule with an unused route"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Configure a Service Bus KEDA rule with queue authentication",
+      "rationaleHtml": "A queue-based KEDA scaler observes the event source and adjusts replicas based on configured thresholds.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/container-apps/scale-app\">Microsoft Learn</a>",
+      "extraHtml": "The scaler needs its own valid access to the queue. HTTP metrics do not represent backlog for a worker that receives no HTTP requests."
+    },
+    {
+      "id": "ai200-0238ea8f01a5",
+      "examSlug": "ai200",
+      "domain": "ContainerizedSolutions",
+      "topic": "KEDAReplicaLimits",
+      "tags": [
+        "AI-200",
+        "ContainerizedSolutions",
+        "KEDAReplicaLimits"
+      ],
+      "promptHtml": "A queue-driven Container App must stay within a downstream database connection budget even during large message spikes. Which scaling control limits worker growth?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Set an appropriate maximum replica count for the worker"
+        },
+        {
+          "key": "B",
+          "label": "Set a higher queue-length threshold with no replica ceiling"
+        },
+        {
+          "key": "C",
+          "label": "Set a higher minimum replica count without lowering the maximum"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Set an appropriate maximum replica count for the worker",
+      "rationaleHtml": "The maximum replica count bounds horizontal growth, which helps constrain total downstream concurrency.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/container-apps/scale-app\">Microsoft Learn</a>",
+      "extraHtml": "Also size per-replica connection pools and handler concurrency. Thresholds change scaling responsiveness; a minimum sets a capacity floor rather than a ceiling."
+    },
+    {
+      "id": "ai200-934b8f009715",
+      "examSlug": "ai200",
+      "domain": "ContainerizedSolutions",
+      "topic": "KEDAScaleToZero",
+      "tags": [
+        "AI-200",
+        "ContainerizedSolutions",
+        "KEDAScaleToZero"
+      ],
+      "promptHtml": "A CPU-scaled Container App is configured with zero minimum replicas. It never wakes after becoming idle. No HTTP or event scaler is configured. What should change?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Keep at least one replica or add an event-driven scaler"
+        },
+        {
+          "key": "B",
+          "label": "Keep zero replicas and increase only the maximum replicas"
+        },
+        {
+          "key": "C",
+          "label": "Keep zero replicas and increase only the CPU threshold"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Keep at least one replica or add an event-driven scaler",
+      "rationaleHtml": "A CPU rule needs running replicas to produce CPU metrics; event-driven scaling can provide a signal from outside the app.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/container-apps/scale-app\">Microsoft Learn</a>",
+      "extraHtml": "Scaling to zero requires a compatible activation signal. A higher threshold or replica ceiling cannot create a metric from a nonexistent replica."
+    },
+    {
+      "id": "ai200-0e71f36062f1",
+      "examSlug": "ai200",
+      "domain": "ContainerizedSolutions",
+      "topic": "AKSDeploymentManifest",
+      "tags": [
+        "AI-200",
+        "ContainerizedSolutions",
+        "AKSDeploymentManifest"
+      ],
+      "promptHtml": "An AKS workload needs three replaceable API replicas with declarative rolling updates. Which manifest resource should own the Pods?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Use a Deployment with the desired replica count"
+        },
+        {
+          "key": "B",
+          "label": "Use three bare Pod manifests without a workload controller"
+        },
+        {
+          "key": "C",
+          "label": "Use a Service selector without a workload controller"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Use a Deployment with the desired replica count",
+      "rationaleHtml": "A Deployment manages replicated Pods and supports rolling updates through its Pod template.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/aks/learn/quick-kubernetes-deploy-cli\">Microsoft Learn</a>",
+      "extraHtml": "Bare Pods do not provide controller-managed replacement or rolling updates. A Service discovers endpoints; it does not own application replicas."
+    },
+    {
+      "id": "ai200-ad4f77a1fe8f",
+      "examSlug": "ai200",
+      "domain": "ContainerizedSolutions",
+      "topic": "AKSServiceManifest",
+      "tags": [
+        "AI-200",
+        "ContainerizedSolutions",
+        "AKSServiceManifest"
+      ],
+      "promptHtml": "AKS API Pods are recreated during updates. Other workloads need a stable internal endpoint that follows the matching Pods. What should you deploy?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Create a ClusterIP Service with the correct Pod selector"
+        },
+        {
+          "key": "B",
+          "label": "Configure clients with a fixed address from one resolved Pod"
+        },
+        {
+          "key": "C",
+          "label": "Create a ConfigMap containing the last observed Pod address"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Create a ClusterIP Service with the correct Pod selector",
+      "rationaleHtml": "A Service discovers matching Pods through labels and supplies a stable in-cluster endpoint.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/aks/learn/quick-kubernetes-deploy-cli\">Microsoft Learn</a>",
+      "extraHtml": "Pod IPs are ephemeral. Check that Service selectors match Pod labels and that the Service target port matches the application port."
+    },
+    {
+      "id": "ai200-4f969add29de",
+      "examSlug": "ai200",
+      "domain": "ContainerizedSolutions",
+      "topic": "AKSReadiness",
+      "tags": [
+        "AI-200",
+        "ContainerizedSolutions",
+        "AKSReadiness"
+      ],
+      "promptHtml": "An AKS Pod is running, but it receives requests before its model finishes loading. You must avoid traffic until initialization completes. Which probe is needed?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Configure a readiness probe that reflects model availability"
+        },
+        {
+          "key": "B",
+          "label": "Configure a liveness probe that checks only process existence"
+        },
+        {
+          "key": "C",
+          "label": "Configure a resource request that reserves additional CPU cores"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Configure a readiness probe that reflects model availability",
+      "rationaleHtml": "A failing readiness probe removes a Pod from ready Service endpoints without requiring a restart.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/aks/learn/quick-kubernetes-deploy-cli\">Microsoft Learn</a>",
+      "extraHtml": "Liveness addresses a stuck or unhealthy process. Readiness controls traffic eligibility and should reflect the app ability to serve requests."
+    },
+    {
+      "id": "ai200-b44b11c60978",
+      "examSlug": "ai200",
+      "domain": "ContainerizedSolutions",
+      "topic": "AKSStartupTroubleshooting",
+      "tags": [
+        "AI-200",
+        "ContainerizedSolutions",
+        "AKSStartupTroubleshooting"
+      ],
+      "promptHtml": "A newly deployed AKS Pod reports ImagePullBackOff before the Python process starts. Which evidence should you inspect first?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Describe the Pod and inspect its image-pull events"
+        },
+        {
+          "key": "B",
+          "label": "Inspect the HTTP request traces emitted by the container"
+        },
+        {
+          "key": "C",
+          "label": "Query the Python application exception log inside the Pod"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Describe the Pod and inspect its image-pull events",
+      "rationaleHtml": "Pod events identify image retrieval failures such as authorization, image name, or connectivity problems.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/troubleshoot/azure/azure-kubernetes/connectivity/connection-issues-application-hosted-aks-cluster\">Microsoft Learn</a>",
+      "extraHtml": "Application logs may not exist when the container never starts. Diagnose the startup layer that actually failed before changing application code."
+    },
+    {
+      "id": "ai200-10b9ded8dff2",
+      "examSlug": "ai200",
+      "domain": "ContainerizedSolutions",
+      "topic": "ContainerAppsLogs",
+      "tags": [
+        "AI-200",
+        "ContainerizedSolutions",
+        "ContainerAppsLogs"
+      ],
+      "promptHtml": "A Container App revision starts and then exits repeatedly. You need the Python stack trace, not control-plane deployment messages. Which log stream should you inspect?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Read only the environment system lifecycle logs"
+        },
+        {
+          "key": "B",
+          "label": "Read the affected revision container console logs"
+        },
+        {
+          "key": "C",
+          "label": "Read only the registry repository image manifests"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Read the affected revision container console logs",
+      "rationaleHtml": "Console logs contain application stdout and stderr, including emitted Python exceptions.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/container-apps/log-monitoring\">Microsoft Learn</a>",
+      "extraHtml": "System logs help with platform lifecycle issues. Filter logs by the failing revision and replica so a healthy revision does not hide the failure."
+    },
+    {
+      "id": "ai200-a39ab9a02dd5",
+      "examSlug": "ai200",
+      "domain": "ContainerizedSolutions",
+      "topic": "AKSConnectivity",
+      "tags": [
+        "AI-200",
+        "ContainerizedSolutions",
+        "AKSConnectivity"
+      ],
+      "promptHtml": "An AKS Service name resolves, but requests reach no application Pods. The Service has no ready endpoints. What should you compare first?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Compare the client timeout with the load-balancer idle timeout"
+        },
+        {
+          "key": "B",
+          "label": "Compare the ingress certificate with the public DNS record"
+        },
+        {
+          "key": "C",
+          "label": "Compare the Service selector with Pod labels and readiness"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Compare the Service selector with Pod labels and readiness",
+      "rationaleHtml": "Service endpoint selection depends on matching Pod labels and readiness status.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/troubleshoot/azure/azure-kubernetes/connectivity/connection-issues-application-hosted-aks-cluster\">Microsoft Learn</a>",
+      "extraHtml": "Ingress certificates and timeout tuning cannot supply missing backend endpoints. After endpoints exist, check ports and network policies."
+    },
+    {
+      "id": "ai200-65e51d44aa61",
+      "examSlug": "ai200",
+      "domain": "AIDataManagement",
+      "topic": "CosmosSDKPointReads",
+      "tags": [
+        "AI-200",
+        "AIDataManagement",
+        "CosmosSDKPointReads"
+      ],
+      "promptHtml": "A Python app needs to fetch one Cosmos DB item and already knows both its id and partition-key value. Which request best avoids unnecessary query work?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Use a cross-partition query filtering only on id"
+        },
+        {
+          "key": "B",
+          "label": "Use a container-wide query and filter in Python"
+        },
+        {
+          "key": "C",
+          "label": "Use a point read with the id and partition key"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Use a point read with the id and partition key",
+      "rationaleHtml": "A point read directly addresses the item using its identity within a logical partition.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/cosmos-db/nosql/quickstart-python\">Microsoft Learn</a>",
+      "extraHtml": "An id alone is not the complete address in a partitioned container. Querying and discarding extra results wastes work and RUs."
+    },
+    {
+      "id": "ai200-5d196976928d",
+      "examSlug": "ai200",
+      "domain": "AIDataManagement",
+      "topic": "CosmosSDKQueries",
+      "tags": [
+        "AI-200",
+        "AIDataManagement",
+        "CosmosSDKQueries"
+      ],
+      "promptHtml": "A Python Cosmos DB query filters user-supplied category text. You must avoid building SQL by concatenating that text. What should you use?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Use Python string formatting to build the SQL text"
+        },
+        {
+          "key": "B",
+          "label": "Pass a named query parameter through the SDK"
+        },
+        {
+          "key": "C",
+          "label": "Insert the raw category string into the SQL text"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Pass a named query parameter through the SDK",
+      "rationaleHtml": "SDK query parameters separate user values from SQL query text.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/cosmos-db/nosql/quickstart-python\">Microsoft Learn</a>",
+      "extraHtml": "Both concatenation and string interpolation combine untrusted values with query syntax. Parameterization does not replace authorization or sensible partition-key design."
+    },
+    {
+      "id": "ai200-a1cbbd1dfb19",
+      "examSlug": "ai200",
+      "domain": "AIDataManagement",
+      "topic": "CosmosIndexingPolicy",
+      "tags": [
+        "AI-200",
+        "AIDataManagement",
+        "CosmosIndexingPolicy"
+      ],
+      "promptHtml": "A write-heavy Cosmos DB container stores a large diagnostic payload that is never queried. Existing query paths must remain indexed. How can you reduce index maintenance work?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Disable all indexing on the frequently queried container"
+        },
+        {
+          "key": "B",
+          "label": "Increase the requested consistency level for every read"
+        },
+        {
+          "key": "C",
+          "label": "Exclude the unused payload path from the indexing policy"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Exclude the unused payload path from the indexing policy",
+      "rationaleHtml": "Selective exclusion avoids indexing unneeded data while preserving indexes required by actual queries.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/cosmos-db/index-policy\">Microsoft Learn</a>",
+      "extraHtml": "Index only what the workload needs. Removing all indexes can increase query cost or make required query patterns unsupported."
+    },
+    {
+      "id": "ai200-97517f7d622e",
+      "examSlug": "ai200",
+      "domain": "AIDataManagement",
+      "topic": "CosmosCompositeIndexes",
+      "tags": [
+        "AI-200",
+        "AIDataManagement",
+        "CosmosCompositeIndexes"
+      ],
+      "promptHtml": "A Cosmos DB query orders by two properties and the required multi-property ordering is not supported by its current indexes. What should you add?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Add only a range index on the second ordered property"
+        },
+        {
+          "key": "B",
+          "label": "Add only a range index on the first ordered property"
+        },
+        {
+          "key": "C",
+          "label": "Add a composite index matching the ordering properties"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Add a composite index matching the ordering properties",
+      "rationaleHtml": "Composite indexes support query patterns involving ordered combinations of properties.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/cosmos-db/index-policy\">Microsoft Learn</a>",
+      "extraHtml": "Index path order and sort direction matter. Independent single-property indexes do not supply the required multi-property ordering."
+    },
+    {
+      "id": "ai200-818f23455b82",
+      "examSlug": "ai200",
+      "domain": "AIDataManagement",
+      "topic": "CosmosConsistency",
+      "tags": [
+        "AI-200",
+        "AIDataManagement",
+        "CosmosConsistency"
+      ],
+      "promptHtml": "A Cosmos DB session-based app must let each user read their own writes while avoiding globally strong reads. Which consistency choice fits?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Use eventual consistency and discard session tokens"
+        },
+        {
+          "key": "B",
+          "label": "Use consistent-prefix reads and randomize client sessions"
+        },
+        {
+          "key": "C",
+          "label": "Use session consistency and preserve session tokens"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Use session consistency and preserve session tokens",
+      "rationaleHtml": "Session consistency provides read-your-writes guarantees within the session represented by its token.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/cosmos-db/consistency-levels\">Microsoft Learn</a>",
+      "extraHtml": "If requests move between clients or app instances, token handling matters. Ordered visibility under consistent prefix alone is not read-your-writes."
+    },
+    {
+      "id": "ai200-718925ff36b2",
+      "examSlug": "ai200",
+      "domain": "AIDataManagement",
+      "topic": "CosmosReadRUs",
+      "tags": [
+        "AI-200",
+        "AIDataManagement",
+        "CosmosReadRUs"
+      ],
+      "promptHtml": "A Cosmos DB workload can accept eventual reads. It currently uses strong consistency and is dominated by read RU costs. Which change can lower the read charge?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Use strong reads and increase the diagnostic log retention"
+        },
+        {
+          "key": "B",
+          "label": "Use strong reads and double the account provisioned RUs"
+        },
+        {
+          "key": "C",
+          "label": "Use a weaker supported read consistency when acceptable"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Use a weaker supported read consistency when acceptable",
+      "rationaleHtml": "Strong and bounded-staleness reads consume more RUs than weaker consistency for the same read operation.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/cosmos-db/consistency-levels\">Microsoft Learn</a>",
+      "extraHtml": "Relax consistency only when the application can tolerate it. Increasing provisioned throughput increases capacity, not the efficiency of each read."
+    },
+    {
+      "id": "ai200-cd2f1806033f",
+      "examSlug": "ai200",
+      "domain": "AIDataManagement",
+      "topic": "CosmosVectorPolicy",
+      "tags": [
+        "AI-200",
+        "AIDataManagement",
+        "CosmosVectorPolicy"
+      ],
+      "promptHtml": "A Cosmos DB container must store 1536-dimensional embeddings and search them with a cosine distance metric. What configuration describes those vectors?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Define the vector embedding policy and a suitable vector index"
+        },
+        {
+          "key": "B",
+          "label": "Define only a vector index without a vector embedding policy"
+        },
+        {
+          "key": "C",
+          "label": "Define an embedding policy with an incompatible dimension count"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Define the vector embedding policy and a suitable vector index",
+      "rationaleHtml": "The embedding policy declares vector path, dimensions, data type, and distance function; a compatible index accelerates retrieval.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/cosmos-db/vector-search\">Microsoft Learn</a>",
+      "extraHtml": "The embedding policy describes the vectors; the index accelerates their retrieval. Omitting the policy or using dimensions that differ from the model is not a valid vector configuration."
+    },
+    {
+      "id": "ai200-6bef13cad76c",
+      "examSlug": "ai200",
+      "domain": "AIDataManagement",
+      "topic": "CosmosVectorFiltering",
+      "tags": [
+        "AI-200",
+        "AIDataManagement",
+        "CosmosVectorFiltering"
+      ],
+      "promptHtml": "A multi-tenant Cosmos DB retrieval query must return the nearest embeddings only from the authorized tenant. What query design meets that requirement?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Replace vector ranking with an unfiltered full container scan"
+        },
+        {
+          "key": "B",
+          "label": "Combine vector ranking with a tenant predicate in the query"
+        },
+        {
+          "key": "C",
+          "label": "Rank all tenants then expose results before checking ownership"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Combine vector ranking with a tenant predicate in the query",
+      "rationaleHtml": "Cosmos DB vector search can be combined with standard WHERE filters, including tenant metadata.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/cosmos-db/vector-search\">Microsoft Learn</a>",
+      "extraHtml": "Apply authorization constraints in retrieval rather than relying on a prompt to hide other tenants. Filtering does not remove the need for application authorization."
+    },
+    {
+      "id": "ai200-a0536ce2e2bd",
+      "examSlug": "ai200",
+      "domain": "AIDataManagement",
+      "topic": "CosmosChangeFeedLeases",
+      "tags": [
+        "AI-200",
+        "AIDataManagement",
+        "CosmosChangeFeedLeases"
+      ],
+      "promptHtml": "A .NET Cosmos DB change feed processor runs on several instances. They must coordinate work and resume progress after restarts. What shared resource is required?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Provide a lease container for coordination and checkpoints"
+        },
+        {
+          "key": "B",
+          "label": "Provide separate local checkpoint files on each worker instance"
+        },
+        {
+          "key": "C",
+          "label": "Provide independent in-memory offsets in each worker process"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Provide a lease container for coordination and checkpoints",
+      "rationaleHtml": "The processor uses lease documents to distribute change-feed ranges and track their processing progress.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/cosmos-db/change-feed-processor\">Microsoft Learn</a>",
+      "extraHtml": "Local or in-memory offsets do not provide the processor shared lease coordination. Python uses the pull model rather than this processor library."
+    },
+    {
+      "id": "ai200-f7acfb67a28b",
+      "examSlug": "ai200",
+      "domain": "AIDataManagement",
+      "topic": "CosmosChangeFeedProcessing",
+      "tags": [
+        "AI-200",
+        "AIDataManagement",
+        "CosmosChangeFeedProcessing"
+      ],
+      "promptHtml": "A change feed processor invokes a handler again after a crash. The handler writes a derived search document. How should the write be designed?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Assume a checkpoint prevents all repeated handler invocations"
+        },
+        {
+          "key": "B",
+          "label": "Make the derived update idempotent using the source identity"
+        },
+        {
+          "key": "C",
+          "label": "Assign a new random derived identity on every handler retry"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Make the derived update idempotent using the source identity",
+      "rationaleHtml": "The processor provides at-least-once delivery, so repeated processing must not create unwanted duplicates.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/cosmos-db/change-feed-processor\">Microsoft Learn</a>",
+      "extraHtml": "Checkpointing tracks progress but cannot make external effects exactly once. Stable document identities and idempotent upserts make retries safe."
+    },
+    {
+      "id": "ai200-9535556a4519",
+      "examSlug": "ai200",
+      "domain": "AIDataManagement",
+      "topic": "PostgreSQLSDKQueries",
+      "tags": [
+        "AI-200",
+        "AIDataManagement",
+        "PostgreSQLSDKQueries"
+      ],
+      "promptHtml": "A Python API connects to Azure Database for PostgreSQL and filters records by a user-supplied document id. Which query approach is appropriate?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Use driver parameters for the document-id value"
+        },
+        {
+          "key": "B",
+          "label": "Concatenate the document id into the SQL command"
+        },
+        {
+          "key": "C",
+          "label": "Use an f-string to insert the id into the SQL text"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Use driver parameters for the document-id value",
+      "rationaleHtml": "Parameterized execution sends values separately from the SQL command text.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/postgresql/connectivity/connect-python\">Microsoft Learn</a>",
+      "extraHtml": "Use a supported PostgreSQL driver and encrypted connectivity. Concatenation and f-strings are not parameter binding; parameters are for values, not arbitrary identifiers."
+    },
+    {
+      "id": "ai200-4ce80d9f9ccd",
+      "examSlug": "ai200",
+      "domain": "AIDataManagement",
+      "topic": "PostgreSQLVectorExtension",
+      "tags": [
+        "AI-200",
+        "AIDataManagement",
+        "PostgreSQLVectorExtension"
+      ],
+      "promptHtml": "A PostgreSQL database allowlists the vector extension, but a newly created database reports that the vector type does not exist. What is missing?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Restart the server after setting the extension allowlist again"
+        },
+        {
+          "key": "B",
+          "label": "Run CREATE EXTENSION vector in that target database"
+        },
+        {
+          "key": "C",
+          "label": "Run CREATE EXTENSION vector only in the postgres database"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Run CREATE EXTENSION vector in that target database",
+      "rationaleHtml": "Allowlisting permits the extension, but CREATE EXTENSION installs it in each database that needs its types and operators.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/postgresql/extensions/how-to-use-pgvector\">Microsoft Learn</a>",
+      "extraHtml": "The SQL extension name is vector. Installing it in a different database or restarting the server does not install it in the target database."
+    },
+    {
+      "id": "ai200-5787ec6e5af2",
+      "examSlug": "ai200",
+      "domain": "AIDataManagement",
+      "topic": "PostgreSQLVectorSchema",
+      "tags": [
+        "AI-200",
+        "AIDataManagement",
+        "PostgreSQLVectorSchema"
+      ],
+      "promptHtml": "A PostgreSQL table stores embeddings from a model that always produces 1536 numbers. Which column type represents that fixed-dimensional vector directly?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Define the embedding column as varchar(1536)"
+        },
+        {
+          "key": "B",
+          "label": "Define the embedding column as vector(1536)"
+        },
+        {
+          "key": "C",
+          "label": "Define the embedding column as numeric(1536)"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Define the embedding column as vector(1536)",
+      "rationaleHtml": "The vector type stores an embedding with the configured number of dimensions for vector operators and indexes.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/postgresql/extensions/how-to-use-pgvector\">Microsoft Learn</a>",
+      "extraHtml": "A character-length limit is not a vector dimension. Keep the ingestion and query embedding models compatible."
+    },
+    {
+      "id": "ai200-89587efdebd9",
+      "examSlug": "ai200",
+      "domain": "AIDataManagement",
+      "topic": "PostgreSQLSchemaIndexing",
+      "tags": [
+        "AI-200",
+        "AIDataManagement",
+        "PostgreSQLSchemaIndexing"
+      ],
+      "promptHtml": "A document table stores tenant_id, document_id, an embedding, and flexible source metadata. You must accelerate equality filters on tenant_id. Which schema/index combination fits?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Use typed identifiers, JSONB metadata, and only a metadata GIN index"
+        },
+        {
+          "key": "B",
+          "label": "Use typed identifiers, JSONB metadata, and a tenant B-tree index"
+        },
+        {
+          "key": "C",
+          "label": "Use typed identifiers, JSONB metadata, and only a vector index"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Use typed identifiers, JSONB metadata, and a tenant B-tree index",
+      "rationaleHtml": "Typed columns and a B-tree support exact tenant filters, while JSONB accommodates variable metadata.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/postgresql/extensions/how-to-use-pgvector\">Microsoft Learn</a>",
+      "extraHtml": "Vector and scalar access patterns need different index choices. A vector index does not automatically optimize every relational metadata predicate."
+    },
+    {
+      "id": "ai200-f3f56bcf4b89",
+      "examSlug": "ai200",
+      "domain": "AIDataManagement",
+      "topic": "PostgreSQLCosineDistance",
+      "tags": [
+        "AI-200",
+        "AIDataManagement",
+        "PostgreSQLCosineDistance"
+      ],
+      "promptHtml": "A PostgreSQL application uses cosine distance to retrieve nearest embeddings with pgvector. Which operator belongs in an ascending distance ranking?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Order by embedding <-> query_vector with LIMIT"
+        },
+        {
+          "key": "B",
+          "label": "Order by embedding <=> query_vector with LIMIT"
+        },
+        {
+          "key": "C",
+          "label": "Order by embedding <#> query_vector with LIMIT"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Order by embedding <=> query_vector with LIMIT",
+      "rationaleHtml": "The cosine-distance operator is <=>; ascending distance places the nearest embeddings first.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/postgresql/extensions/how-to-use-pgvector\">Microsoft Learn</a>",
+      "extraHtml": "The <-> operator uses Euclidean distance and <#> is negative inner product. Choose an index operator class matching the distance metric."
+    },
+    {
+      "id": "ai200-04c29bb76360",
+      "examSlug": "ai200",
+      "domain": "AIDataManagement",
+      "topic": "PostgreSQLVectorIndexMetric",
+      "tags": [
+        "AI-200",
+        "AIDataManagement",
+        "PostgreSQLVectorIndexMetric"
+      ],
+      "promptHtml": "A large pgvector corpus needs approximate nearest-neighbor retrieval with an HNSW index. Queries order by cosine distance. Which index operator class should you select?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Use vector_ip_ops for the HNSW index"
+        },
+        {
+          "key": "B",
+          "label": "Use vector_cosine_ops for the HNSW index"
+        },
+        {
+          "key": "C",
+          "label": "Use vector_l2_ops for the HNSW index"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Use vector_cosine_ops for the HNSW index",
+      "rationaleHtml": "The cosine operator class aligns the HNSW index with cosine-distance queries.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/postgresql/extensions/how-to-optimize-performance-pgvector\">Microsoft Learn</a>",
+      "extraHtml": "The query operator and index operator class must match. Choosing an unrelated metric can prevent the intended index from accelerating the query."
+    },
+    {
+      "id": "ai200-281b550063d8",
+      "examSlug": "ai200",
+      "domain": "AIDataManagement",
+      "topic": "PostgreSQLVectorRecall",
+      "tags": [
+        "AI-200",
+        "AIDataManagement",
+        "PostgreSQLVectorRecall"
+      ],
+      "promptHtml": "An HNSW cosine search is fast but misses relevant neighbors. You can spend more query CPU to improve recall without rebuilding the index. Which setting should you tune?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Increase hnsw.ef_search for the retrieval query"
+        },
+        {
+          "key": "B",
+          "label": "Decrease hnsw.ef_search for the retrieval query"
+        },
+        {
+          "key": "C",
+          "label": "Decrease the number of requested nearest neighbors only"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Increase hnsw.ef_search for the retrieval query",
+      "rationaleHtml": "A larger ef_search expands the candidate search, generally trading additional work for better recall.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/postgresql/extensions/how-to-optimize-performance-pgvector\">Microsoft Learn</a>",
+      "extraHtml": "Measure recall and latency together. A smaller result count changes how many answers are requested; it is not the same as exploring more candidates."
+    },
+    {
+      "id": "ai200-6b4db8a028f8",
+      "examSlug": "ai200",
+      "domain": "AIDataManagement",
+      "topic": "PostgreSQLVectorQueryPlan",
+      "tags": [
+        "AI-200",
+        "AIDataManagement",
+        "PostgreSQLVectorQueryPlan"
+      ],
+      "promptHtml": "A pgvector workload performs a full distance sort despite an available matching index. The query has no LIMIT and orders by a transformed similarity expression. What should you test?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Use an additional JSON serialization around every stored vector"
+        },
+        {
+          "key": "B",
+          "label": "Use the direct distance operator in ascending order with LIMIT"
+        },
+        {
+          "key": "C",
+          "label": "Use a descending text cast of each vector with no row limit"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Use the direct distance operator in ascending order with LIMIT",
+      "rationaleHtml": "A nearest-neighbor query shape uses the distance operator directly in ORDER BY with a LIMIT so the index can be considered.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/postgresql/extensions/how-to-optimize-performance-pgvector\">Microsoft Learn</a>",
+      "extraHtml": "Inspect EXPLAIN ANALYZE to confirm the actual plan. Rewriting the expression can matter more than provisioning extra compute."
+    },
+    {
+      "id": "ai200-07f4da13f9ca",
+      "examSlug": "ai200",
+      "domain": "AIDataManagement",
+      "topic": "PostgreSQLRAGMetadata",
+      "tags": [
+        "AI-200",
+        "AIDataManagement",
+        "PostgreSQLRAGMetadata"
+      ],
+      "promptHtml": "A PostgreSQL RAG application has one embedding table for many customers. Which retrieval query preserves customer isolation while ranking relevant chunks?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Rank every tenant and rely on the answer prompt to hide data"
+        },
+        {
+          "key": "B",
+          "label": "Concatenate all customer chunks before choosing the closest vector"
+        },
+        {
+          "key": "C",
+          "label": "Filter authorized tenant metadata and rank matching embeddings"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Filter authorized tenant metadata and rank matching embeddings",
+      "rationaleHtml": "Tenant metadata predicates constrain which rows retrieval may return to the application.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/postgresql/extensions/how-to-use-pgvector\">Microsoft Learn</a>",
+      "extraHtml": "Enforce authorization outside the language model. Evaluate filtered approximate-search recall, since selective predicates can affect candidate availability."
+    },
+    {
+      "id": "ai200-e8a7ea7c3661",
+      "examSlug": "ai200",
+      "domain": "AIDataManagement",
+      "topic": "PostgreSQLVectorMemory",
+      "tags": [
+        "AI-200",
+        "AIDataManagement",
+        "PostgreSQLVectorMemory"
+      ],
+      "promptHtml": "A pgvector index no longer fits comfortably in memory and disk reads dominate retrieval latency. Which resource change directly addresses the working-set constraint?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Choose a memory-optimized configuration with more available RAM"
+        },
+        {
+          "key": "B",
+          "label": "Increase the query timeout while leaving the memory unchanged"
+        },
+        {
+          "key": "C",
+          "label": "Raise max_connections while leaving the memory capacity unchanged"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Choose a memory-optimized configuration with more available RAM",
+      "rationaleHtml": "More memory can keep a larger useful working set cached and reduce repeated storage reads.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/postgresql/compute-storage/concepts-compute\">Microsoft Learn</a>",
+      "extraHtml": "More connections can increase memory pressure. A timeout changes how long a query may run, not whether its working set fits in memory."
+    },
+    {
+      "id": "ai200-0c406b159c03",
+      "examSlug": "ai200",
+      "domain": "AIDataManagement",
+      "topic": "PostgreSQLVectorStorage",
+      "tags": [
+        "AI-200",
+        "AIDataManagement",
+        "PostgreSQLVectorStorage"
+      ],
+      "promptHtml": "Vector ingestion is limited by storage throughput while CPU and memory have headroom. Which action targets the measured bottleneck?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Increase the connection pool size while retaining the same IOPS"
+        },
+        {
+          "key": "B",
+          "label": "Adjust storage performance within the supported server limits"
+        },
+        {
+          "key": "C",
+          "label": "Increase the query timeout while retaining the same storage rate"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Adjust storage performance within the supported server limits",
+      "rationaleHtml": "Storage performance settings and supported capacity limits govern available I/O throughput.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/postgresql/compute-storage/concepts-compute\">Microsoft Learn</a>",
+      "extraHtml": "Size compute, memory, and storage from measured resource pressure. Extra concurrency can worsen a saturated I/O queue, and timeouts do not add throughput."
+    },
+    {
+      "id": "ai200-d36162012546",
+      "examSlug": "ai200",
+      "domain": "AIDataManagement",
+      "topic": "PostgreSQLConnectionPooling",
+      "tags": [
+        "AI-200",
+        "AIDataManagement",
+        "PostgreSQLConnectionPooling"
+      ],
+      "promptHtml": "Thousands of short-lived API requests repeatedly open PostgreSQL connections. Connection setup dominates latency on a supported server tier. What should you enable?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Use built-in PgBouncer and connect through its pooler endpoint"
+        },
+        {
+          "key": "B",
+          "label": "Add another vector index while keeping the same connection churn"
+        },
+        {
+          "key": "C",
+          "label": "Open a separate permanent backend connection for every request"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Use built-in PgBouncer and connect through its pooler endpoint",
+      "rationaleHtml": "PgBouncer reuses database connections, reducing overhead from many short-lived or idle client connections.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/postgresql/flexible-server/concepts-pgbouncer\">Microsoft Learn</a>",
+      "extraHtml": "The built-in pooler uses port 6432. Tune pool capacity and application concurrency rather than simply raising connection limits."
+    },
+    {
+      "id": "ai200-22d25701630a",
+      "examSlug": "ai200",
+      "domain": "AIDataManagement",
+      "topic": "PostgreSQLPoolingSemantics",
+      "tags": [
+        "AI-200",
+        "AIDataManagement",
+        "PostgreSQLPoolingSemantics"
+      ],
+      "promptHtml": "A PostgreSQL application uses transaction pooling but assumes session state will survive across separate transactions. What design change avoids that assumption?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Rely on every transaction receiving the same backend connection"
+        },
+        {
+          "key": "B",
+          "label": "Keep required state transaction-local or use compatible pooling"
+        },
+        {
+          "key": "C",
+          "label": "Increase statement timeout to make backend assignment permanent"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Keep required state transaction-local or use compatible pooling",
+      "rationaleHtml": "Transaction pooling may assign a different server connection after each transaction.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/postgresql/flexible-server/concepts-pgbouncer\">Microsoft Learn</a>",
+      "extraHtml": "Use transaction-local configuration when appropriate, or choose session pooling if persistent backend session state is essential. Timeouts do not create session affinity."
+    },
+    {
+      "id": "ai200-6f9063091cd4",
+      "examSlug": "ai200",
+      "domain": "AIDataManagement",
+      "topic": "ManagedRedisCacheAside",
+      "tags": [
+        "AI-200",
+        "AIDataManagement",
+        "ManagedRedisCacheAside"
+      ],
+      "promptHtml": "A profile API uses Azure Managed Redis as a cache in front of PostgreSQL. On a cache miss, which sequence implements cache-aside?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Read the database on every request without populating the cache"
+        },
+        {
+          "key": "B",
+          "label": "Treat a cache miss as not found without checking the database"
+        },
+        {
+          "key": "C",
+          "label": "Read the database, populate the cache, then return the profile"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Read the database, populate the cache, then return the profile",
+      "rationaleHtml": "Cache-aside retrieves missing data from the authoritative store and caches it for subsequent requests.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/architecture/patterns/cache-aside\">Microsoft Learn</a>",
+      "extraHtml": "The database remains the source of truth. A miss is not proof that the entity does not exist."
+    },
+    {
+      "id": "ai200-0c134e2ace37",
+      "examSlug": "ai200",
+      "domain": "AIDataManagement",
+      "topic": "ManagedRedisExpiration",
+      "tags": [
+        "AI-200",
+        "AIDataManagement",
+        "ManagedRedisExpiration"
+      ],
+      "promptHtml": "A cached recommendation can be at most five minutes old, even if no update notification arrives. Which cache setting supplies that bounded lifetime?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Assign an eviction priority while leaving the entry persistent"
+        },
+        {
+          "key": "B",
+          "label": "Assign a five-minute expiration when storing the cache entry"
+        },
+        {
+          "key": "C",
+          "label": "Assign a different key prefix while keeping the same lifetime"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Assign a five-minute expiration when storing the cache entry",
+      "rationaleHtml": "Expiration removes entries after their configured lifetime so a later miss refreshes them.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/architecture/patterns/cache-aside\">Microsoft Learn</a>",
+      "extraHtml": "Eviction responds to memory pressure and is not a freshness guarantee. Choose TTLs based on acceptable staleness and load."
+    },
+    {
+      "id": "ai200-22f127928688",
+      "examSlug": "ai200",
+      "domain": "AIDataManagement",
+      "topic": "ManagedRedisInvalidation",
+      "tags": [
+        "AI-200",
+        "AIDataManagement",
+        "ManagedRedisInvalidation"
+      ],
+      "promptHtml": "A cache-aside API successfully updates a customer record in its database. How should it prevent later reads from using the old cached version?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Invalidate the cached record after the database update succeeds"
+        },
+        {
+          "key": "B",
+          "label": "Extend the cached record lifetime before returning the new value"
+        },
+        {
+          "key": "C",
+          "label": "Invalidate the cached record before starting the database update"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Invalidate the cached record after the database update succeeds",
+      "rationaleHtml": "The cache-aside pattern updates the store and then removes the stale cached value.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/architecture/patterns/cache-aside\">Microsoft Learn</a>",
+      "extraHtml": "Invalidating before the update allows another reader to repopulate old data. Concurrent writers may need additional versioning or coordination."
+    },
+    {
+      "id": "ai200-aa57f9dd810e",
+      "examSlug": "ai200",
+      "domain": "AIDataManagement",
+      "topic": "ManagedRedisVectorSchema",
+      "tags": [
+        "AI-200",
+        "AIDataManagement",
+        "ManagedRedisVectorSchema"
+      ],
+      "promptHtml": "A Redis embedding entry has a tenant id and a 1536-dimensional FLOAT32 vector. What must its search index declare to support similarity search?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Define a VECTOR field with matching type, dimensions, and metric"
+        },
+        {
+          "key": "B",
+          "label": "Define a VECTOR field with 768 dimensions and the cosine metric"
+        },
+        {
+          "key": "C",
+          "label": "Define a TAG field with the embedding serialized as plain text"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Define a VECTOR field with matching type, dimensions, and metric",
+      "rationaleHtml": "A vector index needs a vector schema compatible with the stored embedding representation.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/redis/overview-vector-similarity\">Microsoft Learn</a>",
+      "extraHtml": "An incompatible dimension count does not describe the stored vectors. Index tenant metadata separately; a tag index cannot perform vector distance ranking."
+    },
+    {
+      "id": "ai200-ffc44bc9b522",
+      "examSlug": "ai200",
+      "domain": "AIDataManagement",
+      "topic": "ManagedRedisVectorIndex",
+      "tags": [
+        "AI-200",
+        "AIDataManagement",
+        "ManagedRedisVectorIndex"
+      ],
+      "promptHtml": "An Azure Managed Redis application needs exact vector neighbors for a small corpus and can afford scanning every indexed vector. Which vector index algorithm fits?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Choose a FLAT vector index for exhaustive distance evaluation"
+        },
+        {
+          "key": "B",
+          "label": "Choose a TAG-only index for lexical tenant identifier matching"
+        },
+        {
+          "key": "C",
+          "label": "Choose an HNSW vector index for approximate graph traversal"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Choose a FLAT vector index for exhaustive distance evaluation",
+      "rationaleHtml": "FLAT provides exhaustive vector comparison, whereas HNSW trades exactness for scalable approximate search.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/redis/overview-vector-similarity\">Microsoft Learn</a>",
+      "extraHtml": "Select based on corpus size, recall, and latency. Metadata indexes complement vector search but do not perform distance ranking."
+    },
+    {
+      "id": "ai200-d48361128270",
+      "examSlug": "ai200",
+      "domain": "AIDataManagement",
+      "topic": "ManagedRedisVectorFiltering",
+      "tags": [
+        "AI-200",
+        "AIDataManagement",
+        "ManagedRedisVectorFiltering"
+      ],
+      "promptHtml": "A Redis-backed semantic retrieval service stores documents for several tenants. How should its vector query enforce tenant scope?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Run an unfiltered nearest-neighbor search and reveal every match"
+        },
+        {
+          "key": "B",
+          "label": "Use a shared vector query without filtering indexed tenant metadata"
+        },
+        {
+          "key": "C",
+          "label": "Combine the nearest-neighbor search with a tenant metadata filter"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Combine the nearest-neighbor search with a tenant metadata filter",
+      "rationaleHtml": "Redis vector search can combine vector ranking with metadata predicates in the same search.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/redis/overview-vector-similarity\">Microsoft Learn</a>",
+      "extraHtml": "Store tenant metadata in an indexed field and bind the authorized tenant in application code. Semantic similarity is not an access-control boundary."
+    },
+    {
+      "id": "ai200-3e08b52f839b",
+      "examSlug": "ai200",
+      "domain": "ConnectConsumeServices",
+      "topic": "ServiceBusQueues",
+      "tags": [
+        "AI-200",
+        "ConnectConsumeServices",
+        "ServiceBusQueues"
+      ],
+      "promptHtml": "Inference jobs must survive temporary worker outages, and each job should be handled by one of several competing workers. Which Service Bus entity fits?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Send jobs to separate queues containing identical copies"
+        },
+        {
+          "key": "B",
+          "label": "Send jobs to a topic with one subscription per worker"
+        },
+        {
+          "key": "C",
+          "label": "Send jobs to a queue consumed by the worker instances"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Send jobs to a queue consumed by the worker instances",
+      "rationaleHtml": "A queue supports durable buffering with competing consumers for task distribution.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/service-bus-messaging/service-bus-queues-topics-subscriptions\">Microsoft Learn</a>",
+      "extraHtml": "Separate subscriptions create independent copies for each subscriber. That fan-out model differs from distributing one unit of work to one worker."
+    },
+    {
+      "id": "ai200-3718c642fa3e",
+      "examSlug": "ai200",
+      "domain": "ConnectConsumeServices",
+      "topic": "ServiceBusTopicsSubscriptions",
+      "tags": [
+        "AI-200",
+        "ConnectConsumeServices",
+        "ServiceBusTopicsSubscriptions"
+      ],
+      "promptHtml": "Each inference-completed message must reach both billing and analytics, which process independently and can be offline at different times. What should you configure?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Use one queue with billing and analytics as competing consumers"
+        },
+        {
+          "key": "B",
+          "label": "Use one topic with separate billing and analytics subscriptions"
+        },
+        {
+          "key": "C",
+          "label": "Use one subscription shared by both as competing consumers"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Use one topic with separate billing and analytics subscriptions",
+      "rationaleHtml": "Each topic subscription gets its own matching message copy and maintains independent processing progress.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/service-bus-messaging/service-bus-queues-topics-subscriptions\">Microsoft Learn</a>",
+      "extraHtml": "Consumers sharing a queue or subscription compete for its messages. Independent business consumers need separate subscriptions."
+    },
+    {
+      "id": "ai200-7059ab5336e8",
+      "examSlug": "ai200",
+      "domain": "ConnectConsumeServices",
+      "topic": "ServiceBusSettlement",
+      "tags": [
+        "AI-200",
+        "ConnectConsumeServices",
+        "ServiceBusSettlement"
+      ],
+      "promptHtml": "A Service Bus worker must remove a job only after its database transaction commits. Which receive and settlement pattern fits?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Receive with PeekLock and complete before the commit"
+        },
+        {
+          "key": "B",
+          "label": "Receive with ReceiveAndDelete and commit afterward"
+        },
+        {
+          "key": "C",
+          "label": "Receive with PeekLock and complete after the commit"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Receive with PeekLock and complete after the commit",
+      "rationaleHtml": "PeekLock retains the message until successful processing is acknowledged by completion.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/service-bus-messaging/message-transfers-locks-settlement\">Microsoft Learn</a>",
+      "extraHtml": "ReceiveAndDelete can lose a message if the worker fails after receipt. Design the database operation to tolerate redelivery if completion itself fails."
+    },
+    {
+      "id": "ai200-7781b0e25b18",
+      "examSlug": "ai200",
+      "domain": "ConnectConsumeServices",
+      "topic": "ServiceBusLockRenewal",
+      "tags": [
+        "AI-200",
+        "ConnectConsumeServices",
+        "ServiceBusLockRenewal"
+      ],
+      "promptHtml": "A Service Bus job takes longer than its message lock duration, and completion fails because the lock expired. What should the worker do?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Increase message TTL without changing lock handling"
+        },
+        {
+          "key": "B",
+          "label": "Complete the message before processing has started"
+        },
+        {
+          "key": "C",
+          "label": "Renew the lock during processing within supported limits"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Renew the lock during processing within supported limits",
+      "rationaleHtml": "Lock renewal extends the processing lock so long-running work can complete under PeekLock.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/service-bus-messaging/message-transfers-locks-settlement\">Microsoft Learn</a>",
+      "extraHtml": "TTL governs how long a message may remain available, not how long a receiver holds its processing lock. Still make effects retry-safe."
+    },
+    {
+      "id": "ai200-6342b243cde0",
+      "examSlug": "ai200",
+      "domain": "ConnectConsumeServices",
+      "topic": "ServiceBusDeadLetters",
+      "tags": [
+        "AI-200",
+        "ConnectConsumeServices",
+        "ServiceBusDeadLetters"
+      ],
+      "promptHtml": "A malformed Service Bus message repeatedly fails parsing and has reached the maximum delivery count. Where should an operator look for it?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Inspect the transfer DLQ used for message-forwarding failures"
+        },
+        {
+          "key": "B",
+          "label": "Inspect the queue or subscription dead-letter subqueue"
+        },
+        {
+          "key": "C",
+          "label": "Inspect the active queue for an unlocked retry of the same job"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Inspect the queue or subscription dead-letter subqueue",
+      "rationaleHtml": "Messages exceeding the maximum delivery count are moved to the entity dead-letter queue.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/service-bus-messaging/service-bus-dead-letter-queues\">Microsoft Learn</a>",
+      "extraHtml": "Use the normal dead-letter subqueue for processing failures such as MaxDeliveryCountExceeded. The transfer DLQ is for forwarding failures, not ordinary consumer delivery exhaustion."
+    },
+    {
+      "id": "ai200-813265a32e45",
+      "examSlug": "ai200",
+      "domain": "ConnectConsumeServices",
+      "topic": "ServiceBusDLQReplay",
+      "tags": [
+        "AI-200",
+        "ConnectConsumeServices",
+        "ServiceBusDLQReplay"
+      ],
+      "promptHtml": "An operator repaired the cause of dead-lettered Service Bus jobs. What workflow is needed to process those retained messages?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Wait for the DLQ to automatically retry all retained messages"
+        },
+        {
+          "key": "B",
+          "label": "Raise the main queue TTL to move the DLQ messages back"
+        },
+        {
+          "key": "C",
+          "label": "Read the DLQ and explicitly repair and resubmit eligible jobs"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Read the DLQ and explicitly repair and resubmit eligible jobs",
+      "rationaleHtml": "The DLQ retains messages until they are explicitly retrieved and settled; it is not an automatic replay loop.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/service-bus-messaging/service-bus-dead-letter-queues\">Microsoft Learn</a>",
+      "extraHtml": "Replay deliberately after fixing the cause, and preserve idempotency so a previously applied effect is not duplicated."
+    },
+    {
+      "id": "ai200-1601a1215e3d",
+      "examSlug": "ai200",
+      "domain": "ConnectConsumeServices",
+      "topic": "ServiceBusIdempotency",
+      "tags": [
+        "AI-200",
+        "ConnectConsumeServices",
+        "ServiceBusIdempotency"
+      ],
+      "promptHtml": "An inference job is redelivered after the worker commits its result but loses the completion acknowledgment. How should the application avoid duplicate billing?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Deduplicate the business operation with a persistent job identity"
+        },
+        {
+          "key": "B",
+          "label": "Increase the receive lock duration and remove business deduplication"
+        },
+        {
+          "key": "C",
+          "label": "Enable broker duplicate detection and remove business deduplication"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Deduplicate the business operation with a persistent job identity",
+      "rationaleHtml": "Message redelivery is possible, so a durable business idempotency key protects the external operation.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/service-bus-messaging/message-transfers-locks-settlement\">Microsoft Learn</a>",
+      "extraHtml": "Broker duplicate detection handles repeated sends, not repeated side effects after delivery. A longer lock cannot prevent every failure around acknowledgment."
+    },
+    {
+      "id": "ai200-1cd5248809a5",
+      "examSlug": "ai200",
+      "domain": "ConnectConsumeServices",
+      "topic": "ServiceBusSubscriptionFilters",
+      "tags": [
+        "AI-200",
+        "ConnectConsumeServices",
+        "ServiceBusSubscriptionFilters"
+      ],
+      "promptHtml": "One topic carries billing and analytics messages identified by an application property named workload. How can a billing subscription receive only billing messages?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Read every message and complete nonbilling messages in the handler"
+        },
+        {
+          "key": "B",
+          "label": "Apply a subscription filter matching the workload property"
+        },
+        {
+          "key": "C",
+          "label": "Keep the match-all rule and add a second matching billing rule"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Apply a subscription filter matching the workload property",
+      "rationaleHtml": "Subscription rules can filter application properties to select messages for that subscriber.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/service-bus-messaging/topic-filters\">Microsoft Learn</a>",
+      "extraHtml": "Handler filtering still delivers nonbilling messages. An existing match-all rule continues admitting every message even after a narrower rule is added."
+    },
+    {
+      "id": "ai200-91db21ebf08c",
+      "examSlug": "ai200",
+      "domain": "ConnectConsumeServices",
+      "topic": "ServiceBusSessions",
+      "tags": [
+        "AI-200",
+        "ConnectConsumeServices",
+        "ServiceBusSessions"
+      ],
+      "promptHtml": "Jobs for each document must be processed in order while different documents are processed concurrently. Which Service Bus design fits?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Use sessions and assign the document id as SessionId"
+        },
+        {
+          "key": "B",
+          "label": "Use a plain queue and raise the message prefetch count"
+        },
+        {
+          "key": "C",
+          "label": "Use a plain queue with several concurrent non-session receivers"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Use sessions and assign the document id as SessionId",
+      "rationaleHtml": "Sessions group related messages and enable ordered processing for a session-aware receiver.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/service-bus-messaging/message-sessions\">Microsoft Learn</a>",
+      "extraHtml": "Process each session in order and use separate sessions for concurrency. Concurrent plain-queue processing and prefetch do not guarantee per-document processing order."
+    },
+    {
+      "id": "ai200-722af8d600ae",
+      "examSlug": "ai200",
+      "domain": "ConnectConsumeServices",
+      "topic": "EventGridSubjectFilters",
+      "tags": [
+        "AI-200",
+        "ConnectConsumeServices",
+        "EventGridSubjectFilters"
+      ],
+      "promptHtml": "Only BlobCreated events for an incoming container should trigger an ingestion workflow. How should the Event Grid subscription be scoped?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Filter by event type and the matching subject prefix"
+        },
+        {
+          "key": "B",
+          "label": "Filter only by event type and include every storage container"
+        },
+        {
+          "key": "C",
+          "label": "Filter only by subject prefix and include BlobDeleted events"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Filter by event type and the matching subject prefix",
+      "rationaleHtml": "Event Grid supports event-type filtering and subject prefix/suffix filters before delivery.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/event-grid/event-filtering\">Microsoft Learn</a>",
+      "extraHtml": "Both constraints matter: the event-type filter selects creation events, and the subject prefix selects the incoming container. Either filter alone leaves unwanted events."
+    },
+    {
+      "id": "ai200-8937362b072e",
+      "examSlug": "ai200",
+      "domain": "ConnectConsumeServices",
+      "topic": "EventGridAdvancedFilters",
+      "tags": [
+        "AI-200",
+        "ConnectConsumeServices",
+        "EventGridAdvancedFilters"
+      ],
+      "promptHtml": "A custom Event Grid event includes data.priority. Only events with a numeric priority above a threshold should be delivered. Which feature applies?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Use an event-type filter with the numeric threshold"
+        },
+        {
+          "key": "B",
+          "label": "Use an advanced numeric filter on data.priority"
+        },
+        {
+          "key": "C",
+          "label": "Use a subject suffix filter with the threshold text"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Use an advanced numeric filter on data.priority",
+      "rationaleHtml": "Advanced Event Grid filters support typed operators on event fields, including numeric comparisons.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/event-grid/event-filtering\">Microsoft Learn</a>",
+      "extraHtml": "Match the operator to the field data type. Subject and event-type filters select different event fields and cannot express this numeric comparison."
+    },
+    {
+      "id": "ai200-ba962af2588f",
+      "examSlug": "ai200",
+      "domain": "ConnectConsumeServices",
+      "topic": "EventGridRetries",
+      "tags": [
+        "AI-200",
+        "ConnectConsumeServices",
+        "EventGridRetries"
+      ],
+      "promptHtml": "An Event Grid webhook briefly returns 503 during maintenance. Delivery must tolerate the interruption without assuming exactly-once behavior. What should you implement?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Configure retry limits and make the event handler idempotent"
+        },
+        {
+          "key": "B",
+          "label": "Disable retries and rely on event ordering to recover the work"
+        },
+        {
+          "key": "C",
+          "label": "Acknowledge every event before storing any processing state"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Configure retry limits and make the event handler idempotent",
+      "rationaleHtml": "Event Grid retries retryable delivery failures and provides at-least-once delivery, so duplicates remain possible.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/event-grid/delivery-and-retry\">Microsoft Learn</a>",
+      "extraHtml": "Event delivery order is not guaranteed. Bound retries to operational needs and configure dead-letter storage for recoverable delivery failures."
+    },
+    {
+      "id": "ai200-d57ae57c51ec",
+      "examSlug": "ai200",
+      "domain": "ConnectConsumeServices",
+      "topic": "EventGridDeadLettering",
+      "tags": [
+        "AI-200",
+        "ConnectConsumeServices",
+        "EventGridDeadLettering"
+      ],
+      "promptHtml": "An Event Grid workflow needs to retain events that cannot be delivered before the retry policy expires. What should be configured?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Configure webhook failure logs without retaining the event payloads"
+        },
+        {
+          "key": "B",
+          "label": "Configure a retry policy without a dead-letter storage destination"
+        },
+        {
+          "key": "C",
+          "label": "Configure an accessible Blob Storage dead-letter destination"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Configure an accessible Blob Storage dead-letter destination",
+      "rationaleHtml": "Event Grid supports a Blob Storage dead-letter destination for events that cannot be delivered.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/event-grid/delivery-and-retry\">Microsoft Learn</a>",
+      "extraHtml": "Verify the service can access the destination. Dead-letter storage preserves evidence and enables controlled recovery; it does not process the event automatically."
+    },
+    {
+      "id": "ai200-61b0b4596f42",
+      "examSlug": "ai200",
+      "domain": "ConnectConsumeServices",
+      "topic": "EventGridCustomEvents",
+      "tags": [
+        "AI-200",
+        "ConnectConsumeServices",
+        "EventGridCustomEvents"
+      ],
+      "promptHtml": "A backend publishes its own DocumentClassified events, and several independent services should react through Event Grid. What publishing resource fits?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Create a system topic for an unsupported application resource"
+        },
+        {
+          "key": "B",
+          "label": "Create a custom topic and publish the application events to it"
+        },
+        {
+          "key": "C",
+          "label": "Publish only to a Service Bus queue without an Event Grid topic"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Create a custom topic and publish the application events to it",
+      "rationaleHtml": "Custom topics accept events published by your applications and route them through event subscriptions.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/event-grid/custom-event-quickstart\">Microsoft Learn</a>",
+      "extraHtml": "System topics represent supported Azure event sources. A custom business event needs an application-controlled publisher rather than impersonating a system source."
+    },
+    {
+      "id": "ai200-c0eb7e52996c",
+      "examSlug": "ai200",
+      "domain": "ConnectConsumeServices",
+      "topic": "FunctionsHTTPTrigger",
+      "tags": [
+        "AI-200",
+        "ConnectConsumeServices",
+        "FunctionsHTTPTrigger"
+      ],
+      "promptHtml": "A Python serverless endpoint must run when a client submits an HTTPS request. Which Azure Functions trigger should you select?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Use an HTTP trigger with an explicit request handler"
+        },
+        {
+          "key": "B",
+          "label": "Use a Blob input binding without any function trigger"
+        },
+        {
+          "key": "C",
+          "label": "Use a timer trigger with an HTTP output binding only"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Use an HTTP trigger with an explicit request handler",
+      "rationaleHtml": "The HTTP trigger invokes a function in response to an HTTP request.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/azure-functions/functions-triggers-bindings\">Microsoft Learn</a>",
+      "extraHtml": "Every function has exactly one trigger. Input and output bindings move data but do not replace the invocation trigger."
+    },
+    {
+      "id": "ai200-e9b0035c3154",
+      "examSlug": "ai200",
+      "domain": "ConnectConsumeServices",
+      "topic": "FunctionsBindings",
+      "tags": [
+        "AI-200",
+        "ConnectConsumeServices",
+        "FunctionsBindings"
+      ],
+      "promptHtml": "A Python Azure Function reads an incoming Service Bus message and writes a document through a supported output binding. Which component starts the invocation?",
+      "options": [
+        {
+          "key": "A",
+          "label": "The document output binding starts the function invocation"
+        },
+        {
+          "key": "B",
+          "label": "The Service Bus trigger starts the function invocation"
+        },
+        {
+          "key": "C",
+          "label": "An HTTP trigger starts the invocation when the queue message arrives"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "The Service Bus trigger starts the function invocation",
+      "rationaleHtml": "The trigger defines the event that invokes the function; output bindings handle data written by it.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/azure-functions/functions-triggers-bindings\">Microsoft Learn</a>",
+      "extraHtml": "Output bindings write data; HTTP triggers react to HTTP requests. A Service Bus trigger is needed to invoke the handler when a queue message arrives."
+    },
+    {
+      "id": "ai200-7c23b0d1184d",
+      "examSlug": "ai200",
+      "domain": "ConnectConsumeServices",
+      "topic": "FunctionsPythonModel",
+      "tags": [
+        "AI-200",
+        "ConnectConsumeServices",
+        "FunctionsPythonModel"
+      ],
+      "promptHtml": "A team uses the Python v2 programming model and wants trigger definitions next to its handler code. Which mechanism should it use?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Configure deployment app settings instead of declaring triggers"
+        },
+        {
+          "key": "B",
+          "label": "Declare triggers only in a manually maintained function.json"
+        },
+        {
+          "key": "C",
+          "label": "Declare triggers and bindings with Python decorators"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Declare triggers and bindings with Python decorators",
+      "rationaleHtml": "The Python v2 model uses decorators to define functions, triggers, and bindings in code.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/azure-functions/functions-reference-python\">Microsoft Learn</a>",
+      "extraHtml": "The older v1 model uses function.json. Do not mix the configuration conventions without understanding which programming model the app uses."
+    },
+    {
+      "id": "ai200-945abd60face",
+      "examSlug": "ai200",
+      "domain": "ConnectConsumeServices",
+      "topic": "FunctionsTimerTrigger",
+      "tags": [
+        "AI-200",
+        "ConnectConsumeServices",
+        "FunctionsTimerTrigger"
+      ],
+      "promptHtml": "A function must refresh reference data every night without an HTTP caller or queue message. Which trigger matches the requirement?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Use an HTTP trigger with no client requests"
+        },
+        {
+          "key": "B",
+          "label": "Use a timer trigger with the required schedule"
+        },
+        {
+          "key": "C",
+          "label": "Use a Blob output binding with no trigger"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Use a timer trigger with the required schedule",
+      "rationaleHtml": "Timer triggers invoke a function according to a schedule rather than an incoming request.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/azure-functions/functions-triggers-bindings\">Microsoft Learn</a>",
+      "extraHtml": "Select invocation semantics separately from data access. A scheduled function can still use input/output bindings or SDKs for its work."
+    },
+    {
+      "id": "ai200-3832315431b6",
+      "examSlug": "ai200",
+      "domain": "ConnectConsumeServices",
+      "topic": "FunctionsEventGridTrigger",
+      "tags": [
+        "AI-200",
+        "ConnectConsumeServices",
+        "FunctionsEventGridTrigger"
+      ],
+      "promptHtml": "An Azure Function should process newly uploaded documents when Blob Storage publishes BlobCreated notifications through Event Grid. Which invocation should handle those notifications?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Use a database output binding as the invocation trigger"
+        },
+        {
+          "key": "B",
+          "label": "Use a timer trigger with a return value naming the blob"
+        },
+        {
+          "key": "C",
+          "label": "Use an Event Grid trigger for the subscribed storage events"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Use an Event Grid trigger for the subscribed storage events",
+      "rationaleHtml": "An Event Grid trigger handles events delivered through an event subscription.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/azure-functions/functions-triggers-bindings\">Microsoft Learn</a>",
+      "extraHtml": "The event describes the blob; read its content separately through a suitable binding or SDK. An event notification is not the document bytes."
+    },
+    {
+      "id": "ai200-092cf7a346d7",
+      "examSlug": "ai200",
+      "domain": "ConnectConsumeServices",
+      "topic": "FunctionsAppSettings",
+      "tags": [
+        "AI-200",
+        "ConnectConsumeServices",
+        "FunctionsAppSettings"
+      ],
+      "promptHtml": "A Python function works locally because an endpoint is in local.settings.json, but the deployed app cannot find that environment variable. What should you do?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Commit local.settings.json and assume Azure loads it automatically"
+        },
+        {
+          "key": "B",
+          "label": "Configure the corresponding setting on the Azure function app"
+        },
+        {
+          "key": "C",
+          "label": "Update only local.settings.json and redeploy the unchanged code"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Configure the corresponding setting on the Azure function app",
+      "rationaleHtml": "Local settings are for local execution and must be configured separately in the deployed app environment.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/azure-functions/functions-how-to-use-azure-function-app-settings\">Microsoft Learn</a>",
+      "extraHtml": "Do not publish local secret files as a workaround. Use managed identity or secret references where supported for sensitive configuration."
+    },
+    {
+      "id": "ai200-3c2d65a122ff",
+      "examSlug": "ai200",
+      "domain": "ConnectConsumeServices",
+      "topic": "FunctionsDependencies",
+      "tags": [
+        "AI-200",
+        "ConnectConsumeServices",
+        "FunctionsDependencies"
+      ],
+      "promptHtml": "A Python function imports a third-party package locally but fails with ModuleNotFoundError after a clean remote deployment. What should be checked first?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Declare the dependency in the deployed requirements.txt file"
+        },
+        {
+          "key": "B",
+          "label": "List the package in host.json instead of requirements.txt"
+        },
+        {
+          "key": "C",
+          "label": "Install the package only in the developer virtual environment"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Declare the dependency in the deployed requirements.txt file",
+      "rationaleHtml": "Remote Python builds install application dependencies declared in requirements.txt.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/azure-functions/functions-reference-python\">Microsoft Learn</a>",
+      "extraHtml": "A package installed only in a developer virtual environment is not automatically included in deployment. Keep dependency declarations aligned with the code."
+    },
+    {
+      "id": "ai200-79d2f7e39fc0",
+      "examSlug": "ai200",
+      "domain": "ConnectConsumeServices",
+      "topic": "FunctionsHostConfiguration",
+      "tags": [
+        "AI-200",
+        "ConnectConsumeServices",
+        "FunctionsHostConfiguration"
+      ],
+      "promptHtml": "A function changes host-level logging behavior for all functions in its app. Which configuration file owns that host configuration?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Update host.json with the supported host-level setting"
+        },
+        {
+          "key": "B",
+          "label": "Update requirements.txt with a logging configuration line"
+        },
+        {
+          "key": "C",
+          "label": "Update local.settings.json without changing deployed host settings"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Update host.json with the supported host-level setting",
+      "rationaleHtml": "host.json contains host-level settings that apply across the function app.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/azure-functions/functions-how-to-use-azure-function-app-settings\">Microsoft Learn</a>",
+      "extraHtml": "Application settings supply environment configuration. Python requirements specify packages, not Functions host behavior."
+    },
+    {
+      "id": "ai200-6e46884afa2b",
+      "examSlug": "ai200",
+      "domain": "ConnectConsumeServices",
+      "topic": "FunctionsRetrySafety",
+      "tags": [
+        "AI-200",
+        "ConnectConsumeServices",
+        "FunctionsRetrySafety"
+      ],
+      "promptHtml": "A queue-triggered function can receive a job again after a partial failure. The job updates an external system. What is required for safe retries?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Make the external update idempotent with a stable operation key"
+        },
+        {
+          "key": "B",
+          "label": "Assume the trigger makes all external updates exactly once"
+        },
+        {
+          "key": "C",
+          "label": "Generate a new external operation key for every retry attempt"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Make the external update idempotent with a stable operation key",
+      "rationaleHtml": "Function retries and event redelivery can repeat execution, so external side effects must tolerate repeated calls.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/azure-functions/functions-bindings-error-pages\">Microsoft Learn</a>",
+      "extraHtml": "Retry behavior varies by trigger and extension. Check the actual trigger policy and distinguish transient failures from poison messages."
+    },
+    {
+      "id": "ai200-aa8675101815",
+      "examSlug": "ai200",
+      "domain": "ConnectConsumeServices",
+      "topic": "FunctionsDeploymentConfiguration",
+      "tags": [
+        "AI-200",
+        "ConnectConsumeServices",
+        "FunctionsDeploymentConfiguration"
+      ],
+      "promptHtml": "A Python Function must use different nonsecret configuration in staging and production while deploying the same code. What should the deployment pipeline do?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Embed production values in code before promoting the artifact"
+        },
+        {
+          "key": "B",
+          "label": "Deploy the same artifact with environment-specific app settings"
+        },
+        {
+          "key": "C",
+          "label": "Publish local.settings.json and rely on automatic Azure import"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Deploy the same artifact with environment-specific app settings",
+      "rationaleHtml": "Separating configuration from code allows the same tested artifact to run in different environments.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/azure-functions/functions-how-to-use-azure-function-app-settings\">Microsoft Learn</a>",
+      "extraHtml": "Keep secrets out of the artifact and source control. Verify required settings during deployment so missing configuration fails visibly."
+    },
+    {
+      "id": "ai200-15eebb23e56d",
+      "examSlug": "ai200",
+      "domain": "SecureMonitorTroubleshoot",
+      "topic": "KeyVaultSecretRetrieval",
+      "tags": [
+        "AI-200",
+        "SecureMonitorTroubleshoot",
+        "KeyVaultSecretRetrieval"
+      ],
+      "promptHtml": "A Python backend on Azure must read a Key Vault secret without storing a client secret in code. The host supports managed identity. Which approach fits?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Use DefaultAzureCredential but omit all vault secret permissions"
+        },
+        {
+          "key": "B",
+          "label": "Use the managed identity through Azure Identity and SecretClient"
+        },
+        {
+          "key": "C",
+          "label": "Use an embedded service-principal password through SecretClient"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Use the managed identity through Azure Identity and SecretClient",
+      "rationaleHtml": "Azure Identity can acquire a managed identity token, and SecretClient uses it for authenticated secret access.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/key-vault/secrets/quick-create-python\">Microsoft Learn</a>",
+      "extraHtml": "Authentication is not authorization: the identity still needs permission to read the secret and network access to the vault."
+    },
+    {
+      "id": "ai200-1034cbbeee57",
+      "examSlug": "ai200",
+      "domain": "SecureMonitorTroubleshoot",
+      "topic": "KeyVaultAuthorization",
+      "tags": [
+        "AI-200",
+        "SecureMonitorTroubleshoot",
+        "KeyVaultAuthorization"
+      ],
+      "promptHtml": "A managed identity can authenticate to Azure but receives 403 when calling get_secret on an RBAC-enabled vault. The network path works. What should you verify?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Verify only a Reader role assignment on the subscription"
+        },
+        {
+          "key": "B",
+          "label": "Verify only a Container Registry pull role on the image"
+        },
+        {
+          "key": "C",
+          "label": "Verify a secret data-plane role assignment for that identity"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Verify a secret data-plane role assignment for that identity",
+      "rationaleHtml": "The vault data plane requires a role that permits reading secret values, such as Key Vault Secrets User.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/key-vault/secrets/quick-create-python\">Microsoft Learn</a>",
+      "extraHtml": "Management-plane access to see a vault does not imply access to its secrets. Grant the narrowest scope and permissions that meet the requirement."
+    },
+    {
+      "id": "ai200-27c175f12199",
+      "examSlug": "ai200",
+      "domain": "SecureMonitorTroubleshoot",
+      "topic": "KeyVaultSecretVersions",
+      "tags": [
+        "AI-200",
+        "SecureMonitorTroubleshoot",
+        "KeyVaultSecretVersions"
+      ],
+      "promptHtml": "A Python service should retrieve the latest Key Vault secret version rather than remain pinned to an old version. How should it call the secret client?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Retrieve secret properties without fetching the secret value"
+        },
+        {
+          "key": "B",
+          "label": "Retrieve the secret by name with a fixed previous version"
+        },
+        {
+          "key": "C",
+          "label": "Retrieve the secret by name without specifying a version"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Retrieve the secret by name without specifying a version",
+      "rationaleHtml": "Omitting the version requests the latest version of the named secret.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/key-vault/secrets/quick-create-python\">Microsoft Learn</a>",
+      "extraHtml": "Listing properties does not retrieve the credential value. The app must also refresh its cached value; requesting the latest version once does not refresh it forever."
+    },
+    {
+      "id": "ai200-a0b8c39aa389",
+      "examSlug": "ai200",
+      "domain": "SecureMonitorTroubleshoot",
+      "topic": "KeyVaultSecretRotation",
+      "tags": [
+        "AI-200",
+        "SecureMonitorTroubleshoot",
+        "KeyVaultSecretRotation"
+      ],
+      "promptHtml": "An external database password is stored as a Key Vault secret. Setting the secret expiration alone has not changed the database password. What is missing?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Implement rotation that updates both the database and vault secret"
+        },
+        {
+          "key": "B",
+          "label": "Extend the secret expiration and keep the old database password"
+        },
+        {
+          "key": "C",
+          "label": "Rename the vault secret while preserving its existing password"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Implement rotation that updates both the database and vault secret",
+      "rationaleHtml": "Secret expiration metadata is not an automatic credential update in the external system.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/key-vault/secrets/tutorial-rotation\">Microsoft Learn</a>",
+      "extraHtml": "Coordinate both sides of rotation and handle partial failures. A new vault value is useless if the dependent service still expects the old credential."
+    },
+    {
+      "id": "ai200-65b346774dab",
+      "examSlug": "ai200",
+      "domain": "SecureMonitorTroubleshoot",
+      "topic": "KeyVaultRotationEvents",
+      "tags": [
+        "AI-200",
+        "SecureMonitorTroubleshoot",
+        "KeyVaultRotationEvents"
+      ],
+      "promptHtml": "An organization wants to trigger custom rotation when a Key Vault secret nears expiration. Which integration supplies the notification to the rotation code?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Set only the secret expiration without configuring a rotation handler"
+        },
+        {
+          "key": "B",
+          "label": "Enable Key Vault diagnostic logging without an event subscription"
+        },
+        {
+          "key": "C",
+          "label": "Subscribe a rotation function to the Key Vault Event Grid event"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Subscribe a rotation function to the Key Vault Event Grid event",
+      "rationaleHtml": "Key Vault emits near-expiry events through Event Grid that can invoke a rotation function.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/key-vault/secrets/tutorial-rotation\">Microsoft Learn</a>",
+      "extraHtml": "The function needs rights to update the vault and the protected system. Event notification initiates rotation but does not perform it by itself."
+    },
+    {
+      "id": "ai200-ae09bb67da26",
+      "examSlug": "ai200",
+      "domain": "SecureMonitorTroubleshoot",
+      "topic": "KeyVaultSecretHandling",
+      "tags": [
+        "AI-200",
+        "SecureMonitorTroubleshoot",
+        "KeyVaultSecretHandling"
+      ],
+      "promptHtml": "A backend must diagnose failed secret retrieval without exposing the secret to operators or log processors. What should it record?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Record the entire secret response body with the failure category"
+        },
+        {
+          "key": "B",
+          "label": "Record the resolved secret value alongside every successful call"
+        },
+        {
+          "key": "C",
+          "label": "Record the failure category and correlation id without the value"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Record the failure category and correlation id without the value",
+      "rationaleHtml": "Diagnostic context can identify a failure without placing secret values into telemetry.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/key-vault/secrets/quick-create-python\">Microsoft Learn</a>",
+      "extraHtml": "Logging a secret creates another sensitive copy with its own retention and access risks. Use identity, request, and error metadata instead."
+    },
+    {
+      "id": "ai200-fdcba4f28173",
+      "examSlug": "ai200",
+      "domain": "SecureMonitorTroubleshoot",
+      "topic": "AppConfigurationSettings",
+      "tags": [
+        "AI-200",
+        "SecureMonitorTroubleshoot",
+        "AppConfigurationSettings"
+      ],
+      "promptHtml": "Several backend services need shared nonsecret settings and feature flags that can change independently of application builds. Which service is designed for this?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Use Key Vault secret versions as the feature-flag evaluation service"
+        },
+        {
+          "key": "B",
+          "label": "Use Azure App Configuration for settings and feature flags"
+        },
+        {
+          "key": "C",
+          "label": "Maintain separate App Service settings independently in each service"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Use Azure App Configuration for settings and feature flags",
+      "rationaleHtml": "App Configuration centrally manages application settings and feature flags outside executable code.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/azure-app-configuration/overview\">Microsoft Learn</a>",
+      "extraHtml": "Use Key Vault for secrets. Centralized configuration and secret management are complementary responsibilities."
+    },
+    {
+      "id": "ai200-678876ffddf7",
+      "examSlug": "ai200",
+      "domain": "SecureMonitorTroubleshoot",
+      "topic": "AppConfigurationLabels",
+      "tags": [
+        "AI-200",
+        "SecureMonitorTroubleshoot",
+        "AppConfigurationLabels"
+      ],
+      "promptHtml": "The same App Configuration key needs distinct staging and production values in one store. Which feature selects environment-specific variants?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Use content types to distinguish the environment-specific values"
+        },
+        {
+          "key": "B",
+          "label": "Use tags alone to distinguish duplicate values of the same key"
+        },
+        {
+          "key": "C",
+          "label": "Use labels to distinguish the environment-specific key values"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Use labels to distinguish the environment-specific key values",
+      "rationaleHtml": "Labels distinguish variants of an App Configuration key for environments or other dimensions.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/azure-app-configuration/overview\">Microsoft Learn</a>",
+      "extraHtml": "Content types describe value formats, and tags provide metadata. The key-label combination identifies a key-value variant; labels are not authorization boundaries."
+    },
+    {
+      "id": "ai200-77b205bec9fd",
+      "examSlug": "ai200",
+      "domain": "SecureMonitorTroubleshoot",
+      "topic": "AppConfigurationKeyVaultReferences",
+      "tags": [
+        "AI-200",
+        "SecureMonitorTroubleshoot",
+        "AppConfigurationKeyVaultReferences"
+      ],
+      "promptHtml": "An application should discover a database password through App Configuration while the secret value remains in Key Vault. What should be stored in App Configuration?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Store the password in the feature flag description field"
+        },
+        {
+          "key": "B",
+          "label": "Store the raw database password as a nonsecret configuration key"
+        },
+        {
+          "key": "C",
+          "label": "Store a Key Vault reference resolved by an authorized provider"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Store a Key Vault reference resolved by an authorized provider",
+      "rationaleHtml": "A Key Vault reference points to the secret rather than duplicating its value in App Configuration.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/azure-app-configuration/use-key-vault-references-python-provider\">Microsoft Learn</a>",
+      "extraHtml": "The application needs access to both services. Access to the configuration reference alone does not grant permission to retrieve the vault secret."
+    },
+    {
+      "id": "ai200-6d2475c0bcaf",
+      "examSlug": "ai200",
+      "domain": "SecureMonitorTroubleshoot",
+      "topic": "AppConfigurationRefresh",
+      "tags": [
+        "AI-200",
+        "SecureMonitorTroubleshoot",
+        "AppConfigurationRefresh"
+      ],
+      "promptHtml": "A Python service loads App Configuration at startup. Operators change a setting, but the long-running process keeps using its old value. What should be added?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Configure refresh monitoring and invoke the provider refresh path"
+        },
+        {
+          "key": "B",
+          "label": "Reduce the refresh interval but never invoke the refresh path"
+        },
+        {
+          "key": "C",
+          "label": "Reload the unchanged local environment variables on every request"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Configure refresh monitoring and invoke the provider refresh path",
+      "rationaleHtml": "Dynamic refresh requires the provider to check for changes and update its cached configuration.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/azure-app-configuration/enable-dynamic-configuration-python\">Microsoft Learn</a>",
+      "extraHtml": "A refresh interval alone does not invoke refresh. Local environment variables do not automatically mirror changed App Configuration values."
+    },
+    {
+      "id": "ai200-5f1f4c8bd0e6",
+      "examSlug": "ai200",
+      "domain": "SecureMonitorTroubleshoot",
+      "topic": "AppConfigurationSentinel",
+      "tags": [
+        "AI-200",
+        "SecureMonitorTroubleshoot",
+        "AppConfigurationSentinel"
+      ],
+      "promptHtml": "Several related App Configuration settings must become visible together when a service refreshes. Which update pattern helps coordinate that refresh?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Write the settings first and update a monitored sentinel key last"
+        },
+        {
+          "key": "B",
+          "label": "Update all related keys while leaving the monitored sentinel unchanged"
+        },
+        {
+          "key": "C",
+          "label": "Update the sentinel first and then write each related setting"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Write the settings first and update a monitored sentinel key last",
+      "rationaleHtml": "A sentinel changed after the other values provides a refresh signal once the intended update set is ready.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/azure-app-configuration/enable-dynamic-configuration-python\">Microsoft Learn</a>",
+      "extraHtml": "This is a provider refresh pattern, not a database transaction across arbitrary clients. Avoid signaling refresh before the dependent settings are written."
+    },
+    {
+      "id": "ai200-b1ef9797387f",
+      "examSlug": "ai200",
+      "domain": "SecureMonitorTroubleshoot",
+      "topic": "AppConfigurationAuthorization",
+      "tags": [
+        "AI-200",
+        "SecureMonitorTroubleshoot",
+        "AppConfigurationAuthorization"
+      ],
+      "promptHtml": "A backend identity has permission to manage an App Configuration resource but cannot read its key-values through the data endpoint. What should be checked?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Assign only a management Reader role on the resource group"
+        },
+        {
+          "key": "B",
+          "label": "Assign the appropriate App Configuration data-reader permission"
+        },
+        {
+          "key": "C",
+          "label": "Assign only a Key Vault secret-reader role on an unrelated vault"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Assign the appropriate App Configuration data-reader permission",
+      "rationaleHtml": "Data-plane authorization to read configuration is distinct from management-plane resource permissions.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/azure-app-configuration/overview\">Microsoft Learn</a>",
+      "extraHtml": "Use managed identity and a suitably scoped data role. Different Azure services require their own data-plane authorization."
+    },
+    {
+      "id": "ai200-59afd665abd8",
+      "examSlug": "ai200",
+      "domain": "SecureMonitorTroubleshoot",
+      "topic": "OpenTelemetryContext",
+      "tags": [
+        "AI-200",
+        "SecureMonitorTroubleshoot",
+        "OpenTelemetryContext"
+      ],
+      "promptHtml": "Two Python services emit OpenTelemetry spans, but each incoming request appears as a separate trace after an HTTP call between them. What should you verify?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Propagate trace context across the outgoing and incoming HTTP call"
+        },
+        {
+          "key": "B",
+          "label": "Replace every span id with the local container replica name"
+        },
+        {
+          "key": "C",
+          "label": "Assign a new unrelated trace id at every service boundary"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Propagate trace context across the outgoing and incoming HTTP call",
+      "rationaleHtml": "Distributed tracing depends on propagating context so downstream spans join the upstream trace.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/azure-monitor/app/opentelemetry-enable\">Microsoft Learn</a>",
+      "extraHtml": "A shared timestamp or service name does not establish parent-child relationships. Instrument both client and server boundaries."
+    },
+    {
+      "id": "ai200-ad782d4572a5",
+      "examSlug": "ai200",
+      "domain": "SecureMonitorTroubleshoot",
+      "topic": "OpenTelemetryCustomSpans",
+      "tags": [
+        "AI-200",
+        "SecureMonitorTroubleshoot",
+        "OpenTelemetryCustomSpans"
+      ],
+      "promptHtml": "An automatic HTTP span shows overall latency, but a costly in-process embedding transformation remains invisible. What should you add?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Create a child span around the embedding transformation"
+        },
+        {
+          "key": "B",
+          "label": "Create an unrelated root span after returning the response"
+        },
+        {
+          "key": "C",
+          "label": "Record only an uncorrelated log after the transformation"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Create a child span around the embedding transformation",
+      "rationaleHtml": "A custom child span measures the operation while preserving its relationship to the active request.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/azure-monitor/app/opentelemetry-add-modify\">Microsoft Learn</a>",
+      "extraHtml": "Use meaningful operation names and bounded attributes. A separate root or uncorrelated log does not provide the timed child operation inside the request trace."
+    },
+    {
+      "id": "ai200-e4184d9f91a5",
+      "examSlug": "ai200",
+      "domain": "SecureMonitorTroubleshoot",
+      "topic": "OpenTelemetryResources",
+      "tags": [
+        "AI-200",
+        "SecureMonitorTroubleshoot",
+        "OpenTelemetryResources"
+      ],
+      "promptHtml": "Traces from two backend services reach the same monitoring resource but appear under an indistinguishable service identity. Which OpenTelemetry resource attribute should differ?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Set service.name to identify each logical service"
+        },
+        {
+          "key": "B",
+          "label": "Set only service.instance.id while keeping the same service.name"
+        },
+        {
+          "key": "C",
+          "label": "Set the same trace id on every request in both services"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Set service.name to identify each logical service",
+      "rationaleHtml": "The service.name resource attribute identifies the logical application service associated with telemetry.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/azure-monitor/app/opentelemetry-configuration\">Microsoft Learn</a>",
+      "extraHtml": "Use service.instance.id for individual instances where appropriate. Trace ids group operations, not service identities across all traffic."
+    },
+    {
+      "id": "ai200-bdbba96849b6",
+      "examSlug": "ai200",
+      "domain": "SecureMonitorTroubleshoot",
+      "topic": "OpenTelemetryExport",
+      "tags": [
+        "AI-200",
+        "SecureMonitorTroubleshoot",
+        "OpenTelemetryExport"
+      ],
+      "promptHtml": "A Python app is instrumented, but Azure Monitor receives no telemetry after deployment. Its outbound network path is healthy. What should you verify next?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Change the service.name resource attribute without checking export"
+        },
+        {
+          "key": "B",
+          "label": "Verify exporter initialization and its telemetry destination settings"
+        },
+        {
+          "key": "C",
+          "label": "Add custom span attributes without checking exporter configuration"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Verify exporter initialization and its telemetry destination settings",
+      "rationaleHtml": "Instrumentation must be connected to an initialized exporter with the correct destination configuration.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/azure-monitor/app/opentelemetry-enable\">Microsoft Learn</a>",
+      "extraHtml": "Resource names and span attributes enrich telemetry but do not deliver it. Separate generation, export, and ingestion when diagnosing missing data."
+    },
+    {
+      "id": "ai200-608f43be2d7c",
+      "examSlug": "ai200",
+      "domain": "SecureMonitorTroubleshoot",
+      "topic": "OpenTelemetrySampling",
+      "tags": [
+        "AI-200",
+        "SecureMonitorTroubleshoot",
+        "OpenTelemetrySampling"
+      ],
+      "promptHtml": "A high-volume service needs lower trace ingestion volume while retaining useful distributed traces. Which control should be deliberately configured?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Use independent span sampling without propagating trace decisions"
+        },
+        {
+          "key": "B",
+          "label": "Disable tracing entirely and retain only aggregate request metrics"
+        },
+        {
+          "key": "C",
+          "label": "Configure trace sampling and propagate the sampling decision"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Configure trace sampling and propagate the sampling decision",
+      "rationaleHtml": "Sampling controls how much trace data is recorded/exported while context propagation helps keep decisions coherent.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/azure-monitor/app/opentelemetry-configuration\">Microsoft Learn</a>",
+      "extraHtml": "Sampling trades detail for volume. Validate that the selected policy still supports the operational questions and failure investigations you need."
+    },
+    {
+      "id": "ai200-4f19b7d1ebe6",
+      "examSlug": "ai200",
+      "domain": "SecureMonitorTroubleshoot",
+      "topic": "OpenTelemetryExceptions",
+      "tags": [
+        "AI-200",
+        "SecureMonitorTroubleshoot",
+        "OpenTelemetryExceptions"
+      ],
+      "promptHtml": "A failed model call has a stack trace and a request trace, but operators cannot correlate them. What instrumentation practice helps?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Record the exception in the active span and mark its error status"
+        },
+        {
+          "key": "B",
+          "label": "Record the exception in a new root span with unrelated context"
+        },
+        {
+          "key": "C",
+          "label": "Record only an aggregate failure metric without operation context"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Record the exception in the active span and mark its error status",
+      "rationaleHtml": "Associating the exception with the current span preserves trace context and marks the operation failure.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/azure-monitor/app/opentelemetry-add-modify\">Microsoft Learn</a>",
+      "extraHtml": "A separate root breaks correlation, and an aggregate metric does not preserve per-request stack traces. Avoid secrets or sensitive prompts in exception attributes."
+    },
+    {
+      "id": "ai200-ee6dd1f8d1a3",
+      "examSlug": "ai200",
+      "domain": "SecureMonitorTroubleshoot",
+      "topic": "KQLTimeFiltering",
+      "tags": [
+        "AI-200",
+        "SecureMonitorTroubleshoot",
+        "KQLTimeFiltering"
+      ],
+      "promptHtml": "A Log Analytics query on AppRequests must inspect only failed requests from the last 30 minutes. Which early filtering pattern is correct?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Use where TimeGenerated > ago(30d) and Success == true"
+        },
+        {
+          "key": "B",
+          "label": "Use where TimeGenerated > ago(30m) and Success == false"
+        },
+        {
+          "key": "C",
+          "label": "Use where TimeGenerated < ago(30m) and Success == true"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Use where TimeGenerated > ago(30m) and Success == false",
+      "rationaleHtml": "The time predicate selects recent rows and the Success predicate restricts them to failures.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/kusto/query/tutorials/learn-common-operators\">Microsoft Learn</a>",
+      "extraHtml": "TimeGenerated is a datetime column in workspace-based tables. Filter early to reduce the amount of data carried through later query operators."
+    },
+    {
+      "id": "ai200-5bf7090f32f4",
+      "examSlug": "ai200",
+      "domain": "SecureMonitorTroubleshoot",
+      "topic": "KQLLatencyPercentiles",
+      "tags": [
+        "AI-200",
+        "SecureMonitorTroubleshoot",
+        "KQLLatencyPercentiles"
+      ],
+      "promptHtml": "A workspace-based Application Insights query needs the 95th-percentile request duration for each five-minute interval. Which KQL aggregation fits?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Summarize avg(DurationMs) by bin(TimeGenerated, 5m)"
+        },
+        {
+          "key": "B",
+          "label": "Summarize count() by bin(TimeGenerated, 5m)"
+        },
+        {
+          "key": "C",
+          "label": "Summarize percentile(DurationMs, 95) by bin(TimeGenerated, 5m)"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Summarize percentile(DurationMs, 95) by bin(TimeGenerated, 5m)",
+      "rationaleHtml": "percentile computes the requested latency percentile, and bin groups timestamps into fixed intervals.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/kusto/query/tutorials/use-aggregation-functions\">Microsoft Learn</a>",
+      "extraHtml": "An average can hide tail latency. count measures event frequency rather than latency; neither answers a percentile question."
+    },
+    {
+      "id": "ai200-fcf57597b1a1",
+      "examSlug": "ai200",
+      "domain": "SecureMonitorTroubleshoot",
+      "topic": "KQLFailureRanking",
+      "tags": [
+        "AI-200",
+        "SecureMonitorTroubleshoot",
+        "KQLFailureRanking"
+      ],
+      "promptHtml": "An operator wants the five dependencies with the most failed calls from AppDependencies in the last hour. Which query pipeline fits?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Filter recent failures, count by Target, then take top 5 by count"
+        },
+        {
+          "key": "B",
+          "label": "Project only Target, remove timestamps, then take five input rows"
+        },
+        {
+          "key": "C",
+          "label": "Filter recent successes, average duration, then take any five rows"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Filter recent failures, count by Target, then take top 5 by count",
+      "rationaleHtml": "Filter, summarize, and top together rank dependency targets by their failure counts.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/kusto/query/tutorials/learn-common-operators\">Microsoft Learn</a>",
+      "extraHtml": "take returns an arbitrary sample, not the largest aggregates. Name the aggregate, such as Failures=count(), before ordering by it."
+    },
+    {
+      "id": "ai200-23284bdfeb1d",
+      "examSlug": "ai200",
+      "domain": "SecureMonitorTroubleshoot",
+      "topic": "KQLTraceCorrelation",
+      "tags": [
+        "AI-200",
+        "SecureMonitorTroubleshoot",
+        "KQLTraceCorrelation"
+      ],
+      "promptHtml": "You need to correlate AppRequests with AppDependencies belonging to the same distributed operation. Which shared column should the KQL join use?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Join the request and dependency tables on OperationId"
+        },
+        {
+          "key": "B",
+          "label": "Join the request and dependency tables on DurationMs"
+        },
+        {
+          "key": "C",
+          "label": "Join the request and dependency tables on ResultCode"
+        }
+      ],
+      "correctOption": "A",
+      "correctLabel": "Join the request and dependency tables on OperationId",
+      "rationaleHtml": "OperationId correlates telemetry belonging to the same distributed trace in these workspace-based tables.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/kusto/query/tutorials/join-data-from-multiple-tables\">Microsoft Learn</a>",
+      "extraHtml": "Duration and result codes are not unique operation identifiers. Choose join kind and projection carefully because one request can have multiple dependencies."
+    },
+    {
+      "id": "ai200-f83be0eaf2d1",
+      "examSlug": "ai200",
+      "domain": "SecureMonitorTroubleshoot",
+      "topic": "KQLDynamicProperties",
+      "tags": [
+        "AI-200",
+        "SecureMonitorTroubleshoot",
+        "KQLDynamicProperties"
+      ],
+      "promptHtml": "An AppTraces row has custom properties in the dynamic Properties column. You must filter on a string tenantId property. Which expression extracts it as a string?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Use todatetime(Properties.tenantId) in the predicate"
+        },
+        {
+          "key": "B",
+          "label": "Use tostring(Properties.tenantId) in the predicate"
+        },
+        {
+          "key": "C",
+          "label": "Use toint(Properties.tenantId) in the predicate"
+        }
+      ],
+      "correctOption": "B",
+      "correctLabel": "Use tostring(Properties.tenantId) in the predicate",
+      "rationaleHtml": "tostring converts the extracted dynamic property into the string type expected for a tenant identifier.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/kusto/query/tutorials/learn-common-operators\">Microsoft Learn</a>",
+      "extraHtml": "KQL dynamic values often need explicit conversion before comparison or aggregation. Do not use integer conversion for arbitrary alphanumeric identifiers."
+    },
+    {
+      "id": "ai200-7ff25d2b9f62",
+      "examSlug": "ai200",
+      "domain": "SecureMonitorTroubleshoot",
+      "topic": "KQLMetricsAggregation",
+      "tags": [
+        "AI-200",
+        "SecureMonitorTroubleshoot",
+        "KQLMetricsAggregation"
+      ],
+      "promptHtml": "An incident query must chart failed request counts by service every five minutes. Which aggregation preserves both required dimensions?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Summarize Failures=count() by AppRoleName, DurationMs"
+        },
+        {
+          "key": "B",
+          "label": "Summarize Failures=count() by OperationId, ResultCode"
+        },
+        {
+          "key": "C",
+          "label": "Summarize Failures=count() by AppRoleName, bin(TimeGenerated, 5m)"
+        }
+      ],
+      "correctOption": "C",
+      "correctLabel": "Summarize Failures=count() by AppRoleName, bin(TimeGenerated, 5m)",
+      "rationaleHtml": "Grouping by service and a time bin yields per-service counts over the requested intervals.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/kusto/query/tutorials/use-aggregation-functions\">Microsoft Learn</a>",
+      "extraHtml": "Filter to failures first. This counts retained rows; if telemetry sampling is enabled, use the appropriate sampling weights when estimating total traffic."
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 import { generateKeyPairSync } from 'node:crypto'
 import { describe, expect, it, vi } from 'vitest'
 import { trustedClientAddress } from '../src/adapters/clientAddress'
-import { GitHubAppIssues } from '../src/adapters/githubIssues'
+import { GitHubAppIssues, renderExamRequestBody } from '../src/adapters/githubIssues'
 import { CloudflareTurnstileVerifier } from '../src/adapters/turnstileVerifier'
 import { TurnstileRejectedError, TurnstileUnavailableError } from '../src/domain/examRequests'
 
@@ -135,10 +135,40 @@ describe('GitHubAppIssues', () => {
     const payload = JSON.parse(String(mockedFetch.mock.calls[1]?.[1]?.body)) as Record<string, unknown>
     expect(payload).toEqual({
       title: 'Request exam: AB-730',
-      body: 'Please add flashcards for **AB-730 — AI Business Professional**.\n\nMicrosoft Learn source: https://learn.microsoft.com/source\n\n<!-- exam-request-marker:stable-marker -->',
+      body: renderExamRequestBody({
+        code: 'AB-730', title: 'AI Business Professional', sourceUrl: 'https://learn.microsoft.com/source', marker: 'stable-marker',
+      }, 'sifiadlene/azure-cert-flashcards'),
       labels: ['exam-request'],
       assignees: ['sifiadlene'],
     })
+  })
+
+  it('renders a short skill handoff with the exam inputs and the marker last', () => {
+    const practiceUrl = 'https://learn.microsoft.com/en-us/credentials/certifications/azure-database-administrator-associate/practice/assessment?assessment-type=practice&assessmentId=19'
+    const body = renderExamRequestBody({
+      code: 'DP-300', title: 'Administering Microsoft Azure SQL Solutions', sourceUrl: practiceUrl, marker: 'stable-marker',
+    }, 'owner/repo')
+    expect(body).toBe(`Please add flashcards for **DP-300 — Administering Microsoft Azure SQL Solutions**.
+
+Run the [\`flashcards-generator\`](https://github.com/owner/repo/blob/main/.github/skills/flashcards-generator/SKILL.md) skill with:
+- Exam: \`DP-300\`
+- Certification page: https://learn.microsoft.com/en-us/credentials/certifications/azure-database-administrator-associate
+- Practice assessment: ${practiceUrl}
+
+The skill defines all deliverables and checks. This is a request only and doesn't authorize automatic generation.
+
+<!-- exam-request-marker:stable-marker -->`)
+    for (const duplicatedRule of ['study-guides/dp-300', 'supported-exam-codes.json', 'dp300-fr.json', 'validate-exam-data', '1.6×', '.github/agents/']) {
+      expect(body).not.toContain(duplicatedRule)
+    }
+  })
+
+  it('marks the practice assessment as not listed when the catalog source is not a Learn assessment', () => {
+    const body = renderExamRequestBody({
+      code: 'DP-800', title: 'Example', sourceUrl: 'https://aiskillsnavigator.microsoft.com/credentials/cert-abc', marker: 'm',
+    }, 'owner/repo')
+    expect(body).toContain('- Certification page: https://aiskillsnavigator.microsoft.com/credentials/cert-abc\n')
+    expect(body).toContain('- Practice assessment: not listed in the catalog\n')
   })
 
   it('lists open repository issues by marker with pagination and excludes pull requests', async () => {

@@ -17,6 +17,7 @@ All source decks live in [flashcards](flashcards):
 - AB-100: Agentic AI Business Solutions Architect
 - AI-102: Microsoft Azure AI Engineer Associate
 - AI-103: Developing AI Apps and Agents on Azure
+- AI-200: Azure AI Cloud Developer Associate
 - AI-300: Operationalizing Machine Learning and Generative AI Solutions
 - AI-900: Microsoft Azure AI Fundamentals
 - AZ-104: Microsoft Azure Administrator
@@ -53,7 +54,8 @@ effective dates.
 - [catalog/microsoft-learn-practice-assessments.json](catalog/microsoft-learn-practice-assessments.json): versioned Microsoft Learn practice-assessment catalog
 - [api](api): Azure Functions API for multiplayer challenges and exam requests
 - [bicep](bicep): Azure infrastructure and operations guidance
-- [.github/agents/flashcards_generator.agent.md](.github/agents/flashcards_generator.agent.md): Copilot flashcard generation agent
+- [.github/skills/flashcards-generator](.github/skills/flashcards-generator/SKILL.md): Agent Skill for generating and updating flashcard decks
+- [tools/validate-flashcard-quality.mjs](tools/validate-flashcard-quality.mjs): flashcard CSV format and answer-balance checks
 
 ## Exam Catalog and Requests
 
@@ -63,6 +65,9 @@ Neither the browser nor the API scrapes Microsoft Learn at runtime.
 
 After the catalog workflow is published and configured, it checks the source
 weekly and proposes changes only after the maintainer approves that candidate.
+A successful canary only verifies the approval gate; it does not refresh the
+catalog. To update a stale request list, follow the
+[normal-run recovery procedure](tools/README.md#refresh-a-stale-request-list).
 Check the source and validate the current copies locally from the repository
 root:
 
@@ -232,22 +237,24 @@ To include the Extra field on the back of the card:
 
 ## Generating New Flashcards
 
-This repository includes a GitHub Copilot agent at [.github/agents/flashcards_generator.agent.md](.github/agents/flashcards_generator.agent.md).
+This repository includes the [`flashcards-generator`](.github/skills/flashcards-generator/SKILL.md) Agent Skill. Copilot loads it when you ask for flashcards for an exam, or when you work on an exam request or a study-guide update issue.
 
 Example prompts:
 
 ```text
-@flashcards_generator Generate 20 flashcards for AZ-305 focusing on networking
-@flashcards_generator Create flashcards for AZ-104 identity and governance
-@flashcards_generator Generate 15 advanced difficulty flashcards for AZ-204
+Use the flashcards-generator skill to create flashcards for AZ-305
+Generate 20 AZ-305 flashcards focusing on networking
+Handle exam request issue #54 with the flashcards-generator skill
 ```
 
-The agent will:
+The skill:
 
-- research exam objectives
-- generate diverse question sets
-- create a CSV file named `{exam}_flashcards_{YYYY-MM-DD}.csv`
-- include official Microsoft references when available
+- builds a topic map from the official study guide and weights coverage by domain (100 cards by default for a new deck)
+- generates diverse, length-balanced questions with official references
+- saves `flashcards/{exam}_flashcards_{YYYY-MM-DD}.csv` and checks it with `node tools/validate-flashcard-quality.mjs`
+- builds the English and French decks, updates the catalog and study-guide dates, and runs the repository validation
+
+CI runs `node tools/validate-flashcard-quality.mjs` on the latest deck for each exam. Legacy decks that still fail are listed in [tools/flashcard-quality-exceptions.json](tools/flashcard-quality-exceptions.json). That list can only shrink: on pull requests, CI compares it with the base branch and rejects new entries, so new or regenerated decks must pass every check.
 
 ## Deployment
 

@@ -26,6 +26,34 @@ interface CachedToken {
   expiresAtMs: number
 }
 
+const LEARN_PRACTICE_ASSESSMENT_PATTERN =
+  /^(https:\/\/learn\.microsoft\.com\/[a-z-]+\/credentials\/certifications\/[^?#]+?)\/practice\/assessment(?:[?#]|$)/
+const SKILL_PATH = '.github/skills/flashcards-generator/SKILL.md'
+
+function officialSources(sourceUrl: string): { certificationPage: string; practiceAssessment: string } {
+  const learnMatch = LEARN_PRACTICE_ASSESSMENT_PATTERN.exec(sourceUrl)
+  return learnMatch
+    ? { certificationPage: learnMatch[1], practiceAssessment: sourceUrl }
+    : { certificationPage: sourceUrl, practiceAssessment: 'not listed in the catalog' }
+}
+
+export function renderExamRequestBody(
+  input: { code: string; title: string; sourceUrl: string; marker: string },
+  repository: string,
+): string {
+  const sources = officialSources(input.sourceUrl)
+  return `Please add flashcards for **${input.code} — ${input.title}**.
+
+Run the [\`flashcards-generator\`](https://github.com/${repository}/blob/main/${SKILL_PATH}) skill with:
+- Exam: \`${input.code}\`
+- Certification page: ${sources.certificationPage}
+- Practice assessment: ${sources.practiceAssessment}
+
+The skill defines all deliverables and checks. This is a request only and doesn't authorize automatic generation.
+
+<!-- exam-request-marker:${input.marker} -->`
+}
+
 function base64Url(value: string): string {
   return Buffer.from(value).toString('base64url')
 }
@@ -94,7 +122,7 @@ export class GitHubAppIssues implements GitHubIssues {
       method: 'POST',
       body: JSON.stringify({
         title: `Request exam: ${input.code}`,
-        body: `Please add flashcards for **${input.code} — ${input.title}**.\n\nMicrosoft Learn source: ${input.sourceUrl}\n\n<!-- exam-request-marker:${input.marker} -->`,
+        body: renderExamRequestBody(input, `${this.options.owner}/${this.options.repository}`),
         labels: [this.options.label ?? 'exam-request'],
         assignees: [this.options.assignee],
       }),

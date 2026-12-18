@@ -20,8 +20,114 @@ const dateFixture = {
       : exam
   }),
 }
+const ab100ReviewedDates = {
+  ...studyGuideSnapshot,
+  exams: studyGuideSnapshot.exams.map((exam) => exam.code === 'AB-100'
+    ? { ...exam, pageUpdatedOn: '2026-10-21' }
+    : exam),
+}
+const ab100Review = {
+  schemaVersion: 1,
+  reviews: [{
+    code: 'AB-100',
+    guideUrl: 'https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-100',
+    guideUpdatedOn: '2026-10-21',
+    deckVersion: '2026-04-02',
+    reviewedOn: '2026-11-16',
+    status: 'gaps',
+  }],
+}
 
 test.use({ timezoneId: 'America/Los_Angeles' })
+
+test('shows DP-900 deck and guide review dates in both modes and languages', async ({ page }) => {
+  await page.goto('/')
+  await page.getByLabel('Exam').selectOption('dp900')
+
+  const dates = page.locator('.exam-dates')
+  const expectDates = async (label: string) => {
+    await expect(dates.getByText(label)).toBeVisible()
+    await expect(dates.locator('time').nth(0)).toHaveAttribute('datetime', '2026-12-04')
+    await expect(dates.locator('time').nth(1)).toHaveAttribute('datetime', '2026-11-13')
+    await expect(dates.locator('time').nth(2)).toHaveAttribute('datetime', '2026-12-04')
+  }
+
+  await expectDates('Deck alignment verified')
+  await page.getByRole('button', { name: 'Switch to French' }).click()
+  await expectDates('Alignement du jeu de cartes vérifié')
+
+  await page.getByRole('button', { name: /Défi en direct/ }).click()
+  await page.getByLabel('Examen').selectOption('dp900')
+  await expectDates('Alignement du jeu de cartes vérifié')
+  await page.getByRole('button', { name: 'Passer en anglais' }).click()
+  await expectDates('Deck alignment verified')
+})
+
+test('loads the AI-200 deck and aligned dates in both languages and setup modes', async ({ page }) => {
+  await page.goto('/')
+  await page.getByLabel('Exam', { exact: true }).selectOption('ai200')
+  await expect(page.getByRole('button', { name: 'Start Session' })).toBeEnabled()
+  await expect(page.getByLabel('Domain', { exact: true }).locator('option')).toHaveCount(5)
+
+  const dates = page.locator('.exam-dates')
+  await expect(dates.getByText('Deck alignment verified', { exact: true })).toBeVisible()
+  await expect(dates.locator('time').nth(0)).toHaveAttribute('datetime', '2026-12-04')
+  await expect(dates.locator('time').nth(1)).toHaveAttribute('datetime', '2026-10-30')
+  await expect(dates.locator('time').nth(2)).toHaveAttribute('datetime', '2026-12-04')
+  await expect(dates.getByRole('link', { name: 'View study guide' }))
+    .toHaveAttribute('href', 'https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ai-200')
+
+  const frenchDeckLoaded = page.waitForResponse((response) =>
+    response.url().endsWith('/data/decks/ai200-fr.json')).then(async (response) => {
+    expect(response.ok()).toBeTruthy()
+    const deck = await response.json() as { exam: { questionCount: number }; questions: unknown[] }
+    expect(deck.exam.questionCount).toBe(100)
+    expect(deck.questions).toHaveLength(100)
+  })
+  await page.getByRole('button', { name: 'Switch to French' }).click()
+  await frenchDeckLoaded
+  await expect(page.getByRole('button', { name: 'Démarrer la session' })).toBeEnabled()
+  await expect(dates.getByText('Alignement du jeu de cartes vérifié', { exact: true })).toBeVisible()
+  await expect(dates.locator('time').nth(1)).toHaveAttribute('datetime', '2026-10-30')
+
+  await page.getByRole('button', { name: /Défi en direct/ }).click()
+  await page.getByLabel('Examen', { exact: true }).selectOption('ai200')
+  await expect(page.getByLabel('Domaine', { exact: true }).locator('option')).toHaveCount(5)
+  await expect(dates.getByText('Alignement du jeu de cartes vérifié', { exact: true })).toBeVisible()
+  await expect(dates.locator('time').nth(0)).toHaveAttribute('datetime', '2026-12-04')
+  await expect(dates.locator('time').nth(2)).toHaveAttribute('datetime', '2026-12-04')
+
+  await page.getByRole('button', { name: 'Passer en anglais' }).click()
+  await expect(dates.getByText('Deck alignment verified', { exact: true })).toBeVisible()
+  await expect(dates.locator('time').nth(1)).toHaveAttribute('datetime', '2026-10-30')
+  await expect(dates.locator('time').nth(2)).toHaveAttribute('datetime', '2026-12-04')
+})
+
+for (const language of ['en', 'fr']) {
+  for (const { topic, answer } of [
+    { topic: 'ACRTasks', answer: 'az acr build' },
+    { topic: 'PostgreSQLCosineDistance', answer: 'embedding <=> query_vector' },
+  ]) {
+    test(`practices AI-200 ${topic} with intact technical syntax in ${language}`, async ({ page }) => {
+      await page.goto('/')
+      if (language === 'fr') await page.getByRole('button', { name: 'Switch to French' }).click()
+      await page.getByLabel(language === 'fr' ? 'Examen' : 'Exam', { exact: true }).selectOption('ai200')
+      await page.getByLabel(language === 'fr' ? 'Sujet' : 'Topic', { exact: true }).selectOption(topic)
+      await page.getByRole('button', { name: language === 'fr' ? 'Démarrer la session' : 'Start Session' }).click()
+      await expect(page.locator('.session-header h2')).toBeFocused()
+
+      const option = page.locator('.option-card').filter({ hasText: answer })
+      await expect(option).toHaveCount(1)
+      await option.focus()
+      await page.keyboard.press('Space')
+      await page.getByRole('button', { name: language === 'fr' ? 'Vérifier la réponse' : 'Check Answer' }).click()
+      await expect(page.locator('.answer-reveal h3')).toContainText(answer)
+      await expect(page.locator('.answer-reveal')).toBeFocused()
+      await expect(page.locator('.rationale-text a')).toHaveAttribute('href', /^https:\/\/learn\.microsoft\.com\//)
+      expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true)
+    })
+  }
+}
 
 test('shows both dates for the selected solo exam and updates them by code', async ({ page }) => {
   await page.route('**/data/study-guide-dates.json', (route) => route.fulfill({ json: dateFixture }))
@@ -91,7 +197,47 @@ test('shows current AI-103 review status in solo and challenge setup in English 
   await expect(challengeDates.locator('time').nth(2)).toHaveAttribute('datetime', '2026-11-08')
 })
 
-test('shows the current AB-100 review with gaps in English and French solo and challenge setup', async ({ page }) => {
+test('shows the current AZ-305 review with gaps in English and French solo and challenge setup', async ({ page }) => {
+  await page.goto('/')
+  await page.getByLabel('Exam').selectOption('az305')
+
+  const soloDates = page.locator('.exam-dates')
+  await expect(soloDates.getByText('Review complete; coverage gaps remain')).toBeVisible()
+  await expect(soloDates.locator('time').nth(0)).toHaveAttribute('datetime', '2026-03-23')
+  await expect(soloDates.locator('time').nth(1)).toHaveAttribute('datetime', '2026-10-30')
+  await expect(soloDates.locator('time').nth(2)).toHaveAttribute('datetime', '2026-11-21')
+  await expect(soloDates.getByText('Guide revision: Oct 30, 2026. Deck version: Mar 23, 2026.')).toBeVisible()
+
+  const frenchSoloDeckLoaded = page.waitForResponse((response) =>
+    response.url().endsWith('/data/decks/az305-fr.json')).then(async (response) => {
+    expect(response.ok()).toBeTruthy()
+    const deck = await response.json() as { exam: { deckVersion: string } }
+    expect(deck.exam.deckVersion).toBe('2026-03-23')
+  })
+  await page.getByRole('button', { name: 'Switch to French' }).click()
+  await frenchSoloDeckLoaded
+  await expect(page.getByRole('button', { name: 'Démarrer la session' })).toBeEnabled()
+  await expect(soloDates.getByText('Revue du jeu de cartes terminée ; des lacunes de couverture subsistent')).toBeVisible()
+  await expect(soloDates.locator('time').nth(2)).toHaveAttribute('datetime', '2026-11-21')
+  await expect(soloDates.getByText(/Révision du guide : 30.*oct.*2026\. Version du jeu : 23.*mars.*2026\./)).toBeVisible()
+
+  await page.getByRole('button', { name: /Défi en direct/ }).click()
+  await page.getByLabel('Examen').selectOption('az305')
+  await expect(page.getByLabel('Domaine')).toBeVisible()
+  const challengeDates = page.locator('.exam-dates')
+  await expect(challengeDates.getByText('Revue du jeu de cartes terminée ; des lacunes de couverture subsistent')).toBeVisible()
+  await expect(challengeDates.locator('time').nth(2)).toHaveAttribute('datetime', '2026-11-21')
+  await expect(challengeDates.getByText(/Révision du guide : 30.*oct.*2026\. Version du jeu : 23.*mars.*2026\./)).toBeVisible()
+
+  await page.getByRole('button', { name: 'Passer en anglais' }).click()
+  await expect(challengeDates.getByText('Review complete; coverage gaps remain')).toBeVisible()
+  await expect(challengeDates.locator('time').nth(1)).toHaveAttribute('datetime', '2026-10-30')
+  await expect(challengeDates.locator('time').nth(2)).toHaveAttribute('datetime', '2026-11-21')
+})
+
+test('shows a matching AB-100 review with gaps in English and French solo and challenge setup', async ({ page }) => {
+  await page.route('**/data/study-guide-dates.json', (route) => route.fulfill({ json: ab100ReviewedDates }))
+  await page.route('**/data/study-guide-reviews.json', (route) => route.fulfill({ json: ab100Review }))
   await page.goto('/')
   await page.getByLabel('Exam').selectOption('ab100')
 
@@ -116,6 +262,32 @@ test('shows the current AB-100 review with gaps in English and French solo and c
   await expect(challengeDates.getByText('Review complete; coverage gaps remain')).toBeVisible()
   await expect(challengeDates.locator('time').nth(1)).toHaveAttribute('datetime', '2026-10-21')
   await expect(challengeDates.locator('time').nth(2)).toHaveAttribute('datetime', '2026-11-16')
+})
+
+test('hides an AB-100 review when the guide has a newer revision', async ({ page }) => {
+  let revised = false
+  await page.route('**/data/study-guide-dates.json', (route) => route.fulfill({
+    json: revised
+      ? {
+          ...ab100ReviewedDates,
+          exams: ab100ReviewedDates.exams.map((exam) => exam.code === 'AB-100'
+            ? { ...exam, pageUpdatedOn: '2026-12-11' }
+            : exam),
+        }
+      : ab100ReviewedDates,
+  }))
+  await page.route('**/data/study-guide-reviews.json', (route) => route.fulfill({ json: ab100Review }))
+  await page.goto('/')
+  await page.getByLabel('Exam').selectOption('ab100')
+  const dates = page.locator('.exam-dates')
+  await expect(dates.getByText('Review complete; coverage gaps remain')).toBeVisible()
+
+  revised = true
+  await page.reload()
+  await page.getByLabel('Exam').selectOption('ab100')
+  await expect(dates.locator('time').nth(1)).toHaveAttribute('datetime', '2026-12-11')
+  await expect(dates.getByText('Review complete; coverage gaps remain')).toHaveCount(0)
+  await expect(dates.locator('time')).toHaveCount(2)
 })
 
 test('does not show current review status when the study-guide revision has changed', async ({ page }) => {

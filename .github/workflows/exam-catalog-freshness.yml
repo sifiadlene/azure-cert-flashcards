@@ -45,6 +45,18 @@ jobs:
       - name: Test catalog safeguards
         run: node --test tools/exam-catalog.test.mjs tools/exam-catalog-workflow.test.mjs
 
+      - name: Explain the run mode
+        env:
+          CANARY: ${{ github.event_name == 'workflow_dispatch' && inputs.canary }}
+        run: |
+          if [ "$CANARY" = "true" ]; then
+            echo "## Canary: approval verification only" >> "$GITHUB_STEP_SUMMARY"
+            echo "This run never updates the catalog or publishes a branch or pull request, even when changes are detected. To refresh the catalog, start a new default-branch run with canary unchecked." >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "## Normal run: reviewed catalog proposal" >> "$GITHUB_STEP_SUMMARY"
+            echo "If changes are detected, the candidate must pass preflight and receive environment approval before a review pull request can be published. That PR still requires review, merge, and successful API and site deployments before the live request list changes." >> "$GITHUB_STEP_SUMMARY"
+          fi
+
       - name: Check the official source
         id: check
         shell: bash

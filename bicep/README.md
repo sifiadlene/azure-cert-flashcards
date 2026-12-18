@@ -288,7 +288,7 @@ After the dev deployment and before production rollout:
 
 1. Confirm the Pages build uses the dev API base URL and a Turnstile sitekey registered for the test hostname
 2. Submit one requestable exam through the browser
-3. Confirm exactly one open issue has the expected `Request exam: CODE` title, Microsoft Learn link, `exam-request` label, and `sifiadlene` assignee
+3. Confirm exactly one open issue has the expected `Request exam: CODE` title, structured body (official sources: study guide, skills measured, certification page and practice assessment or its index fallback; expected deliverables, generation handoff, validation, and study-guide review checklists), `exam-request` label, and `sifiadlene` assignee
 4. Submit the same exam again and confirm the API returns the existing issue without creating a duplicate
 5. Confirm the Application Insights trace contains only the exam code and trace ID, with no IP address, Turnstile token, App key, installation token, or GitHub response body
 6. Confirm `@sifiadlene` receives GitHub's assignment email under the configured notification policy

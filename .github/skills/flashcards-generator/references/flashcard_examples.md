@@ -1,6 +1,6 @@
 # Flashcard Quality Examples
 
-This document provides reference examples for the flashcards generator agent, illustrating both excellent flashcards (✅ Exemplars) and problematic ones (❌ Anti-Examples).
+This document provides reference examples for the `flashcards-generator` skill, illustrating both excellent flashcards (✅ Exemplars) and problematic ones (❌ Anti-Examples).
 
 ---
 

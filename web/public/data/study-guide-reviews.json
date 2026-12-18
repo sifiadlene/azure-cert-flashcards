@@ -132,6 +132,457 @@
       "deckVersion": "2026-08-29",
       "reviewedOn": "2026-11-08",
       "status": "gaps"
+    },
+    {
+      "code": "AI-200",
+      "guideUrl": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ai-200",
+      "guideUpdatedOn": "2026-10-30",
+      "deckVersion": "2026-12-04",
+      "reviewedOn": "2026-12-04",
+      "status": "aligned",
+      "reviewEvidence": {
+        "objectivesEffectiveOn": null,
+        "objectiveState": "current",
+        "publishedDomainWeights": {
+          "Develop containerized solutions on Azure": "20–25%",
+          "Develop AI solutions by using Azure data management services": "25–30%",
+          "Connect to and consume Azure services": "20–25%",
+          "Secure, monitor, and troubleshoot Azure solutions": "20–25%"
+        },
+        "verifiedChangeLog": [
+          "The current guide publishes no objective-effective date, upcoming objective set, or change log; no historical changes are inferred."
+        ],
+        "deckCoverage": [
+          {
+            "domain": "Develop containerized solutions on Azure",
+            "cardCount": 23,
+            "topicTags": [
+              "ContainerImageVersioning",
+              "ACRTasks",
+              "ACRTaskTriggers",
+              "ACRMultiStepTasks",
+              "AppServiceEnvironmentVariables",
+              "AppServiceSecrets",
+              "AppServiceImagePull",
+              "AppServiceContainerPort",
+              "ContainerImageRetention",
+              "ACRTaskScheduling",
+              "ContainerAppsEnvironment",
+              "ContainerAppsRevisions",
+              "ContainerAppsTrafficSplitting",
+              "ContainerAppsRollback",
+              "KEDAQueueScaling",
+              "KEDAReplicaLimits",
+              "KEDAScaleToZero",
+              "AKSDeploymentManifest",
+              "AKSServiceManifest",
+              "AKSReadiness",
+              "AKSStartupTroubleshooting",
+              "ContainerAppsLogs",
+              "AKSConnectivity"
+            ]
+          },
+          {
+            "domain": "Develop AI solutions by using Azure data management services",
+            "cardCount": 29,
+            "topicTags": [
+              "CosmosSDKPointReads",
+              "CosmosSDKQueries",
+              "CosmosIndexingPolicy",
+              "CosmosCompositeIndexes",
+              "CosmosConsistency",
+              "CosmosReadRUs",
+              "CosmosVectorPolicy",
+              "CosmosVectorFiltering",
+              "CosmosChangeFeedLeases",
+              "CosmosChangeFeedProcessing",
+              "PostgreSQLSDKQueries",
+              "PostgreSQLVectorExtension",
+              "PostgreSQLVectorSchema",
+              "PostgreSQLSchemaIndexing",
+              "PostgreSQLCosineDistance",
+              "PostgreSQLVectorIndexMetric",
+              "PostgreSQLVectorRecall",
+              "PostgreSQLVectorQueryPlan",
+              "PostgreSQLRAGMetadata",
+              "PostgreSQLVectorMemory",
+              "PostgreSQLVectorStorage",
+              "PostgreSQLConnectionPooling",
+              "PostgreSQLPoolingSemantics",
+              "ManagedRedisCacheAside",
+              "ManagedRedisExpiration",
+              "ManagedRedisInvalidation",
+              "ManagedRedisVectorSchema",
+              "ManagedRedisVectorIndex",
+              "ManagedRedisVectorFiltering"
+            ]
+          },
+          {
+            "domain": "Connect to and consume Azure services",
+            "cardCount": 24,
+            "topicTags": [
+              "ServiceBusQueues",
+              "ServiceBusTopicsSubscriptions",
+              "ServiceBusSettlement",
+              "ServiceBusLockRenewal",
+              "ServiceBusDeadLetters",
+              "ServiceBusDLQReplay",
+              "ServiceBusIdempotency",
+              "ServiceBusSubscriptionFilters",
+              "ServiceBusSessions",
+              "EventGridSubjectFilters",
+              "EventGridAdvancedFilters",
+              "EventGridRetries",
+              "EventGridDeadLettering",
+              "EventGridCustomEvents",
+              "FunctionsHTTPTrigger",
+              "FunctionsBindings",
+              "FunctionsPythonModel",
+              "FunctionsTimerTrigger",
+              "FunctionsEventGridTrigger",
+              "FunctionsAppSettings",
+              "FunctionsDependencies",
+              "FunctionsHostConfiguration",
+              "FunctionsRetrySafety",
+              "FunctionsDeploymentConfiguration"
+            ]
+          },
+          {
+            "domain": "Secure, monitor, and troubleshoot Azure solutions",
+            "cardCount": 24,
+            "topicTags": [
+              "KeyVaultSecretRetrieval",
+              "KeyVaultAuthorization",
+              "KeyVaultSecretVersions",
+              "KeyVaultSecretRotation",
+              "KeyVaultRotationEvents",
+              "KeyVaultSecretHandling",
+              "AppConfigurationSettings",
+              "AppConfigurationLabels",
+              "AppConfigurationKeyVaultReferences",
+              "AppConfigurationRefresh",
+              "AppConfigurationSentinel",
+              "AppConfigurationAuthorization",
+              "OpenTelemetryContext",
+              "OpenTelemetryCustomSpans",
+              "OpenTelemetryResources",
+              "OpenTelemetryExport",
+              "OpenTelemetrySampling",
+              "OpenTelemetryExceptions",
+              "KQLTimeFiltering",
+              "KQLLatencyPercentiles",
+              "KQLFailureRanking",
+              "KQLTraceCorrelation",
+              "KQLDynamicProperties",
+              "KQLMetricsAggregation"
+            ]
+          }
+        ],
+        "evidenceGaps": []
+      }
+    },
+    {
+      "code": "AZ-305",
+      "guideUrl": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-305",
+      "guideUpdatedOn": "2026-10-30",
+      "deckVersion": "2026-03-23",
+      "reviewedOn": "2026-11-21",
+      "status": "gaps",
+      "reviewEvidence": {
+        "objectivesEffectiveOn": "2026-04-17",
+        "objectiveState": "current",
+        "publishedDomainWeights": {
+          "Identity governance, privacy, and monitoring": "25–30%",
+          "Design data storage solutions": "20–25%",
+          "Design business continuity solutions": "15–20%",
+          "Design infrastructure solutions": "30–35%"
+        },
+        "verifiedChangeLog": [
+          "The available official change log records only a minor audience-profile change for the 2026-04-17 transition.",
+          "The 2026-10-30 page date is displayed as the guide update date; it is not verified as an objective or weighting change.",
+          "No official historical diff or complete predecessor objective text was available."
+        ],
+        "objectiveAssessmentDocument": ".copilot-tracking/reviews/2026-11-21/az-305-study-guide-review.md",
+        "objectiveAssessmentCount": 47,
+        "deckCoverageNote": "Primary-domain counts total 69 of 99 cards (22, 20, 9, and 18 by domain); the remaining 30 cards have other primary-domain tags. Counts are based on each card's primary domain tag, not matches against every listed topic tag.",
+        "deckCoverage": [
+          {
+            "domain": "Identity governance, privacy, and monitoring",
+            "cardCount": 22,
+            "topicTags": [
+              "IdentityGovernance",
+              "IdentityManagement",
+              "Identity"
+            ]
+          },
+          {
+            "domain": "Design data storage solutions",
+            "cardCount": 20,
+            "topicTags": [
+              "DataStorage",
+              "DataIntegration",
+              "DataProtection",
+              "DatabaseScalability",
+              "DataImmutability"
+            ]
+          },
+          {
+            "domain": "Design business continuity solutions",
+            "cardCount": 9,
+            "topicTags": [
+              "BusinessContinuity"
+            ]
+          },
+          {
+            "domain": "Design infrastructure solutions",
+            "cardCount": 18,
+            "topicTags": [
+              "Infrastructure",
+              "InfrastructureAsCode"
+            ]
+          }
+        ],
+        "evidenceGaps": [
+          "The current objective-to-card assessment records partial coverage or explicit gaps for every published skill; the cards are practice evidence, not proof that every task nuance is tested.",
+          "No direct card was identified for authorizing access to on-premises resources or API integration architecture.",
+          "The 30 cards outside the four primary-domain counts have other primary-domain tags; counts do not represent every matching topic tag.",
+          "No deck cards were added, corrected, removed, or regenerated because there is no verified objective change to implement.",
+          "The 2026-10-30 official revision and its predecessor do not provide a verified objective-level diff; historical sentence-level objectives remain unavailable."
+        ]
+      }
+    },
+    {
+      "code": "DP-300",
+      "guideUrl": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-300",
+      "guideUpdatedOn": "2026-10-30",
+      "deckVersion": "2026-12-04",
+      "reviewedOn": "2026-12-04",
+      "status": "aligned",
+      "reviewEvidence": {
+        "objectivesEffectiveOn": "2026-10-27",
+        "objectiveState": "current",
+        "publishedDomainWeights": {
+          "Plan and implement data platform resources": "15–20%",
+          "Implement a secure environment": "20–25%",
+          "Monitor, configure, and optimize database resources": "20–25%",
+          "Configure and manage automation of tasks": "15–20%",
+          "Plan and configure a high availability and disaster recovery (HA/DR) environment": "20–25%"
+        },
+        "verifiedChangeLog": [
+          "The secure environment domain is unchanged.",
+          "Implement security for data at rest and data in transit is marked Minor."
+        ],
+        "deckCoverage": [
+          {
+            "domain": "Plan and implement data platform resources",
+            "cardCount": 22,
+            "topicTags": [
+              "Availability",
+              "AzureArc",
+              "DataCompression",
+              "DatabaseOffering",
+              "ElasticPools",
+              "FabricSQL",
+              "HybridDeployment",
+              "IaC",
+              "ManagedInstanceMigration",
+              "MigrationAssessment",
+              "MigrationTroubleshooting",
+              "OfflineMigration",
+              "OnlineMigration",
+              "Patching",
+              "ScalePerformance",
+              "Serverless",
+              "Sharding",
+              "TablePartitioning"
+            ]
+          },
+          {
+            "domain": "Implement a secure environment",
+            "cardCount": 24,
+            "topicTags": [
+              "AlwaysEncrypted",
+              "Auditing",
+              "Authentication",
+              "ChangeTracking",
+              "CustomerManagedKeys",
+              "DataClassification",
+              "DynamicMasking",
+              "EntraAuthentication",
+              "Firewall",
+              "GraphicalPermissions",
+              "LeastPrivilege",
+              "Ledger",
+              "ManagedIdentity",
+              "ObjectEncryption",
+              "PrivateLink",
+              "ServiceEndpoints",
+              "RowLevelSecurity",
+              "SecureEnclaves",
+              "SecurityPrincipals",
+              "TDE",
+              "TSQLAuthorization",
+              "TroubleshootAuthentication",
+              "TroubleshootAuthorization"
+            ]
+          },
+          {
+            "domain": "Monitor, configure, and optimize database resources",
+            "cardCount": 27,
+            "topicTags": [
+              "AutomaticPlanCorrection",
+              "AutomaticTuning",
+              "AzureMonitor",
+              "Blocking",
+              "DMVs",
+              "DatabaseScopedConfiguration",
+              "DatabaseWatcher",
+              "ExecutionPlans",
+              "ExtendedEvents",
+              "IndexMaintenance",
+              "Indexes",
+              "IntegrityChecks",
+              "IntelligentInsights",
+              "IntelligentQueryProcessing",
+              "PerformanceBaseline",
+              "QueryMonitoring",
+              "QueryStore",
+              "QueryTuning",
+              "ResourceGovernor",
+              "ResourceMetrics",
+              "ScaleResources",
+              "ServerConfiguration",
+              "Statistics"
+            ]
+          },
+          {
+            "domain": "Configure and manage automation of tasks",
+            "cardCount": 17,
+            "topicTags": [
+              "AgentAlerts",
+              "AgentSchedules",
+              "AgentSecurity",
+              "AgentTroubleshooting",
+              "AzureCLI",
+              "AzurePowerShell",
+              "DatabaseDeployment",
+              "DeploymentGovernance",
+              "DeploymentTroubleshooting",
+              "ElasticJobTargets",
+              "ElasticJobTroubleshooting",
+              "ElasticJobs",
+              "ResourceDeployment",
+              "TaskAlerts"
+            ]
+          },
+          {
+            "domain": "Plan and configure a high availability and disaster recovery (HA/DR) environment",
+            "cardCount": 23,
+            "topicTags": [
+              "ActiveGeoReplication",
+              "AutomaticFailover",
+              "AvailabilityGroups",
+              "BackupRedundancy",
+              "BackupRestore",
+              "BackupToURL",
+              "DRTesting",
+              "DeletedDatabaseRestore",
+              "FCI",
+              "FailoverGroups",
+              "ForcedFailover",
+              "HybridHADR",
+              "LogShipping",
+              "LongTermRetention",
+              "ManagedInstanceFailover",
+              "NativeBackup",
+              "PointInTimeRestore",
+              "RPOandRTO",
+              "RestoreFromURL",
+              "TroubleshootHADR"
+            ]
+          }
+        ],
+        "evidenceGaps": []
+      }
+    },
+    {
+      "code": "DP-900",
+      "guideUrl": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-900",
+      "guideUpdatedOn": "2026-11-13",
+      "deckVersion": "2026-12-04",
+      "reviewedOn": "2026-12-04",
+      "status": "aligned",
+      "reviewEvidence": {
+        "objectivesEffectiveOn": "2026-07-21",
+        "objectiveState": "current",
+        "publishedDomainWeights": {
+          "Describe core data concepts": "25–30%",
+          "Identify considerations for relational data on Azure": "20–25%",
+          "Describe considerations for working with non-relational data on Azure": "15–20%",
+          "Describe an analytics workload on Azure": "25–30%"
+        },
+        "verifiedChangeLog": [
+          "Describe ways to represent data is marked Minor.",
+          "Describe the capabilities of Azure storage is marked Minor.",
+          "Describe considerations for real-time data analytics is marked Minor."
+        ],
+        "deckCoverage": [
+          {
+            "domain": "CoreData",
+            "cardCount": 29,
+            "topicTags": [
+              "AnalyticalWorkloads",
+              "AzureDataStores",
+              "DataRoles",
+              "DataStores",
+              "FileFormats",
+              "SemiStructuredData",
+              "StructuredData",
+              "TransactionalWorkloads",
+              "UnstructuredData"
+            ]
+          },
+          {
+            "domain": "Relational",
+            "cardCount": 24,
+            "topicTags": [
+              "AzureSQL",
+              "DatabaseObjects",
+              "Normalization",
+              "OpenSourceServices",
+              "RelationalConcepts",
+              "SQLStatements"
+            ]
+          },
+          {
+            "domain": "NonRelational",
+            "cardCount": 18,
+            "topicTags": [
+              "AzureFiles",
+              "BlobStorage",
+              "CosmosAPIs",
+              "CosmosDB",
+              "TableStorage"
+            ]
+          },
+          {
+            "domain": "Analytics",
+            "cardCount": 29,
+            "topicTags": [
+              "AnalyticalStores",
+              "AnalyticsServices",
+              "BatchAndStreaming",
+              "DataIngestion",
+              "DataModels",
+              "DataProcessing",
+              "PowerBI",
+              "RealTimeServices",
+              "Visualizations"
+            ]
+          }
+        ],
+        "evidenceGaps": []
+      }
     }
   ]
 }

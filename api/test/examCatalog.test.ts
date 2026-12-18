@@ -42,4 +42,12 @@ describe('API runtime exam catalog', () => {
     expect(catalog.find(first.code)).toEqual(first)
     expect(catalog.requestableExams().every(({ code }) => !catalog.isSupported(code))).toBe(true)
   })
+
+  it('keeps AI-200 in the catalog but no longer accepts requests for its supported deck', async () => {
+    const catalog = await loadExamCatalog(resolve(process.cwd(), '..', 'catalog'))
+
+    expect(catalog.find('AI-200')?.title).toBe('Azure AI Cloud Developer Associate')
+    expect(catalog.isSupported('AI-200')).toBe(true)
+    expect(catalog.requestableExams().some(({ code }) => code === 'AI-200')).toBe(false)
+  })
 })
