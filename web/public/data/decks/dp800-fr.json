@@ -3073,7 +3073,7 @@
       ],
       "correctOption": "C",
       "correctLabel": "Appliquer le masquage dynamique des données et accorder le UNMASK de manière sélective",
-      "rationaleHtml": "Le masquage dynamique des données contrôle la présentation pour les utilisateurs sans MASQUE.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/sql/relational-databases/security/dynamic-data-masking\">Microsoft Learn</a>",
+      "rationaleHtml": "Le masquage dynamique des données contrôle la présentation pour les utilisateurs ne disposant pas de l’autorisation UNMASK.<br><br>Référence : <a href=\"https://learn.microsoft.com/en-us/sql/relational-databases/security/dynamic-data-masking\">Microsoft Learn</a>",
       "extraHtml": "Ne comptez pas uniquement sur le masquage pour isoler les valeurs sensibles des utilisateurs pouvant exécuter des requêtes arbitraires."
     },
     {
