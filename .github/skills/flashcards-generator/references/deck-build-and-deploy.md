@@ -33,11 +33,28 @@ Add the slug to `titleMap` in `web/scripts/buildFlashcardData.mjs` (for example 
 
 ## 7. French deck (required for deploy)
 
+From the repository root, install the [translation tool dependencies](../../../../tools/README.md#translate-decksmjs) and run:
+
 ```bash
+npm ci
 node tools/translate-decks.mjs --deck {slug}
 ```
 
-This needs `AZURE_TRANSLATOR_KEY` and `AZURE_TRANSLATOR_REGION` (environment variables, or `--key` and `--region`). It writes `web/public/data/decks/{slug}-fr.json`. Add `--force` to re-translate an updated deck. The Pages deploy runs `npm run validate:data`, which fails if the French deck is missing. CI does not generate or commit it for you, so commit it with the change. If you can't get translator credentials, stop and tell the user: the deck isn't deploy-ready.
+This needs `AZURE_TRANSLATOR_KEY` and `AZURE_TRANSLATOR_REGION` (environment variables, or `--key` and `--region`). It writes `web/public/data/decks/{slug}-fr.json`. The Pages deploy runs `npm run validate:data`, which fails if the French deck is missing. CI does not generate or commit it for you, so commit it with the change. If you can't get translator credentials, stop and tell the user: the deck isn't deploy-ready.
+
+The script keeps technical literals verbatim (all-caps SQL keywords such as `READ UNCOMMITTED`, function names such as `VECTORPROPERTY`, identifiers with underscores or inner capitals such as `DeployReport`, and common type names such as `varbinary`), copies each `correctLabel` from its translated option, and refuses to write a deck that loses a literal or mismatches an answer. Check a committed deck without credentials:
+
+```bash
+node tools/translate-decks.mjs --check --deck {slug}
+```
+
+Machine translation still mistranslates meaning, so review every new or changed French card before committing. Compare each card with its English source, and fix the French JSON by hand:
+
+- Lowercase identifiers that are also English words aren't protected automatically: keep `inserted`, `deleted`, `Publish`, `Extract` and similar names literal.
+- Use standard French technical terms: embedding (not "intégration" or "insertion"), least privilege → "moindre privilège", recall → "rappel", nearest neighbors → "plus proches voisins", HTTP response body → "corps de réponse", serverless → "sans serveur", commit a transaction → "valider", managed identity → "identité managée".
+- Check that negations, constraints and requirements keep their meaning, and that exactly one option is still correct.
+
+Don't re-run with `--force` after the French deck has been reviewed: it overwrites every hand correction. Only use `--force` for a deck whose English cards were mostly rewritten, and then review the whole French deck again.
 
 ## 8. Supported exam codes and API data
 
@@ -78,4 +95,4 @@ cd .. && node tools/validate-exam-data.mjs
 cd web && npm ci && npm run validate:data && npm test && npm run lint
 ```
 
-English structural validation alone doesn't make the deck deploy-ready: French parity, catalog consistency and the study-guide snapshot checks must pass too.
+English structural validation alone doesn't make the deck deploy-ready: French parity, catalog consistency and the study-guide snapshot checks must pass too. `validate:data` checks French structure only, so also run `node tools/translate-decks.mjs --check --deck {slug}` and complete the bilingual review in step 7.

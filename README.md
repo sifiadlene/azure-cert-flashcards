@@ -187,9 +187,10 @@ Saved progress is device-local and does not sync across browsers or machines.
 The website ships with an EN/FR language toggle. To generate French card content:
 
 1. Create an [Azure AI Translator](https://portal.azure.com) resource
-2. Run the translation script from the repository root:
+2. Install the translation tool's dependencies and run it from the repository root:
 
 ```bash
+npm ci
 AZURE_TRANSLATOR_KEY=<key> AZURE_TRANSLATOR_REGION=<region> node tools/translate-decks.mjs
 ```
 

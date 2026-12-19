@@ -1,0 +1,7 @@
+{
+  "name": "certification_flashcards_generator",
+  "private": true,
+  "dependencies": {
+    "entities": "^7.0.1"
+  }
+}

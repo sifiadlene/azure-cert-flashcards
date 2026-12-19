@@ -350,6 +350,7 @@ Translates all English JSON deck files to French using the [Azure AI Translator]
 ### Prerequisites
 
 - **Node.js 20+**
+- Run `npm ci` from the repository root before running the translator or `--check`.
 - An **Azure AI Translator** resource (free tier F0 supports 2 million characters/month)
 
 ### Azure Setup
@@ -378,8 +379,11 @@ node tools/translate-decks.mjs --key your_key --region eastus
 # Translate only a single deck
 node tools/translate-decks.mjs --key your_key --region eastus --deck ai900
 
-# Re-translate existing files (overwrite)
+# Re-translate existing files (overwrite, including hand-reviewed corrections)
 node tools/translate-decks.mjs --key your_key --region eastus --force
+
+# Check committed French decks for lost technical literals and mismatched answers (no credentials)
+node tools/translate-decks.mjs --check --deck ai900
 ```
 
 ### Output
@@ -401,11 +405,13 @@ The French JSON files have the same schema as the English originals. All transla
 |-------|------|-----------|
 | `exam.title` | plain text | ✅ |
 | `promptHtml` | HTML | ✅ (tags preserved) |
-| `options[].label` | plain text | ✅ |
-| `correctLabel` | plain text | ✅ |
+| `options[].label` | plain text, sent as escaped HTML and decoded once on return | ✅ |
+| `correctLabel` | plain text | copied from the translated option keyed by `correctOption` |
 | `rationaleHtml` | HTML | ✅ (tags preserved) |
 | `extraHtml` | HTML | ✅ (tags preserved) |
 | `id`, `domain`, `topic`, `tags`, `correctOption` | identifiers | ❌ (kept as-is) |
+
+Technical literals (including ordered SQL phrases such as `ORDER BY` and `IS NOT NULL`, identifiers such as `IPAddress`, and common SQL type names) are wrapped in `<span class="notranslate">` so the translator keeps them verbatim (see `tools/translation-literals.mjs`). Prose emphasis such as “does NOT support” can still be translated. The script refuses to write a deck that loses a literal or whose `correctLabel` doesn't match its option. It doesn't check meaning, so review every new or changed French card before committing.
 
 ### Cost Estimate
 

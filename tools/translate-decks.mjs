@@ -14,6 +14,7 @@
  *   --region  Azure resource region, e.g. eastus (overrides AZURE_TRANSLATOR_REGION env var)
  *   --force   Overwrite existing French deck files (default: skip already translated decks)
  *   --deck    Only translate the specified exam slug (e.g. --deck ai900)
+ *   --check   Check committed French decks for lost technical literals and mismatched answers (no credentials needed)
  *
  * See tools/README.md for full setup instructions and cost estimates.
  */
@@ -22,6 +23,13 @@ import { existsSync } from 'node:fs'
 import { readdir, readFile, writeFile } from 'node:fs/promises'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
+import {
+  checkTranslatedDeck,
+  escapeHtml,
+  protectLiterals,
+  restoreLiterals,
+  unescapeHtml,
+} from './translation-literals.mjs'
 
 const scriptDirectory = path.dirname(fileURLToPath(import.meta.url))
 const repositoryDirectory = path.resolve(scriptDirectory, '..')
@@ -51,6 +59,7 @@ function parseArgs() {
     key: process.env.AZURE_TRANSLATOR_KEY ?? '',
     region: process.env.AZURE_TRANSLATOR_REGION ?? '',
     force: false,
+    check: false,
     deckFilter: '',
   }
 
@@ -61,6 +70,8 @@ function parseArgs() {
       result.region = args[++i]
     } else if (args[i] === '--force') {
       result.force = true
+    } else if (args[i] === '--check') {
+      result.check = true
     } else if (args[i] === '--deck' && args[i + 1]) {
       result.deckFilter = args[++i]
     }
@@ -164,13 +175,13 @@ async function translateInBatches(texts, key, region, textType) {
 /**
  * Translates a single deck file and writes the French version.
  *
- * Translation layout (per question, flat arrays):
- *   plainTexts: [correctLabel, optA.label, optB.label, optC.label, ...]
- *   htmlTexts:  [promptHtml, rationaleHtml, extraHtml, ...]
- *
- * This predictable layout allows index-based reconstruction without extra tracking.
+ * Every field is sent as HTML so technical literals can be wrapped in
+ * `<span class="notranslate">`. Option labels are escaped first and unescaped after.
+ * correctLabel is not translated on its own: it is copied from the translated option
+ * keyed by correctOption, so the answer always matches an option.
+ * The deck is not written if any literal is lost or a label does not match.
  */
-async function translateDeck(deckPath, outputPath, key, region, force) {
+export async function translateDeck(deckPath, outputPath, key, region, force) {
   if (!force && existsSync(outputPath)) {
     console.log('  Skipped (already exists — use --force to overwrite)')
     return
@@ -179,54 +190,47 @@ async function translateDeck(deckPath, outputPath, key, region, force) {
   const source = JSON.parse(await readFile(deckPath, 'utf8'))
   const { exam, questions } = source
 
-  // Collect plain-text and HTML fields in a consistent per-question order.
-  // Plain: correctLabel, then one label per option (always 3).
-  // HTML:  promptHtml, rationaleHtml, extraHtml.
-  const PLAIN_PER_Q = 4 // correctLabel + 3 option labels
-  const HTML_PER_Q = 3 // promptHtml + rationaleHtml + extraHtml
-
-  const plainTexts = []
+  // Per-question layout: promptHtml, rationaleHtml, extraHtml, then one label per option.
   const htmlTexts = []
+  const offsets = []
 
   for (const question of questions) {
-    plainTexts.push(question.correctLabel)
-    for (const option of question.options) {
-      plainTexts.push(option.label)
-    }
+    offsets.push(htmlTexts.length)
     htmlTexts.push(question.promptHtml)
     htmlTexts.push(question.rationaleHtml ?? '')
     htmlTexts.push(question.extraHtml ?? '')
+    for (const option of question.options) {
+      htmlTexts.push(escapeHtml(option.label))
+    }
   }
 
-  const totalChars = [...plainTexts, ...htmlTexts].reduce((sum, t) => sum + t.length, 0)
+  const totalChars = htmlTexts.reduce((sum, t) => sum + t.length, 0)
   console.log(
-    `  ${questions.length} questions | ${plainTexts.length} plain + ${htmlTexts.length} HTML texts | ~${Math.round(totalChars / 1000)}k chars`,
+    `  ${questions.length} questions | ${htmlTexts.length} texts | ~${Math.round(totalChars / 1000)}k chars`,
   )
 
-  console.log(`  Translating plain text fields...`)
-  const translatedPlain = await translateInBatches(plainTexts, key, region, 'plain')
-
-  console.log(`  Translating HTML fields...`)
-  const translatedHtml = await translateInBatches(htmlTexts, key, region, 'html')
+  console.log(`  Translating fields...`)
+  const translatedHtml = (
+    await translateInBatches(htmlTexts.map(protectLiterals), key, region, 'html')
+  ).map(restoreLiterals)
 
   console.log(`  Translating exam title...`)
   const [translatedTitle] = await translateInBatches([exam.title], key, region, 'plain')
 
-  // Reconstruct questions using the same per-question slot layout.
   const translatedQuestions = questions.map((question, qi) => {
-    const pb = qi * PLAIN_PER_Q
-    const hb = qi * HTML_PER_Q
+    const base = offsets[qi]
+    const options = question.options.map((option, oi) => ({
+      ...option,
+      label: unescapeHtml(translatedHtml[base + 3 + oi]),
+    }))
 
     return {
       ...question,
-      correctLabel: translatedPlain[pb],
-      options: question.options.map((option, oi) => ({
-        ...option,
-        label: translatedPlain[pb + 1 + oi],
-      })),
-      promptHtml: translatedHtml[hb],
-      rationaleHtml: translatedHtml[hb + 1],
-      extraHtml: translatedHtml[hb + 2],
+      correctLabel: options.find(({ key: optionKey }) => optionKey === question.correctOption)?.label,
+      options,
+      promptHtml: translatedHtml[base],
+      rationaleHtml: translatedHtml[base + 1],
+      extraHtml: translatedHtml[base + 2],
     }
   })
 
@@ -235,8 +239,37 @@ async function translateDeck(deckPath, outputPath, key, region, force) {
     questions: translatedQuestions,
   }
 
+  const issues = checkTranslatedDeck(source, output)
+  if (issues.length > 0) {
+    throw new Error(`Translation check failed; ${path.basename(outputPath)} was not written:\n    ${issues.join('\n    ')}`)
+  }
+
   await writeFile(outputPath, JSON.stringify(output, null, 2), 'utf8')
   console.log(`  Written → ${path.basename(outputPath)}`)
+}
+
+/** Checks committed English/French deck pairs without calling the translator. */
+async function checkDecks(selectedDecks) {
+  let failed = false
+  for (const filename of selectedDecks) {
+    const slug = filename.replace('.json', '')
+    const frenchPath = path.join(decksDirectory, `${slug}-fr.json`)
+    if (!existsSync(frenchPath)) {
+      console.error(`[${slug}] missing ${slug}-fr.json`)
+      failed = true
+      continue
+    }
+    const issues = checkTranslatedDeck(
+      JSON.parse(await readFile(path.join(decksDirectory, filename), 'utf8')),
+      JSON.parse(await readFile(frenchPath, 'utf8')),
+    )
+    console.log(`[${slug}] ${issues.length === 0 ? 'OK' : `${issues.length} issue(s)`}`)
+    issues.forEach((issue) => console.log(`  ${issue}`))
+    failed ||= issues.length > 0
+  }
+  if (failed) {
+    process.exitCode = 1
+  }
 }
 
 // ─── Main ───────────────────────────────────────────────────────────────────
@@ -244,7 +277,7 @@ async function translateDeck(deckPath, outputPath, key, region, force) {
 async function main() {
   const args = parseArgs()
 
-  if (!args.key || !args.region) {
+  if (!args.check && (!args.key || !args.region)) {
     console.error('Error: Azure Translator credentials are required.\n')
     console.error('Provide them via environment variables:')
     console.error('  AZURE_TRANSLATOR_KEY=<key> AZURE_TRANSLATOR_REGION=<region> node tools/translate-decks.mjs\n')
@@ -270,6 +303,11 @@ async function main() {
       : 'No English deck JSON files found in ' + decksDirectory
     console.error(msg)
     process.exitCode = 1
+    return
+  }
+
+  if (args.check) {
+    await checkDecks(selectedDecks)
     return
   }
 
@@ -303,7 +341,9 @@ async function main() {
   }
 }
 
-main().catch((error) => {
-  console.error(error instanceof Error ? error.message : String(error))
-  process.exitCode = 1
-})
+if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
+  main().catch((error) => {
+    console.error(error instanceof Error ? error.message : String(error))
+    process.exitCode = 1
+  })
+}
