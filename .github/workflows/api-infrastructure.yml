@@ -36,6 +36,9 @@ jobs:
       - name: Test exam date report offline
         run: node --test tools/exam-date-report.test.mjs
 
+      - name: Install repository tool dependencies
+        run: npm ci
+
       - name: Test flashcard quality checker, skill references and monitoring issues
         run: node --test tools/validate-flashcard-quality.test.mjs tools/skill-references.test.mjs tools/exam-report-issues.test.mjs tools/translate-decks.test.mjs
 

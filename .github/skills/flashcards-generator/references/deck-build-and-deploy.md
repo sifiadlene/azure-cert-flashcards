@@ -33,7 +33,10 @@ Add the slug to `titleMap` in `web/scripts/buildFlashcardData.mjs` (for example 
 
 ## 7. French deck (required for deploy)
 
+From the repository root, install the [translation tool dependencies](../../../../tools/README.md#translate-decksmjs) and run:
+
 ```bash
+npm ci
 node tools/translate-decks.mjs --deck {slug}
 ```
 

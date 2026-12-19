@@ -113,6 +113,7 @@ jobs:
             echo "AZURE_TRANSLATOR_KEY secret not set; skipping French translation."
             exit 0
           fi
+          npm ci
           node tools/translate-decks.mjs
 
       - name: Configure runtime API endpoint
