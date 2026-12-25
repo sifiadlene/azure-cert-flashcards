@@ -1,7 +1,7 @@
 ---
 title: Azure and GitHub Certification Flashcards
 description: Anki-compatible and browser-based practice decks for Azure and GitHub certification exams
-ms.date: 2026-11-20
+ms.date: 2026-12-25
 ---
 
 ## Overview
@@ -27,7 +27,10 @@ All source decks live in [flashcards](flashcards):
 - AZ-500: Microsoft Azure Security Technologies
 - AZ-700: Designing and Implementing Microsoft Azure Networking Solutions
 - AZ-900: Microsoft Azure Fundamentals
+- DP-300: Administering Microsoft Azure SQL Solutions
 - DP-700: Implementing Data Engineering Solutions Using Microsoft Fabric
+- DP-800: Developing AI-Enabled Database Solutions
+- DP-900: Microsoft Azure Data Fundamentals
 - GH-300: GitHub Copilot
 - GH-900: GitHub Foundations
 
@@ -40,6 +43,7 @@ effective dates.
 - Browser practice website with exam selection
 - Practice mode with immediate answer reveal
 - Timed quiz mode with end-of-session scoring
+- Multiplayer challenges
 - Domain and topic filtering
 - Missed-question review stored locally in the browser
 - Requests for Microsoft Learn practice-assessment exams that do not yet have a deck
@@ -283,5 +287,4 @@ This project is provided as-is for educational purposes.
 ## Disclaimer
 
 These flashcards are study aids and should be used alongside official Microsoft certification materials. They are not affiliated with or endorsed by Microsoft Corporation or GitHub.
-
 
