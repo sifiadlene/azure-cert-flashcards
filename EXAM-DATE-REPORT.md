@@ -1,6 +1,6 @@
 # Exam date report
 
-Official English study guides checked at **2026-12-21T18:42:48.161Z**. Covers **19 exams** with local flashcard decks.
+Official English study guides checked at **2026-12-28T19:52:07.712Z**. Covers **19 exams** with local flashcard decks.
 
 | Exam / official study guide | Latest generation date / source CSV | Guide last updated | Published objective-effective date(s) | Notes |
 | --- | --- | --- | --- | --- |
