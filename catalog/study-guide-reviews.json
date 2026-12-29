@@ -4,23 +4,26 @@
     {
       "code": "AB-100",
       "guideUrl": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-100",
-      "guideUpdatedOn": "2026-10-21",
-      "deckVersion": "2026-04-02",
-      "reviewedOn": "2026-11-16",
+      "guideUpdatedOn": "2026-12-11",
+      "deckVersion": "2026-12-29",
+      "reviewedOn": "2026-12-29",
       "status": "gaps",
       "reviewEvidence": {
-        "objectivesEffectiveOn": "2026-11-16",
-        "objectiveState": "current",
+        "objectivesEffectiveOn": "2027-01-11",
+        "objectiveState": "upcoming",
         "publishedDomainWeights": {
           "Planning": "35–40%",
           "Design": "30–35%",
           "Deploy": "20–25%"
         },
         "verifiedChangeLog": [
-          "Planning weighting increased; the overall AI strategy skill group is marked Minor.",
-          "Design weighting increased; the AI and agents skill group is marked Minor.",
-          "Deploy weighting decreased; the ALM skill group is marked Minor."
+          "Microsoft's change log for January 11, 2027 marks the audience profile and the Plan and Design functional groups as No change.",
+          "It marks four skill groups Minor: Design overall AI strategy for business solutions; Design AI and agents for business solutions; Design extensibility of AI solutions; and Orchestrate configuration for prebuilt agents and apps.",
+          "The change log has no Deploy rows and does not state the exact objective edits or any domain-weight change."
         ],
+        "objectiveAssessmentDocument": ".copilot-tracking/reviews/2026-12-29/ab-100-study-guide-review.md",
+        "objectiveAssessmentCount": 74,
+        "deckCoverageNote": "Counts use each card's primary domain tag (AB-100 <Domain> <Topic>) and total all 77 cards: 22 Planning (28.6%), 21 Design (27.3%), and 34 Deploy (44.2%). They were computed from flashcards/ab100_flashcards_2026-04-02.csv because the 2026-12-29 deck changes only answer-option order and option wording.",
         "deckCoverage": [
           {
             "domain": "Planning",
@@ -119,9 +122,14 @@
           }
         ],
         "evidenceGaps": [
-          "The retrieved official English source does not establish the previous numeric domain ranges or provide the complete pre-change objective text, so numeric deltas and exact task-level edits are unverified.",
-          "The official change log marks three skill groups Minor but does not expose their full before-and-after wording. Deck topic tags document candidate coverage, not confirmed card-level alignment to those edits.",
-          "The existing deck is retained; no regeneration or replacement was authorized."
+          "The live guide shows only the upcoming January 11, 2027 objectives. The objectives in force before that date are not published on the page, and no archive capture exists between 2026-10-04 and 2026-12-13. A crosswalk against the current objectives was therefore not possible, and the previously recorded 2026-11-16 effective date and change-log notes were not re-verified.",
+          "The change log marks four skill groups Minor without before-and-after wording. The 2026-10-04 archive capture (skills as of October 14, 2026) differs from the January 11, 2027 text in five objective bullets and in all three domain weights. An intermediate revision was not captured, so these differences cannot be attributed to the January 11 transition.",
+          "Eight of the 74 upcoming objectives have no direct card: defining solution rules and constraints for Copilot Studio, Microsoft Foundry, and Foundry Tools; prompt and response agents; prompt actions in Copilot Studio; proposing Microsoft 365 agents; Power Platform AI features, including AI hub; finance and operations agent chats with additional knowledge sources; knowledge sources for Dynamics 365 Finance or Supply Chain Management in-app help; and ALM for Microsoft Foundry Agents Service.",
+          "The other 66 upcoming objectives are only partially covered. The cards are practice evidence, not proof that every task nuance is tested.",
+          "The domain split does not match the January 11, 2027 weights. Planning (28.6%) and Design (27.3%) are under-covered, and Deploy (44.2%) is over-represented against ranges of 35–40%, 30–35%, and 20–25%.",
+          "The card prompts use product names that predate the upcoming wording: Microsoft 365 Copilot in cards 4, 16, 36, and 43 (card 43 says Microsoft 365 Copilot for Service) and Azure AI Foundry in cards 22, 35, and 54. No card covers configuring the Sales agent in Microsoft Copilot.",
+          "The deck was not regenerated for the January 11, 2027 objectives. Deck version 2026-12-29 only reorders answer options and edits distractor and option wording under issue #62. Prompts, tags, Back explanations, and Extra are unchanged.",
+          "Card counts and row references come from the 2026-04-02 CSV. The 2026-12-29 CSV was not present in the reviewed checkout, so it was not checked that row order, prompts, and tags are unchanged."
         ]
       }
     },
@@ -129,9 +137,145 @@
       "code": "AI-103",
       "guideUrl": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ai-103",
       "guideUpdatedOn": "2026-10-31",
-      "deckVersion": "2026-08-29",
-      "reviewedOn": "2026-11-08",
-      "status": "gaps"
+      "deckVersion": "2026-12-29",
+      "reviewedOn": "2026-12-29",
+      "status": "gaps",
+      "reviewEvidence": {
+        "objectivesEffectiveOn": "2026-04-16",
+        "objectiveState": "current",
+        "publishedDomainWeights": {
+          "Plan and manage an Azure AI solution": "25–30%",
+          "Implement generative AI and agentic solutions": "30–35%",
+          "Implement computer vision solutions": "10–15%",
+          "Implement text analysis solutions": "10–15%",
+          "Implement information extraction solutions": "10–15%"
+        },
+        "verifiedChangeLog": [
+          "The official guide publishes no change log and displays one objective set, Skills measured as of April 16, 2026. Its boilerplate mentions two versions, but no second or upcoming set is shown.",
+          "The Skills measured text (markup removed, whitespace normalized) is identical in the live page and in Internet Archive captures from 2026-10-02, 2026-11-15, 2026-12-08 and 2026-12-13. No objective or weighting change is verified.",
+          "The 2026-10-31 date is the page's displayed Last updated on date. The later updated_at metadata (2026-11-30T22:40:00Z) is not treated as an objective change."
+        ],
+        "objectiveAssessmentDocument": ".copilot-tracking/reviews/2026-12-29/ai-103-study-guide-review.md",
+        "objectiveAssessmentCount": 64,
+        "deckCoverageNote": "Primary-domain counts total all 100 cards (28, 33, 13, 13 and 13 by domain), based on each card's primary domain tag (PlanManage, GenerativeAI, ComputerVision, TextAnalysis, InformationExtraction). They were computed from the 2026-08-29 CSV because deck version 2026-12-29 changes only answer-option order and option wording.",
+        "deckCoverage": [
+          {
+            "domain": "Plan and manage an Azure AI solution",
+            "cardCount": 28,
+            "topicTags": [
+              "ModelSelection",
+              "ServiceSelection",
+              "Retrieval",
+              "Memory",
+              "ToolIntegration",
+              "FoundrySetup",
+              "Deployment",
+              "CICD",
+              "Quotas",
+              "CostManagement",
+              "Monitoring",
+              "SearchHealth",
+              "Security",
+              "ResponsibleAI",
+              "Auditing",
+              "Oversight",
+              "ToolControls",
+              "Scaling",
+              "Evaluation"
+            ]
+          },
+          {
+            "domain": "Implement generative AI and agentic solutions",
+            "cardCount": 33,
+            "topicTags": [
+              "SDKIntegration",
+              "RAG",
+              "Workflows",
+              "StructuredOutput",
+              "Evaluation",
+              "AppConfiguration",
+              "FunctionCalling",
+              "ConversationMemory",
+              "ToolIntegration",
+              "Safeguards",
+              "MultiAgent",
+              "ApprovalFlows",
+              "Observability",
+              "ErrorAnalysis",
+              "ModelParameters",
+              "PromptEngineering",
+              "Reflection",
+              "Tracing",
+              "TokenAnalytics",
+              "ModelOrchestration",
+              "HybridOrchestration",
+              "ErrorHandling",
+              "Grounding",
+              "Embeddings",
+              "RAGSecurity"
+            ]
+          },
+          {
+            "domain": "Implement computer vision solutions",
+            "cardCount": 13,
+            "topicTags": [
+              "ImageGeneration",
+              "ImageEditing",
+              "VideoGeneration",
+              "VideoEditing",
+              "Accessibility",
+              "VisualUnderstanding",
+              "ContentUnderstanding",
+              "ObjectDetection",
+              "VideoAnalysis",
+              "MultimodalSafety"
+            ]
+          },
+          {
+            "domain": "Implement text analysis solutions",
+            "cardCount": 13,
+            "topicTags": [
+              "StructuredExtraction",
+              "Sentiment",
+              "SensitiveContent",
+              "Translation",
+              "DomainCustomization",
+              "Speech",
+              "CustomSpeech",
+              "AudioReasoning",
+              "SpeechTranslation",
+              "Safety",
+              "TopicExtraction"
+            ]
+          },
+          {
+            "domain": "Implement information extraction solutions",
+            "cardCount": 13,
+            "topicTags": [
+              "Ingestion",
+              "Search",
+              "SemanticSearch",
+              "OCR",
+              "Enrichment",
+              "AgentGrounding",
+              "DocumentProcessing",
+              "FieldExtraction",
+              "ContentUnderstanding",
+              "AnalyzerOutputs",
+              "Grounding"
+            ]
+          }
+        ],
+        "evidenceGaps": [
+          "No card directly tests classifying unsafe or disallowed visual content, or enforcing visual policy rules such as watermarks, prohibited symbols, brand usage and inappropriate-content detection. Card 74 covers only indirect prompt injection in image text.",
+          "Plan-and-manage coverage is partial: no card tests model drift or safety-event monitoring, explanation tooling, or overall Azure infrastructure design for AI apps; role policies appear only alongside managed identity in card 17.",
+          "Computer-vision coverage is partial: image generation from reference media, captions for multiple images, prompt-driven image edits and choosing platform generation or editing controls are not explicitly tested.",
+          "Several other objectives are only partly represented: code models, chain-of-thought evaluations, safety signals in observability, tone detection, LLM-powered translation flows, agent roles and goals, connectors, and image or layout enrichment skills.",
+          "No cards were added, corrected or removed for deck version 2026-12-29. Only answer options were reordered and option wording rebalanced under issue #62, so the coverage gaps from the 2026-11-08 review remain open.",
+          "Card counts and row references were computed from flashcards/ai103_flashcards_2026-08-29.csv. The 2026-12-29 CSV was not present in the reviewed checkout, so unchanged prompts, tags, row order and correct answers were not independently verified.",
+          "Microsoft publishes no historical diff for this guide. Matching Internet Archive captures cannot rule out edits between captures."
+        ]
+      }
     },
     {
       "code": "AI-200",

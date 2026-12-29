@@ -3,9 +3,9 @@
     "slug": "ab100",
     "code": "AB-100",
     "title": "AB-100",
-    "sourceFile": "ab100_flashcards_2026-04-02.csv",
-    "deckVersion": "2026-04-02",
-    "updatedOn": "2026-04-02",
+    "sourceFile": "ab100_flashcards_2026-12-29.csv",
+    "deckVersion": "2026-12-29",
+    "updatedOn": "2026-12-29",
     "questionCount": 77,
     "domains": [
       "Deploy",
@@ -93,7 +93,7 @@
   },
   "questions": [
     {
-      "id": "ab100-e1e9009f62db",
+      "id": "ab100-83fec88d775e",
       "examSlug": "ab100",
       "domain": "Planning",
       "topic": "AgentStrategy",
@@ -106,7 +106,7 @@
       "options": [
         {
           "key": "A",
-          "label": "Agent autonome unique gérant les trois tâches"
+          "label": "Agent autonome unique avec un modèle génératif gérant les trois charges de travail"
         },
         {
           "key": "B",
@@ -114,7 +114,7 @@
         },
         {
           "key": "C",
-          "label": "Agent prompt et réponse avec changement manuel de tâche"
+          "label": "Agent de type prompt et réponse où les utilisateurs passent manuellement d’un sujet de tâche à l’autre"
         }
       ],
       "correctOption": "B",
@@ -123,7 +123,7 @@
       "extraHtml": "L’orchestration multi-agents permet à des agents spécialisés (extraction de documents, vision par ordinateur, analytique) de collaborer sur des flux de travail complexes avec une optimisation spécifique à chaque domaine. Les agents individuels manquent de spécialisation pour différents types de données. Les agents prompt/réponse nécessitent une orchestration manuelle, inadaptée à l’automatisation.<br><br>Référence : <a href=\"https://learn.microsoft.com/microsoft-copilot-studio/fundamentals-agents\">Orchestration multi-agents</a>"
     },
     {
-      "id": "ab100-5e949d69a872",
+      "id": "ab100-e7724759e98b",
       "examSlug": "ab100",
       "domain": "Planning",
       "topic": "DataPreparation",
@@ -136,24 +136,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Utilisez les données brutes directement avec le nettoyage des données des agents"
-        },
-        {
-          "key": "B",
           "label": "Implémentez le nettoyage, la validation et la standardisation des canalisations ETL avant la mise à la terre"
         },
         {
+          "key": "B",
+          "label": "Ancrez l’agent sur les données brutes et laissez les réponses génératives réconcilier les incohérences à l’exécution"
+        },
+        {
           "key": "C",
-          "label": "Examen manuel de tous les disques de 50 To"
+          "label": "Affectez des responsables des données pour examiner et corriger manuellement les 50 To d’enregistrements"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "A",
       "correctLabel": "Implémentez le nettoyage, la validation et la standardisation des canalisations ETL avant la mise à la terre",
       "rationaleHtml": "",
       "extraHtml": "Les pipelines ETL nettoient, valident, standardisent et enrichissent systématiquement les données, garantissant une mise à la terre des agents de haute qualité avec des réponses précises et cohérentes. Les données brutes provoquent des hallucinations et des erreurs chez les agents. La revue manuelle de 50 To ne s’adapte pas.<br><br>Référence : <a href=\"https://learn.microsoft.com/azure/architecture/data-guide/big-data/data-preparation\">Préparation des données pour l’IA</a>"
     },
     {
-      "id": "ab100-a4d240db958c",
+      "id": "ab100-d3a48b5e0f30",
       "examSlug": "ab100",
       "domain": "Planning",
       "topic": "ROIAnalysis",
@@ -162,28 +162,28 @@
         "Planning",
         "ROIAnalysis"
       ],
-      "promptHtml": "Une organisation de distribution souhaite mettre en place des agents d’IA mais doit justifier cet investissement. Le leadership exige de démontrer un retour sur investissement avant d’engager un budget. Quelle approche d’analyse quantifie la valeur de la solution IA ?",
+      "promptHtml": "Une organisation de vente au détail souhaite mettre en place des agents d’IA mais doit justifier l’investissement. La direction exige de démontrer le ROI avant d’engager un budget. Quelle approche d’analyse quantifie la valeur de la solution d’IA ?",
       "options": [
         {
           "key": "A",
-          "label": "Descriptions qualitatives des bénéfices sans métriques"
-        },
-        {
-          "key": "B",
           "label": "Analyse du ROI comparant le coût total de propriété avec les résultats commerciaux mesurables"
         },
         {
+          "key": "B",
+          "label": "Récits qualitatifs de bénéfices provenant des utilisateurs pilotes présentés sans indicateurs financiers"
+        },
+        {
           "key": "C",
-          "label": "Analyse concurrentielle de l’adoption de l’IA"
+          "label": "Analyse comparative concurrentielle des taux d’adoption de l’IA chez des enseignes de distribution comparables"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "A",
       "correctLabel": "Analyse du ROI comparant le coût total de propriété avec les résultats commerciaux mesurables",
       "rationaleHtml": "",
       "extraHtml": "L’analyse du ROI quantifie les coûts (licences, développement, infrastructures) par rapport aux bénéfices mesurables (gain de temps, réduction des erreurs, augmentation des revenus) en fournissant une justification financière. Les descriptions qualitatives manquent de quantification. L’analyse concurrentielle ne démontre pas le retour sur investissement organisationnel.<br><br>Référence : <a href=\"https://learn.microsoft.com/azure/cloud-adoption-framework/strategy/business-outcomes/\">Cadre des résultats commerciaux</a>"
     },
     {
-      "id": "ab100-ee3bac5ce2de",
+      "id": "ab100-e501a6f6049f",
       "examSlug": "ab100",
       "domain": "Planning",
       "topic": "BuildVsBuy",
@@ -196,7 +196,7 @@
       "options": [
         {
           "key": "A",
-          "label": "Coût uniquement sans prendre en compte les capacités"
+          "label": "Comparaison des seuls coûts de licence initiaux, sans évaluer l’adéquation fonctionnelle ni la maintenance"
         },
         {
           "key": "B",
@@ -204,7 +204,7 @@
         },
         {
           "key": "C",
-          "label": "Construisez toujours sur mesure pour un contrôle maximal"
+          "label": "Création systématique d’agents personnalisés par défaut pour conserver un contrôle maximal sur le comportement"
         }
       ],
       "correctOption": "B",
@@ -213,7 +213,7 @@
       "extraHtml": "L’analyse build-vs-buy prend en compte les exigences de personnalisation équilibrées avec les coûts de développement/maintenance et le délai de mise sur le marché. Les agents préconstruits accélèrent le déploiement pour des scénarios standards ; Les agents de la clientèle justifient des exigences uniques et complexes. Les approches à coût uniquement ou à construction constante passent à côté des compromis critiques.<br><br>Référence : <a href=\"https://learn.microsoft.com/dynamics365/customer-service/copilot-overview\">Agents Dynamics 365 Copilot</a>"
     },
     {
-      "id": "ab100-7044ea1548dd",
+      "id": "ab100-61f9b8dc5f2c",
       "examSlug": "ab100",
       "domain": "Planning",
       "topic": "CloudAdoptionFramework",
@@ -226,24 +226,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Expérimentation aléatoire en IA sans cadre"
+          "label": "Expérimentation IA non structurée par des équipes individuelles sans cadre directeur"
         },
         {
           "key": "B",
-          "label": "Processus d’adoption de l’IA avec résultats métier, gouvernance et alignement organisationnel"
+          "label": "Sélection des modèles et plateformes d’IA guidée par la technologie avant de définir la stratégie métier"
         },
         {
           "key": "C",
-          "label": "Approche axée sur la technologie en ignorant la stratégie d’entreprise"
+          "label": "Processus d’adoption de l’IA avec résultats métier, gouvernance et alignement organisationnel"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "C",
       "correctLabel": "Processus d’adoption de l’IA avec résultats métier, gouvernance et alignement organisationnel",
       "rationaleHtml": "",
       "extraHtml": "Cadre d’adoption du cloud Le processus d’adoption de l’IA aligne la stratégie IA avec les résultats métier, établit la gouvernance, définit la préparation organisationnelle et intègre l’IA de manière systématique. L’expérimentation aléatoire gaspille des ressources. Les approches axées sur la technologie manquent d’alignement sur la valeur commerciale.<br><br>Référence : <a href=\"https://learn.microsoft.com/azure/cloud-adoption-framework/innovate/ai/ai-adoption-framework\">Cadre d’adoption du cloud IA</a>"
     },
     {
-      "id": "ab100-7b4029dc6f1e",
+      "id": "ab100-cf957c154503",
       "examSlug": "ab100",
       "domain": "Planning",
       "topic": "ModelRouter",
@@ -256,24 +256,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Utiliser le modèle le plus coûteux pour toutes les tâches"
+          "label": "Déployer le modèle premium le plus performant pour chaque tâche afin de garantir une qualité constante"
         },
         {
           "key": "B",
-          "label": "Implémenter par le routeur de modèles dirigeant les requêtes vers des modèles optimaux selon la complexité de la tâche"
+          "label": "Déployer le petit modèle le moins coûteux pour chaque tâche, quelle que soit la qualité de la sortie"
         },
         {
           "key": "C",
-          "label": "Utilisez le modèle le moins cher pour toutes les tâches, quelle que soit la qualité"
+          "label": "Implémenter par le routeur de modèles dirigeant les requêtes vers des modèles optimaux selon la complexité de la tâche"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "C",
       "correctLabel": "Implémenter par le routeur de modèles dirigeant les requêtes vers des modèles optimaux selon la complexité de la tâche",
       "rationaleHtml": "",
       "extraHtml": "Les routeurs de modèles acheminent intelligemment les requêtes vers des modèles appropriés en fonction de leur complexité et de leur coût, en utilisant des modèles plus petits pour des tâches simples et des modèles avancés pour des scénarios complexes, optimisant ainsi le compromis coût-performance. Les approches monomodèles manquent des opportunités d’optimisation.<br><br>Référence : <a href=\"https://learn.microsoft.com/azure/ai-services/openai/how-to/model-router\">Stratégies de routage modéliques</a>"
     },
     {
-      "id": "ab100-a767fa1a88aa",
+      "id": "ab100-81c3833f5b5d",
       "examSlug": "ab100",
       "domain": "Planning",
       "topic": "DataIntegration",
@@ -286,24 +286,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Copie manuelle des données entre systèmes"
+          "label": "Exportation manuelle des données SAP et SharePoint vers des tables Dataverse"
         },
         {
           "key": "B",
-          "label": "Intégration virtuelle des données avec connecteurs et accès en temps réel"
+          "label": "Agents distincts, chacun ancré sur un seul des systèmes sources"
         },
         {
           "key": "C",
-          "label": "Agents isolés par source de données"
+          "label": "Intégration virtuelle des données avec connecteurs et accès en temps réel"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "C",
       "correctLabel": "Intégration virtuelle des données avec connecteurs et accès en temps réel",
       "rationaleHtml": "",
       "extraHtml": "L’intégration virtuelle des données via des connecteurs permet aux agents d’accéder à plusieurs systèmes en temps réel sans duplication de données, garantissant ainsi des données actuelles et réduisant la surcharge de synchronisation. La copie des données crée des incohérences et du décalage. Les agents isolés fragmentent l’expérience utilisateur.<br><br>Référence : <a href=\"https://learn.microsoft.com/power-platform/admin/wp-onpremises-gateway\">Modèles d’intégration des données</a>"
     },
     {
-      "id": "ab100-26aa518ef6c7",
+      "id": "ab100-d260853d013e",
       "examSlug": "ab100",
       "domain": "Planning",
       "topic": "PromptLibrary",
@@ -316,24 +316,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Document Word partagé avec des prompts"
-        },
-        {
-          "key": "B",
           "label": "Dépôt centralisé de prompts avec contrôle de version, catégorisation et gouvernance"
         },
         {
+          "key": "B",
+          "label": "Bloc-notes OneNote partagé où tout membre de l’équipe peut coller et modifier des prompts"
+        },
+        {
           "key": "C",
-          "label": "Stockage des prompts individuels par équipe sans partage"
+          "label": "Chaque équipe stockant ses propres prompts dans des blocs-notes Copilot privés, sans partage entre équipes"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "A",
       "correctLabel": "Dépôt centralisé de prompts avec contrôle de version, catégorisation et gouvernance",
       "rationaleHtml": "",
       "extraHtml": "Les dépôts centralisés de prompts permettent la gestion des versions, le contrôle d’accès, la catégorisation par cas d’usage et le partage à l’échelle de l’entreprise, assurant cohérence et qualité. Les approches fondées sur le document manquent de gouvernance. Le stockage isolé empêche la réutilisation et crée des incohérences.<br><br>Référence : <a href=\"https://learn.microsoft.com/azure/ai-studio/how-to/prompt-flow\">Bonnes pratiques de gestion rapide</a>"
     },
     {
-      "id": "ab100-5c6310a40f0c",
+      "id": "ab100-bf9981a917a0",
       "examSlug": "ab100",
       "domain": "Planning",
       "topic": "SmallLanguageModels",
@@ -346,24 +346,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Grands modèles de langage génériques sans personnalisation"
+          "label": "Grands modèles à usage général avec un glossaire de domaine fourni dans le prompt"
         },
         {
           "key": "B",
-          "label": "Petits modèles de langage personnalisés affinés sur les données de domaine"
+          "label": "Systèmes à base de règles par mots-clés avec des dictionnaires organisés de termes financiers"
         },
         {
           "key": "C",
-          "label": "Systèmes basés sur des règles sans IA"
+          "label": "Petits modèles de langage personnalisés affinés sur les données de domaine"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "C",
       "correctLabel": "Petits modèles de langage personnalisés affinés sur les données de domaine",
       "rationaleHtml": "",
       "extraHtml": "Les petits modèles de langage (SLM) affinés sur des données spécifiques à un domaine offrent une compréhension terminologique industrielle avec une latence et un coût inférieurs comparés aux grands modèles. Les modèles génériques manquent de précision de domaine. Les systèmes basés sur des règles ne peuvent pas gérer la variabilité du langage naturel.<br><br>Référence : <a href=\"https://learn.microsoft.com/azure/ai-studio/how-to/fine-tune\">Ajustement fin des modèles de langage</a>"
     },
     {
-      "id": "ab100-345a4bc0a924",
+      "id": "ab100-960534ec8b44",
       "examSlug": "ab100",
       "domain": "Planning",
       "topic": "AICoE",
@@ -376,24 +376,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Équipe technique uniquement sans représentation professionnelle"
+          "label": "Équipe technique composée de data scientists, d’architectes et d’ingénieurs sans représentation métier ni juridique"
         },
         {
           "key": "B",
-          "label": "Équipe interfonctionnelle couvrant la stratégie, l’éthique, la sécurité, la conformité et la valeur commerciale"
+          "label": "Sponsor de direction unique prenant toutes les décisions d’approbation en matière d’IA"
         },
         {
           "key": "C",
-          "label": "Une seule personne prenant toutes les décisions de l’IA"
+          "label": "Équipe interfonctionnelle couvrant la stratégie, l’éthique, la sécurité, la conformité et la valeur commerciale"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "C",
       "correctLabel": "Équipe interfonctionnelle couvrant la stratégie, l’éthique, la sécurité, la conformité et la valeur commerciale",
       "rationaleHtml": "",
       "extraHtml": "Les centres d’excellence en IA exigent une représentation transversale garantissant l’excellence technique, des pratiques éthiques en IA, la conformité en matière de sécurité et l’alignement des valeurs commerciales. Les équipes uniquement techniques manquent de contexte business. La gouvernance individuelle manque de perspectives diverses et de grande montée en échelle.<br><br>Référence : <a href=\"https://learn.microsoft.com/azure/cloud-adoption-framework/organize/cloud-center-of-excellence\">Organisation Centre d’excellence</a>"
     },
     {
-      "id": "ab100-44e00203a8ee",
+      "id": "ab100-76d4deac74f7",
       "examSlug": "ab100",
       "domain": "Planning",
       "topic": "DataResidency",
@@ -406,24 +406,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Services cloud sans restrictions régionales"
+          "label": "Stockage cloud globalement distribué avec géoréplication dans toutes les régions disponibles"
         },
         {
           "key": "B",
-          "label": "Stockage de données spécifique à une région avec contrôles d’accès empêchant le transfert interrégional"
+          "label": "Données des patients mises en cache sur les appareils mobiles des cliniciens pour un accès hors connexion par les agents"
         },
         {
           "key": "C",
-          "label": "Stockage des données sur les appareils mobiles"
+          "label": "Stockage de données spécifique à une région avec contrôles d’accès empêchant le transfert interrégional"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "C",
       "correctLabel": "Stockage de données spécifique à une région avec contrôles d’accès empêchant le transfert interrégional",
       "rationaleHtml": "",
       "extraHtml": "La résidence des données spécifique à une région avec des contrôles d’accès renforcés garantit la conformité en empêchant les déplacements de données à travers les frontières géographiques tout en permettant la mise à terre de l’agent. Le stockage cloud illimité viole la conformité. Le stockage mobile manque de contrôles d’entreprise.<br><br>Référence : <a href=\"https://learn.microsoft.com/azure/compliance/offerings/\">Conformité à la résidence des données</a>"
     },
     {
-      "id": "ab100-01353ac5b328",
+      "id": "ab100-2209a42d1606",
       "examSlug": "ab100",
       "domain": "Planning",
       "topic": "MultiDynamics365",
@@ -436,24 +436,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Agents déconnectés séparés par application"
-        },
-        {
-          "key": "B",
           "label": "solution multi-agents avec base de connaissances partagée et orchestration inter-applications"
         },
         {
+          "key": "B",
+          "label": "Agents Copilot Studio séparés par application, chacun avec ses propres connaissances isolées"
+        },
+        {
           "key": "C",
-          "label": "Transfert manuel de données entre conversations d’agents"
+          "label": "Utilisateurs copiant manuellement le contexte entre les conversations d’agents dans chaque application"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "A",
       "correctLabel": "solution multi-agents avec base de connaissances partagée et orchestration inter-applications",
       "rationaleHtml": "",
       "extraHtml": "L’architecture multi-agents avec des bases de connaissances partagées et une orchestration permet le partage de contexte entre les applications Dynamics 365, offrant une vue client unifiée. Les agents déconnectés créent des silos. Le transfert manuel ne s’étend pas et perd des avantages d’automatisation.<br><br>Référence : <a href=\"https://learn.microsoft.com/dynamics365/copilot-overview\">Copilot sur Dynamics 365</a>"
     },
     {
-      "id": "ab100-a262c226fd04",
+      "id": "ab100-704e3efc86b2",
       "examSlug": "ab100",
       "domain": "Planning",
       "topic": "PromptEngineering",
@@ -466,24 +466,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Prompts uniquement en anglais sans localisation"
-        },
-        {
-          "key": "B",
           "label": "Ingénierie des prompts consciente de la culture avec localisation, évitement des idiomes et clarté du contexte"
         },
         {
+          "key": "B",
+          "label": "Ensemble unique de prompts en anglais utilisé pour tous les marchés sans localisation"
+        },
+        {
           "key": "C",
-          "label": "Invites traduites automatiquement sans validation"
+          "label": "Prompts traduits automatiquement déployés sur tous les marchés régionaux sans validation par des locuteurs natifs"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "A",
       "correctLabel": "Ingénierie des prompts consciente de la culture avec localisation, évitement des idiomes et clarté du contexte",
       "rationaleHtml": "",
       "extraHtml": "Les prompts conscients de la culture prennent en compte les nuances du langage, évitent les idiomes, fournissent un contexte culturel et subissent une validation pour les locuteurs natifs afin d’assurer un comportement cohérent des agents à l’échelle mondiale. L’anglais uniquement exclut les marchés. La traduction automatique sans validation introduit des erreurs et des décalages culturels.<br><br>Référence : <a href=\"https://learn.microsoft.com/azure/ai-services/openai/concepts/prompt-engineering\">Ingénierie globale des prompts</a>"
     },
     {
-      "id": "ab100-35e830053fd8",
+      "id": "ab100-f10bf8a0aa8c",
       "examSlug": "ab100",
       "domain": "Planning",
       "topic": "AIHumanCollaboration",
@@ -496,24 +496,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Automatisation de toutes les tâches sans intervention humaine"
+          "label": "Des agents entièrement autonomes qui exécutent chaque tâche et chaque décision finale de bout en bout sans aucune intervention humaine"
         },
         {
           "key": "B",
-          "label": "Des agents fournissant des idées, des recommandations et automatisant le travail routinier pendant que les humains prennent les décisions finales"
+          "label": "Agents qui font des recommandations sans expliquer leur raisonnement ni leurs sources de données aux employés"
         },
         {
           "key": "C",
-          "label": "Agents travaillant sans transparence"
+          "label": "Des agents fournissant des idées, des recommandations et automatisant le travail routinier pendant que les humains prennent les décisions finales"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "C",
       "correctLabel": "Des agents fournissant des idées, des recommandations et automatisant le travail routinier pendant que les humains prennent les décisions finales",
       "rationaleHtml": "",
       "extraHtml": "L’approche d’augmentation positionne les agents comme outils d’aide à la décision gérant l’analyse de données et les tâches routinières, tandis que les humains appliquent jugement et responsabilité. L’automatisation complète manque de valeur d’expertise humaine. Des agents non transparents empêchent une collaboration efficace.<br><br>Référence : <a href=\"https://www.microsoft.com/ai/responsible-ai\">Principes de l’IA responsable</a>"
     },
     {
-      "id": "ab100-0a62d754f55f",
+      "id": "ab100-383f97b15655",
       "examSlug": "ab100",
       "domain": "Planning",
       "topic": "DataAccessibility",
@@ -526,24 +526,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Formats de données propriétaires sans accès externe"
-        },
-        {
-          "key": "B",
           "label": "Des standards ouverts, des API et des couches de données sémantiques permettant la consommation externe d’IA"
         },
         {
+          "key": "B",
+          "label": "Formats de données propriétaires stockés dans des bases de données internes sans accès API externe"
+        },
+        {
           "key": "C",
-          "label": "Vidages de données non structurés sans métadonnées"
+          "label": "Vidages de fichiers non structurés dans un lac de données sans métadonnées ni documentation de schéma"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "A",
       "correctLabel": "Des standards ouverts, des API et des couches de données sémantiques permettant la consommation externe d’IA",
       "rationaleHtml": "",
       "extraHtml": "Des standards ouverts (JSON, OData), des API bien documentées et des couches sémantiques permettent aux systèmes d’IA externes de découvrir et de consommer des données, favorisant l’intégration des écosystèmes. Les formats propriétaires créent un verrouillage. Les données non structurées manquent de visibilité et de contexte.<br><br>Référence : <a href=\"https://learn.microsoft.com/azure/architecture/data-guide/big-data/data-lakes\">Architecture des lacs de données</a>"
     },
     {
-      "id": "ab100-11672547f1ec",
+      "id": "ab100-f1860046d7d1",
       "examSlug": "ab100",
       "domain": "Planning",
       "topic": "CopilotStudioVsExtension",
@@ -556,24 +556,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Extension Microsoft 365 Copilot uniquement"
-        },
-        {
-          "key": "B",
           "label": "Copilot Studio avec agents personnalisés, connecteurs et orchestration de workflow"
         },
         {
+          "key": "B",
+          "label": "Agent déclaratif Microsoft 365 Copilot qui s’exécute uniquement à l’intérieur de l’expérience de chat Copilot"
+        },
+        {
           "key": "C",
-          "label": "Chatbot générique sans intégration Microsoft"
+          "label": "Framework de chatbot générique tiers sans intégration des connecteurs Microsoft"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "A",
       "correctLabel": "Copilot Studio avec agents personnalisés, connecteurs et orchestration de workflow",
       "rationaleHtml": "",
       "extraHtml": "Copilot Studio propose une plateforme complète de développement d’agents avec des sujets personnalisés, des connecteurs API, une orchestration de flux de travail et un déploiement autonome. Les extensions M365 Copilot améliorent Microsoft 365 mais manquent de fonctionnalités autonomes. Les chatbots génériques manquent l’intégration de l’écosystème Microsoft.<br><br>Référence : <a href=\"https://learn.microsoft.com/microsoft-copilot-studio/fundamentals-what-is-copilot-studio\">Capacités du Copilot Studio</a>"
     },
     {
-      "id": "ab100-17bab621e331",
+      "id": "ab100-bf161ec30755",
       "examSlug": "ab100",
       "domain": "Planning",
       "topic": "TransferLearning",
@@ -586,24 +586,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Entraînement à partir de zéro avec des données limitées"
+          "label": "Entraîner un nouveau petit modèle de langage à partir de zéro sur les données sectorielles limitées"
         },
         {
           "key": "B",
-          "label": "Transférer l’apprentissage à partir de modèles pré-entraînés avec un ajustement fin spécifique au domaine"
+          "label": "Utiliser un modèle pré-entraîné sans rapport, issu d’un autre secteur, sans personnalisation"
         },
         {
           "key": "C",
-          "label": "Utiliser un modèle sans lien sans personnalisation"
+          "label": "Transférer l’apprentissage à partir de modèles pré-entraînés avec un ajustement fin spécifique au domaine"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "C",
       "correctLabel": "Transférer l’apprentissage à partir de modèles pré-entraînés avec un ajustement fin spécifique au domaine",
       "rationaleHtml": "",
       "extraHtml": "L’apprentissage par transfert exploite les connaissances pré-entraînées du modèle tout en affinant les données du domaine, obtenant de bons résultats avec des données limitées. S’entraîner à partir de zéro nécessite d’énormes ensembles de données. Les modèles non liés manquent de compréhension du domaine.<br><br>Référence : <a href=\"https://learn.microsoft.com/azure/ai-studio/concepts/fine-tuning-overview\">Apprentissage par transfert et ajustement fin</a>"
     },
     {
-      "id": "ab100-0dd9809b3723",
+      "id": "ab100-e7926ac628a7",
       "examSlug": "ab100",
       "domain": "Planning",
       "topic": "ScalableDeployment",
@@ -616,7 +616,7 @@
       "options": [
         {
           "key": "A",
-          "label": "Agent monolithique unique pour tous les magasins"
+          "label": "Agent monolithique unique avec une logique, des données et des règles identiques, déployé sur les 200 magasins"
         },
         {
           "key": "B",
@@ -624,7 +624,7 @@
         },
         {
           "key": "C",
-          "label": "Des agents entièrement personnalisés par magasin"
+          "label": "Agents entièrement personnalisés créés et maintenus séparément pour chacun des 200 magasins"
         }
       ],
       "correctOption": "B",
@@ -633,7 +633,7 @@
       "extraHtml": "La plateforme configurable offre des capacités standard d’agent de base tout en permettant des personnalisations spécifiques au magasin via la configuration, les données et les règles, équilibrant cohérence et flexibilité. Les agents monolithiques ne peuvent pas s’adapter. Les agents entièrement en douane multiplient les coûts d’entretien.<br><br>Référence : <a href=\"https://learn.microsoft.com/power-platform/guidance/adoption/environment-strategy\">Schémas de stratégie environnementale</a>"
     },
     {
-      "id": "ab100-09af4ed4ecce",
+      "id": "ab100-091931e18d1d",
       "examSlug": "ab100",
       "domain": "Planning",
       "topic": "MultiSourceGrounding",
@@ -646,24 +646,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Source de données unique"
-        },
-        {
-          "key": "B",
           "label": "Base de connaissances multi-sources avec attribution de source et recherche hybride"
         },
         {
+          "key": "B",
+          "label": "Source de connaissances unique indexant uniquement la bibliothèque de documents SharePoint"
+        },
+        {
           "key": "C",
-          "label": "Agent sans mise à la terre"
+          "label": "Agent s’appuyant sur les connaissances générales du modèle sans aucune donnée d’ancrage"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "A",
       "correctLabel": "Base de connaissances multi-sources avec attribution de source et recherche hybride",
       "rationaleHtml": "",
       "extraHtml": "Des bases de connaissances multi-sources avec recherche hybride (vecteur et mot-clé) permettent aux agents de fonder les réponses entre des données structurées et non structurées tout en maintenant l’attribution de la source. La source unique limite les capacités. Les agents non punis hallucinen.<br><br>Référence : <a href=\"https://learn.microsoft.com/azure/ai-search/retrieval-augmented-generation-overview\">Multi-source RAG</a>"
     },
     {
-      "id": "ab100-a7a810a45cc3",
+      "id": "ab100-4e5cd5189f91",
       "examSlug": "ab100",
       "domain": "Planning",
       "topic": "ModelIsolation",
@@ -676,24 +676,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Modèle partagé entraîné sur toutes les données clients"
+          "label": "Modèle partagé unique affiné sur les données regroupées de tous les clients"
         },
         {
           "key": "B",
-          "label": "Instances de modèles spécifiques au client avec données d’entraînement isolées et gouvernance"
+          "label": "Modèles de fondation du cloud public affinés sur les données client sans contrôles d’isolation des données"
         },
         {
           "key": "C",
-          "label": "Modèles de cloud public sans contrôles"
+          "label": "Instances de modèles spécifiques au client avec données d’entraînement isolées et gouvernance"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "C",
       "correctLabel": "Instances de modèles spécifiques au client avec données d’entraînement isolées et gouvernance",
       "rationaleHtml": "",
       "extraHtml": "Les instances de modèle spécifiques au client, avec une isolation stricte des données, des contrôles d’accès et des traces d’audit, garantissent la conformité réglementaire et évitent la fuite de données entre les clients. Les modèles partagés risquent un mélange de données. Les modèles publics non contrôlés violent la conformité.<br><br>Référence : <a href=\"https://learn.microsoft.com/azure/ai-services/openai/concepts/use-your-data\">Motifs d’isolement des données</a>"
     },
     {
-      "id": "ab100-bb4f77675e77",
+      "id": "ab100-bd19da19acc8",
       "examSlug": "ab100",
       "domain": "Planning",
       "topic": "PrebuiltVsCustom",
@@ -706,7 +706,7 @@
       "options": [
         {
           "key": "A",
-          "label": "Le coût comme seul facteur"
+          "label": "Le coût de licence de l’agent prédéfini comme seul facteur de décision"
         },
         {
           "key": "B",
@@ -714,7 +714,7 @@
         },
         {
           "key": "C",
-          "label": "Utilisez toujours des pré-construits, quelles que soient les exigences"
+          "label": "Choix par défaut de l’agent de qualification des ventes prédéfini, quelles que soient les exigences de notation"
         }
       ],
       "correctOption": "B",
@@ -723,7 +723,7 @@
       "extraHtml": "Évaluer la couverture standard des processus d’agent préconstruite, la complexité de personnalisation requise, les délais de déploiement et les coûts à long terme. Les processus simples privilégient les préconstruits avec un temps d’acquisition de valeur plus rapide ; des processus complexes et uniques justifient un développement personnalisé. Les décisions à facteur unique passent à côté des compromis critiques.<br><br>Référence : <a href=\"https://learn.microsoft.com/dynamics365/sales/copilot-overview\">Dynamics 365 Sales Copilot</a>"
     },
     {
-      "id": "ab100-91c59ee6bc6c",
+      "id": "ab100-66f570c90363",
       "examSlug": "ab100",
       "domain": "Planning",
       "topic": "FoundryTools",
@@ -736,24 +736,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Analyse d’une seule source de données sans intégration"
-        },
-        {
-          "key": "B",
           "label": "Azure AI Foundry avec orchestration de données multi-sources et modèles ML"
         },
         {
+          "key": "B",
+          "label": "Agent Copilot Studio ancré uniquement sur les données ERP, sans flux IoT ni météo"
+        },
+        {
           "key": "C",
-          "label": "Analyse manuelle des feuilles Excel"
+          "label": "Analyse manuelle de données de capteurs et ERP exportées dans des feuilles de calcul Excel"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "A",
       "correctLabel": "Azure AI Foundry avec orchestration de données multi-sources et modèles ML",
       "rationaleHtml": "",
       "extraHtml": "Azure AI Foundry permet de construire des modèles ML consommant plusieurs sources de données grâce à l’orchestration des données, à l’ingénierie des fonctionnalités et au déploiement de modèles pour des analyses de qualité production. L’analyse à source unique manque d’informations. L’analyse manuelle ne s’étend pas et n’automatise pas.<br><br>Référence : <a href=\"https://learn.microsoft.com/azure/ai-studio/what-is-ai-studio\">Capacités Azure AI Foundry</a>"
     },
     {
-      "id": "ab100-1a7e3aea3e1a",
+      "id": "ab100-a62a23f26615",
       "examSlug": "ab100",
       "domain": "Design",
       "topic": "NLU",
@@ -766,24 +766,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Correspondance exacte uniquement par mots-clés"
-        },
-        {
-          "key": "B",
           "label": "Compréhension conversationnelle du langage avec extraction d’entités et évaluation de la confiance en intention"
         },
         {
+          "key": "B",
+          "label": "Correspondance exacte de mots-clés sur les phrases déclencheuses du sujet sans extraction d’entités"
+        },
+        {
           "key": "C",
-          "label": "Génération aléatoire de réponses"
+          "label": "Réponses génératives non contraintes produites sans identifier l’intention de l’utilisateur"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "A",
       "correctLabel": "Compréhension conversationnelle du langage avec extraction d’entités et évaluation de la confiance en intention",
       "rationaleHtml": "",
       "extraHtml": "La compréhension conversationnelle du langage (CLU) gère la variabilité du langage naturel, extrait des entités, évalue la confiance en intention et permet de clarifier les questions pour des entrées ambiguës. La correspondance par mots-clés ne peut pas gérer les variations. Les réponses aléatoires ne comprennent pas l’intention.<br><br>Référence : <a href=\"https://learn.microsoft.com/microsoft-copilot-studio/advanced-entities\">Compréhension avancée des langues</a>"
     },
     {
-      "id": "ab100-2062fa693e66",
+      "id": "ab100-88bb21765a07",
       "examSlug": "ab100",
       "domain": "Design",
       "topic": "HybridNLU",
@@ -796,7 +796,7 @@
       "options": [
         {
           "key": "A",
-          "label": "Seule la correspondance des FAQ sans flexibilité"
+          "label": "Sujets créés avec des phrases déclencheuses uniquement, avec l’orchestration générative désactivée"
         },
         {
           "key": "B",
@@ -804,7 +804,7 @@
         },
         {
           "key": "C",
-          "label": "IA générative pour tout ce qui n’est pas structuré"
+          "label": "Orchestration générative pour chaque requête sans aucun sujet créé"
         }
       ],
       "correctOption": "B",
@@ -813,7 +813,7 @@
       "extraHtml": "La conception hybride utilise des sujets pour des requêtes structurées prévisibles offrant précision et contrôle, tandis que l’orchestration par IA générative gère des scénarios complexes ouverts nécessitant un raisonnement. La FAQ limite la capacité. Le mode génératif uniquement manque de structure pour les requêtes standards.<br><br>Référence : <a href=\"https://learn.microsoft.com/microsoft-copilot-studio/nlu-boost-conversations\">Approche hybride NLU</a>"
     },
     {
-      "id": "ab100-85d7aef1b007",
+      "id": "ab100-824296f1598f",
       "examSlug": "ab100",
       "domain": "Design",
       "topic": "CopilotCustomization",
@@ -826,24 +826,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Agent autonome séparé déconnecté de Copilot"
+          "label": "Agent Copilot Studio autonome distinct lancé dans une fenêtre en dehors du volet Sales Copilot"
         },
         {
           "key": "B",
-          "label": "Extensibilité du copilot en utilisant des termes métier, des compétences personnalisées et des actions contextuelles"
+          "label": "Remplacement complet du Sales Copilot intégré par un assistant conçu sur mesure"
         },
         {
           "key": "C",
-          "label": "Remplacer entièrement Copilot par une solution personnalisée"
+          "label": "Extensibilité du copilot en utilisant des termes métier, des compétences personnalisées et des actions contextuelles"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "C",
       "correctLabel": "Extensibilité du copilot en utilisant des termes métier, des compétences personnalisées et des actions contextuelles",
       "rationaleHtml": "",
       "extraHtml": "L’extensibilité de Copilot permet d’ajouter des termes métier spécifiques à l’industrie, des compétences personnalisées et des actions contextuelles dans l’interface native de Copilot, maintenant une expérience utilisateur cohérente. Les agents indépendants fragmentent l’expérience. Un remplacement complet perd l’évolution continue de la plateforme.<br><br>Référence : <a href=\"https://learn.microsoft.com/dynamics365/sales/copilot-customize-data\">Personnalisation du Dynamics 365 Copilot</a>"
     },
     {
-      "id": "ab100-20ae912470f6",
+      "id": "ab100-7e09438bafcb",
       "examSlug": "ab100",
       "domain": "Design",
       "topic": "OmnichannelAgents",
@@ -856,24 +856,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Différentes implémentations d’agents par canal"
-        },
-        {
-          "key": "B",
           "label": "Logique d’agent unifiée avec adaptateurs spécifiques au canal pour le Contact Center Dynamics 365"
         },
         {
+          "key": "B",
+          "label": "Implémentations d’agents distinctes construites et maintenues indépendamment pour chaque canal individuel"
+        },
+        {
           "key": "C",
-          "label": "Routage manuel entre agents spécifiques à un canal"
+          "label": "Superviseurs acheminant manuellement les conversations entre des agents spécifiques à chaque canal"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "A",
       "correctLabel": "Logique d’agent unifiée avec adaptateurs spécifiques au canal pour le Contact Center Dynamics 365",
       "rationaleHtml": "",
       "extraHtml": "Une architecture d’agent unifiée avec adaptateurs de canal garantit une logique et des connaissances cohérentes tout en adaptant la présentation aux capacités du canal (voix, texte, médias enrichis). Les agents par canal créent des incohérences. Le routage manuel ne s’adapte pas.<br><br>Référence : <a href=\"https://learn.microsoft.com/dynamics365/contact-center/implement-contact-center\">Centre de contact Dynamics 365</a>"
     },
     {
-      "id": "ab100-1cc3a34521ee",
+      "id": "ab100-39a6ec229ff7",
       "examSlug": "ab100",
       "domain": "Design",
       "topic": "TaskAgents",
@@ -886,7 +886,7 @@
       "options": [
         {
           "key": "A",
-          "label": "Agent simple à réponse rapide"
+          "label": "Agent de type prompt et réponse qui traite chaque étape comme une question indépendante"
         },
         {
           "key": "B",
@@ -894,7 +894,7 @@
         },
         {
           "key": "C",
-          "label": "Agent autonome sans supervision humaine"
+          "label": "Agent autonome exécutant toutes les mises à jour directement, sans portes d’approbation ni supervision humaine"
         }
       ],
       "correctOption": "B",
@@ -903,7 +903,7 @@
       "extraHtml": "Les agents de tâches orchestrent des processus en plusieurs étapes avec la gestion des erreurs, les portes d’approbation, la logique de compensation et la gestion des transactions, garantissant une exécution fiable des flux de travail. Les agents de réponse rapide manquent d’orchestration. Les agents entièrement autonomes sans supervision risquent des actions incorrectes.<br><br>Référence : <a href=\"https://learn.microsoft.com/microsoft-copilot-studio/fundamentals-agents\">Agents de tâches</a>"
     },
     {
-      "id": "ab100-c6ab5b84b0ec",
+      "id": "ab100-095634093a91",
       "examSlug": "ab100",
       "domain": "Design",
       "topic": "AutonomousAgents",
@@ -916,7 +916,7 @@
       "options": [
         {
           "key": "A",
-          "label": "Agent purement réactif nécessitant l’approbation pour chaque action"
+          "label": "Agent réactif qui attend l’approbation de l’utilisateur avant chaque action de planification ou de CRM"
         },
         {
           "key": "B",
@@ -924,7 +924,7 @@
         },
         {
           "key": "C",
-          "label": "Automatisation basée sur des règles sans IA"
+          "label": "Flux Power Automate à base de règles déclenchés par des critères fixes sur les prospects, sans IA"
         }
       ],
       "correctOption": "B",
@@ -933,7 +933,7 @@
       "extraHtml": "Les agents autonomes utilisent le raisonnement pour planifier et exécuter des objectifs en plusieurs étapes de manière indépendante, tout en respectant les garde-fous et les cas limites escaladés. Les agents purement réactifs ne poursuivent pas activement des objectifs. L’approbation par action élimine les avantages d’autonomie. Le système basé sur les règles manque d’adaptabilité.<br><br>Référence : <a href=\"https://learn.microsoft.com/microsoft-copilot-studio/autonomous-agents\">Agents autonomes</a>"
     },
     {
-      "id": "ab100-359f1c0710e2",
+      "id": "ab100-7263e9f81a74",
       "examSlug": "ab100",
       "domain": "Design",
       "topic": "EmbeddedAgents",
@@ -946,24 +946,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Agent autonome ouvert dans une fenêtre séparée"
+          "label": "Agent Copilot Studio autonome ouvert dans une fenêtre de navigateur séparée"
         },
         {
           "key": "B",
-          "label": "Pages génératives axées sur le code avec contrôle du flux d’agents intégré dans Power Apps"
+          "label": "Suggestions de l’agent envoyées aux utilisateurs par e-mail après la sauvegarde des enregistrements"
         },
         {
           "key": "C",
-          "label": "Interaction avec un agent par e-mail"
+          "label": "Pages génératives axées sur le code avec contrôle du flux d’agents intégré dans Power Apps"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "C",
       "correctLabel": "Pages génératives axées sur le code avec contrôle du flux d’agents intégré dans Power Apps",
       "rationaleHtml": "",
       "extraHtml": "Les pages génératives axées sur le code permettent d’intégrer directement les flux d’agents dans Power Apps avec une interface personnalisée offrant une assistance contextuelle aux agents dans le flux de travail applicatif. Les agents autonomes perturbent le flux utilisateur. L’interaction par e-mail manque d’intégration en temps réel.<br><br>Référence : <a href=\"https://learn.microsoft.com/power-apps/maker/canvas-apps/add-copilot\">Intégrer Copilot dans Power Apps</a>"
     },
     {
-      "id": "ab100-f7627de447e1",
+      "id": "ab100-4b23d2f19fbf",
       "examSlug": "ab100",
       "domain": "Design",
       "topic": "KnowledgeGrounding",
@@ -976,7 +976,7 @@
       "options": [
         {
           "key": "A",
-          "label": "Agent sans connaissance sources qui inventent des réponses"
+          "label": "Agent s’appuyant sur les connaissances générales du modèle sans aucune source de connaissances configurée"
         },
         {
           "key": "B",
@@ -984,7 +984,7 @@
         },
         {
           "key": "C",
-          "label": "Réponses codées en dur pour toutes les questions possibles"
+          "label": "Réponses de sujets codées en dur rédigées pour chaque question anticipée du support technique"
         }
       ],
       "correctOption": "B",
@@ -993,7 +993,7 @@
       "extraHtml": "Les sources de connaissances avec connecteurs SharePoint permettent aux agents de rechercher et de citer des documents faisant autorité lors de la génération de réponses, réduisant ainsi les hallucinations. Les agents non ancrés fabriquent des réponses. Les réponses codées en dur ne sont pas adaptées et ne supportent pas les variations de langage.<br><br>Référence : <a href=\"https://learn.microsoft.com/microsoft-copilot-studio/knowledge-store-overview\">Sources de connaissances dans Copilot Studio</a>"
     },
     {
-      "id": "ab100-5c7be476774c",
+      "id": "ab100-319e8a2fd38c",
       "examSlug": "ab100",
       "domain": "Design",
       "topic": "DataProcessing",
@@ -1006,24 +1006,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Les agents traitant directement les données brutes non structurées"
+          "label": "Agents consommant directement du texte brut non structuré et extrayant des entités au moment de la requête"
         },
         {
           "key": "B",
-          "label": "Pipeline de traitement des données avec ETL, ingénierie des fonctionnalités et sortie structurée"
+          "label": "Analystes nettoyant et étiquetant manuellement le texte dans des feuilles de calcul avant chaque chargement"
         },
         {
           "key": "C",
-          "label": "Préparation manuelle des données sans automatisation"
+          "label": "Pipeline de traitement des données avec ETL, ingénierie des fonctionnalités et sortie structurée"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "C",
       "correctLabel": "Pipeline de traitement des données avec ETL, ingénierie des fonctionnalités et sortie structurée",
       "rationaleHtml": "",
       "extraHtml": "Les pipelines de traitement des données nettoient, transforment, extraient systématiquement des fonctionnalités et structurent les données en optimisant la performance et la précision des agents. Les données brutes non structurées dégradent la qualité de l’agent. Le traitement manuel ne s’adapte pas.<br><br>Référence : <a href=\"https://learn.microsoft.com/azure/architecture/data-guide/scenarios/data-preprocessing\">Architecture de prétraitement des données</a>"
     },
     {
-      "id": "ab100-99533f4fd6ac",
+      "id": "ab100-d48dc2a1cbbe",
       "examSlug": "ab100",
       "domain": "Design",
       "topic": "FallbackTopics",
@@ -1036,24 +1036,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Approche NLU unique pour toutes les requêtes"
+          "label": "Modèle NLU classique unique avec phrases déclencheuses appliquées à toutes les requêtes"
         },
         {
           "key": "B",
-          "label": "Sujets de secours avec l’orchestration par IA générative pour les requêtes non structurées"
+          "label": "Sujets système par défaut uniquement, sans sujets personnalisés et avec les réponses génératives désactivées"
         },
         {
           "key": "C",
-          "label": "Aucune configuration NLU"
+          "label": "Sujets de secours avec l’orchestration par IA générative pour les requêtes non structurées"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "C",
       "correctLabel": "Sujets de secours avec l’orchestration par IA générative pour les requêtes non structurées",
       "rationaleHtml": "",
       "extraHtml": "Les sujets de secours permettent d’escalader de la correspondance structurée des sujets vers l’IA générative pour les requêtes ne correspondant pas à des sujets prédéfinis, en gérant à la fois des scénarios structurés et ouverts. L’approche unique n’optimise pas par scénario. Non, NLU ne comprend pas l’intention de l’utilisateur.<br><br>Référence : <a href=\"https://learn.microsoft.com/microsoft-copilot-studio/authoring-system-fallback-topic\">Conception de sujets de secours</a>"
     },
     {
-      "id": "ab100-a616a8401c74",
+      "id": "ab100-9b438364322d",
       "examSlug": "ab100",
       "domain": "Design",
       "topic": "WellArchitected",
@@ -1066,24 +1066,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Aucun, le framework ne s’applique pas à l’IA"
+          "label": "Aucun, car les piliers du cadre bien architecté excluent les charges de travail spécifiques à l’IA"
         },
         {
           "key": "B",
-          "label": "Efficacité des performances grâce à la latence, au débit et à l’optimisation du calcul de l’IA"
+          "label": "Optimisation des coûts seule, en réduisant au minimum les dépenses de capacité d’IA en priorité sur tous les autres piliers"
         },
         {
           "key": "C",
-          "label": "Seule l’optimisation des coûts compte"
+          "label": "Efficacité des performances grâce à la latence, au débit et à l’optimisation du calcul de l’IA"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "C",
       "correctLabel": "Efficacité des performances grâce à la latence, au débit et à l’optimisation du calcul de l’IA",
       "rationaleHtml": "",
       "extraHtml": "Les charges de travail de l’IA nécessitent des considérations particulières de performance, notamment la latence d’inférence, les limites des jetons, les stratégies de batching, la sélection des SKU de calcul et la mise en cache pour répondre aux exigences d’expérience utilisateur. Tous les piliers du cadre s’appliquent. L’accent mis uniquement sur les coûts ignore les besoins critiques en matière de performance et de fiabilité.<br><br>Référence : <a href=\"https://learn.microsoft.com/power-platform/well-architected/\">Cadre bien architecturé de Power Platform</a>"
     },
     {
-      "id": "ab100-335c668f883c",
+      "id": "ab100-7fa5caaf48f7",
       "examSlug": "ab100",
       "domain": "Design",
       "topic": "Connectors",
@@ -1096,24 +1096,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Saisie manuelle des données par les utilisateurs"
-        },
-        {
-          "key": "B",
           "label": "Connecteurs et actions personnalisées pour Dataverse, requêtes HTTP et analyse de données"
         },
         {
+          "key": "B",
+          "label": "Utilisateurs saisissant manuellement les scores de crédit et les données des concurrents dans la conversation"
+        },
+        {
           "key": "C",
-          "label": "Les agents ne peuvent pas intégrer de systèmes externes"
+          "label": "Source de connaissances Dataverse uniquement, sans API externe ni accès web"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "A",
       "correctLabel": "Connecteurs et actions personnalisées pour Dataverse, requêtes HTTP et analyse de données",
       "rationaleHtml": "",
       "extraHtml": "Les connecteurs permettent aux agents d’invoquer des API, de requêtes dans des bases de données et d’intégrer des systèmes externes, tandis que les actions personnalisées fournissent une logique d’intégration réutilisable. L’entrée manuelle va à l’encontre de l’automatisation. Les agents isolés ne peuvent pas accéder aux données nécessaires.<br><br>Référence : <a href=\"https://learn.microsoft.com/microsoft-copilot-studio/advanced-connectors\">Connecteurs Copilot Studio</a>"
     },
     {
-      "id": "ab100-2eaf2d7854cd",
+      "id": "ab100-d6209cbc14ab",
       "examSlug": "ab100",
       "domain": "Design",
       "topic": "CustomModelIntegration",
@@ -1126,24 +1126,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Seuls les modèles polyvalents sans spécialisation"
-        },
-        {
-          "key": "B",
           "label": "Architecture hybride avec modèles personnalisés pour la prédiction et LLM pour l’orchestration des conversations"
         },
         {
+          "key": "B",
+          "label": "Modèles de langage à usage général uniquement, sollicités par prompt pour produire les prédictions du domaine"
+        },
+        {
           "key": "C",
-          "label": "Modèles personnalisés uniquement sans possibilité de conversation"
+          "label": "Modèles de prédiction Foundry personnalisés uniquement, exposés via des formulaires d’entrée fixes sans aucune conversation"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "A",
       "correctLabel": "Architecture hybride avec modèles personnalisés pour la prédiction et LLM pour l’orchestration des conversations",
       "rationaleHtml": "",
       "extraHtml": "L’architecture hybride exploite des modèles personnalisés pour des prédictions spécialisées tout en utilisant des LLM pour la compréhension du langage naturel et le flux de conversation, optimisant la précision et l’expérience utilisateur. Le mode général uniquement manque de précision de domaine. Le mode personnalisé manque d’interaction naturelle.<br><br>Référence : <a href=\"https://learn.microsoft.com/azure/ai-studio/how-to/deploy-models-custom\">Intégration de modèles personnalisés</a>"
     },
     {
-      "id": "ab100-942b4967ced4",
+      "id": "ab100-1574108c5662",
       "examSlug": "ab100",
       "domain": "Design",
       "topic": "M365CopilotExtension",
@@ -1156,24 +1156,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Application complètement séparée"
+          "label": "Application de portail patient autonome séparée hors de Microsoft 365"
         },
         {
           "key": "B",
-          "label": "Agents Microsoft 365 Copilot avec extensions de messages et connecteurs"
+          "label": "Flux de travail de messagerie Power Automate déclenchés sans intervention de Copilot"
         },
         {
           "key": "C",
-          "label": "Flux de travail basé sur l’email sans Copilot"
+          "label": "Agents Microsoft 365 Copilot avec extensions de messages et connecteurs"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "C",
       "correctLabel": "Agents Microsoft 365 Copilot avec extensions de messages et connecteurs",
       "rationaleHtml": "",
       "extraHtml": "Les agents Microsoft 365 Copilot étendent Copilot avec des fonctionnalités, compétences et connecteurs personnalisés apparaissant nativement dans l’interface Copilot. Des applications séparées fragmentent l’expérience. Les flux de travail par e-mail manquent d’une assistance IA en temps réel.<br><br>Référence : <a href=\"https://learn.microsoft.com/microsoft-365-copilot/extensibility/\">extensibilité du M365 Copilot</a>"
     },
     {
-      "id": "ab100-0f40623ea99b",
+      "id": "ab100-cf02561808f3",
       "examSlug": "ab100",
       "domain": "Design",
       "topic": "MCP",
@@ -1186,24 +1186,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Aucun partage de contexte entre agents"
-        },
-        {
-          "key": "B",
           "label": "Gestion du contexte MCP avec historique de conversation partagé et état"
         },
         {
+          "key": "B",
+          "label": "Chaque agent conservant son propre état de session isolé, sans contexte partagé"
+        },
+        {
           "key": "C",
-          "label": "Transfert manuel de contexte par les utilisateurs"
+          "label": "Utilisateurs ressaisissant manuellement les détails des conversations précédentes à chaque transfert entre agents"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "A",
       "correctLabel": "Gestion du contexte MCP avec historique de conversation partagé et état",
       "rationaleHtml": "",
       "extraHtml": "Le protocole de contexte modèle permet le partage de contexte entre agents, maintenant la continuité des conversations, les préférences de l’utilisateur et l’état entre les transferts d’agents. Aucun partage crée des expériences décousues. Le transfert manuel ne s’adapte pas.<br><br>Référence : <a href=\"https://modelcontextprotocol.io/\">Protocole de contexte modèle</a>"
     },
     {
-      "id": "ab100-3c3ffe0739b7",
+      "id": "ab100-03b970e523a6",
       "examSlug": "ab100",
       "domain": "Design",
       "topic": "VoiceMode",
@@ -1216,24 +1216,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Agent textuel uniquement sans voix"
-        },
-        {
-          "key": "B",
           "label": "Mode voix avec reconnaissance vocale, synthèse et IA conversationnelle"
         },
         {
+          "key": "B",
+          "label": "Agent de chat textuel uniquement, publié sur le canal web sans voix"
+        },
+        {
           "key": "C",
-          "label": "Lecture de messages préenregistrés"
+          "label": "Menu IVR diffusant des messages audio préenregistrés selon les touches choisies par les appelants"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "A",
       "correctLabel": "Mode voix avec reconnaissance vocale, synthèse et IA conversationnelle",
       "rationaleHtml": "",
       "extraHtml": "Le mode voix intègre la reconnaissance vocale, le traitement IA conversationnel et la synthèse vocale pour des interactions vocales naturelles avec une faible latence. Le texte uniquement exclut les canaux vocaux. Les messages préenregistrés ne fournissent pas de conversations dynamiques.<br><br>Référence : <a href=\"https://learn.microsoft.com/microsoft-copilot-studio/voice-build\">Agents activés par la voix</a>"
     },
     {
-      "id": "ab100-733166e2e85d",
+      "id": "ab100-aa94206ec4bf",
       "examSlug": "ab100",
       "domain": "Design",
       "topic": "ComputerUse",
@@ -1246,7 +1246,7 @@
       "options": [
         {
           "key": "A",
-          "label": "Les agents ne peuvent pas interagir avec des applications web"
+          "label": "Connecteur personnalisé appelant l’API REST de l’application héritée"
         },
         {
           "key": "B",
@@ -1254,7 +1254,7 @@
         },
         {
           "key": "C",
-          "label": "Saisie manuelle des données utilisateur à partir d’applications web"
+          "label": "Utilisateurs copiant manuellement les données des applications web dans le chat"
         }
       ],
       "correctOption": "B",
@@ -1263,7 +1263,7 @@
       "extraHtml": "L’utilisation informatique permet aux agents d’interagir avec les applications via l’automatisation de l’interface utilisateur, incluant le clic, la saisie et la lecture d’écran, permettant l’intégration des systèmes hérités sans API. L’incapacité à interagir limite l’automatisation. L’entrée manuelle va à l’encontre de l’automatisation.<br><br>Référence : <a href=\"https://learn.microsoft.com/microsoft-copilot-studio/computer-use\">Automatisation de l’utilisation de l’ordinateur</a>"
     },
     {
-      "id": "ab100-7bb243702fdd",
+      "id": "ab100-904aa3ad5b29",
       "examSlug": "ab100",
       "domain": "Design",
       "topic": "AgentReasoning",
@@ -1276,7 +1276,7 @@
       "options": [
         {
           "key": "A",
-          "label": "Réponses simples fondées sur des règles"
+          "label": "Branchement de sujets à base de règles avec des conditions fixes pour chaque scénario"
         },
         {
           "key": "B",
@@ -1284,7 +1284,7 @@
         },
         {
           "key": "C",
-          "label": "Sélection aléatoire sans logique"
+          "label": "Réponses génératives à un seul tour retournées sans aucune étape d’analyse intermédiaire"
         }
       ],
       "correctOption": "B",
@@ -1293,7 +1293,7 @@
       "extraHtml": "Le mode raisonnement permet aux agents de résoudre des problèmes complexes étape par étape, en tenant compte des contraintes, en évaluant des alternatives et en expliquant la raison. Les systèmes basés sur des règles manquent d’adaptabilité. La sélection aléatoire n’applique pas la logique.<br><br>Référence : <a href=\"https://learn.microsoft.com/microsoft-copilot-studio/agent-reasoning\">Capacités de raisonnement de l’agent</a>"
     },
     {
-      "id": "ab100-c09c10db8a1e",
+      "id": "ab100-859cca4934ef",
       "examSlug": "ab100",
       "domain": "Design",
       "topic": "CrossPlatform",
@@ -1306,7 +1306,7 @@
       "options": [
         {
           "key": "A",
-          "label": "Agents déconnectés séparés par plateforme"
+          "label": "Agents déconnectés séparés pour Teams, SharePoint et Dataverse avec des connexions distinctes"
         },
         {
           "key": "B",
@@ -1314,7 +1314,7 @@
         },
         {
           "key": "C",
-          "label": "Transfert manuel de données entre plateformes"
+          "label": "Exportations manuelles programmées de contenu Teams et SharePoint dans Dataverse"
         }
       ],
       "correctOption": "B",
@@ -1323,7 +1323,7 @@
       "extraHtml": "Une architecture unifiée avec Microsoft Graph et des connecteurs permet aux agents d’accéder aux ressources M365 et Power Platform via une identité partagée, assurant une intégration multiplateforme sans faille. Les agents déconnectés créent des silos. Le transfert manuel ne s’adapte pas à l’échelle et n’automatise pas.<br><br>Référence : <a href=\"https://learn.microsoft.com/graph/overview\">Intégration Microsoft Graph</a>"
     },
     {
-      "id": "ab100-8ffcf9b925df",
+      "id": "ab100-0a627475a34d",
       "examSlug": "ab100",
       "domain": "Design",
       "topic": "FinanceAIOrchestration",
@@ -1336,24 +1336,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Pas d’orchestration avec des fonctionnalités indépendantes"
-        },
-        {
-          "key": "B",
           "label": "Orchestration des fonctionnalités d’IA configurée avec intégration de la logique métier"
         },
         {
+          "key": "B",
+          "label": "Chaque fonctionnalité d’IA activée de manière indépendante sans coordination entre elles"
+        },
+        {
           "key": "C",
-          "label": "Activation aléatoire des fonctionnalités IA"
+          "label": "Fonctionnalités d’IA activées ad hoc dans chaque module sans alignement métier"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "A",
       "correctLabel": "Orchestration des fonctionnalités d’IA configurée avec intégration de la logique métier",
       "rationaleHtml": "",
       "extraHtml": "L’orchestration des fonctionnalités de l’IA configure plusieurs capacités d’IA (prédictions, recommandations, insights) pour fonctionner de manière cohérente avec l’intégration des processus métier, offrant une application intelligente et complète. Les fonctionnalités indépendantes manquent de coordination. L’activation aléatoire manque d’alignement sur la valeur commerciale.<br><br>Référence : <a href=\"https://learn.microsoft.com/dynamics365/finance/get-started/copilot-finance\">fonctionnalités de Dynamics 365 Finance AI</a>"
     },
     {
-      "id": "ab100-bb97f5154db1",
+      "id": "ab100-a5240cd8cffb",
       "examSlug": "ab100",
       "domain": "Design",
       "topic": "CopilotForService",
@@ -1366,7 +1366,7 @@
       "options": [
         {
           "key": "A",
-          "label": "Copilot par défaut sans personnalisation"
+          "label": "Paramètres par défaut de Copilot for Service sans sources de connaissances personnalisées ni règles de routage configurées"
         },
         {
           "key": "B",
@@ -1374,7 +1374,7 @@
         },
         {
           "key": "C",
-          "label": "Copilote désactivé pour les scénarios de service"
+          "label": "Copilot désactivé pour les agents, avec un routage géré par des règles de file d’attente autonomes"
         }
       ],
       "correctOption": "B",
@@ -1383,7 +1383,7 @@
       "extraHtml": "La configuration orchestrée aligne Copilot for Service avec les systèmes de connaissances organisationnelles, de routage de processus et de gestion de cas fournissant une assistance de service contextuellement pertinente. La configuration par défaut manque de contexte organisationnel. Désactiver élimine les avantages de l’IA.<br><br>Référence : <a href=\"https://learn.microsoft.com/microsoft-365-copilot/microsoft-365-copilot-service\">M365 Copilot pour le service</a>"
     },
     {
-      "id": "ab100-1b462148420c",
+      "id": "ab100-34e22769a0fc",
       "examSlug": "ab100",
       "domain": "Deploy",
       "topic": "Monitoring",
@@ -1396,24 +1396,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Aucun suivi ni évaluation de la qualité"
-        },
-        {
-          "key": "B",
           "label": "Surveillance de la performance des agents avec des indicateurs de qualité de réponse, satisfaction utilisateur et analyse des conversations"
         },
         {
+          "key": "B",
+          "label": "Tableaux de bord de disponibilité et de latence de l’infrastructure uniquement, sans évaluation de la qualité des réponses"
+        },
+        {
           "key": "C",
-          "label": "Vérification aléatoire des conversations"
+          "label": "Vérification aléatoire d’une poignée de conversations par mois par un seul évaluateur"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "A",
       "correctLabel": "Surveillance de la performance des agents avec des indicateurs de qualité de réponse, satisfaction utilisateur et analyse des conversations",
       "rationaleHtml": "",
       "extraHtml": "Une surveillance complète du suivi de la pertinence des réponses, de la satisfaction des utilisateurs, des taux de résolution et des modes de conversation identifie les problèmes de qualité permettant des améliorations ciblées. Aucune surveillance empêche l’amélioration. Les vérifications aléatoires manquent des problèmes systémiques.<br><br>Référence : <a href=\"https://learn.microsoft.com/microsoft-copilot-studio/analytics-overview\">Analyse et surveillance des agents</a>"
     },
     {
-      "id": "ab100-4ca17d812c47",
+      "id": "ab100-cee35554fb1e",
       "examSlug": "ab100",
       "domain": "Deploy",
       "topic": "FeedbackAnalysis",
@@ -1426,24 +1426,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Ignorez les retours des utilisateurs"
-        },
-        {
-          "key": "B",
           "label": "Analyser les retours pour identifier les lacunes terminologiques, mettre à jour les données d’entraînement, affiner les prompts et réévaluer"
         },
         {
+          "key": "B",
+          "label": "Consigner les retours pour référence mais laisser la configuration de l’agent inchangée jusqu’à la prochaine version majeure"
+        },
+        {
           "key": "C",
-          "label": "Changements aléatoires d’agents sans analyse"
+          "label": "Effectuer des modifications ponctuelles des sujets et des prompts sans analyser les tendances des retours"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "A",
       "correctLabel": "Analyser les retours pour identifier les lacunes terminologiques, mettre à jour les données d’entraînement, affiner les prompts et réévaluer",
       "rationaleHtml": "",
       "extraHtml": "L’analyse structurée des retours identifie les schémas informant les améliorations ciblées, notamment les mises à jour de la base de connaissances, le raffinement rapide et la formation terminologique garantissant une amélioration continue des agents. Ignorer les retours empêche l’optimisation. Les changements aléatoires risquent une régression.<br><br>Référence : <a href=\"https://learn.microsoft.com/microsoft-copilot-studio/analytics-topic-analysis\">Amélioration basée sur le retour d’information</a>"
     },
     {
-      "id": "ab100-09e4b4686cf0",
+      "id": "ab100-627365c54bf2",
       "examSlug": "ab100",
       "domain": "Deploy",
       "topic": "ModelMonitoring",
@@ -1456,24 +1456,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Pas de surveillance du modèle après le déploiement"
-        },
-        {
-          "key": "B",
           "label": "Surveillance continue de la précision du modèle, de la distribution des données et des déclencheurs de réentraînement"
         },
         {
+          "key": "B",
+          "label": "Surveillance de l’état de l’infrastructure uniquement, sans suivi de la précision du modèle après le déploiement"
+        },
+        {
           "key": "C",
-          "label": "Contrôle de précision unique lors du déploiement"
+          "label": "Validation ponctuelle de la précision sur le jeu de test lors du déploiement"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "A",
       "correctLabel": "Surveillance continue de la précision du modèle, de la distribution des données et des déclencheurs de réentraînement",
       "rationaleHtml": "",
       "extraHtml": "La surveillance continue suit la précision des prédictions, les changements de distribution des données d’entrée et l’alignement des métriques métier déclenchant un réentraînement lorsqu’une dérive est détectée. Aucun contrôle ne permet la dégradation. Les vérifications uniques manquent la dérive temporelle.<br><br>Référence : <a href=\"https://learn.microsoft.com/azure/machine-learning/how-to-monitor-models\">Surveillance du modèle et détection de dérive</a>"
     },
     {
-      "id": "ab100-3e380436ca28",
+      "id": "ab100-7ff70f0c1208",
       "examSlug": "ab100",
       "domain": "Deploy",
       "topic": "TelemetryAnalysis",
@@ -1486,24 +1486,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Ignorez l’abandon comme inévitable"
+          "label": "Considérer l’abandon comme inévitable et se concentrer uniquement sur les conversations terminées"
         },
         {
           "key": "B",
-          "label": "Analyse télémétrique des points d’abandon, des incompatibilités d’intention utilisateur et des problèmes de latence"
+          "label": "Interroger quelques utilisateurs et supposer que les autres abandonnent pour les mêmes raisons"
         },
         {
           "key": "C",
-          "label": "Supposons un comportement aléatoire de l’utilisateur"
+          "label": "Analyse télémétrique des points d’abandon, des incompatibilités d’intention utilisateur et des problèmes de latence"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "C",
       "correctLabel": "Analyse télémétrique des points d’abandon, des incompatibilités d’intention utilisateur et des problèmes de latence",
       "rationaleHtml": "",
       "extraHtml": "L’analyse de télémétrie révélant des schémas d’abandon (sujets spécifiques, pics de latence, intentions mal comprises) permet des correctifs ciblés répondant aux points sensibles de l’utilisateur. Ignorer empêche l’amélioration. Les approches basées sur l’hypothèse passent à côté des causes réelles.<br><br>Référence : <a href=\"https://learn.microsoft.com/microsoft-copilot-studio/analytics-sessions\">Analyse de l’abandon de session</a>"
     },
     {
-      "id": "ab100-ba9eddc47d3f",
+      "id": "ab100-ffc8f2367914",
       "examSlug": "ab100",
       "domain": "Deploy",
       "topic": "PerformanceMetrics",
@@ -1516,24 +1516,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Concentrez-vous uniquement sur la vitesse en ignorant la qualité"
-        },
-        {
-          "key": "B",
           "label": "Des métriques équilibrées suivant le taux de résolution, le temps de manipulation, la satisfaction client et la précision"
         },
         {
+          "key": "B",
+          "label": "Réduction du temps moyen de manipulation comme seule métrique, quelle que soit la qualité de la résolution"
+        },
+        {
           "key": "C",
-          "label": "Aucun indicateur de performance n’est nécessaire"
+          "label": "Aucune métrique supplémentaire, puisque le taux de résolution au premier contact de 85 % atteint déjà les objectifs"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "A",
       "correctLabel": "Des métriques équilibrées suivant le taux de résolution, le temps de manipulation, la satisfaction client et la précision",
       "rationaleHtml": "",
       "extraHtml": "Les métriques équilibrées identifient les opportunités d’optimisation en maintenant la qualité tout en améliorant l’efficacité grâce à l’optimisation du flux d’agents, aux lacunes de connaissances et aux étapes inutiles. La mise au point uniquement en vitesse dégrade la qualité. Aucun indicateur n’empêche l’optimisation.<br><br>Référence : <a href=\"https://learn.microsoft.com/microsoft-copilot-studio/analytics-billed-sessions\">Indicateurs de performance</a>"
     },
     {
-      "id": "ab100-0ddfedd9f357",
+      "id": "ab100-9978e0acec10",
       "examSlug": "ab100",
       "domain": "Deploy",
       "topic": "ModelValidation",
@@ -1546,24 +1546,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Déploiement sans test"
+          "label": "Déployer directement en production et compter sur les signalements des utilisateurs pour détecter les problèmes"
         },
         {
           "key": "B",
-          "label": "Validation complète incluant la précision, la robustesse, l’équité, l’interprétabilité et les tests de cas extrêmes"
+          "label": "Validation basée uniquement sur la précision globale mesurée sur un jeu de test mis de côté"
         },
         {
           "key": "C",
-          "label": "Une seule métrique de précision"
+          "label": "Validation complète incluant la précision, la robustesse, l’équité, l’interprétabilité et les tests de cas extrêmes"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "C",
       "correctLabel": "Validation complète incluant la précision, la robustesse, l’équité, l’interprétabilité et les tests de cas extrêmes",
       "rationaleHtml": "",
       "extraHtml": "Des tests de validation complets modélisent la précision dans tous les scénarios, la robustesse aux variations d’entrée, l’équité selon les démographies, l’interprétabilité des résultats et la gestion des cas particuliers garantissant la préparation à la production. Aucun test ne risque d’échec. La précision ne fait que passer à côté des aspects critiques.<br><br>Référence : <a href=\"https://learn.microsoft.com/azure/machine-learning/concept-model-catalog-validation\">Cadre de validation du modèle</a>"
     },
     {
-      "id": "ab100-a220f8df0c48",
+      "id": "ab100-bfed8ffcf0d5",
       "examSlug": "ab100",
       "domain": "Deploy",
       "topic": "PromptValidation",
@@ -1576,7 +1576,7 @@
       "options": [
         {
           "key": "A",
-          "label": "Aucune validation rapide avant utilisation"
+          "label": "Publier les prompts dans la bibliothèque sans validation et les corriger après les plaintes"
         },
         {
           "key": "B",
@@ -1584,7 +1584,7 @@
         },
         {
           "key": "C",
-          "label": "Un utilisateur propose des invitations de test informel"
+          "label": "Test informel de chaque prompt par son auteur avec un seul exemple d’entrée"
         }
       ],
       "correctOption": "B",
@@ -1593,7 +1593,7 @@
       "extraHtml": "Des tests systématiques sur les prompts évaluant les résultats selon les variations d’entrée, la gestion des cas particuliers, la détection des biais et le respect des bonnes pratiques garantissent la qualité et la cohérence rapides. Aucune validation ne permet de mal avoir des prompts. Les tests à un seul utilisateur ne prennent pas en compte.<br><br>Référence : <a href=\"https://learn.microsoft.com/azure/ai-services/openai/concepts/prompt-engineering\">Validation de prompt</a>"
     },
     {
-      "id": "ab100-99df8705eef1",
+      "id": "ab100-b36cdbee7a37",
       "examSlug": "ab100",
       "domain": "Deploy",
       "topic": "EndToEndTesting",
@@ -1606,7 +1606,7 @@
       "options": [
         {
           "key": "A",
-          "label": "Testez chaque application indépendamment sans tests d’intégration"
+          "label": "Test de chaque application Dynamics 365 indépendamment avec des tests unitaires, sans tests d’intégration entre applications"
         },
         {
           "key": "B",
@@ -1623,7 +1623,7 @@
       "extraHtml": "Les tests de bout en bout valident des scénarios métier complets à travers les applications, garantissant la cohérence des données, des transferts appropriés et une expérience utilisateur fluide. Les tests indépendants ne détectent pas les problèmes d’intégration. Les tests axés sur la production risquent un impact sur l’utilisateur.<br><br>Référence : <a href=\"https://learn.microsoft.com/dynamics365/guidance/implementation-guide/testing-strategy\">stratégie de test Dynamics 365</a>"
     },
     {
-      "id": "ab100-edb90916a5f3",
+      "id": "ab100-995f381850bb",
       "examSlug": "ab100",
       "domain": "Deploy",
       "topic": "CopilotTesting",
@@ -1636,7 +1636,7 @@
       "options": [
         {
           "key": "A",
-          "label": "Continuer la création manuelle de cas de test"
+          "label": "Poursuivre la rédaction manuelle des cas de test et ajouter des testeurs à l’équipe"
         },
         {
           "key": "B",
@@ -1644,7 +1644,7 @@
         },
         {
           "key": "C",
-          "label": "Pas de cas de test pour gagner du temps"
+          "label": "Ignorer les cas de test formels et s’appuyer sur des tests exploratoires juste avant la mise en production"
         }
       ],
       "correctOption": "B",
@@ -1653,7 +1653,7 @@
       "extraHtml": "La génération de tests assistée par copilote crée des cas de test complets à partir des spécifications des exigences, suggérant des cas limites et des critères de validation, améliorant ainsi la couverture et la rapidité. Le mode manuel limite la couverture. Aucun test ne risque de problèmes de qualité.<br><br>Référence : <a href=\"https://learn.microsoft.com/microsoft-copilot-studio/testing-best-practices\">Meilleures pratiques pour les tests d’agents</a>"
     },
     {
-      "id": "ab100-77b53424f7b9",
+      "id": "ab100-afa28fd753f3",
       "examSlug": "ab100",
       "domain": "Deploy",
       "topic": "CopilotALM",
@@ -1666,24 +1666,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Versionisation manuelle sans contrôle de version"
-        },
-        {
-          "key": "B",
           "label": "Intégration du contrôle de version avec l’emballage de solutions pour agents, actions, connecteurs et dépendances"
         },
         {
+          "key": "B",
+          "label": "Versionnement manuel par export de sauvegardes des agents avec des noms de fichiers datés"
+        },
+        {
           "key": "C",
-          "label": "Montage uniquement en production sans versionnement"
+          "label": "Modification des agents directement dans l’environnement de production sans versionnement"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "A",
       "correctLabel": "Intégration du contrôle de version avec l’emballage de solutions pour agents, actions, connecteurs et dépendances",
       "rationaleHtml": "",
       "extraHtml": "L’ALM basé sur la solution regroupe tous les composants de l’agent (sujets, actions, connecteurs, sources de données) pour un déploiement contrôlé de version à travers des environnements avec gestion des dépendances. Le contrôle manuel des versions manque de cohérence. Le montage uniquement en production empêche une gestion correcte des modifications.<br><br>Référence : <a href=\"https://learn.microsoft.com/microsoft-copilot-studio/manage-source-control\">Copilot Studio ALM</a>"
     },
     {
-      "id": "ab100-93c4c6a66b11",
+      "id": "ab100-b173fdbf77b8",
       "examSlug": "ab100",
       "domain": "Deploy",
       "topic": "ModelALM",
@@ -1696,7 +1696,7 @@
       "options": [
         {
           "key": "A",
-          "label": "Stockage manuel des fichiers de modèles sans suivi"
+          "label": "Fichiers de modèle stockés manuellement dans un partage de fichiers sans suivi des versions"
         },
         {
           "key": "B",
@@ -1704,7 +1704,7 @@
         },
         {
           "key": "C",
-          "label": "Pièces jointes par email des fichiers modèles"
+          "label": "Fichiers de modèle partagés avec l’équipe de déploiement en pièces jointes d’e-mail"
         }
       ],
       "correctOption": "B",
@@ -1713,7 +1713,7 @@
       "extraHtml": "Les pratiques MLOps fournissent une gestion complète du cycle de vie des modèles, incluant des données d’entraînement versionnées, un registre de modèles, la comparaison d’expériences, le déploiement automatisé et la surveillance. Le stockage manuel manque de traçabilité. Les approches basées sur l’email ne soutiennent ni l’automatisation ni la gouvernance.<br><br>Référence : <a href=\"https://learn.microsoft.com/azure/machine-learning/concept-model-management-and-deployment\">MLOps et gestion de modèles</a>"
     },
     {
-      "id": "ab100-2fd937e9b9d7",
+      "id": "ab100-1dc4b89b1742",
       "examSlug": "ab100",
       "domain": "Deploy",
       "topic": "DataModelALM",
@@ -1726,24 +1726,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Aucun suivi des données ou des modèles"
+          "label": "Suivi uniquement du dernier modèle déployé, sans historique des données ni de la configuration"
         },
         {
           "key": "B",
-          "label": "ALM intégré avec la lignée des données, le versionnement des modèles, les métadonnées d’entraînement et le suivi des expériences"
+          "label": "Feuille de calcul tenue manuellement enregistrant les versions des données et les paramètres d’entraînement"
         },
         {
           "key": "C",
-          "label": "Suivi manuel des tableaux Excel"
+          "label": "ALM intégré avec la lignée des données, le versionnement des modèles, les métadonnées d’entraînement et le suivi des expériences"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "C",
       "correctLabel": "ALM intégré avec la lignée des données, le versionnement des modèles, les métadonnées d’entraînement et le suivi des expériences",
       "rationaleHtml": "",
       "extraHtml": "La plateforme ALM intégrée suit la provenance des données, la lignée des modèles, les hyperparamètres, les métriques d’entraînement et l’historique de déploiement, offrant une visibilité complète sur le cycle de vie. Aucun suivi empêche la reproductibilité. Les tableaux manuels manquent d’automatisation et d’auditabilité.<br><br>Référence : <a href=\"https://learn.microsoft.com/azure/machine-learning/concept-mlops\">Gestion du cycle de vie du ML</a>"
     },
     {
-      "id": "ab100-32704c421b6e",
+      "id": "ab100-a1a7524de8a7",
       "examSlug": "ab100",
       "domain": "Deploy",
       "topic": "Dynamics365ALM",
@@ -1756,24 +1756,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Configuration manuelle dans chaque environnement"
+          "label": "Reconfiguration manuelle des fonctionnalités, modèles et flux de travail d’IA séparément dans chaque environnement"
         },
         {
           "key": "B",
-          "label": "Déploiement basé sur des solutions incluant la configuration, les modèles et les flux de travail de l’IA"
+          "label": "Configuration et test des fonctionnalités d’IA directement en production uniquement"
         },
         {
           "key": "C",
-          "label": "Configuration IA uniquement en production"
+          "label": "Déploiement basé sur des solutions incluant la configuration, les modèles et les flux de travail de l’IA"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "C",
       "correctLabel": "Déploiement basé sur des solutions incluant la configuration, les modèles et les flux de travail de l’IA",
       "rationaleHtml": "",
       "extraHtml": "Les solutions Dynamics 365 intègrent des configurations d’IA, des modèles personnalisés et des flux de travail intégrés, permettant un déploiement cohérent à travers les environnements grâce au suivi des changements. La configuration manuelle crée une dérive de l’environnement. La production uniquement empêche les tests appropriés.<br><br>Référence : <a href=\"https://learn.microsoft.com/power-platform/alm/overview-alm\">Power Platform ALM</a>"
     },
     {
-      "id": "ab100-bd50cdb0835f",
+      "id": "ab100-2c571bf0f02e",
       "examSlug": "ab100",
       "domain": "Deploy",
       "topic": "ResponsibleAI",
@@ -1786,24 +1786,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Pas de critique responsable de l’IA"
-        },
-        {
-          "key": "B",
           "label": "Revue structurée évaluant les indicateurs d’équité, la détection des biais, la transparence, les contrôles de confidentialité et les tests de sécurité"
         },
         {
+          "key": "B",
+          "label": "Revue de sécurité du code standard uniquement, sans évaluation dédiée de l’IA responsable"
+        },
+        {
           "key": "C",
-          "label": "Jugement d’un seul développeur sans cadre"
+          "label": "Jugement de conformité d’un seul développeur, sans cadre de revue défini"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "A",
       "correctLabel": "Revue structurée évaluant les indicateurs d’équité, la détection des biais, la transparence, les contrôles de confidentialité et les tests de sécurité",
       "rationaleHtml": "",
       "extraHtml": "L’examen structuré de l’IA responsable évalue systématiquement les solutions selon les principes de l’IA responsable de Microsoft, avec des tests d’équité, la détection des biais, la validation de la vie privée, des mesures de sécurité et une documentation de transparence. Aucune révision ne risque de nuire. Le jugement individuel manque de rigueur et de cohérence.<br><br>Référence : <a href=\"https://www.microsoft.com/ai/responsible-ai\">Microsoft Responsible AI</a>"
     },
     {
-      "id": "ab100-903b42775a9b",
+      "id": "ab100-4ec4ca8c127c",
       "examSlug": "ab100",
       "domain": "Deploy",
       "topic": "AgentSecurity",
@@ -1812,11 +1812,11 @@
         "Deploy",
         "AgentSecurity"
       ],
-      "promptHtml": "Un agent accède aux informations personnelles et financières des clients. La conception de la sécurité doit empêcher l’accès non autorisé et la consignation des informations sensibles. Quels contrôles de sécurité répondent à cette exigence de protection des données ?",
+      "promptHtml": "Un agent accède aux PII et aux données financières des clients. La conception de la sécurité doit empêcher l’accès et la journalisation non autorisés des informations sensibles. Quels contrôles de sécurité répondent à cette exigence de protection des données ?",
       "options": [
         {
           "key": "A",
-          "label": "Aucun contrôle de sécurité sur l’accès des agents"
+          "label": "Règles de pare-feu réseau uniquement, sans aucun contrôle sur l’accès ou la journalisation des données de l’agent"
         },
         {
           "key": "B",
@@ -1824,7 +1824,7 @@
         },
         {
           "key": "C",
-          "label": "Tous les utilisateurs ont un accès complet"
+          "label": "Compte de service partagé donnant à chaque utilisateur un accès complet aux données de l’agent"
         }
       ],
       "correctOption": "B",
@@ -1833,7 +1833,7 @@
       "extraHtml": "La sécurité globale inclut la limitation de l’accès par RBAC par rôle, le chiffrement protégeant les données au repos et au transit, la détection des PII empêchant la consigne des données sensibles, et le suivi des traces d’audit de l’accès. Aucun contrôle n’expose les données. L’accès illimité viole le moindre privilège.<br><br>Référence : <a href=\"https://learn.microsoft.com/microsoft-copilot-studio/security-compliance\">Sécurité des agents</a>"
     },
     {
-      "id": "ab100-3370de9eb727",
+      "id": "ab100-1a86e9a03baa",
       "examSlug": "ab100",
       "domain": "Deploy",
       "topic": "AgentGovernance",
@@ -1846,7 +1846,7 @@
       "options": [
         {
           "key": "A",
-          "label": "Aucune gouvernance ne permettant un développement incontrôlé"
+          "label": "Accès ouvert aux créateurs dans l’environnement par défaut sans contrôles de gouvernance"
         },
         {
           "key": "B",
@@ -1854,7 +1854,7 @@
         },
         {
           "key": "C",
-          "label": "Personne célibataire approuvant tout"
+          "label": "Administrateur unique approuvant manuellement chaque changement d’agent"
         }
       ],
       "correctOption": "B",
@@ -1863,7 +1863,7 @@
       "extraHtml": "Le cadre de gouvernance des agents établit les flux de travail d’approbation pour le déploiement des agents, les politiques d’isolement de l’environnement, les processus de gestion des changements et la validation de la conformité assurant un cycle de vie contrôlé des agents. Aucune gouvernance ne risque de changements non validés. L’approver unique crée des goulots d’étranglement.<br><br>Référence : <a href=\"https://learn.microsoft.com/power-platform/guidance/adoption/admin-best-practices\">Meilleures pratiques en gouvernance</a>"
     },
     {
-      "id": "ab100-3b7c68914592",
+      "id": "ab100-cfe871d233d1",
       "examSlug": "ab100",
       "domain": "Deploy",
       "topic": "PromptSecurity",
@@ -1876,7 +1876,7 @@
       "options": [
         {
           "key": "A",
-          "label": "Aucune défense par injection rapide"
+          "label": "S’appuyer sur l’alignement intégré du modèle de base sans défense supplémentaire contre l’injection de prompt"
         },
         {
           "key": "B",
@@ -1884,7 +1884,7 @@
         },
         {
           "key": "C",
-          "label": "Faites confiance à toutes les entrées utilisateur"
+          "label": "Faire confiance à toutes les entrées utilisateur provenant d’utilisateurs authentifiés"
         }
       ],
       "correctOption": "B",
@@ -1893,7 +1893,7 @@
       "extraHtml": "Les défenses en couches, incluant la validation des entrées, la détection de motifs suspects, le filtrage de sortie, l’isolation des prompts et les classificateurs de sécurité, détectent et empêchent les tentatives de manipulation prompt. Aucune défense ne permet l’exploitation. Faire confiance à toutes les entrées permet les attaques.<br><br>Référence : <a href=\"https://learn.microsoft.com/azure/ai-services/openai/concepts/red-team-guidance\">Atténuation par injection rapide</a>"
     },
     {
-      "id": "ab100-d892f1e61260",
+      "id": "ab100-59ea88c939da",
       "examSlug": "ab100",
       "domain": "Deploy",
       "topic": "DataResidency",
@@ -1902,28 +1902,28 @@
         "Deploy",
         "DataResidency"
       ],
-      "promptHtml": "Votre solution entraîne des modèles sur les données clients européens. Le RGPD exige de démontrer que les données ne quittent jamais les frontières de l’UE. Quels contrôles techniques imposent la conformité à la résidence des données ?",
+      "promptHtml": "Votre solution entraîne des modèles à partir des données clients européennes. Le GDPR exige de démontrer que les données ne quittent jamais les frontières de l’UE. Quels contrôles techniques garantissent le respect des exigences de résidence des données ?",
       "options": [
         {
           "key": "A",
-          "label": "Aucun contrôle de résidence des données"
-        },
-        {
-          "key": "B",
           "label": "Des politiques de stockage, de calcul et de réseau verrouillées par région empêchant le transfert transfrontalier"
         },
         {
+          "key": "B",
+          "label": "Sélection d’une région de l’UE lors du déploiement, sans que des politiques bloquent d’autres régions"
+        },
+        {
           "key": "C",
-          "label": "Espérons que les données restent dans la région"
+          "label": "Engagements contractuels des fournisseurs selon lesquels les données resteront dans l’UE"
         }
       ],
-      "correctOption": "B",
-      "correctLabel": "Stockage verrouillé régionalement, politiques de calcul et réseau empêchant le transfert transfrontalier",
+      "correctOption": "A",
+      "correctLabel": "Des politiques de stockage, de calcul et de réseau verrouillées par région empêchant le transfert transfrontalier",
       "rationaleHtml": "",
       "extraHtml": "L’application technique via les politiques régionales Azure, les verrouillages de localisation des comptes de stockage, les contrôles périmétriques réseau et la prévention des pertes de données garantit la conformité en empêchant les mouvements transfrontaliers de données. Aucun contrôle en cas de violation. L’espoir n’est pas une stratégie de conformité.<br><br>Référence : <a href=\"https://learn.microsoft.com/azure/compliance/offerings/offering-gdpr\">Conformité à la résidence des données</a>"
     },
     {
-      "id": "ab100-90f096a34b04",
+      "id": "ab100-e9b9f2f6890d",
       "examSlug": "ab100",
       "domain": "Deploy",
       "topic": "ModelSecurity",
@@ -1936,24 +1936,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Stockage public des données d’entraînement et des modèles"
+          "label": "Données d’entraînement et artefacts de modèle dans un conteneur blob avec accès public anonyme en lecture"
         },
         {
           "key": "B",
-          "label": "Contrôles d’accès sur les données d’entraînement, stockage de modèles chiffrés, environnements d’entraînement sécurisés et traces d’audit"
+          "label": "Paramètres de stockage par défaut sans restrictions d’accès supplémentaires sur les modèles ou les données d’entraînement"
         },
         {
           "key": "C",
-          "label": "Aucune protection des modèles ni des données"
+          "label": "Contrôles d’accès sur les données d’entraînement, stockage de modèles chiffrés, environnements d’entraînement sécurisés et traces d’audit"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "C",
       "correctLabel": "Contrôles d’accès sur les données d’entraînement, stockage de modèles chiffrés, environnements d’entraînement sécurisés et traces d’audit",
       "rationaleHtml": "",
       "extraHtml": "La protection complète inclut le RBAC pour l’accès aux données d’entraînement, le stockage d’artefacts du modèle chiffré, un environnement de calcul d’entraînement isolé et l’enregistrement d’audit des accès et modifications. Le stockage public expose l’IP et les données. Aucune protection n’autorise l’accès non autorisé.<br><br>Référence : <a href=\"https://learn.microsoft.com/azure/machine-learning/concept-enterprise-security\">Sécurité ML</a>"
     },
     {
-      "id": "ab100-5a72d00175ca",
+      "id": "ab100-eb631fdcd393",
       "examSlug": "ab100",
       "domain": "Deploy",
       "topic": "AuditTrails",
@@ -1966,24 +1966,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Aucun suivi de changement"
+          "label": "S’appuyer sur les journaux d’activité par défaut de chaque outil sans consolider ni attribuer les modifications"
         },
         {
           "key": "B",
-          "label": "Système d’audit intégré enregistrant les modifications de modèle, les modifications de données, les mises à jour de configuration avec attribution"
+          "label": "Document de journal des modifications maintenu manuellement, mis à jour par chaque équipe"
         },
         {
           "key": "C",
-          "label": "Document de journal des modifications manuel"
+          "label": "Système d’audit intégré enregistrant les modifications de modèle, les modifications de données, les mises à jour de configuration avec attribution"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "C",
       "correctLabel": "Système d’audit intégré enregistrant les modifications de modèle, les modifications de données, les mises à jour de configuration avec attribution",
       "rationaleHtml": "",
       "extraHtml": "Les traces d’audit intégrées enregistrent automatiquement toutes les modifications apportées aux modèles, données, configurations avec attribution utilisateur, horodatages et description des modifications, permettant ainsi la conformité et l’enquête médico-légale. Aucun suivi ne viole les exigences d’audit. Les journaux manuels sont incomplets et non vérifiables.<br><br>Référence : <a href=\"https://learn.microsoft.com/azure/governance/policy/overview\">Gouvernance et pistes d’audit</a>"
     },
     {
-      "id": "ab100-c3ada5bbaa0b",
+      "id": "ab100-a076c1d88079",
       "examSlug": "ab100",
       "domain": "Deploy",
       "topic": "AccuracyValidation",
@@ -1996,24 +1996,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Aucune validation de la précision"
-        },
-        {
-          "key": "B",
           "label": "Vérification automatisée des faits par rapport à la vérité sur le terrain, la revue humaine et les boucles de rétroaction"
         },
         {
+          "key": "B",
+          "label": "S’appuyer uniquement sur l’ancrage par récupération, sans validation supplémentaire des réponses générées"
+        },
+        {
           "key": "C",
-          "label": "Supposez que toutes les réponses sont exactes"
+          "label": "Supposer que les réponses sont exactes chaque fois que l’agent cite une source"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "A",
       "correctLabel": "Vérification automatisée des faits par rapport à la vérité sur le terrain, la revue humaine et les boucles de rétroaction",
       "rationaleHtml": "",
       "extraHtml": "La validation multi-couches, incluant la vérification automatisée des faits, l’examen d’experts humains, la collecte de retours utilisateurs et les boucles d’amélioration continue, détecte et corrige les inexactitudes. Aucune validation ne permet d’avoir des erreurs. Les approches basées sur des hypothèses ne vérifient pas l’exactitude.<br><br>Référence : <a href=\"https://learn.microsoft.com/microsoft-copilot-studio/analytics-topic-analysis\">Validation de la qualité de la réponse</a>"
     },
     {
-      "id": "ab100-705d42d84085",
+      "id": "ab100-4c2d8b76688f",
       "examSlug": "ab100",
       "domain": "Deploy",
       "topic": "FairnessValidation",
@@ -2026,24 +2026,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Déploiement sans biais d’adressage"
+          "label": "Déployer comme prévu et ajouter un avertissement indiquant que les recommandations peuvent contenir des biais"
         },
         {
           "key": "B",
-          "label": "Test de détection de biais, évaluation des métriques d’équité, données d’entraînement diversifiées et supervision humaine"
+          "label": "Supprimer les champs démographiques des CV et renoncer à tout test d’équité supplémentaire"
         },
         {
           "key": "C",
-          "label": "Ignorez les considérations d’équité"
+          "label": "Test de détection de biais, évaluation des métriques d’équité, données d’entraînement diversifiées et supervision humaine"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "C",
       "correctLabel": "Test de détection de biais, évaluation des métriques d’équité, données d’entraînement diversifiées et supervision humaine",
       "rationaleHtml": "",
       "extraHtml": "L’approche globale d’équité inclut les tests de biais à travers les données démographiques, l’évaluation des indicateurs d’équité, l’amélioration de la diversité des ensembles de données, et la supervision des examinateurs humains pour les décisions à enjeux élevés. Ignorer les préjugés risque de discriminer. Déployer avec un biais connu viole les principes de l’IA responsable.<br><br>Référence : <a href=\"https://learn.microsoft.com/azure/machine-learning/concept-fairness-ml\">L’équité dans l’IA</a>"
     },
     {
-      "id": "ab100-486a978bb90b",
+      "id": "ab100-2a86265dc03d",
       "examSlug": "ab100",
       "domain": "Deploy",
       "topic": "PrivacyCompliance",
@@ -2056,24 +2056,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Approche unique mondiale de la vie privée ignorant les lois locales"
+          "label": "Politique de confidentialité globale unique appliquée de manière identique, en ignorant les exigences légales locales"
         },
         {
           "key": "B",
-          "label": "Gestion des données spécifique à une région avec une implémentation applicable du contrôle de la confidentialité"
+          "label": "S’appuyer sur l’acceptation par les utilisateurs d’un avis générique de conditions d’utilisation"
         },
         {
           "key": "C",
-          "label": "Aucun contrôle de confidentialité"
+          "label": "Gestion des données spécifique à une région avec une implémentation applicable du contrôle de la confidentialité"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "C",
       "correctLabel": "Gestion des données spécifique à une région avec une implémentation applicable du contrôle de la confidentialité",
       "rationaleHtml": "",
-      "extraHtml": "La conformité régionale met en place des contrôles de confidentialité adaptés aux réglementations locales (RGPD, CCPA, etc.), incluant l’accès, la conservation, la suppression et les exigences de consentement aux données. L’approche unique risque de ne pas se conformer. Aucun contrôle ne viole les lois sur la vie privée.<br><br>Référence : <a href=\"https://learn.microsoft.com/compliance/regulatory/offering-home\">Conformité régionale</a>"
+      "extraHtml": "La conformité régionale met en œuvre des contrôles de confidentialité correspondant aux réglementations locales (GDPR, CCPA, etc.) y compris les exigences d’accès aux données, de conservation, de suppression et de consentement. Une approche unique expose à un risque de non-conformité. L’absence de contrôles enfreint les lois sur la vie privée.<br><br>Référence : <a href=\"https://learn.microsoft.com/compliance/regulatory/offering-home\">Conformité régionale</a>"
     },
     {
-      "id": "ab100-da236a5770f9",
+      "id": "ab100-674c68b599c4",
       "examSlug": "ab100",
       "domain": "Deploy",
       "topic": "AdvancedAnalysis",
@@ -2086,7 +2086,7 @@
       "options": [
         {
           "key": "A",
-          "label": "Aucune analyse au-delà des métriques de base"
+          "label": "Tableaux de bord basiques de latence moyenne et de taux d’erreur sans analyse approfondie"
         },
         {
           "key": "B",
@@ -2094,7 +2094,7 @@
         },
         {
           "key": "C",
-          "label": "Devinettes aléatoires sur les causes"
+          "label": "Modifications par essais et erreurs des paramètres du modèle jusqu’à ce que les performances semblent se rétablir"
         }
       ],
       "correctOption": "B",
@@ -2103,7 +2103,7 @@
       "extraHtml": "Les outils d’analyse alimentés par l’IA détectent des schémas subtils en télémétrie, notamment des anomalies, des dérives de données, des effets saisonniers et des corrélations, invisibles à la revue manuelle, permettant une détection proactive des problèmes. Les indicateurs de base passent à côté des schémas complexes. Deviner ne permet pas d’identifier les causes profondes.<br><br>Référence : <a href=\"https://learn.microsoft.com/azure/machine-learning/how-to-monitor-model-performance\">Analyse avancée des performances</a>"
     },
     {
-      "id": "ab100-4a3855baee31",
+      "id": "ab100-705ed1ebc504",
       "examSlug": "ab100",
       "domain": "Deploy",
       "topic": "UnifiedGovernance",
@@ -2116,24 +2116,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Gestion distincte pour chaque technologie"
+          "label": "Outils de gouvernance et de surveillance distincts gérés de manière indépendante par chaque équipe de plateforme"
         },
         {
           "key": "B",
-          "label": "Cadre de gouvernance unifié avec politiques, indicateurs et contrôles multiplateformes"
+          "label": "Équipes de plateforme appliquant leurs propres politiques sans normes communes"
         },
         {
           "key": "C",
-          "label": "Aucune coordination entre les quais"
+          "label": "Cadre de gouvernance unifié avec politiques, indicateurs et contrôles multiplateformes"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "C",
       "correctLabel": "Cadre de gouvernance unifié avec politiques, indicateurs et contrôles multiplateformes",
       "rationaleHtml": "",
       "extraHtml": "Un cadre unifié établit des politiques de gouvernance cohérentes, des contrôles de sécurité et un suivi sur toutes les plateformes d’agents, garantissant la conformité et la visibilité à l’échelle de l’entreprise. Une gestion séparée crée des lacunes et des incohérences. Aucune coordination n’empêche la gouvernance d’entreprise.<br><br>Référence : <a href=\"https://learn.microsoft.com/power-platform/guidance/adoption/governance-best-practices\">Gouvernance multiplateforme</a>"
     },
     {
-      "id": "ab100-03cc3a3a5129",
+      "id": "ab100-1d62ca0cf401",
       "examSlug": "ab100",
       "domain": "Deploy",
       "topic": "RootCauseAnalysis",
@@ -2146,7 +2146,7 @@
       "options": [
         {
           "key": "A",
-          "label": "Redémarrer l’agent et espérer que le problème se résolve"
+          "label": "Redémarrage de l’agent à chaque expiration de délai et surveillance de leur éventuelle récurrence"
         },
         {
           "key": "B",
@@ -2154,7 +2154,7 @@
         },
         {
           "key": "C",
-          "label": "Blâmer les utilisateurs pour les problèmes"
+          "label": "Attribution des défaillances à des problèmes réseau côté utilisateur sans examen de la télémétrie du serveur"
         }
       ],
       "correctOption": "B",
@@ -2163,7 +2163,7 @@
       "extraHtml": "Un diagnostic complet corrélant la télémétrie des applications avec les métriques d’infrastructure, les réponses API et la performance du réseau identifie les causes profondes telles que les limites de capacité, les problèmes réseau ou les problèmes d’API. Redémarrer masque les problèmes sans les corriger. Le blâme de l’utilisateur ne permet pas d’identifier les problèmes techniques.<br><br>Référence : <a href=\"https://learn.microsoft.com/azure/azure-monitor/app/troubleshoot-availability\">Dépannage de diagnostic</a>"
     },
     {
-      "id": "ab100-36ddb9db8618",
+      "id": "ab100-ac18a4282a2d",
       "examSlug": "ab100",
       "domain": "Deploy",
       "topic": "ChangeManagement",
@@ -2176,7 +2176,7 @@
       "options": [
         {
           "key": "A",
-          "label": "Utilisation de force sans support"
+          "label": "Utilisation obligatoire de l’agent imposée par une politique, sans formation ni ressources d’accompagnement"
         },
         {
           "key": "B",
@@ -2184,7 +2184,7 @@
         },
         {
           "key": "C",
-          "label": "Supposons que les non-utilisateurs n’aient pas besoin d’agents"
+          "label": "Considérer que les non-adoptants n’ont pas besoin d’agents et concentrer l’investissement sur les utilisateurs actuels"
         }
       ],
       "correctOption": "B",
@@ -2193,7 +2193,7 @@
       "extraHtml": "La gestion structurée du changement, incluant la formation des utilisateurs, l’identification/le soutien des champions, la collecte de retours sur les obstacles à l’adoption et la prise en charge itérative des préoccupations, favorise l’adoption. L’utilisation forcée sans support crée une résistance. Les approches basées sur des hypothèses passent à côté des obstacles.<br><br>Référence : <a href=\"https://learn.microsoft.com/power-platform/guidance/adoption/adoption-best-practices\">Bonnes pratiques en adoption</a>"
     },
     {
-      "id": "ab100-1293f4bff865",
+      "id": "ab100-d84cd9614383",
       "examSlug": "ab100",
       "domain": "Deploy",
       "topic": "A2ATesting",
@@ -2206,7 +2206,7 @@
       "options": [
         {
           "key": "A",
-          "label": "Agents de test indépendamment sans validation A2A"
+          "label": "Tester chaque agent indépendamment sans valider l’échange de messages A2A"
         },
         {
           "key": "B",
@@ -2214,7 +2214,7 @@
         },
         {
           "key": "C",
-          "label": "Aucun test de communication entre agents"
+          "label": "Tester uniquement les prompts et les réponses des agents, sans tester la communication entre agents"
         }
       ],
       "correctOption": "B",
@@ -2223,7 +2223,7 @@
       "extraHtml": "Les tests d’intégration A2A valident la sérialisation des messages, la conformité aux spécifications du protocole, la logique de transfert d’agents et les flux de coordination garantissant un bon fonctionnement multi-agents. Les tests indépendants ne détectent pas les problèmes d’intégration. Aucun test de communication ne risque de défaillance de la coordination.<br><br>Référence : <a href=\"https://agent2agent.ai/\">protocole Agent2Agent</a>"
     },
     {
-      "id": "ab100-008d41ef99cc",
+      "id": "ab100-3e5e48356a28",
       "examSlug": "ab100",
       "domain": "Deploy",
       "topic": "UXAnalysis",
@@ -2236,24 +2236,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Ignorez les scores de satisfaction"
+          "label": "Ignorer les scores de satisfaction parce que les indicateurs techniques restent bons"
         },
         {
           "key": "B",
-          "label": "Analyse qualitative des retours, exploration de conversations et cartographie du parcours utilisateur"
+          "label": "Extension de la surveillance technique avec plus d’alertes de latence, de disponibilité et de taux d’erreur"
         },
         {
           "key": "C",
-          "label": "Surveiller uniquement les indicateurs techniques"
+          "label": "Analyse qualitative des retours, exploration de conversations et cartographie du parcours utilisateur"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "C",
       "correctLabel": "Analyse qualitative des retours, exploration de conversations et cartographie du parcours utilisateur",
       "rationaleHtml": "",
       "extraHtml": "L’analyse de l’expérience utilisateur qui examine les retours qualitatifs, les schémas de conversation, les points de frustration et la complétion du parcours révèle des problèmes d’ergonomie absents des indicateurs techniques. La surveillance uniquement technique ne permet pas de gérer les problèmes d’expérience utilisateur. Ignorer la satisfaction empêche l’amélioration.<br><br>Référence : <a href=\"https://learn.microsoft.com/microsoft-copilot-studio/analytics-satisfaction\">Analyse de la satisfaction des utilisateurs</a>"
     },
     {
-      "id": "ab100-a0af28321b67",
+      "id": "ab100-daad89660500",
       "examSlug": "ab100",
       "domain": "Deploy",
       "topic": "ValueRealization",
@@ -2266,7 +2266,7 @@
       "options": [
         {
           "key": "A",
-          "label": "Coûts de rapport uniquement sans mesure de valeur"
+          "label": "Rapports de coûts détaillés ventilés par licence, consommation et infrastructure, sans mesurer la valeur livrée"
         },
         {
           "key": "B",
@@ -2274,7 +2274,7 @@
         },
         {
           "key": "C",
-          "label": "Histoires de réussite anecdotiques sans données"
+          "label": "Collecte de témoignages de réussite anecdotiques auprès d’utilisateurs enthousiastes, présentés sans données à l’appui"
         }
       ],
       "correctOption": "B",
@@ -2283,7 +2283,7 @@
       "extraHtml": "Un suivi complet de la valeur quantifie les bénéfices tangibles (productivité, précision, revenus) et les améliorations qualitatives (satisfaction, expérience) par rapport à l’investissement total, fournissant une démonstration du ROI. Le coût uniquement ne montre pas de valeur. Les anecdotes manquent de quantification.<br><br>Référence : <a href=\"https://learn.microsoft.com/power-platform/guidance/adoption/measure-business-value\">Mesure de la valeur commerciale</a>"
     },
     {
-      "id": "ab100-bb1affc37f73",
+      "id": "ab100-6c20c0f94be5",
       "examSlug": "ab100",
       "domain": "Deploy",
       "topic": "GlobalScale",
@@ -2296,24 +2296,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Agent unique anglais pour tous les pays"
-        },
-        {
-          "key": "B",
           "label": "Cadre d’agent configurable avec couches de localisation pour le langage, la conformité et les règles métier"
         },
         {
+          "key": "B",
+          "label": "Agent unique en anglais déployé dans les 50 pays sans localisation"
+        },
+        {
           "key": "C",
-          "label": "Agents entièrement en douane par pays"
+          "label": "Agents entièrement personnalisés créés et maintenus séparément pour chacun des 50 pays"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "A",
       "correctLabel": "Cadre d’agent configurable avec couches de localisation pour le langage, la conformité et les règles métier",
       "rationaleHtml": "",
       "extraHtml": "Le cadre configurable avec des couches de localisation (modèles de langage, règles de conformité, données régionales) équilibre la cohérence globale avec la personnalisation locale à l’échelle de 50 pays. L’anglais uniquement exclut les marchés. Une personnalisation totale par pays multiplie les coûts et fragmente la maintenance.<br><br>Référence : <a href=\"https://learn.microsoft.com/power-platform/guidance/adoption/environment-strategy\">Schémas de déploiement mondiaux</a>"
     },
     {
-      "id": "ab100-a94ca4b9ac17",
+      "id": "ab100-231841240f6c",
       "examSlug": "ab100",
       "domain": "Deploy",
       "topic": "ThirdPartyALM",
@@ -2326,7 +2326,7 @@
       "options": [
         {
           "key": "A",
-          "label": "Pas d’ALM pour les composants tiers"
+          "label": "Pipelines ALM couvrant uniquement les composants Microsoft, avec des composants tiers gérés au cas par cas"
         },
         {
           "key": "B",
@@ -2334,7 +2334,7 @@
         },
         {
           "key": "C",
-          "label": "ALM séparé et déconnecté par fournisseur"
+          "label": "Processus ALM séparés et déconnectés, maintenus indépendamment par chaque fournisseur"
         }
       ],
       "correctOption": "B",
@@ -2343,7 +2343,7 @@
       "extraHtml": "L’ALM étendu inclut des composants tiers dans le contrôle de version, les tests d’intégration, le déploiement coordonné et la gestion des changements, assurant une gestion complète du cycle de vie. L’absence d’ALM pour les tiers crée des lacunes. ALM déconnecté fragmente gestion des changements.<br><br>Référence : <a href=\"https://learn.microsoft.com/power-platform/alm/third-party-alm\">Intégration ALM tierce</a>"
     },
     {
-      "id": "ab100-3b597924adf3",
+      "id": "ab100-740027826050",
       "examSlug": "ab100",
       "domain": "Deploy",
       "topic": "SecurityTesting",
@@ -2356,7 +2356,7 @@
       "options": [
         {
           "key": "A",
-          "label": "Attendez que des incidents de sécurité surviennent"
+          "label": "Surveiller les incidents de sécurité et réagir une fois qu’une attaque est détectée"
         },
         {
           "key": "B",
@@ -2364,7 +2364,7 @@
         },
         {
           "key": "C",
-          "label": "Supposons que les agents soient sécurisés"
+          "label": "S’appuyer sur les paramètres de sécurité par défaut de la plateforme sans les tester"
         }
       ],
       "correctOption": "B",
@@ -2373,7 +2373,7 @@
       "extraHtml": "La sécurité proactive par les attaques de l’équipe rouge, les tests d’intrusion et les tests adversariaux identifie les vulnérabilités avant l’exploitation, permettant un durcissement préventif. Attendre les incidents permet les brèches. La sécurité fondée sur des hypothèses ne valide pas les défenses.<br><br>Référence : <a href=\"https://learn.microsoft.com/security/engineering/red-team\">Tests de sécurité de l’équipe rouge</a>"
     },
     {
-      "id": "ab100-1f0c95dc5f3e",
+      "id": "ab100-1da599787862",
       "examSlug": "ab100",
       "domain": "Deploy",
       "topic": "OptimizationStrategy",
@@ -2386,18 +2386,18 @@
       "options": [
         {
           "key": "A",
-          "label": "Capacité maximale en permanence"
-        },
-        {
-          "key": "B",
           "label": "Mise à l’échelle dynamique avec ajustement de calcul basé sur la charge, mise en cache et optimisation de la sélection de modèles"
         },
         {
+          "key": "B",
+          "label": "Provisionnement de la capacité maximale de calcul à toute heure pour garantir des réponses rapides"
+        },
+        {
           "key": "C",
-          "label": "Capacité minimale quelle que soit la charge"
+          "label": "Capacité minimale fixe à toute heure, quelle que soit la charge, pour minimiser les dépenses de calcul"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "A",
       "correctLabel": "Mise à l’échelle dynamique avec ajustement de calcul basé sur la charge, mise en cache et optimisation de la sélection de modèles",
       "rationaleHtml": "",
       "extraHtml": "L’optimisation dynamique inclut l’auto-mise en valeur des ressources de calcul, la mise en cache des réponses pour les requêtes répétées, et le routage intelligent des modèles utilisant des modèles rentables pour des requêtes simples, optimisant la performance et le coût. La capacité maximale gaspille des coûts. La capacité minimale dégrade les performances.<br><br>Référence : <a href=\"https://learn.microsoft.com/azure/architecture/framework/cost/optimize-compute\">Optimisation performance-coût</a>"

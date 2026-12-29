@@ -3,9 +3,9 @@
     "slug": "ai103",
     "code": "AI-103",
     "title": "AI-103",
-    "sourceFile": "ai103_flashcards_2026-08-29.csv",
-    "deckVersion": "2026-08-29",
-    "updatedOn": "2026-08-29",
+    "sourceFile": "ai103_flashcards_2026-12-29.csv",
+    "deckVersion": "2026-12-29",
+    "updatedOn": "2026-12-29",
     "questionCount": 100,
     "domains": [
       "ComputerVision",
@@ -181,7 +181,7 @@
       "extraHtml": "Blob Storage is a content source, not a relevance engine. Cosmos DB can support vector workloads but does not provide the same integrated enrichment and semantic ranking toolchain. Search is the purpose-built grounding service."
     },
     {
-      "id": "ai103-eea9eb5ad086",
+      "id": "ai103-c89c9693e4cc",
       "examSlug": "ai103",
       "domain": "PlanManage",
       "topic": "Retrieval",
@@ -194,24 +194,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Vector search only"
+          "label": "Hybrid search"
         },
         {
           "key": "B",
-          "label": "Keyword search only"
+          "label": "Vector search only"
         },
         {
           "key": "C",
-          "label": "Hybrid search"
+          "label": "Keyword search only"
         }
       ],
-      "correctOption": "C",
+      "correctOption": "A",
       "correctLabel": "Hybrid search",
       "rationaleHtml": "Hybrid search combines full-text and vector queries so exact tokens and semantic similarity both contribute.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/search/hybrid-search-overview\">Hybrid search overview</a>",
       "extraHtml": "Keyword search protects exact identifiers; vector search captures conceptual similarity. Hybrid retrieval fuses both result sets, often followed by semantic ranking. It is preferable when neither lexical nor semantic evidence alone is sufficient."
     },
     {
-      "id": "ai103-7710da2d019c",
+      "id": "ai103-914852cbc42d",
       "examSlug": "ai103",
       "domain": "PlanManage",
       "topic": "Retrieval",
@@ -224,24 +224,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Run scheduled incremental indexing"
-        },
-        {
-          "key": "B",
           "label": "Recreate the full index monthly"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "Cache generated answers indefinitely"
+        },
+        {
+          "key": "C",
+          "label": "Run scheduled incremental indexing"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Run scheduled incremental indexing",
       "rationaleHtml": "Incremental indexing processes changed source content on a frequent schedule and limits unnecessary reprocessing.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/search/search-indexer-overview\">Indexers overview</a>",
       "extraHtml": "A monthly rebuild violates freshness, while an indefinite answer cache preserves stale facts. Use source change detection, indexing schedules, and freshness monitoring together; choose push ingestion when even shorter latency is required."
     },
     {
-      "id": "ai103-9bba7d4d8499",
+      "id": "ai103-bd637e5f5739",
       "examSlug": "ai103",
       "domain": "PlanManage",
       "topic": "Memory",
@@ -254,24 +254,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Process-local variables"
+          "label": "A persistent conversation store"
         },
         {
           "key": "B",
-          "label": "A persistent conversation store"
+          "label": "Process-local variables"
         },
         {
           "key": "C",
           "label": "Model parameters"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "A",
       "correctLabel": "A persistent conversation store",
       "rationaleHtml": "A persistent store keeps conversation state available across restarts and horizontally scaled instances.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-foundry/agents/concepts/threads-runs-messages\">Agent threads and messages</a>",
       "extraHtml": "Process memory is ephemeral and instance-bound. Model parameters are not per-user memory. Keep identity-scoped state in a durable thread or data store, apply retention controls, and avoid placing sensitive data into prompts unnecessarily."
     },
     {
-      "id": "ai103-5a3d760bf779",
+      "id": "ai103-2e460e3df619",
       "examSlug": "ai103",
       "domain": "PlanManage",
       "topic": "ToolIntegration",
@@ -292,7 +292,7 @@
         },
         {
           "key": "C",
-          "label": "Embed administrator credentials"
+          "label": "Embed administrator credentials in the tool"
         }
       ],
       "correctOption": "B",
@@ -301,7 +301,7 @@
       "extraHtml": "Owner access exceeds the task, and embedded credentials create secret exposure. Treat tools as security boundaries: scope identities, validate arguments, restrict operations, and log calls independently of the model response."
     },
     {
-      "id": "ai103-f7dfe5d35125",
+      "id": "ai103-32ffabc395a6",
       "examSlug": "ai103",
       "domain": "PlanManage",
       "topic": "FoundrySetup",
@@ -314,18 +314,18 @@
       "options": [
         {
           "key": "A",
-          "label": "A Foundry project"
+          "label": "A storage container"
         },
         {
           "key": "B",
-          "label": "A storage container"
+          "label": "A Foundry project"
         },
         {
           "key": "C",
           "label": "A virtual machine scale set"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "A Foundry project",
       "rationaleHtml": "A Foundry project organizes AI development assets, connections, evaluations, and application workflows.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-foundry/what-is-azure-ai-foundry\">Microsoft Foundry overview</a>",
       "extraHtml": "Storage containers hold objects but do not manage the AI lifecycle. VM scale sets manage compute. Projects provide a collaboration and governance boundary; use separate projects or environments where release isolation requires it."
@@ -361,7 +361,7 @@
       "extraHtml": "Pay-as-you-go serverless deployment favors variable demand; batch inference favors asynchronous jobs. Provisioned capacity is justified by steady utilization and throughput assurance, not merely by a high short-lived peak."
     },
     {
-      "id": "ai103-bcac8982ed3a",
+      "id": "ai103-1827a6033e29",
       "examSlug": "ai103",
       "domain": "PlanManage",
       "topic": "Deployment",
@@ -378,20 +378,20 @@
         },
         {
           "key": "B",
-          "label": "Self-hosted Kubernetes endpoint"
+          "label": "Serverless API deployment"
         },
         {
           "key": "C",
-          "label": "Serverless API deployment"
+          "label": "Self-hosted Kubernetes endpoint"
         }
       ],
-      "correctOption": "C",
+      "correctOption": "B",
       "correctLabel": "Serverless API deployment",
       "rationaleHtml": "Serverless API deployment exposes supported models without requiring the team to provision hosting infrastructure.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-foundry/how-to/deploy-models-serverless\">Deploy models as serverless APIs</a>",
       "extraHtml": "Managed or self-hosted compute provides more infrastructure control but adds operations. Serverless endpoints accelerate model comparison and variable workloads; verify model, region, quota, and billing availability before selection."
     },
     {
-      "id": "ai103-a0eedc54f93b",
+      "id": "ai103-e6e8449298a1",
       "examSlug": "ai103",
       "domain": "PlanManage",
       "topic": "CICD",
@@ -412,7 +412,7 @@
         },
         {
           "key": "C",
-          "label": "Direct production-only experimentation"
+          "label": "Direct prompt experimentation in production"
         }
       ],
       "correctOption": "A",
@@ -421,7 +421,7 @@
       "extraHtml": "Portal sessions are not reproducible, and production-only experiments bypass quality gates. Treat prompts, evaluations, infrastructure, and agent definitions as release artifacts with environment-specific configuration and rollback points."
     },
     {
-      "id": "ai103-55c51056be20",
+      "id": "ai103-6ad69a562367",
       "examSlug": "ai103",
       "domain": "PlanManage",
       "topic": "CICD",
@@ -438,20 +438,20 @@
         },
         {
           "key": "B",
-          "label": "Use environment-specific parameters"
+          "label": "Copy production values through team chat messages"
         },
         {
           "key": "C",
-          "label": "Copy values through chat messages"
+          "label": "Use environment-specific parameters"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "C",
       "correctLabel": "Use environment-specific parameters",
       "rationaleHtml": "Environment-specific parameters separate deployable logic from endpoint, identity, and connection values.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-foundry/how-to/continuous-integration-deployment\">CI/CD for Foundry</a>",
       "extraHtml": "Hard-coding impedes safe promotion; ad hoc copying is error-prone and unaudited. Keep secrets outside source control, use federated pipeline identity, and require the same validation gates in each environment."
     },
     {
-      "id": "ai103-c7ba73429301",
+      "id": "ai103-d85cf61742a6",
       "examSlug": "ai103",
       "domain": "PlanManage",
       "topic": "Quotas",
@@ -464,18 +464,18 @@
       "options": [
         {
           "key": "A",
-          "label": "Increase quota or reduce request rate"
+          "label": "Add more search documents"
         },
         {
           "key": "B",
-          "label": "Add more search documents"
+          "label": "Increase quota or reduce request rate"
         },
         {
           "key": "C",
           "label": "Disable content filtering"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Increase quota or reduce request rate",
       "rationaleHtml": "Rate-limit failures require demand shaping, quota changes, or capacity changes rather than unrelated data or safety changes.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-services/openai/quotas-limits\">Azure OpenAI quotas and limits</a>",
       "extraHtml": "Use bounded retries with server guidance, request queues, token budgeting, and regional capacity planning. Search corpus size and content filters do not increase the model deployment rate limit."
@@ -511,7 +511,7 @@
       "extraHtml": "Higher output limits can increase cost, and duplicated instructions consume more tokens. Combine a context budget with retrieval and durable memory so only relevant state enters each model call."
     },
     {
-      "id": "ai103-46c200af49e2",
+      "id": "ai103-539f87f4772d",
       "examSlug": "ai103",
       "domain": "PlanManage",
       "topic": "Monitoring",
@@ -528,20 +528,20 @@
         },
         {
           "key": "B",
-          "label": "Groundedness and retrieval relevance"
+          "label": "Browser viewport dimensions"
         },
         {
           "key": "C",
-          "label": "Browser viewport dimensions"
+          "label": "Groundedness and retrieval relevance"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "C",
       "correctLabel": "Groundedness and retrieval relevance",
       "rationaleHtml": "Groundedness and retrieval relevance directly reveal whether answers remain supported by useful retrieved evidence.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-foundry/concepts/evaluation-evaluators/risk-safety-evaluators\">Foundry evaluators</a>",
       "extraHtml": "Infrastructure telemetry can explain availability but not evidence quality. Segment evaluation by corpus, query class, and release; pair offline test sets with production traces to distinguish retrieval regressions from generation regressions."
     },
     {
-      "id": "ai103-0d01a27b2bda",
+      "id": "ai103-c83f23faf89a",
       "examSlug": "ai103",
       "domain": "PlanManage",
       "topic": "SearchHealth",
@@ -554,24 +554,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Inspect ingestion status and source change detection"
+          "label": "Raise the chat deployment's temperature and maximum output tokens"
         },
         {
           "key": "B",
-          "label": "Increase model temperature"
+          "label": "Inspect ingestion status and source change detection"
         },
         {
           "key": "C",
-          "label": "Modify speech output voice"
+          "label": "Modify the speech output voice and speaking rate"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Inspect ingestion status and source change detection",
       "rationaleHtml": "Indexer execution details and change-detection configuration identify skipped or failed source documents.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/search/search-howto-monitor-indexers\">Monitor indexers</a>",
       "extraHtml": "A successful top-level run can still include document-level warnings or unsupported changes. Generation and speech settings are downstream. Monitor document counts, failures, latency, and freshness separately."
     },
     {
-      "id": "ai103-8be0570972a9",
+      "id": "ai103-53576e5745f7",
       "examSlug": "ai103",
       "domain": "PlanManage",
       "topic": "Security",
@@ -584,24 +584,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Managed identity with RBAC"
-        },
-        {
-          "key": "B",
           "label": "A key committed to source"
         },
         {
+          "key": "B",
+          "label": "A shared API key in the system prompt"
+        },
+        {
           "key": "C",
-          "label": "A shared key in the prompt"
+          "label": "Managed identity with RBAC"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Managed identity with RBAC",
       "rationaleHtml": "Managed identity and role-based access provide keyless authentication with centrally scoped permissions.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-services/authentication\">Azure AI services authentication</a>",
       "extraHtml": "Keys in code or prompts can leak and are difficult to scope. Assign only the data-plane role required, separate deployment management from inference, and use workload identity for supported non-Azure hosts."
     },
     {
-      "id": "ai103-7035df430869",
+      "id": "ai103-ccb4f7292677",
       "examSlug": "ai103",
       "domain": "PlanManage",
       "topic": "Security",
@@ -614,18 +614,18 @@
       "options": [
         {
           "key": "A",
-          "label": "Public endpoint with a complex key"
+          "label": "Private endpoint with public access disabled"
         },
         {
           "key": "B",
-          "label": "Private endpoint with public access disabled"
+          "label": "Public endpoint with a complex key"
         },
         {
           "key": "C",
           "label": "Browser-side endpoint invocation"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "A",
       "correctLabel": "Private endpoint with public access disabled",
       "rationaleHtml": "A private endpoint provides private addressability; disabling public access closes the public network path.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-foundry/how-to/configure-private-link\">Configure private networking</a>",
       "extraHtml": "Authentication alone does not provide network isolation, and browser invocation exposes the endpoint surface. Plan private DNS and connectivity for developers, pipelines, tools, and dependent services."
@@ -661,7 +661,7 @@
       "extraHtml": "Rate limits control volume, not content. Search profiles rank documents. Blocklists are deterministic term controls and should complement, not replace, category filters and broader data-loss prevention."
     },
     {
-      "id": "ai103-98c24ebf5f10",
+      "id": "ai103-4c8918cf4786",
       "examSlug": "ai103",
       "domain": "PlanManage",
       "topic": "ResponsibleAI",
@@ -674,18 +674,18 @@
       "options": [
         {
           "key": "A",
-          "label": "Prompt Shields for documents"
-        },
-        {
-          "key": "B",
           "label": "A larger embedding dimension"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "A lower search replica count"
+        },
+        {
+          "key": "C",
+          "label": "Prompt Shields for documents"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Prompt Shields for documents",
       "rationaleHtml": "Prompt Shields can detect indirect prompt attacks embedded in third-party documents used for grounding.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-services/content-safety/concepts/jailbreak-detection\">Prompt Shields</a>",
       "extraHtml": "Embedding size and replica count do not classify malicious instructions. Also isolate retrieved data from trusted instructions, constrain tools, validate outputs, and avoid granting the model unnecessary authority."
@@ -721,7 +721,7 @@
       "extraHtml": "Network and storage tests are operational checks, not behavioral safety evidence. Establish release thresholds, retain datasets and evaluator versions, and supplement automated metrics with human review for high-impact use cases."
     },
     {
-      "id": "ai103-1ce165f9a829",
+      "id": "ai103-a73bffe3451f",
       "examSlug": "ai103",
       "domain": "PlanManage",
       "topic": "Auditing",
@@ -734,24 +734,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Trace logging with provenance metadata"
-        },
-        {
-          "key": "B",
           "label": "Aggregate request counts only"
         },
         {
+          "key": "B",
+          "label": "A screenshot of the final answer in the chat window"
+        },
+        {
           "key": "C",
-          "label": "A screenshot of the final answer"
+          "label": "Trace logging with provenance metadata"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Trace logging with provenance metadata",
       "rationaleHtml": "Traces and provenance connect a response to retrieval results, prompts, model calls, and tool activity.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-foundry/concepts/observability\">Foundry observability</a>",
       "extraHtml": "Counts lack per-run causality, while screenshots omit hidden steps. Protect logs as sensitive data, apply retention and redaction, and correlate traces with deployment and prompt versions."
     },
     {
-      "id": "ai103-cb01142734e6",
+      "id": "ai103-1cfabaa7f1cd",
       "examSlug": "ai103",
       "domain": "PlanManage",
       "topic": "Oversight",
@@ -764,24 +764,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Human approval before the payment tool"
-        },
-        {
-          "key": "B",
           "label": "Higher model temperature for exceptions"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "Automatic retries until payment succeeds"
+        },
+        {
+          "key": "C",
+          "label": "Human approval before the payment tool"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Human approval before the payment tool",
       "rationaleHtml": "A human-in-the-loop approval gate constrains high-impact tool execution while allowing lower-risk automation.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-foundry/agents/concepts/human-in-the-loop\">Human-in-the-loop workflows</a>",
       "extraHtml": "Temperature changes randomness, not authorization. Automatic retries can amplify harm. Place deterministic policy checks outside the model and record the approver, decision, arguments, and resulting action."
     },
     {
-      "id": "ai103-b5271e1194ef",
+      "id": "ai103-11a1623d3ed5",
       "examSlug": "ai103",
       "domain": "PlanManage",
       "topic": "ToolControls",
@@ -794,7 +794,7 @@
       "options": [
         {
           "key": "A",
-          "label": "Give the agent the full connector"
+          "label": "Give the agent the full calendar connector"
         },
         {
           "key": "B",
@@ -841,7 +841,7 @@
       "extraHtml": "Concentrating quota preserves the single bottleneck. Unbounded retries worsen overload. Confirm data residency, model availability, quota, and failover behavior for every target region."
     },
     {
-      "id": "ai103-bf85fb4254d1",
+      "id": "ai103-4f5cc83c10b3",
       "examSlug": "ai103",
       "domain": "PlanManage",
       "topic": "Monitoring",
@@ -854,24 +854,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Trace model calls with version and token attributes"
+          "label": "Record only monthly Azure cost totals"
         },
         {
           "key": "B",
-          "label": "Record only monthly Azure cost totals"
+          "label": "Trace model calls with version and token attributes"
         },
         {
           "key": "C",
           "label": "Sample only successful HTTP status codes"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Trace model calls with version and token attributes",
       "rationaleHtml": "Per-call traces linked to prompt versions support latency breakdowns, token analysis, and regression detection.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-foundry/concepts/observability\">Foundry observability</a>",
       "extraHtml": "Monthly totals are too coarse and success-only sampling hides failures. Track retrieval, model, and tool spans; define service-level indicators and redact sensitive prompt content."
     },
     {
-      "id": "ai103-7a1816cb5cc7",
+      "id": "ai103-767640cc9b02",
       "examSlug": "ai103",
       "domain": "PlanManage",
       "topic": "Oversight",
@@ -888,20 +888,20 @@
         },
         {
           "key": "B",
-          "label": "Semiautonomous with approvals"
+          "label": "Unlogged background execution of actions"
         },
         {
           "key": "C",
-          "label": "Unlogged background execution"
+          "label": "Semiautonomous with approvals"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "C",
       "correctLabel": "Semiautonomous with approvals",
       "rationaleHtml": "Semiautonomous operation adds human oversight at consequential boundaries while collecting evidence for later tuning.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-foundry/agents/concepts/human-in-the-loop\">Human-in-the-loop workflows</a>",
       "extraHtml": "Autonomy should be earned through measured reliability and bounded impact. Unlogged operation prevents audit and learning. Define escalation, timeout, override, and rollback behavior before expanding autonomy."
     },
     {
-      "id": "ai103-015c995d7afd",
+      "id": "ai103-52a3d32838bc",
       "examSlug": "ai103",
       "domain": "PlanManage",
       "topic": "Evaluation",
@@ -914,24 +914,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Run both against the same evaluation dataset"
+          "label": "Compare unrelated production anecdotes from each team"
         },
         {
           "key": "B",
-          "label": "Compare unrelated production anecdotes"
+          "label": "Compare catalog descriptions only"
         },
         {
           "key": "C",
-          "label": "Compare catalog descriptions only"
+          "label": "Run both against the same evaluation dataset"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Run both against the same evaluation dataset",
       "rationaleHtml": "A shared representative dataset and common evaluators isolate model differences and support repeatability.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-foundry/how-to/evaluate-generative-ai-app\">Evaluate generative AI apps</a>",
       "extraHtml": "Anecdotes and catalog text do not control inputs. Track model and evaluator versions, confidence intervals, latency, cost, safety, and task quality rather than relying on one aggregate score."
     },
     {
-      "id": "ai103-d8daf278b2ab",
+      "id": "ai103-d7a7a8c6f6ed",
       "examSlug": "ai103",
       "domain": "GenerativeAI",
       "topic": "SDKIntegration",
@@ -944,24 +944,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Foundry SDK with project configuration"
+          "label": "Screen scraping the Foundry portal for each environment"
         },
         {
           "key": "B",
-          "label": "Screen scraping the Foundry portal"
+          "label": "Hard-coded browser cookies"
         },
         {
           "key": "C",
-          "label": "Hard-coded browser cookies"
+          "label": "Foundry SDK with project configuration"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Foundry SDK with project configuration",
       "rationaleHtml": "The SDK provides supported programmatic access to project-scoped resources and connections.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-foundry/how-to/develop/sdk-overview\">Foundry SDK overview</a>",
       "extraHtml": "Portal scraping and cookies are brittle and insecure. Externalize project endpoint and deployment names, authenticate with token credentials, and use separate identities per environment."
     },
     {
-      "id": "ai103-f71aec421626",
+      "id": "ai103-6d7163b2923b",
       "examSlug": "ai103",
       "domain": "GenerativeAI",
       "topic": "RAG",
@@ -974,24 +974,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Retrieval-augmented generation"
+          "label": "Unconstrained completion from model memory"
         },
         {
           "key": "B",
-          "label": "Unconstrained model completion"
+          "label": "Image generation with a mask"
         },
         {
           "key": "C",
-          "label": "Image generation with a mask"
+          "label": "Retrieval-augmented generation"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Retrieval-augmented generation",
       "rationaleHtml": "RAG retrieves approved evidence and supplies it to generation so answers can be grounded and cited.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/search/retrieval-augmented-generation-overview\">RAG overview</a>",
       "extraHtml": "An unconstrained completion relies on model memory and cannot guarantee source support. Image masking is unrelated. Enforce source scope, include citation metadata, and evaluate both retrieval relevance and groundedness."
     },
     {
-      "id": "ai103-097a5e5c712a",
+      "id": "ai103-8e2ab83d0297",
       "examSlug": "ai103",
       "domain": "GenerativeAI",
       "topic": "RAG",
@@ -1004,24 +1004,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Improve chunking and overlap"
+          "label": "Increase speech recognition timeout"
         },
         {
           "key": "B",
-          "label": "Increase speech recognition timeout"
+          "label": "Improve chunking and overlap"
         },
         {
           "key": "C",
           "label": "Add an image watermark"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Improve chunking and overlap",
       "rationaleHtml": "Chunk boundaries and overlap strongly affect whether retrievable units preserve the evidence needed to answer a query.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/search/vector-search-how-to-chunk-documents\">Chunk documents for vector search</a>",
       "extraHtml": "Oversized chunks dilute similarity and consume context; tiny chunks lose context. Speech and watermark settings do not affect text retrieval. Evaluate chunking with real questions rather than selecting size by intuition alone."
     },
     {
-      "id": "ai103-19160899834a",
+      "id": "ai103-0fcd82bbc050",
       "examSlug": "ai103",
       "domain": "GenerativeAI",
       "topic": "Workflows",
@@ -1034,24 +1034,24 @@
       "options": [
         {
           "key": "A",
-          "label": "A multistep tool-augmented workflow"
-        },
-        {
-          "key": "B",
           "label": "A single embedding operation"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "A static text completion only"
+        },
+        {
+          "key": "C",
+          "label": "A multistep tool-augmented workflow"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "A multistep tool-augmented workflow",
       "rationaleHtml": "A multistep workflow can sequence extraction, deterministic API validation, approval, and submission.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-foundry/agents/overview\">Foundry Agent Service overview</a>",
       "extraHtml": "Embeddings do not execute business processes, and a static completion cannot verify live inventory. Keep deterministic validation outside free-form generation and make submission idempotent."
     },
     {
-      "id": "ai103-2fbca94ee384",
+      "id": "ai103-95f6962b34c1",
       "examSlug": "ai103",
       "domain": "GenerativeAI",
       "topic": "StructuredOutput",
@@ -1064,24 +1064,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Structured JSON output with a schema"
-        },
-        {
-          "key": "B",
           "label": "Free-form prose with parsing heuristics"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "A vector embedding response"
+        },
+        {
+          "key": "C",
+          "label": "Structured JSON output with a schema"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Structured JSON output with a schema",
       "rationaleHtml": "Schema-constrained structured output improves reliable machine parsing and field validation.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-services/openai/how-to/structured-outputs\">Structured outputs</a>",
       "extraHtml": "Free-form parsing is fragile, while embeddings are numerical representations rather than extracted records. Still validate business rules server-side because schema conformance does not prove factual correctness."
     },
     {
-      "id": "ai103-585a5f5af8ea",
+      "id": "ai103-dbcb8a79b86a",
       "examSlug": "ai103",
       "domain": "GenerativeAI",
       "topic": "Evaluation",
@@ -1098,7 +1098,7 @@
         },
         {
           "key": "B",
-          "label": "Network latency metric"
+          "label": "End-to-end network latency metric"
         },
         {
           "key": "C",
@@ -1171,7 +1171,7 @@
       "extraHtml": "Removing failures biases the benchmark; prompt length alone is not risk coverage. Segment results by scenario and severity, and block release when critical thresholds fail even if the mean is high."
     },
     {
-      "id": "ai103-efd1ead3e2d7",
+      "id": "ai103-e901306c7748",
       "examSlug": "ai103",
       "domain": "GenerativeAI",
       "topic": "AppConfiguration",
@@ -1188,7 +1188,7 @@
         },
         {
           "key": "B",
-          "label": "User questions and model answers"
+          "label": "User questions and the generated model answers"
         },
         {
           "key": "C",
@@ -1201,7 +1201,7 @@
       "extraHtml": "User content and retrieval results are runtime data, not deployment configuration. Externalization supports promotion across environments and avoids source edits; authenticate separately with managed credentials."
     },
     {
-      "id": "ai103-51c961c2268e",
+      "id": "ai103-ddde49af365e",
       "examSlug": "ai103",
       "domain": "GenerativeAI",
       "topic": "FunctionCalling",
@@ -1214,24 +1214,24 @@
       "options": [
         {
           "key": "A",
-          "label": "A narrow typed schema with validated arguments"
-        },
-        {
-          "key": "B",
           "label": "An unrestricted shell command string"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "A broad administrator API token"
+        },
+        {
+          "key": "C",
+          "label": "A narrow typed schema with validated arguments"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "A narrow typed schema with validated arguments",
       "rationaleHtml": "A typed, constrained tool schema helps the model form valid calls and enables server-side validation.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-foundry/agents/how-to/tools/function-calling\">Function calling</a>",
       "extraHtml": "Shell strings invite injection, and administrator tokens violate least privilege. Treat model-produced arguments as untrusted, constrain destinations and time ranges, and return structured errors."
     },
     {
-      "id": "ai103-7a97025d6609",
+      "id": "ai103-9da7a6d2dee5",
       "examSlug": "ai103",
       "domain": "GenerativeAI",
       "topic": "ConversationMemory",
@@ -1244,24 +1244,24 @@
       "options": [
         {
           "key": "A",
-          "label": "A separate thread per conversation"
-        },
-        {
-          "key": "B",
           "label": "One global thread for all users"
         },
         {
+          "key": "B",
+          "label": "A separate thread per conversation"
+        },
+        {
           "key": "C",
-          "label": "A shared system prompt as memory"
+          "label": "A shared system prompt used as user memory"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "A separate thread per conversation",
       "rationaleHtml": "Conversation-scoped threads preserve message history while supporting isolation between users and sessions.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-foundry/agents/concepts/threads-runs-messages\">Threads, runs, and messages</a>",
       "extraHtml": "A global thread risks data leakage, and a system prompt is instruction, not durable user state. Authorize thread access and define retention, summarization, and deletion policies."
     },
     {
-      "id": "ai103-7999e7eea0ce",
+      "id": "ai103-56ab173d6a70",
       "examSlug": "ai103",
       "domain": "GenerativeAI",
       "topic": "ToolIntegration",
@@ -1274,24 +1274,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Add retrieval and function tools"
+          "label": "Fine-tune on current prices only"
         },
         {
           "key": "B",
-          "label": "Fine-tune on current prices only"
+          "label": "Add retrieval and function tools"
         },
         {
           "key": "C",
           "label": "Put all prices in the system prompt"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Add retrieval and function tools",
       "rationaleHtml": "Retrieval supplies current knowledge while function calling invokes authoritative calculations.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-foundry/agents/concepts/tool-catalog\">Agent tool catalog</a>",
       "extraHtml": "Fine-tuning is not a live data synchronization mechanism, and prompt-embedded prices become stale. Separate read-only evidence retrieval from transactional or computational tools."
     },
     {
-      "id": "ai103-1bbbdb1901d3",
+      "id": "ai103-8fdd4ba2a909",
       "examSlug": "ai103",
       "domain": "GenerativeAI",
       "topic": "Safeguards",
@@ -1304,18 +1304,18 @@
       "options": [
         {
           "key": "A",
-          "label": "In deterministic tool-side validation"
+          "label": "Only in the agent's natural-language instructions"
         },
         {
           "key": "B",
-          "label": "Only in natural-language instructions"
+          "label": "In deterministic tool-side validation"
         },
         {
           "key": "C",
           "label": "By increasing retrieval top-k"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "In deterministic tool-side validation",
       "rationaleHtml": "Tool-side authorization and business validation enforce policy even when model output is incorrect or manipulated.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-foundry/agents/concepts/tool-catalog\">Agent tools overview</a>",
       "extraHtml": "Prompts guide behavior but do not enforce authorization. Retrieval depth affects evidence, not execution rights. Require idempotency, limits, audit logs, and approval for exceptional refunds."
@@ -1351,7 +1351,7 @@
       "extraHtml": "Embeddings and static queries are components, not role coordination. Use multiple agents only when specialization and controlled handoffs outweigh added latency, cost, and debugging complexity."
     },
     {
-      "id": "ai103-44b28844ef8d",
+      "id": "ai103-72b96b779893",
       "examSlug": "ai103",
       "domain": "GenerativeAI",
       "topic": "MultiAgent",
@@ -1364,18 +1364,18 @@
       "options": [
         {
           "key": "A",
-          "label": "Add termination conditions and handoff limits"
+          "label": "Increase each agent's temperature"
         },
         {
           "key": "B",
-          "label": "Increase each agent's temperature"
+          "label": "Add termination conditions and handoff limits"
         },
         {
           "key": "C",
           "label": "Remove all trace correlation IDs"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Add termination conditions and handoff limits",
       "rationaleHtml": "Explicit stop criteria, turn budgets, and allowed handoff rules bound orchestration loops.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-foundry/agents/concepts/multi-agent-workflow\">Multi-agent workflows</a>",
       "extraHtml": "More randomness does not ensure termination, and removing traces makes diagnosis harder. Include a fallback path when confidence, tool errors, or budget thresholds are reached."
@@ -1471,7 +1471,7 @@
       "extraHtml": "Infrastructure capacity and browser locale are weak hypotheses unless traces indicate them. Maintain versioned schemas and replay representative traces in a test environment before promotion."
     },
     {
-      "id": "ai103-4685a4e26893",
+      "id": "ai103-1f7bc2723ac2",
       "examSlug": "ai103",
       "domain": "GenerativeAI",
       "topic": "ModelParameters",
@@ -1484,24 +1484,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Increase temperature moderately"
-        },
-        {
-          "key": "B",
           "label": "Set temperature to zero"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "Reduce retrieval replicas"
+        },
+        {
+          "key": "C",
+          "label": "Increase temperature moderately"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Increase temperature moderately",
       "rationaleHtml": "Higher temperature generally broadens token sampling and can increase variation in generated text.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-services/openai/reference\">Azure OpenAI inference reference</a>",
       "extraHtml": "Temperature zero favors determinism, while search replicas do not change token sampling. Tune on task-specific evaluations; excessive randomness can reduce coherence and factual reliability."
     },
     {
-      "id": "ai103-aa9b93175487",
+      "id": "ai103-3da35d1378f0",
       "examSlug": "ai103",
       "domain": "GenerativeAI",
       "topic": "ModelParameters",
@@ -1514,24 +1514,24 @@
       "options": [
         {
           "key": "A",
-          "label": "A low temperature"
+          "label": "A high temperature"
         },
         {
           "key": "B",
-          "label": "A high temperature"
+          "label": "A low temperature"
         },
         {
           "key": "C",
           "label": "A random tool schema"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "A low temperature",
       "rationaleHtml": "Lower temperature reduces sampling variability and is a better fit for deterministic extraction.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-services/openai/reference\">Azure OpenAI inference reference</a>",
       "extraHtml": "High temperature favors diversity. Determinism also requires a precise schema, stable model version, controlled prompt, and validation; temperature alone does not guarantee identical results."
     },
     {
-      "id": "ai103-8ac8a1cc6cb4",
+      "id": "ai103-d5c29adfe7bf",
       "examSlug": "ai103",
       "domain": "GenerativeAI",
       "topic": "PromptEngineering",
@@ -1544,18 +1544,18 @@
       "options": [
         {
           "key": "A",
-          "label": "Delimit data and state that it is untrusted"
+          "label": "Concatenate the document text into the system instructions"
         },
         {
           "key": "B",
-          "label": "Concatenate data as system instructions"
+          "label": "Delimit data and state that it is untrusted"
         },
         {
           "key": "C",
           "label": "Grant the model broader tool access"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Delimit data and state that it is untrusted",
       "rationaleHtml": "Separating instructions from untrusted content reduces instruction confusion and supports prompt-injection defenses.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-services/openai/concepts/prompt-engineering\">Prompt engineering concepts</a>",
       "extraHtml": "System-level concatenation elevates attacker text, and broader tools increase impact. Pair prompt structure with Prompt Shields, least privilege, output validation, and tool authorization."
@@ -1591,7 +1591,7 @@
       "extraHtml": "Embeddings encode text and replicas improve search availability. Reflection can improve quality but adds latency and cost, and correlated model errors mean it does not replace external evaluation."
     },
     {
-      "id": "ai103-cd7a9a78c758",
+      "id": "ai103-8c7a967c86a6",
       "examSlug": "ai103",
       "domain": "GenerativeAI",
       "topic": "Reflection",
@@ -1604,24 +1604,24 @@
       "options": [
         {
           "key": "A",
-          "label": "A maximum iteration count and quality threshold"
+          "label": "Unlimited recursive critique calls until the model approves"
         },
         {
           "key": "B",
-          "label": "Unlimited recursive calls"
+          "label": "A larger vector index for critique retrieval"
         },
         {
           "key": "C",
-          "label": "A larger vector index"
+          "label": "A maximum iteration count and quality threshold"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "A maximum iteration count and quality threshold",
       "rationaleHtml": "Bounded iterations and explicit acceptance criteria prevent runaway cost and latency.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-foundry/concepts/prompt-flow\">Prompt flow concepts</a>",
       "extraHtml": "Unlimited recursion can amplify cost without quality gains; index size is unrelated. Log score changes per iteration and fall back to review when the threshold is not reached."
     },
     {
-      "id": "ai103-5888dd486ac0",
+      "id": "ai103-29d2d696c3fc",
       "examSlug": "ai103",
       "domain": "GenerativeAI",
       "topic": "Tracing",
@@ -1634,24 +1634,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Separate correlated spans for each stage"
-        },
-        {
-          "key": "B",
           "label": "One timer around the whole request"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "Monthly billing totals only"
+        },
+        {
+          "key": "C",
+          "label": "Separate correlated spans for each stage"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Separate correlated spans for each stage",
       "rationaleHtml": "Stage-level spans provide latency breakdowns while correlation preserves the end-to-end execution path.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-foundry/concepts/observability\">Foundry observability</a>",
       "extraHtml": "A total timer reveals a symptom but not the bottleneck; billing totals are even coarser. Capture retries, token counts, status, and versions on relevant spans."
     },
     {
-      "id": "ai103-ce6f45efbf2f",
+      "id": "ai103-41906923ff48",
       "examSlug": "ai103",
       "domain": "GenerativeAI",
       "topic": "TokenAnalytics",
@@ -1664,18 +1664,18 @@
       "options": [
         {
           "key": "A",
-          "label": "Token counts tagged with deployment and operation"
-        },
-        {
-          "key": "B",
           "label": "A count of portal sign-ins"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "The number of index field names"
+        },
+        {
+          "key": "C",
+          "label": "Token counts tagged with deployment and operation"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Token counts tagged with deployment and operation",
       "rationaleHtml": "Tagged input and output token metrics support granular usage and cost attribution.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-foundry/concepts/observability\">Foundry observability</a>",
       "extraHtml": "Portal activity and schema field counts are not consumption measures. Combine token telemetry with request counts, cache behavior, latency, and pricing dimensions."
@@ -1771,7 +1771,7 @@
       "extraHtml": "Removing telemetry eliminates evidence, and longer answers do not fix distribution shift. Sample across segments, redact sensitive data, label failures, and preserve a stable holdout set."
     },
     {
-      "id": "ai103-f4e7fa26deb3",
+      "id": "ai103-cf564084c43c",
       "examSlug": "ai103",
       "domain": "GenerativeAI",
       "topic": "ToolIntegration",
@@ -1784,24 +1784,24 @@
       "options": [
         {
           "key": "A",
-          "label": "An idempotency key on the tool operation"
-        },
-        {
-          "key": "B",
           "label": "A higher model temperature"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "More embedding dimensions"
+        },
+        {
+          "key": "C",
+          "label": "An idempotency key on the tool operation"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "An idempotency key on the tool operation",
       "rationaleHtml": "An idempotency key lets retries resolve to the original operation instead of creating a second booking.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/architecture/patterns/idempotent-consumer\">Idempotency pattern</a>",
       "extraHtml": "Sampling and embedding settings do not provide transaction safety. Pair idempotency with bounded retries, status reconciliation, and durable records of tool outcomes."
     },
     {
-      "id": "ai103-670336c867f9",
+      "id": "ai103-e1e041c7fe04",
       "examSlug": "ai103",
       "domain": "GenerativeAI",
       "topic": "ErrorHandling",
@@ -1814,18 +1814,18 @@
       "options": [
         {
           "key": "A",
-          "label": "Use bounded retries with backoff"
-        },
-        {
-          "key": "B",
           "label": "Retry immediately without a limit"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "Mark the call successful"
+        },
+        {
+          "key": "C",
+          "label": "Use bounded retries with backoff"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Use bounded retries with backoff",
       "rationaleHtml": "Bounded exponential backoff respects transient throttling while limiting latency and retry amplification.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/architecture/best-practices/transient-faults\">Transient fault handling</a>",
       "extraHtml": "Unbounded immediate retries worsen throttling, while false success corrupts workflow state. Honor retry guidance, cap attempts, and expose a recoverable failure path."
@@ -1861,7 +1861,7 @@
       "extraHtml": "Forcing generation increases fabrication risk, and higher temperature adds variability. Calibrate thresholds on labeled cases and offer escalation or source-search alternatives."
     },
     {
-      "id": "ai103-9769bcd623ce",
+      "id": "ai103-9e4ac90db573",
       "examSlug": "ai103",
       "domain": "GenerativeAI",
       "topic": "Embeddings",
@@ -1874,24 +1874,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Re-embed the corpus and queries consistently"
+          "label": "Keep old document vectors with new query vectors"
         },
         {
           "key": "B",
-          "label": "Keep old document vectors with new query vectors"
+          "label": "Re-embed the corpus and queries consistently"
         },
         {
           "key": "C",
           "label": "Convert vectors into speech audio"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Re-embed the corpus and queries consistently",
       "rationaleHtml": "Document and query vectors must be generated in the same compatible embedding space for meaningful similarity.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/search/vector-search-overview\">Vector search overview</a>",
       "extraHtml": "Mixing embedding spaces makes distance scores unreliable. Use a versioned parallel index for migration, evaluate retrieval, and switch traffic only after backfill completes."
     },
     {
-      "id": "ai103-f9d37602e2c2",
+      "id": "ai103-1bc96b29fc2d",
       "examSlug": "ai103",
       "domain": "GenerativeAI",
       "topic": "RAGSecurity",
@@ -1904,24 +1904,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Apply identity-aware security filters during retrieval"
-        },
-        {
-          "key": "B",
           "label": "Filter citations after model generation"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "Ask the model to ignore restricted text"
+        },
+        {
+          "key": "C",
+          "label": "Apply identity-aware security filters during retrieval"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Apply identity-aware security filters during retrieval",
       "rationaleHtml": "Retrieval-time authorization prevents unauthorized content from entering the model context.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/search/search-security-trimming-for-azure-search\">Security trimming</a>",
       "extraHtml": "Post-generation filtering is too late, and prompt instructions are not access control. Propagate trusted identity claims and test for cross-tenant leakage."
     },
     {
-      "id": "ai103-ba3a2a2f2399",
+      "id": "ai103-723e8c564548",
       "examSlug": "ai103",
       "domain": "ComputerVision",
       "topic": "ImageGeneration",
@@ -1934,24 +1934,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Text-to-image generation"
-        },
-        {
-          "key": "B",
           "label": "Speech-to-text transcription"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "Vector similarity search"
+        },
+        {
+          "key": "C",
+          "label": "Text-to-image generation"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Text-to-image generation",
       "rationaleHtml": "Text-to-image models synthesize visual content from natural-language prompts.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-services/openai/concepts/models\">Azure OpenAI models</a>",
       "extraHtml": "Speech transcription converts audio to text, and vector search retrieves existing items. Apply content policy, provenance, brand, and human-review controls to generated assets."
     },
     {
-      "id": "ai103-9bc716fa109b",
+      "id": "ai103-aa24a701c3fb",
       "examSlug": "ai103",
       "domain": "ComputerVision",
       "topic": "ImageEditing",
@@ -1968,7 +1968,7 @@
         },
         {
           "key": "B",
-          "label": "Full-image OCR"
+          "label": "Full-image OCR with layout analysis"
         },
         {
           "key": "C",
@@ -1981,7 +1981,7 @@
       "extraHtml": "OCR reads text and speech synthesis creates audio. Carefully align mask semantics with the API, preserve the original asset, and evaluate edge blending and brand compliance."
     },
     {
-      "id": "ai103-0b729d9d0b46",
+      "id": "ai103-166f879aabb8",
       "examSlug": "ai103",
       "domain": "ComputerVision",
       "topic": "VideoGeneration",
@@ -1994,24 +1994,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Video generation from text and media"
+          "label": "Document layout extraction"
         },
         {
           "key": "B",
-          "label": "Document layout extraction"
+          "label": "Video generation from text and media"
         },
         {
           "key": "C",
           "label": "Keyword-only search"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Video generation from text and media",
       "rationaleHtml": "A supported video generation model can use textual direction and reference media to synthesize video.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-foundry/foundry-models/concepts/models-sold-directly-by-azure\">Foundry model catalog</a>",
       "extraHtml": "Layout extraction structures documents, and keyword search retrieves content. Verify model availability and use controls for duration, style, safety, provenance, and rights."
     },
     {
-      "id": "ai103-92fafea9806e",
+      "id": "ai103-c87ab170ef5e",
       "examSlug": "ai103",
       "domain": "ComputerVision",
       "topic": "VideoEditing",
@@ -2024,24 +2024,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Use a supported video-editing workflow"
+          "label": "Rebuild the search index"
         },
         {
           "key": "B",
-          "label": "Rebuild the search index"
+          "label": "Use a supported video-editing workflow"
         },
         {
           "key": "C",
           "label": "Retrain a speech recognizer"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Use a supported video-editing workflow",
       "rationaleHtml": "Video-editing controls target generated media modifications without involving unrelated search or speech services.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-foundry/foundry-models/concepts/models-sold-directly-by-azure\">Foundry model catalog</a>",
       "extraHtml": "Platform capabilities vary by model, so assess whether segment editing, reference conditioning, or regeneration is supported. Preserve provenance and review transitions around the edit."
     },
     {
-      "id": "ai103-bb1a57d77e36",
+      "id": "ai103-ab2d16e3b365",
       "examSlug": "ai103",
       "domain": "ComputerVision",
       "topic": "Accessibility",
@@ -2054,24 +2054,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Alt text grounded in the image"
+          "label": "A creative story inspired by the photo"
         },
         {
           "key": "B",
-          "label": "An unrelated creative story"
+          "label": "Alt text grounded in the image"
         },
         {
           "key": "C",
           "label": "A vector index schema"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Alt text grounded in the image",
       "rationaleHtml": "Grounded alt text communicates essential visual information for users who cannot access the image directly.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-services/computer-vision/concept-describe-images-40\">Image descriptions</a>",
       "extraHtml": "Creative prose may invent details and an index schema does not describe content. Keep alt text concise, contextual, and free of redundant phrases; use extended descriptions only when complexity warrants them."
     },
     {
-      "id": "ai103-d410a1e16559",
+      "id": "ai103-f92b29e48032",
       "examSlug": "ai103",
       "domain": "ComputerVision",
       "topic": "Accessibility",
@@ -2084,18 +2084,18 @@
       "options": [
         {
           "key": "A",
-          "label": "An extended image description"
-        },
-        {
-          "key": "B",
           "label": "A one-word sentiment label"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "A speech recognition transcript"
+        },
+        {
+          "key": "C",
+          "label": "An extended image description"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "An extended image description",
       "rationaleHtml": "Extended descriptions provide the detail and structure needed for complex visual information.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-services/computer-vision/concept-describe-images-40\">Image descriptions</a>",
       "extraHtml": "A short alt-text field may identify the chart and point to the longer description. Sentiment and transcription do not convey axes, trends, annotations, and relationships."
@@ -2161,7 +2161,7 @@
       "extraHtml": "DNS resolves names and Load Testing measures application performance. Define a schema aligned to downstream decisions and validate extracted values against representative content."
     },
     {
-      "id": "ai103-d1e58457ba6f",
+      "id": "ai103-2eacbe9c3a66",
       "examSlug": "ai103",
       "domain": "ComputerVision",
       "topic": "ContentUnderstanding",
@@ -2174,24 +2174,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Single-task mode"
+          "label": "Pro mode"
         },
         {
           "key": "B",
-          "label": "Pro mode"
+          "label": "Single-task mode"
         },
         {
           "key": "C",
           "label": "Search replica mode"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Single-task mode",
       "rationaleHtml": "Single-task mode targets a focused predefined operation with less configuration.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-services/content-understanding/overview\">Content Understanding overview</a>",
       "extraHtml": "Pro mode is appropriate when custom schemas and richer processing are needed. Search replicas scale query serving and are not Content Understanding pipeline modes."
     },
     {
-      "id": "ai103-362124509e6e",
+      "id": "ai103-aa9e22d6e541",
       "examSlug": "ai103",
       "domain": "ComputerVision",
       "topic": "ContentUnderstanding",
@@ -2204,24 +2204,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Pro mode"
+          "label": "Single-task mode"
         },
         {
           "key": "B",
-          "label": "Single-task mode"
+          "label": "Pro mode"
         },
         {
           "key": "C",
           "label": "Keyword analyzer mode"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Pro mode",
       "rationaleHtml": "Pro mode supports configurable, schema-oriented multimodal analysis for more complex workflows.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-services/content-understanding/overview\">Content Understanding overview</a>",
       "extraHtml": "Single-task mode is simpler but less adaptable. A keyword analyzer is a search text-processing concept, not the rich multimodal analyzer requested."
     },
     {
-      "id": "ai103-192df72d89ff",
+      "id": "ai103-27b2bf990005",
       "examSlug": "ai103",
       "domain": "ComputerVision",
       "topic": "ObjectDetection",
@@ -2234,24 +2234,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Object detections with regions"
+          "label": "A sentiment score for each captured frame"
         },
         {
           "key": "B",
-          "label": "A document sentiment score"
+          "label": "An audio translation"
         },
         {
           "key": "C",
-          "label": "An audio translation"
+          "label": "Object detections with regions"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Object detections with regions",
       "rationaleHtml": "Object detection returns identified objects together with spatial regions such as bounding boxes.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-services/computer-vision/concept-object-detection-40\">Object detection</a>",
       "extraHtml": "A caption summarizes globally but may omit location. Sentiment and audio translation address other modalities. Define confidence thresholds and review failure rates for small, occluded, or uncommon objects."
     },
     {
-      "id": "ai103-58817b07b791",
+      "id": "ai103-f2d1eec2f54a",
       "examSlug": "ai103",
       "domain": "ComputerVision",
       "topic": "VideoAnalysis",
@@ -2264,24 +2264,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Process temporally relevant video segments"
-        },
-        {
-          "key": "B",
           "label": "Analyze only the first frame"
         },
         {
+          "key": "B",
+          "label": "Convert the video filename into a text embedding"
+        },
+        {
           "key": "C",
-          "label": "Convert the filename into an embedding"
+          "label": "Process temporally relevant video segments"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Process temporally relevant video segments",
       "rationaleHtml": "Segment-level analysis preserves temporal context needed to interpret actions and changes.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/azure-video-indexer/video-indexer-overview\">Azure AI Video Indexer overview</a>",
       "extraHtml": "A single frame misses motion and sequence; filename embeddings contain no visual event evidence. Balance frame rate and segment length against cost and event duration."
     },
     {
-      "id": "ai103-cd4857853cac",
+      "id": "ai103-49048bfb7756",
       "examSlug": "ai103",
       "domain": "ComputerVision",
       "topic": "MultimodalSafety",
@@ -2294,24 +2294,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Indirect prompt injection in image text"
+          "label": "Ordinary network throttling"
         },
         {
           "key": "B",
-          "label": "Ordinary network throttling"
+          "label": "Indirect prompt injection in image text"
         },
         {
           "key": "C",
           "label": "Vector dimension mismatch"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Indirect prompt injection in image text",
       "rationaleHtml": "Malicious instructions embedded in visual content are an indirect prompt-injection risk for multimodal systems.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-services/content-safety/concepts/jailbreak-detection\">Prompt Shields</a>",
       "extraHtml": "Throttling and vector shape errors are operational issues. Treat OCR and visual text as untrusted data, constrain tools, and enforce authorization outside the model."
     },
     {
-      "id": "ai103-cf4fa1ab8b4b",
+      "id": "ai103-d63eff48da57",
       "examSlug": "ai103",
       "domain": "TextAnalysis",
       "topic": "StructuredExtraction",
@@ -2324,24 +2324,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Prompt for schema-constrained JSON"
-        },
-        {
-          "key": "B",
           "label": "Generate unrestricted prose"
         },
         {
+          "key": "B",
+          "label": "Prompt for schema-constrained JSON"
+        },
+        {
           "key": "C",
-          "label": "Return only an embedding vector"
+          "label": "Return only an embedding vector per message"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Prompt for schema-constrained JSON",
       "rationaleHtml": "Structured output can represent entities and summaries in fields that downstream code can validate.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-services/openai/how-to/structured-outputs\">Structured outputs</a>",
       "extraHtml": "Free prose is harder to parse and embeddings are not extracted labels. Validate enum values, required fields, evidence, and domain constraints after generation."
     },
     {
-      "id": "ai103-e2b585f874fd",
+      "id": "ai103-65130cacb180",
       "examSlug": "ai103",
       "domain": "TextAnalysis",
       "topic": "Sentiment",
@@ -2354,24 +2354,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Sentiment analysis"
+          "label": "Object detection"
         },
         {
           "key": "B",
-          "label": "Object detection"
+          "label": "Sentiment analysis"
         },
         {
           "key": "C",
           "label": "Speaker verification"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Sentiment analysis",
       "rationaleHtml": "Sentiment analysis classifies expressed opinion polarity in text.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-services/language-service/sentiment-opinion-mining/overview\">Sentiment analysis overview</a>",
       "extraHtml": "Object detection handles images and speaker verification handles voice identity. Consider opinion mining when sentiment toward specific product aspects is required."
     },
     {
-      "id": "ai103-a6b6bf4ec9e0",
+      "id": "ai103-80a3dee67c21",
       "examSlug": "ai103",
       "domain": "TextAnalysis",
       "topic": "SensitiveContent",
@@ -2384,18 +2384,18 @@
       "options": [
         {
           "key": "A",
-          "label": "PII detection and redaction"
-        },
-        {
-          "key": "B",
           "label": "Image inpainting"
         },
         {
+          "key": "B",
+          "label": "Search replica and partition scaling"
+        },
+        {
           "key": "C",
-          "label": "Search replica scaling"
+          "label": "PII detection and redaction"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "PII detection and redaction",
       "rationaleHtml": "PII detection can locate sensitive entities so the application can redact or handle them under policy.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-services/language-service/personally-identifiable-information/overview\">PII detection overview</a>",
       "extraHtml": "Inpainting edits images and replicas affect search capacity. Redaction is one control; also minimize collection, restrict access, and define retention for original and transformed text."
@@ -2431,7 +2431,7 @@
       "extraHtml": "Search retrieves documents and Content Safety classifies risk. LLM translation may fit context-heavy workflows, but evaluate terminology, cost, and consistency before replacing a specialized service."
     },
     {
-      "id": "ai103-b215e4a60fa1",
+      "id": "ai103-ab084f1a9afd",
       "examSlug": "ai103",
       "domain": "TextAnalysis",
       "topic": "Translation",
@@ -2444,24 +2444,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Use supported custom terminology and evaluation"
+          "label": "Increase temperature for more variety"
         },
         {
           "key": "B",
-          "label": "Increase temperature for more variety"
+          "label": "Use supported custom terminology and evaluation"
         },
         {
           "key": "C",
           "label": "Remove the domain glossary"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Use supported custom terminology and evaluation",
       "rationaleHtml": "Domain terminology controls and representative evaluation improve consistency for specialized translation.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-services/translator/custom-translator/overview\">Custom Translator overview</a>",
       "extraHtml": "Higher temperature can increase variation, and removing the glossary loses approved mappings. Keep human review for legally consequential output and track terminology errors separately."
     },
     {
-      "id": "ai103-5ce46d3c4727",
+      "id": "ai103-3cf4d747f843",
       "examSlug": "ai103",
       "domain": "TextAnalysis",
       "topic": "DomainCustomization",
@@ -2474,24 +2474,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Domain prompt with a structured output schema"
+          "label": "Generic creative summarization only"
         },
         {
           "key": "B",
-          "label": "Generic creative summarization only"
+          "label": "Domain prompt with a structured output schema"
         },
         {
           "key": "C",
           "label": "Store the policy as an image"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Domain prompt with a structured output schema",
       "rationaleHtml": "Domain instructions plus a schema make required compliance elements explicit and machine-checkable.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-services/openai/how-to/structured-outputs\">Structured outputs</a>",
       "extraHtml": "Generic summaries can omit critical fields, and converting format does not add extraction logic. Evaluate omissions and require source evidence for each extracted obligation."
     },
     {
-      "id": "ai103-af0aa6f015a8",
+      "id": "ai103-f4339c76dc3f",
       "examSlug": "ai103",
       "domain": "TextAnalysis",
       "topic": "Speech",
@@ -2504,24 +2504,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Speech to text"
-        },
-        {
-          "key": "B",
           "label": "Text to speech"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "Image captioning"
+        },
+        {
+          "key": "C",
+          "label": "Speech to text"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Speech to text",
       "rationaleHtml": "Speech recognition transcribes audio into text that an agent or workflow can process.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-services/speech-service/speech-to-text\">Speech to text</a>",
       "extraHtml": "Text to speech performs the reverse direction, and image captioning handles vision. Streaming recognition is appropriate when partial low-latency transcripts are needed."
     },
     {
-      "id": "ai103-e42b4d384c3f",
+      "id": "ai103-62052b70008e",
       "examSlug": "ai103",
       "domain": "TextAnalysis",
       "topic": "Speech",
@@ -2538,7 +2538,7 @@
         },
         {
           "key": "B",
-          "label": "Speech to text"
+          "label": "Speech to text transcription"
         },
         {
           "key": "C",
@@ -2551,7 +2551,7 @@
       "extraHtml": "Speech recognition converts in the opposite direction, and vector search retrieves content. Select voice, language, format, and streaming behavior based on channel requirements."
     },
     {
-      "id": "ai103-abc57d1353fe",
+      "id": "ai103-3c0993fffbe9",
       "examSlug": "ai103",
       "domain": "TextAnalysis",
       "topic": "CustomSpeech",
@@ -2564,18 +2564,18 @@
       "options": [
         {
           "key": "A",
-          "label": "Use a custom speech model"
-        },
-        {
-          "key": "B",
           "label": "Increase image-generation quality"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "Add search synonyms only"
+        },
+        {
+          "key": "C",
+          "label": "Use a custom speech model"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Use a custom speech model",
       "rationaleHtml": "Custom Speech can adapt recognition to domain vocabulary and acoustic conditions using appropriate data.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-services/speech-service/custom-speech-overview\">Custom Speech overview</a>",
       "extraHtml": "Image controls are unrelated, and search synonyms cannot repair the original transcript. Compare word error rate on a held-out domain dataset before and after customization."
@@ -2611,7 +2611,7 @@
       "extraHtml": "Text embeddings cannot inspect audio signals, and inpainting edits images. Confirm model input support, latency, consent, privacy, and whether a transcript remains necessary for audit."
     },
     {
-      "id": "ai103-3a5802abedb3",
+      "id": "ai103-1bd6fbf105c9",
       "examSlug": "ai103",
       "domain": "TextAnalysis",
       "topic": "SpeechTranslation",
@@ -2624,18 +2624,18 @@
       "options": [
         {
           "key": "A",
-          "label": "Speech translation with supported services"
-        },
-        {
-          "key": "B",
           "label": "Object detection followed by OCR"
         },
         {
+          "key": "B",
+          "label": "Speech translation with supported services"
+        },
+        {
           "key": "C",
-          "label": "Vector compression followed by ranking"
+          "label": "Vector compression followed by semantic ranking"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Speech translation with supported services",
       "rationaleHtml": "Speech translation combines recognition and translation capabilities for spoken-language conversion.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-services/speech-service/speech-translation\">Speech translation</a>",
       "extraHtml": "Vision and vector operations do not process spoken language. Decide whether translated text or synthesized translated audio is required and measure both recognition and translation quality."
@@ -2671,7 +2671,7 @@
       "extraHtml": "Negative product feedback is not necessarily harmful content, and page count has no semantic meaning. Keep separate thresholds and review paths for tone, policy risk, and sensitive data."
     },
     {
-      "id": "ai103-2cb2a394f156",
+      "id": "ai103-7f97c35cd86f",
       "examSlug": "ai103",
       "domain": "TextAnalysis",
       "topic": "TopicExtraction",
@@ -2688,11 +2688,11 @@
         },
         {
           "key": "B",
-          "label": "Image object detection"
+          "label": "Image object detection on the meeting's shared screen captures"
         },
         {
           "key": "C",
-          "label": "Text-to-speech synthesis"
+          "label": "Text-to-speech synthesis of the full transcript"
         }
       ],
       "correctOption": "A",
@@ -2701,7 +2701,7 @@
       "extraHtml": "Vision and synthesis address other modalities. Normalize near-duplicate topics, require evidence spans, and evaluate stability across representative transcripts."
     },
     {
-      "id": "ai103-c389974260c1",
+      "id": "ai103-2e9f19097607",
       "examSlug": "ai103",
       "domain": "InformationExtraction",
       "topic": "Ingestion",
@@ -2714,24 +2714,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Multimodal ingestion plus an Azure AI Search index"
+          "label": "A text box with no ingestion pipeline"
         },
         {
           "key": "B",
-          "label": "A text box with no ingestion pipeline"
+          "label": "Multimodal ingestion plus an Azure AI Search index"
         },
         {
           "key": "C",
           "label": "A speech voice gallery only"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Multimodal ingestion plus an Azure AI Search index",
       "rationaleHtml": "A multimodal ingestion pipeline can extract representations and metadata before indexing them for retrieval.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/search/search-what-is-azure-search\">Azure AI Search overview</a>",
       "extraHtml": "A text box and voice gallery do not create a managed grounding corpus. Preserve source identity, access metadata, timestamps, and modality-specific evidence during ingestion."
     },
     {
-      "id": "ai103-467b8c2c9c85",
+      "id": "ai103-ccb6091a699e",
       "examSlug": "ai103",
       "domain": "InformationExtraction",
       "topic": "Search",
@@ -2744,24 +2744,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Hybrid search"
+          "label": "Vector search only"
         },
         {
           "key": "B",
-          "label": "Vector search only"
+          "label": "Hybrid search"
         },
         {
           "key": "C",
           "label": "Full-text search only"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Hybrid search",
       "rationaleHtml": "Hybrid search combines lexical matching for exact identifiers with vector similarity for semantic concepts.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/search/hybrid-search-overview\">Hybrid search overview</a>",
       "extraHtml": "Either single mode can miss evidence favored by the other. Tune fusion and semantic ranking using labeled relevance judgments rather than relying only on default settings."
     },
     {
-      "id": "ai103-aaa4e29a337c",
+      "id": "ai103-1dae6429c9fc",
       "examSlug": "ai103",
       "domain": "InformationExtraction",
       "topic": "SemanticSearch",
@@ -2774,24 +2774,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Semantic ranker"
-        },
-        {
-          "key": "B",
           "label": "A storage lifecycle rule"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "A speech pronunciation lexicon"
+        },
+        {
+          "key": "C",
+          "label": "Semantic ranker"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Semantic ranker",
       "rationaleHtml": "Semantic ranker reranks an initial text or hybrid result set using language understanding.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/search/semantic-search-overview\">Semantic ranking overview</a>",
       "extraHtml": "Storage lifecycle and speech lexicons solve unrelated problems. Semantic ranking does not replace retrieval; it improves ordering within the candidate set and should be evaluated for relevance and cost."
     },
     {
-      "id": "ai103-53c70097ef50",
+      "id": "ai103-596a1ff23b11",
       "examSlug": "ai103",
       "domain": "InformationExtraction",
       "topic": "OCR",
@@ -2804,24 +2804,24 @@
       "options": [
         {
           "key": "A",
-          "label": "OCR during ingestion"
+          "label": "Text-to-speech synthesis"
         },
         {
           "key": "B",
-          "label": "Text-to-speech synthesis"
+          "label": "OCR during ingestion"
         },
         {
           "key": "C",
           "label": "Image generation"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "OCR during ingestion",
       "rationaleHtml": "OCR converts visible text in scanned pages into machine-readable content for indexing and extraction.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/search/cognitive-search-skill-ocr\">OCR skill</a>",
       "extraHtml": "Speech synthesis and image generation do not recover document text. Preserve page and region metadata so generated answers can cite the correct source location."
     },
     {
-      "id": "ai103-242ea9acaaf1",
+      "id": "ai103-09801112bf0c",
       "examSlug": "ai103",
       "domain": "InformationExtraction",
       "topic": "Enrichment",
@@ -2834,18 +2834,18 @@
       "options": [
         {
           "key": "A",
-          "label": "Built-in enrichment skills in a skillset"
+          "label": "A browser extension installed on each user device"
         },
         {
           "key": "B",
-          "label": "A browser extension on each user device"
+          "label": "A manual monthly copy process"
         },
         {
           "key": "C",
-          "label": "A manual monthly copy process"
+          "label": "Built-in enrichment skills in a skillset"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Built-in enrichment skills in a skillset",
       "rationaleHtml": "Azure AI Search skillsets can orchestrate built-in enrichment such as splitting and vectorization during indexing.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/search/cognitive-search-working-with-skillsets\">Skillsets overview</a>",
       "extraHtml": "Client extensions and manual copying are not scalable ingestion designs. Use custom skills only when built-ins cannot meet transformation requirements, and monitor enrichment warnings."
@@ -2881,7 +2881,7 @@
       "extraHtml": "Semantic ranking orders results but does not classify during ingestion. Design the custom skill for batching, retries, timeouts, schema consistency, and secure authentication."
     },
     {
-      "id": "ai103-ac70b6f7db93",
+      "id": "ai103-daa690e1b90e",
       "examSlug": "ai103",
       "domain": "InformationExtraction",
       "topic": "Ingestion",
@@ -2898,7 +2898,7 @@
         },
         {
           "key": "B",
-          "label": "After the final answer reaches the user"
+          "label": "After the final answer is returned to the user"
         },
         {
           "key": "C",
@@ -2971,7 +2971,7 @@
       "extraHtml": "Sentiment and synthesis do not recover document structure. Keep page, polygon, table, and confidence information when downstream reasoning depends on location."
     },
     {
-      "id": "ai103-9a25c730f925",
+      "id": "ai103-7006008bd1fc",
       "examSlug": "ai103",
       "domain": "InformationExtraction",
       "topic": "FieldExtraction",
@@ -2984,24 +2984,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Field extraction with a defined schema"
+          "label": "Keyword ranking of invoices without field extraction"
         },
         {
           "key": "B",
-          "label": "Keyword ranking without extraction"
+          "label": "Audio language identification"
         },
         {
           "key": "C",
-          "label": "Audio language identification"
+          "label": "Field extraction with a defined schema"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Field extraction with a defined schema",
       "rationaleHtml": "Schema-based field extraction returns the required business values in predictable locations.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-services/document-intelligence/overview\">Document Intelligence overview</a>",
       "extraHtml": "Ranking finds documents but does not produce invoice fields, and audio identification is unrelated. Validate totals, currencies, confidence, and source spans before posting transactions."
     },
     {
-      "id": "ai103-6f5d9f3437aa",
+      "id": "ai103-fc6dc0be3695",
       "examSlug": "ai103",
       "domain": "InformationExtraction",
       "topic": "ContentUnderstanding",
@@ -3014,24 +3014,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Azure Content Understanding"
-        },
-        {
-          "key": "B",
           "label": "Azure Traffic Manager"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "Azure Queue Storage"
+        },
+        {
+          "key": "C",
+          "label": "Azure Content Understanding"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Azure Content Understanding",
       "rationaleHtml": "Content Understanding creates structured, grounded outputs from multimodal content using analyzers.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-services/content-understanding/overview\">Content Understanding overview</a>",
       "extraHtml": "Traffic Manager routes DNS and Queue Storage transports messages. Choose schemas based on downstream tasks and retain source grounding and confidence information."
     },
     {
-      "id": "ai103-e31abaf7df15",
+      "id": "ai103-5e8f462bb0a2",
       "examSlug": "ai103",
       "domain": "InformationExtraction",
       "topic": "AnalyzerOutputs",
@@ -3044,24 +3044,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Markdown output"
-        },
-        {
-          "key": "B",
           "label": "A raw image thumbnail only"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "An audio waveform only"
+        },
+        {
+          "key": "C",
+          "label": "Markdown output"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Markdown output",
       "rationaleHtml": "Markdown preserves useful document structure in a text form that is suitable for chunking and downstream reasoning.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-services/content-understanding/overview\">Content Understanding overview</a>",
       "extraHtml": "Thumbnails and waveforms omit the required textual structure. Validate conversion of tables and reading order, and keep links back to page-level source evidence."
     },
     {
-      "id": "ai103-c1564573d50f",
+      "id": "ai103-efd9875d7dc4",
       "examSlug": "ai103",
       "domain": "InformationExtraction",
       "topic": "Grounding",
@@ -3074,18 +3074,18 @@
       "options": [
         {
           "key": "A",
-          "label": "Source grounding and confidence"
+          "label": "Only the final normalized field value"
         },
         {
           "key": "B",
-          "label": "Only the final field value"
+          "label": "Source grounding and confidence"
         },
         {
           "key": "C",
           "label": "Only the processing bill"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Source grounding and confidence",
       "rationaleHtml": "Grounding locations and confidence support verification, review routing, and error analysis.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-services/content-understanding/overview\">Content Understanding overview</a>",
       "extraHtml": "A bare value is difficult to audit, and billing data does not prove extraction. Use confidence as a triage signal rather than unquestioned truth and validate high-impact fields."

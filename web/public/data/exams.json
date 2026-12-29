@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-29T19:33:04.533Z",
+  "generatedAt": "2026-12-29T19:47:42.736Z",
   "exams": [
     {
       "slug": "ab100",
       "code": "AB-100",
       "title": "AB-100",
-      "sourceFile": "ab100_flashcards_2026-04-02.csv",
-      "deckVersion": "2026-04-02",
-      "updatedOn": "2026-04-02",
+      "sourceFile": "ab100_flashcards_2026-12-29.csv",
+      "deckVersion": "2026-12-29",
+      "updatedOn": "2026-12-29",
       "questionCount": 77,
       "domains": [
         "Deploy",
@@ -215,9 +215,9 @@
       "slug": "ai103",
       "code": "AI-103",
       "title": "AI-103",
-      "sourceFile": "ai103_flashcards_2026-08-29.csv",
-      "deckVersion": "2026-08-29",
-      "updatedOn": "2026-08-29",
+      "sourceFile": "ai103_flashcards_2026-12-29.csv",
+      "deckVersion": "2026-12-29",
+      "updatedOn": "2026-12-29",
       "questionCount": 100,
       "domains": [
         "ComputerVision",

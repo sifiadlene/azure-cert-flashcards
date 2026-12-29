@@ -3,9 +3,9 @@
     "slug": "ai103",
     "code": "AI-103",
     "title": "AI-103",
-    "sourceFile": "ai103_flashcards_2026-08-29.csv",
-    "deckVersion": "2026-08-29",
-    "updatedOn": "2026-08-29",
+    "sourceFile": "ai103_flashcards_2026-12-29.csv",
+    "deckVersion": "2026-12-29",
+    "updatedOn": "2026-12-29",
     "questionCount": 100,
     "domains": [
       "ComputerVision",
@@ -181,7 +181,7 @@
       "extraHtml": "Blob Storage est une source de contenu, pas un moteur de pertinence. Cosmos DB peut supporter des charges de travail vectorielles mais ne fournit pas la même chaîne d’outils intégrée d’enrichissement et de classement sémantique. La recherche est le service de mise à la terre conçu à cet effet."
     },
     {
-      "id": "ai103-eea9eb5ad086",
+      "id": "ai103-c89c9693e4cc",
       "examSlug": "ai103",
       "domain": "PlanManage",
       "topic": "Retrieval",
@@ -194,24 +194,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Recherche vectorielle uniquement"
+          "label": "Recherche hybride"
         },
         {
           "key": "B",
-          "label": "Recherche par mots-clés uniquement"
+          "label": "Recherche vectorielle uniquement"
         },
         {
           "key": "C",
-          "label": "Recherche hybride"
+          "label": "Recherche par mots-clés uniquement"
         }
       ],
-      "correctOption": "C",
+      "correctOption": "A",
       "correctLabel": "Recherche hybride",
       "rationaleHtml": "La recherche hybride combine requêtes en texte intégral et vectorielle, de sorte que les jetons exacts et la similarité sémantique contribuent tous deux.<br><br>Référence : <a href=\"https://learn.microsoft.com/azure/search/hybrid-search-overview\">Aperçu de la recherche hybride</a>",
       "extraHtml": "La recherche par mots-clés protège les identifiants exacts ; la recherche vectorielle capture la similarité conceptuelle. La récupération hybride fusionne les deux ensembles de résultats, souvent suivie d’un classement sémantique. Elle est préférable lorsque ni la preuve lexicale ni la sémantique ne suffisent seule."
     },
     {
-      "id": "ai103-7710da2d019c",
+      "id": "ai103-914852cbc42d",
       "examSlug": "ai103",
       "domain": "PlanManage",
       "topic": "Retrieval",
@@ -224,24 +224,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Indexation incrémentale programmée"
-        },
-        {
-          "key": "B",
           "label": "Recréer l’indice complet chaque mois"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "Les réponses générées en cache indéfiniment"
+        },
+        {
+          "key": "C",
+          "label": "Indexation incrémentale programmée"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Indexation incrémentale programmée",
       "rationaleHtml": "Les processus d’indexation incrémentales modifiaient le contenu source selon un calendrier fréquent et limitaient le retraitement inutile.<br><br>Référence : <a href=\"https://learn.microsoft.com/azure/search/search-indexer-overview\">Aperçu des indexeurs</a>",
       "extraHtml": "Une reconstruction mensuelle viole la fraîcheur, tandis qu’un cache de réponses indéfini préserve des faits obsolètes. Utilisez ensemble la détection des modifications de source, les plannings d’indexation et la surveillance de la fraîcheur ; choisissez l’ingestion push lorsque la latence est encore plus courte."
     },
     {
-      "id": "ai103-9bba7d4d8499",
+      "id": "ai103-bd637e5f5739",
       "examSlug": "ai103",
       "domain": "PlanManage",
       "topic": "Memory",
@@ -254,24 +254,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Variables locales de processus"
+          "label": "Un magasin de conversation persistant"
         },
         {
           "key": "B",
-          "label": "Un magasin de conversation persistant"
+          "label": "Variables locales de processus"
         },
         {
           "key": "C",
           "label": "Paramètres du modèle"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "A",
       "correctLabel": "Un magasin de conversation persistant",
       "rationaleHtml": "Un store persistant maintient l’état de conversation disponible lors des redémarrages et des instances à échelle horizontale.<br><br>Référence : <a href=\"https://learn.microsoft.com/azure/ai-foundry/agents/concepts/threads-runs-messages\">Fils de discussion et messages d’agents</a>",
       "extraHtml": "La mémoire des processus est éphémère et liée à l’instance. Les paramètres du modèle ne sont pas par unité de mémoire utilisateur. Conservez l’état d’identité dans un thread ou un magasin de données durable, appliquez des contrôles de rétention, et évitez de placer inutilement des données sensibles dans les invites."
     },
     {
-      "id": "ai103-5a3d760bf779",
+      "id": "ai103-2e460e3df619",
       "examSlug": "ai103",
       "domain": "PlanManage",
       "topic": "ToolIntegration",
@@ -292,7 +292,7 @@
         },
         {
           "key": "C",
-          "label": "Intégrer les identifiants administrateur"
+          "label": "Incorporer les identifiants d’administrateur dans l’outil"
         }
       ],
       "correctOption": "B",
@@ -301,7 +301,7 @@
       "extraHtml": "L’accès du propriétaire dépasse la tâche, et les identifiants intégrés créent une exposition secrète. Traiter les outils comme des limites de sécurité : définir les identités du champ, valider les arguments, restreindre les opérations et enregistrer les appels indépendamment de la réponse du modèle."
     },
     {
-      "id": "ai103-f7dfe5d35125",
+      "id": "ai103-32ffabc395a6",
       "examSlug": "ai103",
       "domain": "PlanManage",
       "topic": "FoundrySetup",
@@ -314,18 +314,18 @@
       "options": [
         {
           "key": "A",
-          "label": "Un projet de fonderie"
+          "label": "Un conteneur de stockage"
         },
         {
           "key": "B",
-          "label": "Un conteneur de stockage"
+          "label": "Un projet de fonderie"
         },
         {
           "key": "C",
           "label": "Un jeu d’échelles de machine virtuelle"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Un projet de fonderie",
       "rationaleHtml": "Un projet Foundry organise les ressources de développement de l’IA, les connexions, les évaluations et les flux de travail applicatifs.<br><br>Référence : <a href=\"https://learn.microsoft.com/azure/ai-foundry/what-is-azure-ai-foundry\">Aperçu de Microsoft Foundry</a>",
       "extraHtml": "Les conteneurs de stockage contiennent des objets mais ne gèrent pas le cycle de vie de l’IA. Les ensembles d’échelles VM gèrent le calcul. Les projets offrent une frontière de collaboration et de gouvernance ; utilisez des projets ou environnements séparés où l’isolation des versions l’exige."
@@ -361,7 +361,7 @@
       "extraHtml": "Le déploiement serverless pay-as-you-go favorise la demande variable ; l’inférence par lots favorise les tâches asynchrones. La capacité provisionnée est justifiée par une utilisation régulière et l’assurance du débit, et non seulement par un pic élevé et éphémère."
     },
     {
-      "id": "ai103-bcac8982ed3a",
+      "id": "ai103-1827a6033e29",
       "examSlug": "ai103",
       "domain": "PlanManage",
       "topic": "Deployment",
@@ -378,20 +378,20 @@
         },
         {
           "key": "B",
-          "label": "Endpoint Kubernetes auto-hébergé"
+          "label": "Déploiement d’API serverless"
         },
         {
           "key": "C",
-          "label": "Déploiement d’API serverless"
+          "label": "Endpoint Kubernetes auto-hébergé"
         }
       ],
-      "correctOption": "C",
+      "correctOption": "B",
       "correctLabel": "Déploiement d’API serverless",
       "rationaleHtml": "Le déploiement d’API serverless expose les modèles pris en charge sans que l’équipe n’oblige l’équipe à provisionner l’infrastructure d’hébergement.<br><br>Référence : <a href=\"https://learn.microsoft.com/azure/ai-foundry/how-to/deploy-models-serverless\">Déploiement de modèles comme APIs serverless</a>",
       "extraHtml": "Le calcul géré ou auto-hébergé offre plus de contrôle d’infrastructure mais ajoute des opérations. Les terminaux serverless accélèrent la comparaison des modèles et les charges de travail variables ; vérifient la disponibilité du modèle, de la région, du quota et de la facturation avant la sélection."
     },
     {
-      "id": "ai103-a0eedc54f93b",
+      "id": "ai103-e6e8449298a1",
       "examSlug": "ai103",
       "domain": "PlanManage",
       "topic": "CICD",
@@ -412,7 +412,7 @@
         },
         {
           "key": "C",
-          "label": "Expérimentation directe uniquement en production"
+          "label": "Expérimentation directe sur les invites en production"
         }
       ],
       "correctOption": "A",
@@ -421,7 +421,7 @@
       "extraHtml": "Les sessions de portail ne sont pas reproductibles, et les expériences uniquement en production contournent les portes de qualité. Traitez les invites, évaluations, infrastructures et définitions d’agents comme des artefacts de libération avec des points de configuration et de retour en arrière spécifiques à l’environnement."
     },
     {
-      "id": "ai103-55c51056be20",
+      "id": "ai103-6ad69a562367",
       "examSlug": "ai103",
       "domain": "PlanManage",
       "topic": "CICD",
@@ -438,20 +438,20 @@
         },
         {
           "key": "B",
-          "label": "Utiliser des paramètres spécifiques à l’environnement"
+          "label": "Copier les valeurs de production via des messages de chat d’équipe"
         },
         {
           "key": "C",
-          "label": "Copie des valeurs via des messages de chat"
+          "label": "Utiliser des paramètres spécifiques à l’environnement"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "C",
       "correctLabel": "Utiliser des paramètres spécifiques à l’environnement",
       "rationaleHtml": "Les paramètres spécifiques à l’environnement séparent la logique déployable des valeurs de point de terminaison, d’identité et de connexion.<br><br>Référence : <a href=\"https://learn.microsoft.com/azure/ai-foundry/how-to/continuous-integration-deployment\">CI/CD pour Foundry</a>",
       "extraHtml": "Le codage en dur entrave la promotion en toute sécurité ; la copie ad hoc est sujette aux erreurs et non auditée. Gardez les secrets hors contrôle de version, utilisez l’identité fédérée du pipeline, et exigez les mêmes portes de validation dans chaque environnement."
     },
     {
-      "id": "ai103-c7ba73429301",
+      "id": "ai103-d85cf61742a6",
       "examSlug": "ai103",
       "domain": "PlanManage",
       "topic": "Quotas",
@@ -464,18 +464,18 @@
       "options": [
         {
           "key": "A",
-          "label": "Augmenter le quota ou réduire le taux de demande"
+          "label": "Ajouter plus de documents de recherche"
         },
         {
           "key": "B",
-          "label": "Ajouter plus de documents de recherche"
+          "label": "Augmenter le quota ou réduire le taux de demande"
         },
         {
           "key": "C",
           "label": "Désactiver le filtrage de contenu"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Augmenter le quota ou réduire le taux de demande",
       "rationaleHtml": "Les défaillances des limites de taux nécessitent une mise en forme de la demande, des modifications de quotas ou des modifications de capacité plutôt que des modifications non liées des données ou de la sécurité.<br><br>Référence : <a href=\"https://learn.microsoft.com/azure/ai-services/openai/quotas-limits\">quotas et limites Azure OpenAI</a>",
       "extraHtml": "Utilisez des essais délimités avec des indications serveur, des files de requêtes, un budget de jetons et une planification régionale de capacité. Les filtres de taille de corpus de recherche et de contenu n’augmentent pas la limite de taux de déploiement du modèle."
@@ -511,7 +511,7 @@
       "extraHtml": "Des limites de sortie plus élevées peuvent augmenter le coût, et les instructions dupliquées consomment plus de jetons. Combinez un budget contextuel avec la récupération et une mémoire durable afin que seul l’état pertinent entre dans chaque appel de modèle."
     },
     {
-      "id": "ai103-46c200af49e2",
+      "id": "ai103-539f87f4772d",
       "examSlug": "ai103",
       "domain": "PlanManage",
       "topic": "Monitoring",
@@ -528,20 +528,20 @@
         },
         {
           "key": "B",
-          "label": "Ancrage et pertinence de récupération"
+          "label": "Dimensions de la viewport du navigateur"
         },
         {
           "key": "C",
-          "label": "Dimensions de la viewport du navigateur"
+          "label": "Ancrage et pertinence de récupération"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "C",
       "correctLabel": "Ancrage et pertinence de récupération",
       "rationaleHtml": "La pertinence de la recentrée et de la récupération révèle directement si les réponses restent étayées par des preuves utiles et récupérées.<br><br>Référence : <a href=\"https://learn.microsoft.com/azure/ai-foundry/concepts/evaluation-evaluators/risk-safety-evaluators\">Évaluateurs de fonderie</a>",
       "extraHtml": "La télémétrie d’infrastructure peut expliquer la disponibilité mais pas la qualité des preuves. Évaluation segmentée par corpus, classe de requête et release ; associer des ensembles de tests hors ligne avec des traces de production pour distinguer les régressions de récupération des régressions générationnelles."
     },
     {
-      "id": "ai103-0d01a27b2bda",
+      "id": "ai103-c83f23faf89a",
       "examSlug": "ai103",
       "domain": "PlanManage",
       "topic": "SearchHealth",
@@ -554,24 +554,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Inspecter l’état d’ingestion et la détection des changements de source"
+          "label": "Augmenter la température et le nombre maximal de jetons de sortie du déploiement de chat"
         },
         {
           "key": "B",
-          "label": "Augmentation de la température du modèle"
+          "label": "Inspecter l’état d’ingestion et la détection des changements de source"
         },
         {
           "key": "C",
-          "label": "Modifier la voix de sortie vocale"
+          "label": "Modifier la voix de la sortie vocale et le débit de parole"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Inspecter l’état d’ingestion et la détection des changements de source",
       "rationaleHtml": "Les détails d’exécution de l’indexeur et la configuration de détection de modifications identifient les documents sources sautés ou défaillants.<br><br>Référence : <a href=\"https://learn.microsoft.com/azure/search/search-howto-monitor-indexers\">Indexeurs de surveillance</a>",
       "extraHtml": "Une exécution de haut niveau réussie peut tout de même inclure des avertissements au niveau des documents ou des modifications non prises en charge. Les paramètres de génération et de parole sont en aval. Surveillez séparément le nombre de documents, les défaillances, la latence et la fraîcheur."
     },
     {
-      "id": "ai103-8be0570972a9",
+      "id": "ai103-53576e5745f7",
       "examSlug": "ai103",
       "domain": "PlanManage",
       "topic": "Security",
@@ -584,24 +584,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Identité gérée avec RBAC"
-        },
-        {
-          "key": "B",
           "label": "Une source clé engagée"
         },
         {
+          "key": "B",
+          "label": "Une clé API partagée dans l’invite système"
+        },
+        {
           "key": "C",
-          "label": "Une clé partagée dans l’invite"
+          "label": "Identité gérée avec RBAC"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Identité gérée avec RBAC",
       "rationaleHtml": "L’identité gérée et l’accès basé sur le rôle fournissent une authentification sans clé avec des autorisations centralisées.<br><br>Référence : <a href=\"https://learn.microsoft.com/azure/ai-services/authentication\">Authentification des services Azure AI</a>",
       "extraHtml": "Les clés dans le code ou les invites peuvent fuir et sont difficiles à définir dans le champ d’application. Attribuez uniquement le rôle de plan de données requis, séparez la gestion du déploiement de l’inférence, et utilisez l’identité de charge de travail pour les hôtes non Azure pris en charge."
     },
     {
-      "id": "ai103-7035df430869",
+      "id": "ai103-ccb4f7292677",
       "examSlug": "ai103",
       "domain": "PlanManage",
       "topic": "Security",
@@ -614,18 +614,18 @@
       "options": [
         {
           "key": "A",
-          "label": "Endpoint public avec une clé complexe"
+          "label": "Terminaison privé avec accès public désactivé"
         },
         {
           "key": "B",
-          "label": "Terminaison privé avec accès public désactivé"
+          "label": "Endpoint public avec une clé complexe"
         },
         {
           "key": "C",
           "label": "Invocation de terminaison côté navigateur"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "A",
       "correctLabel": "Terminaison privé avec accès public désactivé",
       "rationaleHtml": "Un point de terminaison privé offre une adressabilité privée ; désactiver l’accès public ferme le chemin du réseau public.<br><br>Référence : <a href=\"https://learn.microsoft.com/azure/ai-foundry/how-to/configure-private-link\">Configurer le réseau privé</a>",
       "extraHtml": "L’authentification seule ne fournit pas d’isolation réseau, et l’invocation du navigateur expose la surface du point d’extrémité. Prévoyez un DNS privé et une connectivité pour les développeurs, pipelines, outils et services dépendants."
@@ -661,7 +661,7 @@
       "extraHtml": "Les limites de débit contrôlent le volume, pas le contenu. Les profils de recherche classent les documents. Les listes de blocage sont des contrôles déterministes et doivent compléter, et non remplacer, les filtres de catégorie et la prévention plus large de la perte de données."
     },
     {
-      "id": "ai103-98c24ebf5f10",
+      "id": "ai103-4c8918cf4786",
       "examSlug": "ai103",
       "domain": "PlanManage",
       "topic": "ResponsibleAI",
@@ -674,18 +674,18 @@
       "options": [
         {
           "key": "A",
-          "label": "Prompt Shields pour les documents"
-        },
-        {
-          "key": "B",
           "label": "Une dimension d’immersion plus grande"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "Un nombre de répliques de recherche plus faible"
+        },
+        {
+          "key": "C",
+          "label": "Prompt Shields pour les documents"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Prompt Shields pour les documents",
       "rationaleHtml": "Les Prompt Shields peuvent détecter des attaques indirectes intégrées dans des documents tiers utilisés pour la mise à la terre.<br><br>Référence : <a href=\"https://learn.microsoft.com/azure/ai-services/content-safety/concepts/jailbreak-detection\">Boucliers de prompt</a>",
       "extraHtml": "L’intégration de la taille et du nombre de répliques ne classifie pas les instructions malveillantes. Isolez également les données récupérées des instructions de confiance, limitez les outils, validez les sorties et évitez d’accorder au modèle une autorité inutile."
@@ -721,7 +721,7 @@
       "extraHtml": "Les tests réseau et de stockage sont des vérifications opérationnelles, et non des preuves de sécurité comportementale. Établir des seuils de publication, conserver les jeux de données et les versions des évaluateurs, et compléter les métriques automatisées par une revue humaine pour les cas d’utilisation à fort impact."
     },
     {
-      "id": "ai103-1ce165f9a829",
+      "id": "ai103-a73bffe3451f",
       "examSlug": "ai103",
       "domain": "PlanManage",
       "topic": "Auditing",
@@ -734,24 +734,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Journalisation des traces avec les métadonnées de provenance"
-        },
-        {
-          "key": "B",
           "label": "Nombre de requêtes uniquement"
         },
         {
+          "key": "B",
+          "label": "Une capture d’écran de la réponse finale dans la fenêtre de chat"
+        },
+        {
           "key": "C",
-          "label": "Une capture d’écran de la réponse finale"
+          "label": "Journalisation des traces avec les métadonnées de provenance"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Journalisation des traces avec les métadonnées de provenance",
       "rationaleHtml": "Les traces et la provenance relient une réponse aux résultats de récupération, aux invites, aux appels de modèles et à l’activité des outils.<br><br>Référence : <a href=\"https://learn.microsoft.com/azure/ai-foundry/concepts/observability\">Observabilité de la fonderie</a>",
       "extraHtml": "Les comptages n’ont pas de causalité par exécution, tandis que les captures d’écran omettent des étapes cachées. Protégez les journaux en tant que données sensibles, appliquez la conservation et le caviardage, et corréléz les traces avec les versions de déploiement et de prompt."
     },
     {
-      "id": "ai103-cb01142734e6",
+      "id": "ai103-1cfabaa7f1cd",
       "examSlug": "ai103",
       "domain": "PlanManage",
       "topic": "Oversight",
@@ -764,24 +764,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Approbation humaine avant l’outil de paiement"
-        },
-        {
-          "key": "B",
           "label": "Température de modèle plus élevée pour les exceptions"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "Tentatives automatiques jusqu’à ce que le paiement soit réussi"
+        },
+        {
+          "key": "C",
+          "label": "Approbation humaine avant l’outil de paiement"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Approbation humaine avant l’outil de paiement",
       "rationaleHtml": "Une porte d’approbation humaine dans la boucle limite l’exécution des outils à fort impact tout en permettant une automatisation à moindre risque.<br><br>Référence : <a href=\"https://learn.microsoft.com/azure/ai-foundry/agents/concepts/human-in-the-loop\">Flux de travail humain dans la boucle</a>",
       "extraHtml": "La température change de façon aléatoire, pas d’autorisation. Les réessais automatiques peuvent amplifier les dommages. Placez des contrôles de politique déterministes en dehors du modèle et enregistrez l’approver, la décision, les arguments et l’action qui en résulte."
     },
     {
-      "id": "ai103-b5271e1194ef",
+      "id": "ai103-11a1623d3ed5",
       "examSlug": "ai103",
       "domain": "PlanManage",
       "topic": "ToolControls",
@@ -794,7 +794,7 @@
       "options": [
         {
           "key": "A",
-          "label": "Donnez à l’agent le connecteur complet"
+          "label": "Fournissez à l’agent le connecteur de calendrier complet"
         },
         {
           "key": "B",
@@ -841,7 +841,7 @@
       "extraHtml": "Le quota de concentration préserve le goulot d’étranglement unique. Les tentatives non illimitées aggravent la surcharge. Confirmez la résidence des données, la disponibilité du modèle, le comportement de quota et de basculement pour chaque région cible."
     },
     {
-      "id": "ai103-bf85fb4254d1",
+      "id": "ai103-4f5cc83c10b3",
       "examSlug": "ai103",
       "domain": "PlanManage",
       "topic": "Monitoring",
@@ -854,24 +854,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Appels de modèles de trace avec attributs de version et de jeton"
+          "label": "Enregistrez uniquement les totaux mensuels de coûts Azure"
         },
         {
           "key": "B",
-          "label": "Enregistrez uniquement les totaux mensuels de coûts Azure"
+          "label": "Appels de modèles de trace avec attributs de version et de jeton"
         },
         {
           "key": "C",
           "label": "Exemples uniquement, codes d’état HTTP réussis"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Appels de modèles de trace avec attributs de version et de jeton",
       "rationaleHtml": "Les traces par appel liées aux versions des invites prennent en charge la ventilation de la latence, l’analyse des jetons et la détection de régression.<br><br>Référence : <a href=\"https://learn.microsoft.com/azure/ai-foundry/concepts/observability\">Observabilité de la fonderie</a>",
       "extraHtml": "Les totaux mensuels sont trop grossiers et l’échantillonnage uniquement réussi masque les échecs. Suivre la recherche, le modèle et les extensions d’outils ; définir les indicateurs de niveau de service et censurer le contenu sensible des invites."
     },
     {
-      "id": "ai103-7a1816cb5cc7",
+      "id": "ai103-767640cc9b02",
       "examSlug": "ai103",
       "domain": "PlanManage",
       "topic": "Oversight",
@@ -888,20 +888,20 @@
         },
         {
           "key": "B",
-          "label": "Semi-autonome avec approbations"
+          "label": "Exécution des actions en arrière-plan sans journalisation"
         },
         {
           "key": "C",
-          "label": "Exécution en arrière-plan non enregistrée"
+          "label": "Semi-autonome avec approbations"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "C",
       "correctLabel": "Semi-autonome avec approbations",
       "rationaleHtml": "L’opération semi-autonome ajoute une surveillance humaine aux limites conséquentes tout en recueillant des preuves pour un ajustement ultérieur.<br><br>Référence : <a href=\"https://learn.microsoft.com/azure/ai-foundry/agents/concepts/human-in-the-loop\">Flux de travail humain dans la boucle</a>",
       "extraHtml": "L’autonomie doit être acquise grâce à une fiabilité mesurée et à un impact borné. L’opération non enregistrée empêche l’audit et l’apprentissage. Définissez les comportements d’escalade, d’expiration, de dérogation et de retour en arrière avant d’étendre l’autonomie."
     },
     {
-      "id": "ai103-015c995d7afd",
+      "id": "ai103-52a3d32838bc",
       "examSlug": "ai103",
       "domain": "PlanManage",
       "topic": "Evaluation",
@@ -914,24 +914,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Exécutez les deux sur le même jeu de données d’évaluation"
+          "label": "Comparez des anecdotes de production sans rapport entre elles, issues de chaque équipe"
         },
         {
           "key": "B",
-          "label": "Comparez les anecdotes de production sans rapport"
+          "label": "Comparez uniquement les descriptions des catalogues"
         },
         {
           "key": "C",
-          "label": "Comparez uniquement les descriptions des catalogues"
+          "label": "Exécutez les deux sur le même jeu de données d’évaluation"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Exécutez les deux sur le même jeu de données d’évaluation",
       "rationaleHtml": "Un ensemble de données représentatif partagé et des évaluateurs communs isolent les différences de modèles et soutiennent la répétabilité.<br><br>Référence : <a href=\"https://learn.microsoft.com/azure/ai-foundry/how-to/evaluate-generative-ai-app\">Évaluer les applications d’IA générative</a>",
       "extraHtml": "Les anecdotes et le texte de catalogue ne contrôlent pas les entrées. Suivez les versions du modèle et de l’évaluateur, les intervalles de confiance, la latence, le coût, la sécurité et la qualité des tâches plutôt que de vous fier à un score global unique."
     },
     {
-      "id": "ai103-d8daf278b2ab",
+      "id": "ai103-d7a7a8c6f6ed",
       "examSlug": "ai103",
       "domain": "GenerativeAI",
       "topic": "SDKIntegration",
@@ -944,24 +944,24 @@
       "options": [
         {
           "key": "A",
-          "label": "SDK Foundry avec configuration de projet"
+          "label": "Scraping du portail Foundry pour chaque environnement"
         },
         {
           "key": "B",
-          "label": "Grattage de l’écran sur le portail de la fonderie"
+          "label": "Cookies codés en dur dans les navigateurs"
         },
         {
           "key": "C",
-          "label": "Cookies codés en dur dans les navigateurs"
+          "label": "SDK Foundry avec configuration de projet"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "SDK Foundry avec configuration de projet",
       "rationaleHtml": "Le SDK offre un accès programmatique soutenu aux ressources et connexions à l’échelle du projet.<br><br>Référence : <a href=\"https://learn.microsoft.com/azure/ai-foundry/how-to/develop/sdk-overview\">Aperçu du SDK Foundry</a>",
       "extraHtml": "Le scraping de portails et les cookies sont fragiles et peu sécurisés. Externaliser les noms des points de terminaison et de déploiement des projets, authentifier avec des identifiants de jeton, et utiliser des identités séparées par environnement."
     },
     {
-      "id": "ai103-f71aec421626",
+      "id": "ai103-6d7163b2923b",
       "examSlug": "ai103",
       "domain": "GenerativeAI",
       "topic": "RAG",
@@ -974,24 +974,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Génération augmentée par récupération"
+          "label": "Complétion non contrainte depuis la mémoire du modèle"
         },
         {
           "key": "B",
-          "label": "Complétion non contrainte du modèle"
+          "label": "Génération d’images avec un masque"
         },
         {
           "key": "C",
-          "label": "Génération d’images avec un masque"
+          "label": "Génération augmentée par récupération"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Génération augmentée par récupération",
       "rationaleHtml": "RAG récupère des preuves approuvées et les fournit à la génération afin que les réponses puissent être fondées et citées.<br><br>Référence : <a href=\"https://learn.microsoft.com/azure/search/retrieval-augmented-generation-overview\">Aperçu de RAG</a>",
       "extraHtml": "Une complétion non contrainte dépend de la mémoire du modèle et ne peut garantir le support des sources. Le masquage d’image n’a rien à voir. Appliquer la portée des sources, inclure les métadonnées des citations, et évaluer à la fois la pertinence et la fondation de la récupération."
     },
     {
-      "id": "ai103-097a5e5c712a",
+      "id": "ai103-8e2ab83d0297",
       "examSlug": "ai103",
       "domain": "GenerativeAI",
       "topic": "RAG",
@@ -1004,24 +1004,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Améliorer le chunking et le chevauchement"
+          "label": "Augmenter le temps d’attente pour la reconnaissance vocale"
         },
         {
           "key": "B",
-          "label": "Augmenter le temps d’attente pour la reconnaissance vocale"
+          "label": "Améliorer le chunking et le chevauchement"
         },
         {
           "key": "C",
           "label": "Ajoutez un filigrane d’image"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Améliorer le chunking et le chevauchement",
       "rationaleHtml": "Les limites de morceaux et les chevauchements influencent fortement la préservation des unités récupérables pour répondre à une question.<br><br>Référence : <a href=\"https://learn.microsoft.com/azure/search/vector-search-how-to-chunk-documents\">Documents Chunk pour la recherche vectorielle</a>",
       "extraHtml": "Les blocs surdimensionnés diluent la similarité et consomment le contexte ; les petits morceaux perdent le contexte. Les réglages de la parole et du filigrane n’affectent pas la recherche de texte. Évaluez les fragments avec de vraies questions plutôt que de sélectionner la taille uniquement par intuition."
     },
     {
-      "id": "ai103-19160899834a",
+      "id": "ai103-0fcd82bbc050",
       "examSlug": "ai103",
       "domain": "GenerativeAI",
       "topic": "Workflows",
@@ -1034,24 +1034,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Un flux de travail à plusieurs étapes augmenté par un outil"
-        },
-        {
-          "key": "B",
           "label": "Une seule opération d’immersion"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "Une complétion texte statique uniquement"
+        },
+        {
+          "key": "C",
+          "label": "Un flux de travail à plusieurs étapes augmenté par un outil"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Un flux de travail à plusieurs étapes augmenté par un outil",
       "rationaleHtml": "Un flux de travail en plusieurs étapes peut séquencer l’extraction, valider l’API déterministe, l’approbation et la soumission.<br><br>Référence : <a href=\"https://learn.microsoft.com/azure/ai-foundry/agents/overview\">Présentation du service d’agent de la fonderie</a>",
       "extraHtml": "Les embeddings n’exécutent pas les processus métier, et une complétion statique ne peut pas vérifier l’inventaire en direct. Gardez une validation déterministe en dehors de la génération libre et faites de la soumission idempotente."
     },
     {
-      "id": "ai103-2fbca94ee384",
+      "id": "ai103-95f6962b34c1",
       "examSlug": "ai103",
       "domain": "GenerativeAI",
       "topic": "StructuredOutput",
@@ -1064,24 +1064,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Sortie JSON structurée avec un schéma"
-        },
-        {
-          "key": "B",
           "label": "Prose libre avec heuristiques d’analyse syntaxique"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "Une réponse d’immersion vectorielle"
+        },
+        {
+          "key": "C",
+          "label": "Sortie JSON structurée avec un schéma"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Sortie JSON structurée avec un schéma",
       "rationaleHtml": "La sortie structurée contrainte par le schéma améliore l’analyse et la validation des champs fiables par la machine.<br><br>Référence : <a href=\"https://learn.microsoft.com/azure/ai-services/openai/how-to/structured-outputs\">Sorties structurées</a>",
       "extraHtml": "L’analyse syntaxique libre est fragile, tandis que les embeddings sont des représentations numériques plutôt que des enregistrements extraits. Validez toujours les règles métier côté serveur car la conformité au schéma ne prouve pas la correction factuelle."
     },
     {
-      "id": "ai103-585a5f5af8ea",
+      "id": "ai103-dbcb8a79b86a",
       "examSlug": "ai103",
       "domain": "GenerativeAI",
       "topic": "Evaluation",
@@ -1098,7 +1098,7 @@
         },
         {
           "key": "B",
-          "label": "Métrique de latence réseau"
+          "label": "Indicateur de latence réseau de bout en bout"
         },
         {
           "key": "C",
@@ -1171,7 +1171,7 @@
       "extraHtml": "La suppression des défaillances biaise le benchmark ; la durée du prompt seule ne couvre pas le risque. Segmentez les résultats par scénario et gravité, et libérez le bloc lorsque les seuils critiques échouent même si la moyenne est élevée."
     },
     {
-      "id": "ai103-efd1ead3e2d7",
+      "id": "ai103-e901306c7748",
       "examSlug": "ai103",
       "domain": "GenerativeAI",
       "topic": "AppConfiguration",
@@ -1188,7 +1188,7 @@
         },
         {
           "key": "B",
-          "label": "Questions des utilisateurs et réponses aux modèles"
+          "label": "Questions des utilisateurs et réponses générées par le modèle"
         },
         {
           "key": "C",
@@ -1201,7 +1201,7 @@
       "extraHtml": "Le contenu utilisateur et les résultats de récupération sont des données d’exécution, pas une configuration de déploiement. L’externalisation permet la promotion à travers les environnements et évite les modifications de source ; authentifier séparément avec des identifiants gérés."
     },
     {
-      "id": "ai103-51c961c2268e",
+      "id": "ai103-ddde49af365e",
       "examSlug": "ai103",
       "domain": "GenerativeAI",
       "topic": "FunctionCalling",
@@ -1214,24 +1214,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Un schéma de type étroit avec des arguments validés"
-        },
-        {
-          "key": "B",
           "label": "Une chaîne de commandes shell non restreinte"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "Un jeton API administrateur large"
+        },
+        {
+          "key": "C",
+          "label": "Un schéma de type étroit avec des arguments validés"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Un schéma de type étroit avec des arguments validés",
       "rationaleHtml": "Un schéma d’outil tapé et contraint aide le modèle à former des appels valides et permet la validation côté serveur.<br><br>Référence : <a href=\"https://learn.microsoft.com/azure/ai-foundry/agents/how-to/tools/function-calling\">Appel de fonction</a>",
       "extraHtml": "Les chaînes de coquillage invitent à l’injection, et les jetons administrateur violent le privilège le moindre. Traiter les arguments produits par le modèle comme non fiables, contraindre les destinations et les plages de temps, et retourner les erreurs structurées."
     },
     {
-      "id": "ai103-7a97025d6609",
+      "id": "ai103-9da7a6d2dee5",
       "examSlug": "ai103",
       "domain": "GenerativeAI",
       "topic": "ConversationMemory",
@@ -1244,24 +1244,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Un fil séparé par conversation"
-        },
-        {
-          "key": "B",
           "label": "Un fil de discussion global pour tous les utilisateurs"
         },
         {
+          "key": "B",
+          "label": "Un fil séparé par conversation"
+        },
+        {
           "key": "C",
-          "label": "Une invite système partagée en mémoire"
+          "label": "Une invite système partagée utilisée comme mémoire utilisateur"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Un fil séparé par conversation",
       "rationaleHtml": "Les threads à portée de conversation préservent l’historique des messages tout en assurant l’isolation entre les utilisateurs et les sessions.<br><br>Référence : <a href=\"https://learn.microsoft.com/azure/ai-foundry/agents/concepts/threads-runs-messages\">Fils de discussion, exécutions et messages</a>",
       "extraHtml": "Un thread global risque une fuite de données, et une invite système est l’instruction, pas l’état utilisateur durable. Autoriser l’accès au thread et définir les politiques de rétention, de synthèse et de suppression."
     },
     {
-      "id": "ai103-7999e7eea0ce",
+      "id": "ai103-56ab173d6a70",
       "examSlug": "ai103",
       "domain": "GenerativeAI",
       "topic": "ToolIntegration",
@@ -1274,24 +1274,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Ajouter des outils de récupération et de fonction"
+          "label": "Ajustez les prix actuels uniquement"
         },
         {
           "key": "B",
-          "label": "Ajustez les prix actuels uniquement"
+          "label": "Ajouter des outils de récupération et de fonction"
         },
         {
           "key": "C",
           "label": "Saisir tous les prix dans la consigne système"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Ajouter des outils de récupération et de fonction",
       "rationaleHtml": "La récupération fournit des connaissances actuelles tandis que l’appel de fonction invoque des calculs autoritaires.<br><br>Référence : <a href=\"https://learn.microsoft.com/azure/ai-foundry/agents/concepts/tool-catalog\">Catalogue d’outils pour agents</a>",
       "extraHtml": "Le fine-tuning n’est pas un mécanisme de synchronisation de données en temps réel, et les prix intégrés par prompt deviennent obsolètes. Récupération séparée des preuves en lecture seule des outils transactionnels ou computationnels."
     },
     {
-      "id": "ai103-1bbbdb1901d3",
+      "id": "ai103-8fdd4ba2a909",
       "examSlug": "ai103",
       "domain": "GenerativeAI",
       "topic": "Safeguards",
@@ -1304,18 +1304,18 @@
       "options": [
         {
           "key": "A",
-          "label": "En validation déterministe côté outil"
+          "label": "Uniquement dans les instructions en langage naturel de l’agent"
         },
         {
           "key": "B",
-          "label": "Uniquement dans les instructions en langage naturel"
+          "label": "En validation déterministe côté outil"
         },
         {
           "key": "C",
           "label": "En augmentant la récupération de top-k"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "En validation déterministe côté outil",
       "rationaleHtml": "L’autorisation côté outil et la validation métier appliquent la politique même lorsque la sortie du modèle est incorrecte ou manipulée.<br><br>Référence : <a href=\"https://learn.microsoft.com/azure/ai-foundry/agents/concepts/tool-catalog\">Aperçu des outils pour agents</a>",
       "extraHtml": "Les consignes guident le comportement mais n’imposent pas l’autorisation. La profondeur de récupération affecte les preuves, pas les droits d’exécution. Exigez l’idempotence, les limites, les journaux d’audit et l’approbation pour des remboursements exceptionnels."
@@ -1351,7 +1351,7 @@
       "extraHtml": "Les embeddings et les requêtes statiques sont des composantes, pas de la coordination des rôles. Utilisez plusieurs agents uniquement lorsque la spécialisation et les transferts contrôlés l’emportent sur la latence supplémentaire, le coût et la complexité du débogage."
     },
     {
-      "id": "ai103-44b28844ef8d",
+      "id": "ai103-72b96b779893",
       "examSlug": "ai103",
       "domain": "GenerativeAI",
       "topic": "MultiAgent",
@@ -1364,18 +1364,18 @@
       "options": [
         {
           "key": "A",
-          "label": "Ajouter des conditions de terminaison et des limites de transfert"
+          "label": "Augmenter la température de chaque agent"
         },
         {
           "key": "B",
-          "label": "Augmenter la température de chaque agent"
+          "label": "Ajouter des conditions de terminaison et des limites de transfert"
         },
         {
           "key": "C",
           "label": "Supprimer tous les identifiants de corrélation de traces"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Ajouter des conditions de terminaison et des limites de transfert",
       "rationaleHtml": "Critères d’arrêt explicites, budgets de tournage, et règles de transfert autorisées liées aux boucles d’orchestration.<br><br>Référence : <a href=\"https://learn.microsoft.com/azure/ai-foundry/agents/concepts/multi-agent-workflow\">Flux de travail multi-agents</a>",
       "extraHtml": "Plus d’aléatoire ne garantit pas la terminaison, et supprimer les traces complique le diagnostic. Incluez un chemin de repli lorsque la confiance, les erreurs d’outils ou les seuils budgétaires sont atteints."
@@ -1471,7 +1471,7 @@
       "extraHtml": "La capacité de l’infrastructure et la localisation du navigateur sont des hypothèses faibles, sauf indication des traces. Maintenir des schémas versionnés et rejouer les traces représentatives dans un environnement de test avant promotion."
     },
     {
-      "id": "ai103-4685a4e26893",
+      "id": "ai103-1f7bc2723ac2",
       "examSlug": "ai103",
       "domain": "GenerativeAI",
       "topic": "ModelParameters",
@@ -1484,24 +1484,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Augmenter la température modérément"
-        },
-        {
-          "key": "B",
           "label": "Réglez la température à zéro"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "Réduction des répliques de récupération"
+        },
+        {
+          "key": "C",
+          "label": "Augmenter la température modérément"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Augmenter la température modérément",
       "rationaleHtml": "Une température plus élevée élargit généralement l’échantillonnage des jetons et peut augmenter la variation du texte généré.<br><br>Référence : <a href=\"https://learn.microsoft.com/azure/ai-services/openai/reference\">Azure OpenAI Inference Reference</a>",
       "extraHtml": "La température zéro favorise le déterminisme, tandis que les répliques de recherche ne modifient pas l’échantillonnage des jetons. Ajustez les évaluations spécifiques à la tâche ; un excès d’aléa peut réduire la cohérence et la fiabilité factuelle."
     },
     {
-      "id": "ai103-aa9b93175487",
+      "id": "ai103-3da35d1378f0",
       "examSlug": "ai103",
       "domain": "GenerativeAI",
       "topic": "ModelParameters",
@@ -1514,24 +1514,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Une température basse"
+          "label": "Une température élevée"
         },
         {
           "key": "B",
-          "label": "Une température élevée"
+          "label": "Une température basse"
         },
         {
           "key": "C",
           "label": "Un schéma d’outil aléatoire"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Une température basse",
       "rationaleHtml": "Une température plus basse réduit la variabilité de l’échantillonnage et convient mieux à l’extraction déterministe.<br><br>Référence : <a href=\"https://learn.microsoft.com/azure/ai-services/openai/reference\">Azure OpenAI Inference Reference</a>",
       "extraHtml": "Une température élevée favorise la diversité. Le déterminisme nécessite également un schéma précis, une version stable du modèle, un prompt contrôlé et une validation ; la température seule ne garantit pas des résultats identiques."
     },
     {
-      "id": "ai103-8ac8a1cc6cb4",
+      "id": "ai103-d5c29adfe7bf",
       "examSlug": "ai103",
       "domain": "GenerativeAI",
       "topic": "PromptEngineering",
@@ -1544,18 +1544,18 @@
       "options": [
         {
           "key": "A",
-          "label": "Délimitez les données et déclarez qu’elles ne sont pas fiables"
+          "label": "Concaténez le texte du document dans les instructions système"
         },
         {
           "key": "B",
-          "label": "Concaténer des données sous forme d’instructions système"
+          "label": "Délimitez les données et déclarez qu’elles ne sont pas fiables"
         },
         {
           "key": "C",
           "label": "Accorder au modèle un accès plus large aux outils"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Délimitez les données et déclarez qu’elles ne sont pas fiables",
       "rationaleHtml": "Séparer les instructions du contenu non fiable réduit la confusion des instructions et permet de soutenir les défenses par injection rapide.<br><br>Référence : <a href=\"https://learn.microsoft.com/azure/ai-services/openai/concepts/prompt-engineering\">Concepts d’ingénierie prompts</a>",
       "extraHtml": "La concaténation au niveau système augmente le texte des attaquants, et les outils plus larges augmentent l’impact. Associez la structure des prompts aux boucliers de prompts, le minimum de privilèges, la validation de sortie et l’autorisation des outils."
@@ -1591,7 +1591,7 @@
       "extraHtml": "Les embeddings encodent le texte et les répliques améliorent la disponibilité de la recherche. La réflexion peut améliorer la qualité mais ajoute de la latence et du coût, et les erreurs de modèle corrélées font qu’elle ne remplace pas l’évaluation externe."
     },
     {
-      "id": "ai103-cd7a9a78c758",
+      "id": "ai103-8c7a967c86a6",
       "examSlug": "ai103",
       "domain": "GenerativeAI",
       "topic": "Reflection",
@@ -1604,24 +1604,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Un nombre maximal d’itérations et un seuil de qualité"
+          "label": "Appels de critique récursifs illimités jusqu’à ce que le modèle approuve"
         },
         {
           "key": "B",
-          "label": "Appels récursifs illimités"
+          "label": "Un index vectoriel plus grand pour la récupération des critiques"
         },
         {
           "key": "C",
-          "label": "Un indice vectoriel plus grand"
+          "label": "Un nombre maximal d’itérations et un seuil de qualité"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Un nombre maximal d’itérations et un seuil de qualité",
       "rationaleHtml": "Les itérations limitées et les critères d’acceptation explicites évitent les coûts et la latence incontrôlables.<br><br>Référence : <a href=\"https://learn.microsoft.com/azure/ai-foundry/concepts/prompt-flow\">concepts de flux de prompts</a>",
       "extraHtml": "La récursion illimitée peut amplifier le coût sans gain de qualité ; la taille de l’indice n’est pas liée. Le score de logarithme change à chaque itération et revient à la revue lorsque le seuil n’est pas atteint."
     },
     {
-      "id": "ai103-5888dd486ac0",
+      "id": "ai103-29d2d696c3fc",
       "examSlug": "ai103",
       "domain": "GenerativeAI",
       "topic": "Tracing",
@@ -1634,24 +1634,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Des portées corrélées séparées pour chaque étage"
-        },
-        {
-          "key": "B",
           "label": "Un coup de temps pour contourner toute la demande"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "Totales de facturation mensuelles uniquement"
+        },
+        {
+          "key": "C",
+          "label": "Des portées corrélées séparées pour chaque étage"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Des portées corrélées séparées pour chaque étage",
       "rationaleHtml": "Les spans au niveau de l’étape fournissent des découpes de latence tandis que la corrélation préserve le chemin d’exécution de bout en bout.<br><br>Référence : <a href=\"https://learn.microsoft.com/azure/ai-foundry/concepts/observability\">Observabilité de la fonderie</a>",
       "extraHtml": "Un minuteur total révèle un symptôme mais pas le goulot d’étranglement ; les totaux de facturation sont encore plus grossiers. Capturez les tentatives, le nombre de jetons, le statut et les versions sur les plages pertinentes."
     },
     {
-      "id": "ai103-ce6f45efbf2f",
+      "id": "ai103-41906923ff48",
       "examSlug": "ai103",
       "domain": "GenerativeAI",
       "topic": "TokenAnalytics",
@@ -1664,18 +1664,18 @@
       "options": [
         {
           "key": "A",
-          "label": "Comptages de jetons associés au déploiement et à l’opération"
-        },
-        {
-          "key": "B",
           "label": "Un nombre de connexions sur les portails"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "Le nombre de noms de champs d’index"
+        },
+        {
+          "key": "C",
+          "label": "Comptages de jetons associés au déploiement et à l’opération"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Comptages de jetons associés au déploiement et à l’opération",
       "rationaleHtml": "Les métriques de jetons d’entrée et de sortie étiquetées supportent une utilisation granulaire et une attribution des coûts.<br><br>Référence : <a href=\"https://learn.microsoft.com/azure/ai-foundry/concepts/observability\">Observabilité de la fonderie</a>",
       "extraHtml": "L’activité du portail et le nombre de champs de schéma ne sont pas des mesures de consommation. Combinez la télémétrie des jetons avec le nombre de requêtes, le comportement du cache, la latence et les dimensions de tarification."
@@ -1771,7 +1771,7 @@
       "extraHtml": "Supprimer la télémétrie élimine les preuves, et les réponses plus longues ne corrigent pas le décalage de distribution. Échantillonner entre segments, censurer les données sensibles, étiqueter les échecs et préserver un ensemble stable de retenue."
     },
     {
-      "id": "ai103-f4e7fa26deb3",
+      "id": "ai103-cf564084c43c",
       "examSlug": "ai103",
       "domain": "GenerativeAI",
       "topic": "ToolIntegration",
@@ -1784,24 +1784,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Une clé d’idempotence sur l’opération de l’outil"
-        },
-        {
-          "key": "B",
           "label": "Une température de modèle plus élevée"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "Plus de dimensions d’immersion"
+        },
+        {
+          "key": "C",
+          "label": "Une clé d’idempotence sur l’opération de l’outil"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Une clé d’idempotence sur l’opération de l’outil",
       "rationaleHtml": "Une clé d’idempotence permet aux tentatives de réessayer de résoudre l’opération initiale au lieu de créer une seconde réservation.<br><br>Référence : <a href=\"https://learn.microsoft.com/azure/architecture/patterns/idempotent-consumer\">Motif d’idempotence</a>",
       "extraHtml": "Les paramètres d’échantillonnage et d’intégration ne garantissent pas la sécurité des transactions. Associez l’idempotence à des tentatives bornées, à la réconciliation de statut et à des enregistrements durables des résultats des outils."
     },
     {
-      "id": "ai103-670336c867f9",
+      "id": "ai103-e1e041c7fe04",
       "examSlug": "ai103",
       "domain": "GenerativeAI",
       "topic": "ErrorHandling",
@@ -1814,18 +1814,18 @@
       "options": [
         {
           "key": "A",
-          "label": "Utilisez des tentatives limitées avec recul"
-        },
-        {
-          "key": "B",
           "label": "Réessayez immédiatement sans limite"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "Marquez l’appel réussi"
+        },
+        {
+          "key": "C",
+          "label": "Utilisez des tentatives limitées avec recul"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Utilisez des tentatives limitées avec recul",
       "rationaleHtml": "Le backoff exponentiel borné respecte la limitation de la limitation de la limitation de la latence et de l’amplification des réessays.<br><br>Référence : Gestion des <a href=\"https://learn.microsoft.com/azure/architecture/best-practices/transient-faults\">pannes transitoires</a>",
       "extraHtml": "Des réessais immédiats illimités aggravent la limitation de la limitation, tandis que les fausses réussites corrompent l’état du workflow. Respectez les consignes de réessayage, les tentatives de condensation, et exposez un chemin de défaillance récupérable."
@@ -1861,7 +1861,7 @@
       "extraHtml": "La génération par forçage augmente le risque de fabrication, et une température plus élevée ajoute de la variabilité. Calibrez les seuils sur les cas marqués et proposez des alternatives d’escalade ou de recherche de source."
     },
     {
-      "id": "ai103-9769bcd623ce",
+      "id": "ai103-9e4ac90db573",
       "examSlug": "ai103",
       "domain": "GenerativeAI",
       "topic": "Embeddings",
@@ -1874,24 +1874,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Réintégrez régulièrement le corpus et les requêtes"
+          "label": "Conservez les anciens vecteurs de documents avec de nouveaux vecteurs de requête"
         },
         {
           "key": "B",
-          "label": "Conservez les anciens vecteurs de documents avec de nouveaux vecteurs de requête"
+          "label": "Réintégrez régulièrement le corpus et les requêtes"
         },
         {
           "key": "C",
           "label": "Convertir les vecteurs en audio vocal"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Réintégrez régulièrement le corpus et les requêtes",
       "rationaleHtml": "Les vecteurs de document et de requête doivent être générés dans le même espace d’inclusion compatible pour une similarité significative.<br><br>Référence : <a href=\"https://learn.microsoft.com/azure/search/vector-search-overview\">Aperçu de la recherche vectorielle</a>",
       "extraHtml": "Le mélange des espaces d’immersion rend les scores de distance peu fiables. Utilisez un index parallèle versionné pour la migration, évaluez la récupération, et ne basculez le trafic qu’après la fin du rechargement."
     },
     {
-      "id": "ai103-f9d37602e2c2",
+      "id": "ai103-1bc96b29fc2d",
       "examSlug": "ai103",
       "domain": "GenerativeAI",
       "topic": "RAGSecurity",
@@ -1904,24 +1904,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Appliquez des filtres de sécurité sensibles à l’identité lors de la récupération"
-        },
-        {
-          "key": "B",
           "label": "Filtrer les citations après la génération du modèle"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "Demandez au modèle d’ignorer le texte restreint"
+        },
+        {
+          "key": "C",
+          "label": "Appliquez des filtres de sécurité sensibles à l’identité lors de la récupération"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Appliquez des filtres de sécurité sensibles à l’identité lors de la récupération",
       "rationaleHtml": "L’autorisation au moment de récupération empêche le contenu non autorisé d’entrer dans le contexte du modèle.<br><br>Référence : <a href=\"https://learn.microsoft.com/azure/search/search-security-trimming-for-azure-search\">Coupage de sécurité</a>",
       "extraHtml": "Le filtrage post-génération est trop tard, et les instructions promptes ne sont pas contrôlées par l’accès. Propagez les revendications d’identité de confiance et testez la fuite inter-locataire."
     },
     {
-      "id": "ai103-ba3a2a2f2399",
+      "id": "ai103-723e8c564548",
       "examSlug": "ai103",
       "domain": "ComputerVision",
       "topic": "ImageGeneration",
@@ -1934,24 +1934,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Génération texte-image"
-        },
-        {
-          "key": "B",
           "label": "Transcription vocale en texte"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "Recherche par similarité vectorielle"
+        },
+        {
+          "key": "C",
+          "label": "Génération texte-image"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Génération texte-image",
       "rationaleHtml": "Les modèles texte en image synthétisent le contenu visuel à partir d’incitations en langage naturel.<br><br>Référence : <a href=\"https://learn.microsoft.com/azure/ai-services/openai/concepts/models\">Azure OpenAI models</a>",
       "extraHtml": "La transcription vocale convertit l’audio en texte, et la recherche vectorielle récupère les éléments existants. Appliquer la politique de contenu, la provenance, la marque et les contrôles de revue humaine aux actifs générés."
     },
     {
-      "id": "ai103-9bc716fa109b",
+      "id": "ai103-aa24a701c3fb",
       "examSlug": "ai103",
       "domain": "ComputerVision",
       "topic": "ImageEditing",
@@ -1968,7 +1968,7 @@
         },
         {
           "key": "B",
-          "label": "OCR en image complète"
+          "label": "OCR de l’image complète avec analyse de la mise en page"
         },
         {
           "key": "C",
@@ -1981,7 +1981,7 @@
       "extraHtml": "L’OCR lit le texte et la synthèse vocale crée l’audio. Alignez soigneusement la sémantique du masque avec l’API, préserver l’asset original et évaluer le blending edge et la conformité de marque."
     },
     {
-      "id": "ai103-0b729d9d0b46",
+      "id": "ai103-166f879aabb8",
       "examSlug": "ai103",
       "domain": "ComputerVision",
       "topic": "VideoGeneration",
@@ -1994,24 +1994,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Génération vidéo à partir du texte et des médias"
+          "label": "Extraction de mise en page de document"
         },
         {
           "key": "B",
-          "label": "Extraction de mise en page de document"
+          "label": "Génération vidéo à partir du texte et des médias"
         },
         {
           "key": "C",
           "label": "Recherche par mots-clés uniquement"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Génération vidéo à partir du texte et des médias",
       "rationaleHtml": "Un modèle de génération vidéo pris en charge peut utiliser la direction textuelle et les médias de référence pour synthétiser la vidéo.<br><br>Référence : <a href=\"https://learn.microsoft.com/azure/ai-foundry/foundry-models/concepts/models-sold-directly-by-azure\">catalogue de modèles Foundry</a>",
       "extraHtml": "L’extraction de la mise en page, les structures, les documents, et la recherche par mots-clés permet de récupérer le contenu. Vérifier la disponibilité des modèles et utiliser les contrôles pour la durée, le style, la sécurité, la provenance et les droits."
     },
     {
-      "id": "ai103-92fafea9806e",
+      "id": "ai103-c87ab170ef5e",
       "examSlug": "ai103",
       "domain": "ComputerVision",
       "topic": "VideoEditing",
@@ -2024,24 +2024,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Utilisez un flux de travail de montage vidéo pris en charge"
+          "label": "Reconstruire l’index de recherche"
         },
         {
           "key": "B",
-          "label": "Reconstruire l’index de recherche"
+          "label": "Utilisez un flux de travail de montage vidéo pris en charge"
         },
         {
           "key": "C",
           "label": "Reformer un reconnaisseur de la parole"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Utilisez un flux de travail de montage vidéo pris en charge",
       "rationaleHtml": "Les contrôles de montage vidéo ciblent les modifications des médias générés sans impliquer de services de recherche ou de parole non liés.<br><br>Référence : <a href=\"https://learn.microsoft.com/azure/ai-foundry/foundry-models/concepts/models-sold-directly-by-azure\">catalogue de modèles Foundry</a>",
       "extraHtml": "Les capacités de la plateforme varient selon le modèle, évaluez donc si l’édition de segments, le conditionnement de référence ou la régénération sont prises en charge. Préserver la provenance et examiner les transitions autour du montage."
     },
     {
-      "id": "ai103-bb1a57d77e36",
+      "id": "ai103-ab2d16e3b365",
       "examSlug": "ai103",
       "domain": "ComputerVision",
       "topic": "Accessibility",
@@ -2054,24 +2054,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Texte alternatif ancré dans l’image"
+          "label": "Une histoire créative inspirée par la photo"
         },
         {
           "key": "B",
-          "label": "Une histoire créative sans rapport"
+          "label": "Texte alternatif ancré dans l’image"
         },
         {
           "key": "C",
           "label": "Un schéma d’index vectoriel"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Texte alternatif ancré dans l’image",
       "rationaleHtml": "Le texte alternatif grounded communique des informations visuelles essentielles aux utilisateurs qui ne peuvent pas accéder directement à l’image.<br><br>Référence : <a href=\"https://learn.microsoft.com/azure/ai-services/computer-vision/concept-describe-images-40\">Descriptions d’images</a>",
       "extraHtml": "Une prose créative peut inventer des détails et un schéma d’index ne décrit pas le contenu. Gardez le texte alternatif concis, contextuel et exempt de phrases redondantes ; n’utilisez des descriptions étendues que lorsque la complexité le justifie."
     },
     {
-      "id": "ai103-d410a1e16559",
+      "id": "ai103-f92b29e48032",
       "examSlug": "ai103",
       "domain": "ComputerVision",
       "topic": "Accessibility",
@@ -2084,18 +2084,18 @@
       "options": [
         {
           "key": "A",
-          "label": "Une description d’image étendue"
-        },
-        {
-          "key": "B",
           "label": "Une étiquette de sentiment en un seul mot"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "Une transcription de reconnaissance vocale"
+        },
+        {
+          "key": "C",
+          "label": "Une description d’image étendue"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Une description d’image étendue",
       "rationaleHtml": "Les descriptions étendues fournissent le détail et la structure nécessaires pour une information visuelle complexe.<br><br>Référence : <a href=\"https://learn.microsoft.com/azure/ai-services/computer-vision/concept-describe-images-40\">Descriptions d’images</a>",
       "extraHtml": "Un court champ de texte alternatif peut identifier le graphique et pointer vers la description plus longue. Le sentiment et la transcription ne transmettent pas d’axes, de tendances, d’annotations et de relations."
@@ -2161,7 +2161,7 @@
       "extraHtml": "Le DNS résout les noms et les tests de charge mesurent la performance de l’application. Définir un schéma aligné sur les décisions en aval et valider les valeurs extraites par rapport au contenu représentatif."
     },
     {
-      "id": "ai103-d1e58457ba6f",
+      "id": "ai103-2eacbe9c3a66",
       "examSlug": "ai103",
       "domain": "ComputerVision",
       "topic": "ContentUnderstanding",
@@ -2174,24 +2174,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Mode monotâche"
+          "label": "Mode Pro"
         },
         {
           "key": "B",
-          "label": "Mode Pro"
+          "label": "Mode monotâche"
         },
         {
           "key": "C",
           "label": "Mode de recherche de réplique"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Mode monotâche",
       "rationaleHtml": "Le mode à tâche unique cible une opération ciblée et prédéfinie avec moins de configuration.<br><br>Référence : <a href=\"https://learn.microsoft.com/azure/ai-services/content-understanding/overview\">Aperçu de la compréhension du contenu</a>",
       "extraHtml": "Le mode Pro est approprié lorsque des schémas personnalisés et un traitement plus riche sont nécessaires. Recherche de répliques à l’échelle du service de requêtes et ne sont pas des modes de pipeline Content Understanding."
     },
     {
-      "id": "ai103-362124509e6e",
+      "id": "ai103-aa9e22d6e541",
       "examSlug": "ai103",
       "domain": "ComputerVision",
       "topic": "ContentUnderstanding",
@@ -2204,24 +2204,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Mode Pro"
+          "label": "Mode monotâche"
         },
         {
           "key": "B",
-          "label": "Mode monotâche"
+          "label": "Mode Pro"
         },
         {
           "key": "C",
           "label": "Mode analyseur de mots-clés"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Mode Pro",
       "rationaleHtml": "Le mode Pro prend en charge une analyse multimodale configurable orientée schéma pour des flux de travail plus complexes.<br><br>Référence : <a href=\"https://learn.microsoft.com/azure/ai-services/content-understanding/overview\">Aperçu de la compréhension du contenu</a>",
       "extraHtml": "Le mode tâche unique est plus simple mais moins adaptable. Un analyseur de mots-clés est un concept de traitement de texte par recherche, et non l’analyseur multimodal riche demandé."
     },
     {
-      "id": "ai103-192df72d89ff",
+      "id": "ai103-27b2bf990005",
       "examSlug": "ai103",
       "domain": "ComputerVision",
       "topic": "ObjectDetection",
@@ -2234,24 +2234,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Détection d’objets avec des régions"
+          "label": "Un score de sentiment pour chaque image capturée"
         },
         {
           "key": "B",
-          "label": "Un score de sentiment documentaire"
+          "label": "Une traduction audio"
         },
         {
           "key": "C",
-          "label": "Une traduction audio"
+          "label": "Détection d’objets avec des régions"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Détection d’objets avec des régions",
       "rationaleHtml": "La détection d’objets renvoie les objets identifiés ainsi que les régions spatiales telles que les boîtes englobantes.<br><br>Référence : <a href=\"https://learn.microsoft.com/azure/ai-services/computer-vision/concept-object-detection-40\">Détection d’objets</a>",
       "extraHtml": "Une légende résume globalement mais peut omettre la localisation. La traduction de sentiment et audio traite d’autres modalités. Définissez des seuils de confiance et examinez les taux d’échec pour les objets petits, occultés ou peu communs."
     },
     {
-      "id": "ai103-58817b07b791",
+      "id": "ai103-f2d1eec2f54a",
       "examSlug": "ai103",
       "domain": "ComputerVision",
       "topic": "VideoAnalysis",
@@ -2264,24 +2264,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Traiter les segments vidéo temporellement pertinents"
-        },
-        {
-          "key": "B",
           "label": "Analysez uniquement la première image"
         },
         {
+          "key": "B",
+          "label": "Convertir le nom du fichier vidéo en embedding de texte"
+        },
+        {
           "key": "C",
-          "label": "Convertir le nom de fichier en un embedding"
+          "label": "Traiter les segments vidéo temporellement pertinents"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Traiter les segments vidéo temporellement pertinents",
       "rationaleHtml": "L’analyse au niveau des segments préserve le contexte temporel nécessaire pour interpréter les actions et les changements.<br><br>Référence : <a href=\"https://learn.microsoft.com/azure/azure-video-indexer/video-indexer-overview\">Aperçu d’Azure AI Video Indexer</a>",
       "extraHtml": "Une seule image manque le mouvement et la séquence ; les embeddings de noms de fichiers ne contiennent aucune preuve visuelle d’événement. Équilibrez le taux d’images et la longueur des segments avec le coût et la durée de l’événement."
     },
     {
-      "id": "ai103-cd4857853cac",
+      "id": "ai103-49048bfb7756",
       "examSlug": "ai103",
       "domain": "ComputerVision",
       "topic": "MultimodalSafety",
@@ -2294,24 +2294,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Injection indirecte d’invite dans le texte de l’image"
+          "label": "Limitation du réseau ordinaire"
         },
         {
           "key": "B",
-          "label": "Limitation du réseau ordinaire"
+          "label": "Injection indirecte d’invite dans le texte de l’image"
         },
         {
           "key": "C",
           "label": "Décalage de dimension vectorielle"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Injection indirecte d’invite dans le texte de l’image",
       "rationaleHtml": "Les instructions malveillantes intégrées dans un contenu visuel représentent un risque indirect d’injection de prompts pour les systèmes multimodaux.<br><br>Référence : <a href=\"https://learn.microsoft.com/azure/ai-services/content-safety/concepts/jailbreak-detection\">Boucliers de prompt</a>",
       "extraHtml": "Les erreurs de limitation et de forme vectorielle sont des problèmes opérationnels. Considérez l’OCR et le texte visuel comme des données non fiables, limitez les outils et faites respecter l’autorisation en dehors du modèle."
     },
     {
-      "id": "ai103-cf4fa1ab8b4b",
+      "id": "ai103-d63eff48da57",
       "examSlug": "ai103",
       "domain": "TextAnalysis",
       "topic": "StructuredExtraction",
@@ -2324,24 +2324,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Invite pour JSON sous contrainte de schéma"
-        },
-        {
-          "key": "B",
           "label": "Générer une prose sans restriction"
         },
         {
+          "key": "B",
+          "label": "Invite pour JSON sous contrainte de schéma"
+        },
+        {
           "key": "C",
-          "label": "Retourner uniquement un vecteur d’immersion"
+          "label": "Renvoyer uniquement un vecteur d’embedding par message"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Invite pour JSON sous contrainte de schéma",
       "rationaleHtml": "La sortie structurée peut représenter des entités et des résumés dans des champs que le code en aval peut valider.<br><br>Référence : <a href=\"https://learn.microsoft.com/azure/ai-services/openai/how-to/structured-outputs\">Sorties structurées</a>",
       "extraHtml": "La prose libre est plus difficile à analyser et les embeddings ne sont pas des étiquettes extraites. Validez les valeurs d’enum, champs requis, preuves et contraintes de domaine après génération."
     },
     {
-      "id": "ai103-e2b585f874fd",
+      "id": "ai103-65130cacb180",
       "examSlug": "ai103",
       "domain": "TextAnalysis",
       "topic": "Sentiment",
@@ -2354,24 +2354,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Analyse du sentiment"
+          "label": "Détection d’objets"
         },
         {
           "key": "B",
-          "label": "Détection d’objets"
+          "label": "Analyse du sentiment"
         },
         {
           "key": "C",
           "label": "Vérification des locuteurs"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Analyse du sentiment",
       "rationaleHtml": "L’analyse du sentiment classe la polarité des opinions exprimées dans le texte.<br><br>Référence : <a href=\"https://learn.microsoft.com/azure/ai-services/language-service/sentiment-opinion-mining/overview\">Aperçu de l’analyse du sentiment</a>",
       "extraHtml": "La détection d’objets gère les images et la vérification des haut-parleurs gère l’identité vocale. Considérez l’exploration d’opinions lorsque le sentiment envers certains aspects du produit est nécessaire."
     },
     {
-      "id": "ai103-a6b6bf4ec9e0",
+      "id": "ai103-80a3dee67c21",
       "examSlug": "ai103",
       "domain": "TextAnalysis",
       "topic": "SensitiveContent",
@@ -2384,18 +2384,18 @@
       "options": [
         {
           "key": "A",
-          "label": "Détection et rédaction des PII"
-        },
-        {
-          "key": "B",
           "label": "Peinture d’image"
         },
         {
+          "key": "B",
+          "label": "Mise à l’échelle des répliques et des partitions de recherche"
+        },
+        {
           "key": "C",
-          "label": "Échelle de réplique de recherche"
+          "label": "Détection et rédaction des PII"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Détection et rédaction des PII",
       "rationaleHtml": "La détection des informations personnelles peut localiser des entités sensibles afin que l’application puisse les caviarder ou les traiter selon la politique.<br><br>Référence : <a href=\"https://learn.microsoft.com/azure/ai-services/language-service/personally-identifiable-information/overview\">Aperçu de la détection des PII</a>",
       "extraHtml": "L’inpainting modifie les images et les répliques affecte la capacité de recherche. La rédaction est un contrôle ; il faut aussi minimiser la collection, restreindre l’accès et définir la conservation du texte original et transformé."
@@ -2431,7 +2431,7 @@
       "extraHtml": "La recherche récupère des documents et la sécurité du contenu classe les risques. La traduction par LLM peut s’adapter à des flux de travail très contextuels, mais évaluez la terminologie, le coût et la cohérence avant de remplacer un service spécialisé."
     },
     {
-      "id": "ai103-b215e4a60fa1",
+      "id": "ai103-ab084f1a9afd",
       "examSlug": "ai103",
       "domain": "TextAnalysis",
       "topic": "Translation",
@@ -2444,24 +2444,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Utiliser une terminologie personnalisée et une évaluation supportées"
+          "label": "Augmenter la température pour plus de variété"
         },
         {
           "key": "B",
-          "label": "Augmenter la température pour plus de variété"
+          "label": "Utiliser une terminologie personnalisée et une évaluation supportées"
         },
         {
           "key": "C",
           "label": "Supprimer le glossaire du domaine"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Utiliser une terminologie personnalisée et une évaluation supportées",
       "rationaleHtml": "Les contrôles terminologiques de domaine et l’évaluation représentative améliorent la cohérence pour une traduction spécialisée.<br><br>Référence : <a href=\"https://learn.microsoft.com/azure/ai-services/translator/custom-translator/overview\">Aperçu du traducteur personnalisé</a>",
       "extraHtml": "Une température plus élevée peut augmenter la variation, et supprimer le glossaire fait perdre les correspondances approuvées. Gardez une vérification humaine des résultats juridiques et suivez séparément les erreurs de terminologie."
     },
     {
-      "id": "ai103-5ce46d3c4727",
+      "id": "ai103-3cf4d747f843",
       "examSlug": "ai103",
       "domain": "TextAnalysis",
       "topic": "DomainCustomization",
@@ -2474,24 +2474,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Invite de domaine avec un schéma de sortie structuré"
+          "label": "Résumé créatif générique uniquement"
         },
         {
           "key": "B",
-          "label": "Résumé créatif générique uniquement"
+          "label": "Invite de domaine avec un schéma de sortie structuré"
         },
         {
           "key": "C",
           "label": "Conserver la police sous forme d’image"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Invite de domaine avec un schéma de sortie structuré",
       "rationaleHtml": "Les instructions de domaine plus un schéma rendent explicites et vérifiables par la machine les éléments de conformité requis.<br><br>Référence : <a href=\"https://learn.microsoft.com/azure/ai-services/openai/how-to/structured-outputs\">Sorties structurées</a>",
       "extraHtml": "Les résumés génériques peuvent omettre des champs critiques, et convertir le format n’ajoute pas de logique d’extraction. Évaluer les omissions et exiger des preuves de source pour chaque obligation extraite."
     },
     {
-      "id": "ai103-af0aa6f015a8",
+      "id": "ai103-f4339c76dc3f",
       "examSlug": "ai103",
       "domain": "TextAnalysis",
       "topic": "Speech",
@@ -2504,24 +2504,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Reconnaissance vocale"
-        },
-        {
-          "key": "B",
           "label": "Synthèse vocale"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "Légende de l’image"
+        },
+        {
+          "key": "C",
+          "label": "Reconnaissance vocale"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Reconnaissance vocale",
       "rationaleHtml": "La reconnaissance vocale transcrit l’audio en texte qu’un agent ou un workflow peut traiter.<br><br>Référence : <a href=\"https://learn.microsoft.com/azure/ai-services/speech-service/speech-to-text\">Reconnaissance vocale en texte</a>",
       "extraHtml": "La synthèse vocale effectue l’inverse, et le sous-titrage des images gère la vision. La reconnaissance en streaming est appropriée lorsque des transcriptions partielles à faible latence sont nécessaires."
     },
     {
-      "id": "ai103-e42b4d384c3f",
+      "id": "ai103-62052b70008e",
       "examSlug": "ai103",
       "domain": "TextAnalysis",
       "topic": "Speech",
@@ -2538,7 +2538,7 @@
         },
         {
           "key": "B",
-          "label": "Reconnaissance vocale"
+          "label": "Transcription par reconnaissance vocale"
         },
         {
           "key": "C",
@@ -2551,7 +2551,7 @@
       "extraHtml": "La reconnaissance vocale convertit dans la direction opposée, et la recherche vectorielle récupère le contenu. Sélectionnez la voix, la langue, le format et le comportement de diffusion en fonction des exigences de la chaîne."
     },
     {
-      "id": "ai103-abc57d1353fe",
+      "id": "ai103-3c0993fffbe9",
       "examSlug": "ai103",
       "domain": "TextAnalysis",
       "topic": "CustomSpeech",
@@ -2564,18 +2564,18 @@
       "options": [
         {
           "key": "A",
-          "label": "Utiliser un modèle de parole personnalisé"
-        },
-        {
-          "key": "B",
           "label": "Augmenter la qualité de génération d’images"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "Ajouter uniquement les synonymes de recherche"
+        },
+        {
+          "key": "C",
+          "label": "Utiliser un modèle de parole personnalisé"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Utiliser un modèle de parole personnalisé",
       "rationaleHtml": "La parole personnalisée peut adapter la reconnaissance au vocabulaire du domaine et aux conditions acoustiques en utilisant des données appropriées.<br><br>Référence : <a href=\"https://learn.microsoft.com/azure/ai-services/speech-service/custom-speech-overview\">Présentation de Custom Speech</a>",
       "extraHtml": "Les contrôles d’image ne sont pas liés, et les synonymes de recherche ne peuvent pas réparer la transcription originale. Comparez le taux d’erreur des mots sur un jeu de données de domaine non utilisé avant et après la personnalisation."
@@ -2611,7 +2611,7 @@
       "extraHtml": "Les embeddings de texte ne peuvent pas inspecter les signaux audio, et l’inpainting modifie les images. Confirmez le support de l’entrée du modèle, la latence, le consentement, la confidentialité, et si une transcription reste nécessaire pour l’audit."
     },
     {
-      "id": "ai103-3a5802abedb3",
+      "id": "ai103-1bd6fbf105c9",
       "examSlug": "ai103",
       "domain": "TextAnalysis",
       "topic": "SpeechTranslation",
@@ -2624,18 +2624,18 @@
       "options": [
         {
           "key": "A",
-          "label": "Traduction vocale avec services assistés"
-        },
-        {
-          "key": "B",
           "label": "Détection d’objets suivie de l’OCR"
         },
         {
+          "key": "B",
+          "label": "Traduction vocale avec services assistés"
+        },
+        {
           "key": "C",
-          "label": "Compression vectorielle suivie de classement"
+          "label": "Compression vectorielle suivie d’un classement sémantique"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Traduction vocale avec services assistés",
       "rationaleHtml": "La traduction vocale combine la reconnaissance et les capacités de traduction pour la conversion en langue parlée.<br><br>Référence : <a href=\"https://learn.microsoft.com/azure/ai-services/speech-service/speech-translation\">Traduction de la parole</a>",
       "extraHtml": "Les opérations de vision et de vecteur ne traitent pas le langage parlé. Décidez si un texte traduit ou un audio traduit synthétisé est nécessaire et mesurez à la fois la reconnaissance et la qualité de la traduction."
@@ -2671,7 +2671,7 @@
       "extraHtml": "Les retours négatifs sur les produits ne sont pas nécessairement un contenu nuisible, et le nombre de pages n’a pas de sens sémantique. Maintenez des seuils et des chemins de revue séparés pour le ton, le risque politique et les données sensibles."
     },
     {
-      "id": "ai103-2cb2a394f156",
+      "id": "ai103-7f97c35cd86f",
       "examSlug": "ai103",
       "domain": "TextAnalysis",
       "topic": "TopicExtraction",
@@ -2688,11 +2688,11 @@
         },
         {
           "key": "B",
-          "label": "Détection d’objets image"
+          "label": "Détection d’objets dans les captures de l’écran partagé de la réunion"
         },
         {
           "key": "C",
-          "label": "Synthèse vocale"
+          "label": "Synthèse vocale de la transcription complète"
         }
       ],
       "correctOption": "A",
@@ -2701,7 +2701,7 @@
       "extraHtml": "La vision et la synthèse abordent d’autres modalités. Normaliser les sujets quasi-doublés, exiger des périodes de preuve et évaluer la stabilité à travers des transcriptions représentatives."
     },
     {
-      "id": "ai103-c389974260c1",
+      "id": "ai103-2e9f19097607",
       "examSlug": "ai103",
       "domain": "InformationExtraction",
       "topic": "Ingestion",
@@ -2714,24 +2714,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Multimodal ingestion plus un index Azure AI Search"
+          "label": "Une boîte de texte sans pipeline d’ingestion"
         },
         {
           "key": "B",
-          "label": "Une boîte de texte sans pipeline d’ingestion"
+          "label": "Multimodal ingestion plus un index Azure AI Search"
         },
         {
           "key": "C",
           "label": "Une galerie vocale uniquement"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Multimodal ingestion plus un index Azure AI Search",
       "rationaleHtml": "Un pipeline d’ingestion multimodal peut extraire des représentations et des métadonnées avant de les indexer pour leur récupération.<br><br>Référence : <a href=\"https://learn.microsoft.com/azure/search/search-what-is-azure-search\">Aperçu de la recherche Azure AI</a>",
       "extraHtml": "Une boîte de texte et une galerie vocale ne créent pas un corpus de mise à la terre géré. Préservez l’identité de la source, les métadonnées d’accès, les horodatages et les preuves spécifiques à la modalité lors de l’ingestion."
     },
     {
-      "id": "ai103-467b8c2c9c85",
+      "id": "ai103-ccb6091a699e",
       "examSlug": "ai103",
       "domain": "InformationExtraction",
       "topic": "Search",
@@ -2744,24 +2744,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Recherche hybride"
+          "label": "Recherche vectorielle uniquement"
         },
         {
           "key": "B",
-          "label": "Recherche vectorielle uniquement"
+          "label": "Recherche hybride"
         },
         {
           "key": "C",
           "label": "Recherche en texte intégral uniquement"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Recherche hybride",
       "rationaleHtml": "La recherche hybride combine l’appariement lexical pour les identifiants exacts avec la similarité vectorielle pour les concepts sémantiques.<br><br>Référence : <a href=\"https://learn.microsoft.com/azure/search/hybrid-search-overview\">Aperçu de la recherche hybride</a>",
       "extraHtml": "L’un ou l’autre mode peut manquer les preuves favorisées par l’autre. Ajustez la fusion et le classement sémantique en utilisant des jugements de pertinence identifiés plutôt que de ne vous fier qu’aux paramètres par défaut."
     },
     {
-      "id": "ai103-aaa4e29a337c",
+      "id": "ai103-1dae6429c9fc",
       "examSlug": "ai103",
       "domain": "InformationExtraction",
       "topic": "SemanticSearch",
@@ -2774,24 +2774,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Classement sémantique"
-        },
-        {
-          "key": "B",
           "label": "Une règle du cycle de vie de stockage"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "Un lexique de prononciation de la parole"
+        },
+        {
+          "key": "C",
+          "label": "Classement sémantique"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Classement sémantique",
       "rationaleHtml": "Le classeur sémantique reclasse un texte initial ou un ensemble de résultats hybride en utilisant la compréhension du langage.<br><br>Référence : <a href=\"https://learn.microsoft.com/azure/search/semantic-search-overview\">Aperçu sémantique du classement</a>",
       "extraHtml": "Le cycle de vie de stockage et les lexiques de la parole résolvent des problèmes non liés. Le classement sémantique ne remplace pas la récupération ; il améliore l’ordre au sein de l’ensemble candidat et doit être évalué pour sa pertinence et son coût."
     },
     {
-      "id": "ai103-53c70097ef50",
+      "id": "ai103-596a1ff23b11",
       "examSlug": "ai103",
       "domain": "InformationExtraction",
       "topic": "OCR",
@@ -2804,24 +2804,24 @@
       "options": [
         {
           "key": "A",
-          "label": "OCR pendant l’ingestion"
+          "label": "Synthèse vocale"
         },
         {
           "key": "B",
-          "label": "Synthèse vocale"
+          "label": "OCR pendant l’ingestion"
         },
         {
           "key": "C",
           "label": "Génération d’images"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "OCR pendant l’ingestion",
       "rationaleHtml": "L’OCR convertit le texte visible des pages numérisées en contenu lisible par machine pour l’indexation et l’extraction.<br><br>Référence : <a href=\"https://learn.microsoft.com/azure/search/cognitive-search-skill-ocr\">compétence OCR</a>",
       "extraHtml": "La synthèse vocale et la génération d’images ne récupèrent pas le texte du document. Préservez les métadonnées de page et de région afin que les réponses générées puissent citer la bonne source géographique."
     },
     {
-      "id": "ai103-242ea9acaaf1",
+      "id": "ai103-09801112bf0c",
       "examSlug": "ai103",
       "domain": "InformationExtraction",
       "topic": "Enrichment",
@@ -2834,18 +2834,18 @@
       "options": [
         {
           "key": "A",
-          "label": "Compétences d’enrichissement intégrées dans un ensemble de compétences"
+          "label": "Une extension de navigateur installée sur chaque appareil utilisateur"
         },
         {
           "key": "B",
-          "label": "Une extension de navigateur sur chaque appareil utilisateur"
+          "label": "Un processus manuel mensuel de copie"
         },
         {
           "key": "C",
-          "label": "Un processus manuel mensuel de copie"
+          "label": "Compétences d’enrichissement intégrées dans un ensemble de compétences"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Compétences d’enrichissement intégrées dans un ensemble de compétences",
       "rationaleHtml": "Les compétences Azure AI Search peuvent orchestrer un enrichissement intégré tel que la division et la vectorisation lors de l’indexation.<br><br>Référence : <a href=\"https://learn.microsoft.com/azure/search/cognitive-search-working-with-skillsets\">Aperçu des compétences</a>",
       "extraHtml": "Les extensions client et la copie manuelle ne sont pas des conceptions d’ingestion évolutives. Utilisez des compétences personnalisées uniquement lorsque les intégrées ne peuvent pas répondre aux exigences de transformation, et surveillez les avertissements d’enrichissement."
@@ -2881,7 +2881,7 @@
       "extraHtml": "Résultats sémantiques des ordres de classement mais ne les classent pas lors de l’ingestion. Concevez la compétence personnalisée pour le batching, les tentatives, les délais d’attente, la cohérence du schéma et l’authentification sécurisée."
     },
     {
-      "id": "ai103-ac70b6f7db93",
+      "id": "ai103-daa690e1b90e",
       "examSlug": "ai103",
       "domain": "InformationExtraction",
       "topic": "Ingestion",
@@ -2898,7 +2898,7 @@
         },
         {
           "key": "B",
-          "label": "Après que la réponse finale ait atteint l’utilisateur"
+          "label": "Après que la réponse finale a été renvoyée à l’utilisateur"
         },
         {
           "key": "C",
@@ -2971,7 +2971,7 @@
       "extraHtml": "Le sentiment et la synthèse ne récupèrent pas la structure du document. Conservez les informations sur la page, le polygone, la table et la confiance lorsque le raisonnement en aval dépend de la localisation."
     },
     {
-      "id": "ai103-9a25c730f925",
+      "id": "ai103-7006008bd1fc",
       "examSlug": "ai103",
       "domain": "InformationExtraction",
       "topic": "FieldExtraction",
@@ -2984,24 +2984,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Extraction de champs avec un schéma défini"
+          "label": "Classement par mots-clés des factures sans extraction de champs"
         },
         {
           "key": "B",
-          "label": "Classement par mot-clé sans extraction"
+          "label": "Identification audio des langues"
         },
         {
           "key": "C",
-          "label": "Identification audio des langues"
+          "label": "Extraction de champs avec un schéma défini"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Extraction de champs avec un schéma défini",
       "rationaleHtml": "L’extraction de champs basée sur le schéma renvoie les valeurs métier requises dans des emplacements prévisibles.<br><br>Référence : <a href=\"https://learn.microsoft.com/azure/ai-services/document-intelligence/overview\">Aperçu du renseignement documentaire</a>",
       "extraHtml": "Le classement trouve des documents mais ne produit pas de champs de facture, et l’identification audio n’est pas liée. Validez les totaux, devises, confiance et portions de source avant de publier les transactions."
     },
     {
-      "id": "ai103-6f5d9f3437aa",
+      "id": "ai103-fc6dc0be3695",
       "examSlug": "ai103",
       "domain": "InformationExtraction",
       "topic": "ContentUnderstanding",
@@ -3014,24 +3014,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Azure Content Understanding"
-        },
-        {
-          "key": "B",
           "label": "Azure Traffic Manager"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "Azure Queue Storage"
+        },
+        {
+          "key": "C",
+          "label": "Azure Content Understanding"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Azure Content Understanding",
       "rationaleHtml": "La compréhension du contenu crée des sorties structurées et ancrées à partir de contenus multimodaux à l’aide d’analyseurs.<br><br>Référence : <a href=\"https://learn.microsoft.com/azure/ai-services/content-understanding/overview\">Aperçu de la compréhension du contenu</a>",
       "extraHtml": "Le gestionnaire de trafic aroute le DNS et le stockage en file d’attente transporte les messages. Choisissez les schémas en fonction des tâches en aval et conservez les informations de mise à la terre et de confiance de la source."
     },
     {
-      "id": "ai103-e31abaf7df15",
+      "id": "ai103-5e8f462bb0a2",
       "examSlug": "ai103",
       "domain": "InformationExtraction",
       "topic": "AnalyzerOutputs",
@@ -3044,24 +3044,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Sortie à remarques"
-        },
-        {
-          "key": "B",
           "label": "Une miniature d’image brute uniquement"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "Une forme d’onde audio uniquement"
+        },
+        {
+          "key": "C",
+          "label": "Sortie à remarques"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Sortie à remarques",
       "rationaleHtml": "Markdown préserve une structure documentaire utile sous forme de texte adaptée au chunking et au raisonnement en continu.<br><br>Référence : <a href=\"https://learn.microsoft.com/azure/ai-services/content-understanding/overview\">Aperçu de la compréhension du contenu</a>",
       "extraHtml": "Les vignettes et les formes d’onde omettent la structure textuelle requise. Validez la conversion des tableaux et de l’ordre de lecture, et conservez les liens vers les preuves sources au niveau de la page."
     },
     {
-      "id": "ai103-c1564573d50f",
+      "id": "ai103-efd9875d7dc4",
       "examSlug": "ai103",
       "domain": "InformationExtraction",
       "topic": "Grounding",
@@ -3074,18 +3074,18 @@
       "options": [
         {
           "key": "A",
-          "label": "Ancrage et confiance en sources"
+          "label": "Seule la valeur finale normalisée du champ"
         },
         {
           "key": "B",
-          "label": "Seule la valeur finale du champ"
+          "label": "Ancrage et confiance en sources"
         },
         {
           "key": "C",
           "label": "Seule la facture de traitement"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Ancrage et confiance en sources",
       "rationaleHtml": "Les emplacements de mise à la terre et la confiance soutiennent la vérification, la révision du routage et l’analyse des erreurs.<br><br>Référence : <a href=\"https://learn.microsoft.com/azure/ai-services/content-understanding/overview\">Aperçu de la compréhension du contenu</a>",
       "extraHtml": "Une valeur minimale est difficile à auditer, et les données de facturation ne prouvent pas l’extraction. Utilisez la confiance comme un signal de triage plutôt qu’une vérité incontestée et validez les champs à fort impact."
