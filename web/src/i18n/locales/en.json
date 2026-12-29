@@ -127,7 +127,9 @@
     }
   },
   "setup": {
-    "cardTitle": "Exam Setup",
+    "heroTitle": "Which exam are you preparing for?",
+    "heroLede": "Practice at your own pace, or simulate exam conditions with a timed quiz.",
+    "cardTitle": "Your session",
     "loadingExams": "Loading available exams...",
     "examLabel": "Exam",
     "examPlaceholder": "Choose an exam...",
