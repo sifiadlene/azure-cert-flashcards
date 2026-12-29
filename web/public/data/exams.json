@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T19:47:42.736Z",
+  "generatedAt": "2026-12-29T20:00:45.216Z",
   "exams": [
     {
       "slug": "ab100",
@@ -97,9 +97,9 @@
       "slug": "ai102",
       "code": "AI-102",
       "title": "Microsoft Azure AI Engineer Associate",
-      "sourceFile": "ai102_flashcards_2026-03-24.csv",
-      "deckVersion": "2026-03-24",
-      "updatedOn": "2026-03-24",
+      "sourceFile": "ai102_flashcards_2026-12-29.csv",
+      "deckVersion": "2026-12-29",
+      "updatedOn": "2026-12-29",
       "questionCount": 100,
       "domains": [
         "Agentic",
@@ -517,9 +517,9 @@
       "slug": "ai900",
       "code": "AI-900",
       "title": "Microsoft Azure AI Fundamentals",
-      "sourceFile": "ai900_flashcards_2026-03-24.csv",
-      "deckVersion": "2026-03-24",
-      "updatedOn": "2026-03-24",
+      "sourceFile": "ai900_flashcards_2026-12-29.csv",
+      "deckVersion": "2026-12-29",
+      "updatedOn": "2026-12-29",
       "questionCount": 100,
       "domains": [
         "AIWorkloads",
@@ -905,9 +905,9 @@
       "slug": "az500",
       "code": "AZ-500",
       "title": "Microsoft Azure Security Technologies",
-      "sourceFile": "az500_flashcards_2026-03-24.csv",
-      "deckVersion": "2026-03-24",
-      "updatedOn": "2026-03-24",
+      "sourceFile": "az500_flashcards_2026-12-29.csv",
+      "deckVersion": "2026-12-29",
+      "updatedOn": "2026-12-29",
       "questionCount": 100,
       "domains": [
         "DataApplicationProtection",

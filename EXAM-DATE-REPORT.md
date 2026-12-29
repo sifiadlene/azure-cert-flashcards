@@ -1,20 +1,20 @@
 # Exam date report
 
-Official English study guides checked at **2026-12-29T19:45:09.844Z**. Covers **19 exams** with local flashcard decks.
+Official English study guides checked at **2026-12-29T19:51:31.926Z**. Covers **19 exams** with local flashcard decks.
 
 | Exam / official study guide | Latest generation date / source CSV | Guide last updated | Published objective-effective date(s) | Notes |
 | --- | --- | --- | --- | --- |
 | [AB-100](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-100) - Agentic AI Business Solutions Architect | [2026-12-29](flashcards/ab100_flashcards_2026-12-29.csv) | 2026-12-11 | 2027-01-11 (upcoming) | Upcoming objectives; current effective date may not be stated |
-| [AI-102](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ai-102) - Designing and Implementing a Microsoft Azure AI Solution | [2026-03-24](flashcards/ai102_flashcards_2026-03-24.csv) | 2025-12-23 | 2025-12-23 | - |
+| [AI-102](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ai-102) - Designing and Implementing a Microsoft Azure AI Solution | [2026-12-29](flashcards/ai102_flashcards_2026-12-29.csv) | 2025-12-23 | 2025-12-23 | - |
 | [AI-103](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ai-103) - Developing AI Apps and Agents on Azure | [2026-12-29](flashcards/ai103_flashcards_2026-12-29.csv) | 2026-10-31 | 2026-04-16 | - |
 | [AI-200](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ai-200) - Developing AI Cloud Solutions on Azure | [2026-12-04](flashcards/ai200_flashcards_2026-12-04.csv) | 2026-10-30 | Not stated | Objective-effective date not stated |
 | [AI-300](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ai-300) - Operationalizing Machine Learning and Generative AI Solutions | [2026-12-29](flashcards/ai300_flashcards_2026-12-29.csv) | 2026-11-23 | Not stated | Objective-effective date not stated |
-| [AI-900](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ai-900) - Microsoft Azure AI Fundamentals | [2026-03-24](flashcards/ai900_flashcards_2026-03-24.csv) | 2025-05-05 | 2025-05-02 | - |
+| [AI-900](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ai-900) - Microsoft Azure AI Fundamentals | [2026-12-29](flashcards/ai900_flashcards_2026-12-29.csv) | 2025-05-05 | 2025-05-02 | - |
 | [AZ-104](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-104) - Microsoft Azure Administrator | [2026-03-24](flashcards/az104_flashcards_2026-03-24.csv) | 2026-11-23 | 2026-04-17 | - |
 | [AZ-204](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-204) - Developing Solutions for Microsoft Azure | [2026-12-29](flashcards/az204_flashcards_2026-12-29.csv) | 2025-12-16 | 2026-01-14 | - |
 | [AZ-305](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-305) - Designing Microsoft Azure Infrastructure Solutions | [2026-03-23](flashcards/az305_flashcards_2026-03-23.csv) | 2026-10-30 | 2026-04-17 | - |
 | [AZ-400](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-400) - Designing and Implementing Microsoft DevOps Solutions | [2026-04-02](flashcards/az400_flashcards_2026-04-02.csv) | 2026-10-30 | 2026-07-27 | - |
-| [AZ-500](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-500) - Microsoft Azure Security Technologies | [2026-03-24](flashcards/az500_flashcards_2026-03-24.csv) | 2025-11-23 | 2026-01-22 | - |
+| [AZ-500](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-500) - Microsoft Azure Security Technologies | [2026-12-29](flashcards/az500_flashcards_2026-12-29.csv) | 2025-11-23 | 2026-01-22 | - |
 | [AZ-700](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-700) - Designing and Implementing Microsoft Azure Networking Solutions | [2026-04-02](flashcards/az700_flashcards_2026-04-02.csv) | 2026-06-29 | 2026-07-27 | - |
 | [AZ-900](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900) - Microsoft Azure Fundamentals | [2026-04-02](flashcards/az900_flashcards_2026-04-02.csv) | 2026-06-22 | 2026-07-20 | - |
 | [DP-300](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-300) - Administering Microsoft Azure SQL Solutions | [2026-12-04](flashcards/dp300_flashcards_2026-12-04.csv) | 2026-10-30 | 2026-10-27 | - |
