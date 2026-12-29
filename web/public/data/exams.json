@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T19:04:09.975Z",
+  "generatedAt": "2026-12-29T19:33:04.533Z",
   "exams": [
     {
       "slug": "ab100",
@@ -681,9 +681,9 @@
       "slug": "az204",
       "code": "AZ-204",
       "title": "Developing Solutions for Microsoft Azure",
-      "sourceFile": "az204_flashcards_2026-03-23.csv",
-      "deckVersion": "2026-03-23",
-      "updatedOn": "2026-03-23",
+      "sourceFile": "az204_flashcards_2026-12-29.csv",
+      "deckVersion": "2026-12-29",
+      "updatedOn": "2026-12-29",
       "questionCount": 101,
       "domains": [
         "Compute",
@@ -1601,9 +1601,9 @@
       "slug": "gh900",
       "code": "GH-900",
       "title": "GitHub Foundations",
-      "sourceFile": "gh900_flashcards_2026-08-29.csv",
-      "deckVersion": "2026-08-29",
-      "updatedOn": "2026-08-29",
+      "sourceFile": "gh900_flashcards_2026-12-29.csv",
+      "deckVersion": "2026-12-29",
+      "updatedOn": "2026-12-29",
       "questionCount": 100,
       "domains": [
         "CollaborationFeatures",

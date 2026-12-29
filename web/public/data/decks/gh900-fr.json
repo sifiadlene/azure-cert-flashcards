@@ -3,9 +3,9 @@
     "slug": "gh900",
     "code": "GH-900",
     "title": "Fondations GitHub",
-    "sourceFile": "gh900_flashcards_2026-08-29.csv",
-    "deckVersion": "2026-08-29",
-    "updatedOn": "2026-08-29",
+    "sourceFile": "gh900_flashcards_2026-12-29.csv",
+    "deckVersion": "2026-12-29",
+    "updatedOn": "2026-12-29",
     "questionCount": 100,
     "domains": [
       "CollaborationFeatures",
@@ -144,7 +144,7 @@
       "extraHtml": "À l’inverse, avec des systèmes centralisés comme SVN où l’historique se trouve sur un seul serveur. L’historique distribué signifie qu’il n’y a pas de point de défaillance unique et des opérations locales rapides."
     },
     {
-      "id": "gh900-0c15155116ce",
+      "id": "gh900-3168bb7d41cf",
       "examSlug": "gh900",
       "domain": "IntroToGitAndGitHub",
       "topic": "GitCommands",
@@ -157,24 +157,24 @@
       "options": [
         {
           "key": "A",
-          "label": "git init, qui commence à suivre le dossier vide actuel comme un tout nouveau dépôt local sans historique distant lié"
+          "label": "clone de git"
         },
         {
           "key": "B",
-          "label": "Git Pull, qui met à jour un dépôt local déjà existant avec les derniers commits depuis sa zone à distance en amont configurée"
+          "label": "git init, qui commence à suivre le dossier vide actuel comme un tout nouveau dépôt local sans historique distant lié"
         },
         {
           "key": "C",
-          "label": "clone de git"
+          "label": "Git Pull, qui met à jour un dépôt local déjà existant avec les derniers commits depuis sa zone à distance en amont configurée"
         }
       ],
-      "correctOption": "C",
+      "correctOption": "A",
       "correctLabel": "clone de git",
       "rationaleHtml": "Git Clone télécharge une copie complète d’un dépôt distant, incluant tout l’historique, et configure automatiquement la télécommande.<br><br>Référence : <a href=\"https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository\">Cloner un dépôt - GitHub Docs</a>",
       "extraHtml": "Git Init crée un nouveau dépôt vide ; git pull ne fonctionne qu’après qu’un dépôt existe déjà localement. Utilise clone une fois pour commencer, puis pull pour rester à jour."
     },
     {
-      "id": "gh900-9615429b529e",
+      "id": "gh900-f3d5f9962eb5",
       "examSlug": "gh900",
       "domain": "IntroToGitAndGitHub",
       "topic": "GitFundamentals",
@@ -187,24 +187,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Il écrit de façon permanente les modifications sélectionnées dans l’historique du projet et les publie immédiatement dans le dépôt distant"
+          "label": "Cela vous permet de sélectionner exactement quels changements seront inclus dans le prochain commit avant d’enregistrer effectivement ce commit"
         },
         {
           "key": "B",
-          "label": "Cela vous permet de sélectionner exactement quels changements seront inclus dans le prochain commit avant d’enregistrer effectivement ce commit"
+          "label": "Il écrit de façon permanente les modifications sélectionnées dans l’historique du projet et les publie immédiatement dans le dépôt distant"
         },
         {
           "key": "C",
           "label": "Cela crée automatiquement une branche séparée afin que les modifications inachevées n’affectent jamais la branche actuelle sur laquelle vous vous trouvez"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "A",
       "correctLabel": "Cela vous permet de sélectionner exactement quels changements seront inclus dans le prochain commit avant d’enregistrer effectivement ce commit",
       "rationaleHtml": "La zone de staging contient l’instantané des modifications que le commit git enregistrera, offrant un contrôle précis sur le contenu du commit.<br><br>Référence : <a href=\"https://docs.github.com/en/get-started/using-git/about-git\">À propos de Git - GitHub Docs</a>",
       "extraHtml": "Flux de travail : modifier les fichiers, ajouter à l’étape par git, commit git à l’enregistrement. La staging permet de diviser des changements sans lien en commits séparés et significatifs."
     },
     {
-      "id": "gh900-ebae28ee4dcc",
+      "id": "gh900-6d871489c4b8",
       "examSlug": "gh900",
       "domain": "IntroToGitAndGitHub",
       "topic": "GitFundamentals",
@@ -217,24 +217,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Un instantané sauvegardé des changements en phase à un moment donné, accompagné de l’auteur, du message et d’un lien vers les commits précédents"
-        },
-        {
-          "key": "B",
           "label": "Un brouillon temporaire de modifications stocké uniquement en mémoire qui disparaît dès que la fenêtre de l’éditeur ou du terminal est fermée"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "Une demande demandant à un responsable de projet de revoir et de combiner une branche dans une autre branche sur GitHub"
+        },
+        {
+          "key": "C",
+          "label": "Un instantané sauvegardé des changements en phase à un moment donné, accompagné de l’auteur, du message et d’un lien vers les commits précédents"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Un instantané sauvegardé des changements en phase à un moment donné, accompagné de l’auteur, du message et d’un lien vers les commits précédents",
       "rationaleHtml": "Chaque commit enregistre un instantané ainsi que des métadonnées et fait référence à son parent, formant ainsi l’historique du projet.<br><br>Référence : <a href=\"https://docs.github.com/en/get-started/using-git/about-git\">À propos de Git - GitHub Docs</a>",
       "extraHtml": "Un commit est immuable et identifié par un hachage SHA. La description « demande de combinaison des branches » est une pull request, pas un commit."
     },
     {
-      "id": "gh900-aa1806e84f50",
+      "id": "gh900-1acf8a7b6b2c",
       "examSlug": "gh900",
       "domain": "IntroToGitAndGitHub",
       "topic": "Branching",
@@ -247,18 +247,18 @@
       "options": [
         {
           "key": "A",
-          "label": "Copiez l’ensemble du projet dans un second dossier et fusionnez manuellement les fichiers modifiés un par un une fois terminé"
+          "label": "Créez une nouvelle branche, faites des commits là-bas, puis refusionnez-la ensuite dans la branche principale"
         },
         {
           "key": "B",
-          "label": "Modifier les fichiers directement sur la branche principale mais éviter de valider les fichiers tant que la fonctionnalité n’est pas complètement terminée et testée"
+          "label": "Copiez l’ensemble du projet dans un second dossier et fusionnez manuellement les fichiers modifiés un par un une fois terminé"
         },
         {
           "key": "C",
-          "label": "Créez une nouvelle branche, faites des commits là-bas, puis refusionnez-la ensuite dans la branche principale"
+          "label": "Modifier les fichiers directement sur la branche principale mais éviter de valider les fichiers tant que la fonctionnalité n’est pas complètement terminée et testée"
         }
       ],
-      "correctOption": "C",
+      "correctOption": "A",
       "correctLabel": "Créez une nouvelle branche, faites des commits là-bas, puis refusionnez-la ensuite dans la branche principale",
       "rationaleHtml": "Les branches isolent le travail pour que la ligne principale reste stable ; les changements reviennent lorsqu’ils sont prêts, généralement via une pull request.<br><br>Référence : <a href=\"https://docs.github.com/en/get-started/using-github/github-flow\">GitHub Flow - GitHub Docs</a>",
       "extraHtml": "Le branchement est léger dans Git. C’est la base du flux GitHub : brancher, commit, ouvrir une PR, réviser, fusionner."
@@ -294,7 +294,7 @@
       "extraHtml": "commit les enregistrements localement ; push publie. fetch est dans la direction opposée (téléchargement uniquement). Push régulièrement pour que les collaborateurs puissent voir votre travail."
     },
     {
-      "id": "gh900-57b1a3e402cd",
+      "id": "gh900-67b8c2619516",
       "examSlug": "gh900",
       "domain": "IntroToGitAndGitHub",
       "topic": "GitCommands",
@@ -307,18 +307,18 @@
       "options": [
         {
           "key": "A",
-          "label": "Git Fetch télécharge les modifications à distance sans les fusionner, tandis que Git retire les téléchargements puis les fusionne dans votre branche actuelle"
+          "label": "Git Fetch écrase définitivement vos commits locaux avec la version distante, tandis que Git Pull garde en toute sécurité une sauvegarde de votre travail local en priorité"
         },
         {
           "key": "B",
-          "label": "Git Fetch écrase définitivement vos commits locaux avec la version distante, tandis que Git Pull garde en toute sécurité une sauvegarde de votre travail local en priorité"
+          "label": "Git Fetch télécharge les modifications à distance sans les fusionner, tandis que Git retire les téléchargements puis les fusionne dans votre branche actuelle"
         },
         {
           "key": "C",
           "label": "git fetch ne fonctionne que sur des dépôts privés, tandis que git pull est nécessaire pour tout dépôt rendu public sur GitHub"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Git Fetch télécharge les modifications à distance sans les fusionner, tandis que Git retire les téléchargements puis les fusionne dans votre branche actuelle",
       "rationaleHtml": "Git Pull est en fait Git Fetch suivi d’une fusion (ou rebase) dans la branche courante.<br><br>Référence : <a href=\"https://docs.github.com/en/get-started/using-git/getting-changes-from-a-remote-repository\">Obtenir des modifications depuis un dépôt distant - GitHub Docs</a>",
       "extraHtml": "Utilisez le fetch pour inspecter les changements entrants avant l’intégration ; utilisez pull quand vous voulez mettre à jour votre branche immédiatement. Aucun des deux ne dépend de la visibilité des dépôts."
@@ -474,7 +474,7 @@
       "extraHtml": "Les organisations possèdent collectivement des dépôts et soutiennent les équipes pour une gestion d’accès évolutive. Les deux types de comptes peuvent héberger des dépôts publics et privés."
     },
     {
-      "id": "gh900-388683638a50",
+      "id": "gh900-26437b978240",
       "examSlug": "gh900",
       "domain": "IntroToGitAndGitHub",
       "topic": "Forking",
@@ -487,18 +487,18 @@
       "options": [
         {
           "key": "A",
-          "label": "Forkez le dépôt pour créer leur propre copie, puis effectuez des modifications et ouvrez une requête de tirage vers l’original"
+          "label": "Demandez à un mainteneur de leur accorder des droits d’administrateur sur le projet afin qu’ils puissent envoyer directement les commits vers le principal"
         },
         {
           "key": "B",
-          "label": "Demandez à un mainteneur de leur accorder des droits d’administrateur sur le projet afin qu’ils puissent envoyer directement les commits vers le principal"
+          "label": "Forkez le dépôt pour créer leur propre copie, puis effectuez des modifications et ouvrez une requête de tirage vers l’original"
         },
         {
           "key": "C",
           "label": "Clonez le dépôt localement et forcez à pousser leurs nouveaux commits sur la branche par défaut du projet une fois terminé"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Forkez le dépôt pour créer leur propre copie, puis effectuez des modifications et ouvrez une requête de tirage vers l’original",
       "rationaleHtml": "Le fork crée une copie personnelle côté serveur ; les contributeurs y travaillent et proposent des modifications via pull requests.<br><br>Référence : <a href=\"https://docs.github.com/en/get-started/exploring-projects-on-github/contributing-to-a-project\">Contribuer à un projet - GitHub Docs</a>",
       "extraHtml": "Le modèle fork-and-pull est la colonne vertébrale de la contribution open source. Vous n’avez jamais besoin d’un accès en écriture au dépôt original pour proposer des modifications."
@@ -564,7 +564,7 @@
       "extraHtml": "Git fusionne automatiquement les changements non superposés. Les conflits nécessitent un jugement humain car Git ne peut pas savoir quelle version est correcte. Communiquez pour les réduire."
     },
     {
-      "id": "gh900-c239f9be1125",
+      "id": "gh900-88cbc3566500",
       "examSlug": "gh900",
       "domain": "IntroToGitAndGitHub",
       "topic": "BestPractices",
@@ -577,24 +577,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Rédiger des messages de commit clairs et concis qui expliquent ce qui a changé et pourquoi pour chaque changement logique"
-        },
-        {
-          "key": "B",
           "label": "Valider toutes les modifications d’une version entière dans un seul gros commit à la toute fin pour garder le journal court"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "Réutiliser le même message générique comme « update » pour chaque commit afin que l’historique reste visuellement cohérent"
+        },
+        {
+          "key": "C",
+          "label": "Rédiger des messages de commit clairs et concis qui expliquent ce qui a changé et pourquoi pour chaque changement logique"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Rédiger des messages de commit clairs et concis qui expliquent ce qui a changé et pourquoi pour chaque changement logique",
       "rationaleHtml": "Des messages descriptifs et de petits commits logiques rendent l’historique lisible, facile à examiner et facile à déboguer.<br><br>Référence : <a href=\"https://docs.github.com/en/get-started/using-git/about-git\">À propos de Git - GitHub Docs</a>",
       "extraHtml": "Un bon historique aide avec git blame, les reverts et la relecture de code. Je préfère de petits commits ciblés à un gros commit ou à des messages vagues répétés."
     },
     {
-      "id": "gh900-ff77537ca127",
+      "id": "gh900-d9a28fe70439",
       "examSlug": "gh900",
       "domain": "IntroToGitAndGitHub",
       "topic": "GitFundamentals",
@@ -607,24 +607,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Seulement une copie de sauvegarde en texte brut de la version la plus récente de chaque fichier suivi, sans aucune version historique antérieure"
+          "label": "La base de données d’objets complète et les métadonnées du dépôt, incluant tous les commits, branches et configurations"
         },
         {
           "key": "B",
-          "label": "Les identifiants des serveurs distants et les jetons d’accès personnels nécessaires pour authentifier chaque poussée sur GitHub"
+          "label": "Seulement une copie de sauvegarde en texte brut de la version la plus récente de chaque fichier suivi, sans aucune version historique antérieure"
         },
         {
           "key": "C",
-          "label": "La base de données d’objets complète et les métadonnées du dépôt, incluant tous les commits, branches et configurations"
+          "label": "Les identifiants des serveurs distants et les jetons d’accès personnels nécessaires pour authentifier chaque poussée sur GitHub"
         }
       ],
-      "correctOption": "C",
+      "correctOption": "A",
       "correctLabel": "La base de données d’objets complète et les métadonnées du dépôt, incluant tous les commits, branches et configurations",
       "rationaleHtml": "Le dossier .git contient tout ce dont Git a besoin : objets, références, configuration et historique qui font du dossier un dépôt.<br><br>Référence : <a href=\"https://docs.github.com/en/get-started/using-git/about-git\">À propos de Git - GitHub Docs</a>",
       "extraHtml": "Supprimer .git ramène le dossier en fichiers ordinaires sans historique. Les identifiants sont généralement stockés par un assistant d’identifiants séparé, et non dans des objets .git."
     },
     {
-      "id": "gh900-b365e7465aee",
+      "id": "gh900-5291190b6df0",
       "examSlug": "gh900",
       "domain": "GitHubRepositories",
       "topic": "Visibility",
@@ -637,24 +637,24 @@
       "options": [
         {
           "key": "A",
-          "label": "visibilité publique, qui expose le dépôt et son code à toute personne sur Internet, y compris aux non-membres"
+          "label": "Visibilité interne, qui rend le dépôt lisible pour tous les membres de l’entreprise tout en le maintenant caché au public"
         },
         {
           "key": "B",
-          "label": "Visibilité privée, qui limite strictement l’accès aux collaborateurs individuellement invités et à personne d’autre dans l’entreprise"
+          "label": "visibilité publique, qui expose le dépôt et son code à toute personne sur Internet, y compris aux non-membres"
         },
         {
           "key": "C",
-          "label": "Visibilité interne, qui rend le dépôt lisible pour tous les membres de l’entreprise tout en le maintenant caché au public"
+          "label": "Visibilité privée, qui limite strictement l’accès aux collaborateurs individuellement invités et à personne d’autre dans l’entreprise"
         }
       ],
-      "correctOption": "C",
+      "correctOption": "A",
       "correctLabel": "Visibilité interne, qui rend le dépôt lisible pour tous les membres de l’entreprise tout en le maintenant caché au public",
       "rationaleHtml": "Les dépôts internes sont visibles pour tous les membres de l’entreprise mais pas pour le public, idéal pour InnerSource.<br><br>Référence : <a href=\"https://docs.github.com/en/repositories/creating-and-managing-repositories/about-repositories\">À propos des dépôts - GitHub Docs</a>",
       "extraHtml": "La visibilité interne nécessite GitHub Enterprise. Cela permet InnerSource : le partage à travers toute l’organisation tout en restant caché de l’extérieur de l’entreprise."
     },
     {
-      "id": "gh900-5f90661a2f42",
+      "id": "gh900-001e2603c193",
       "examSlug": "gh900",
       "domain": "GitHubRepositories",
       "topic": "RepositoryFiles",
@@ -671,14 +671,14 @@
         },
         {
           "key": "B",
-          "label": "Il communique ce que fait le projet et comment l’utiliser, et est affiché sur la page d’accueil du dépôt"
+          "label": "Il définit quels fichiers et dossiers Git doit ignorer afin qu’ils ne soient jamais suivis ou engagés dans le dépôt"
         },
         {
           "key": "C",
-          "label": "Il définit quels fichiers et dossiers Git doit ignorer afin qu’ils ne soient jamais suivis ou engagés dans le dépôt"
+          "label": "Il communique ce que fait le projet et comment l’utiliser, et est affiché sur la page d’accueil du dépôt"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "C",
       "correctLabel": "Il communique ce que fait le projet et comment l’utiliser, et est affiché sur la page d’accueil du dépôt",
       "rationaleHtml": "Le README introduit le projet et s’affiche automatiquement sur la page d’accueil du dépôt.<br><br>Référence : <a href=\"https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-readmes\">À propos des README - GitHub Docs</a>",
       "extraHtml": "Un README de profil (dans un dépôt nommé d’après votre nom d’utilisateur) apparaît sur votre profil GitHub. Le fichier qui liste les chemins ignorés est .gitignore, pas le README."
@@ -723,7 +723,7 @@
         "GitHubRepositories",
         "Licensing"
       ],
-      "promptHtml": "Pourquoi est-il important d’ajouter un fichier LICENCE pour un dépôt public open source ?",
+      "promptHtml": "Pourquoi ajouter un fichier LICENSE est-il important pour un dépôt public open source ?",
       "options": [
         {
           "key": "A",
@@ -744,7 +744,7 @@
       "extraHtml": "Pas de licence signifie « tous droits réservés » par défaut. GitHub peut suggérer des licences courantes (MIT, Apache 2.0, GPL) lorsque vous en créez ou ajoutez une via l’interface web."
     },
     {
-      "id": "gh900-eeb4995af187",
+      "id": "gh900-558f177e13f7",
       "examSlug": "gh900",
       "domain": "GitHubRepositories",
       "topic": "Releases",
@@ -757,18 +757,18 @@
       "options": [
         {
           "key": "A",
-          "label": "Les sorties, qui sont basées sur des balises Git et peuvent inclure des notes et des assets téléchargeables"
-        },
-        {
-          "key": "B",
           "label": "Gists, qui sont des documents extraits autonomes destinés à partager de petits morceaux de code en dehors d’un dépôt"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "Le wiki du dépôt, qui fournit des pages de documentation libres mais n’associe pas de téléchargements binaires versionnés"
+        },
+        {
+          "key": "C",
+          "label": "Les sorties, qui sont basées sur des balises Git et peuvent inclure des notes et des assets téléchargeables"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Les sorties, qui sont basées sur des balises Git et peuvent inclure des notes et des assets téléchargeables",
       "rationaleHtml": "Les versions reposent sur des balises pour publier des livrables versionnés, des notes de version et des binaires joints.<br><br>Référence : <a href=\"https://docs.github.com/en/repositories/releasing-projects-on-github/about-releases\">À propos des versions - GitHub Docs</a>",
       "extraHtml": "Un tag marque un moment historique ; une release ajoute un paquet destiné à l’utilisateur autour de ce tag. Les gists et wikis ne fournissent pas de distribution binaire versionnée."
@@ -864,7 +864,7 @@
       "extraHtml": "Insights inclut également la liste de contrôle des normes communautaires et le graphique de dépendances. Actions affiche les exécutions de flux de travail ; Sécurité affiche les alertes."
     },
     {
-      "id": "gh900-bc081b971e2d",
+      "id": "gh900-88cb37e0de7d",
       "examSlug": "gh900",
       "domain": "GitHubRepositories",
       "topic": "Branching",
@@ -881,20 +881,20 @@
         },
         {
           "key": "B",
-          "label": "C’est la branche de base affichée par défaut et la cible pour les nouvelles pull requests et clones, communément appelée main"
+          "label": "C’est une branche cachée utilisée exclusivement par GitHub Actions pour stocker des journaux de workflow et des artefacts de compilation temporaires"
         },
         {
           "key": "C",
-          "label": "C’est une branche cachée utilisée exclusivement par GitHub Actions pour stocker des journaux de workflow et des artefacts de compilation temporaires"
+          "label": "C’est la branche de base affichée par défaut et la cible pour les nouvelles pull requests et clones, communément appelée main"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "C",
       "correctLabel": "C’est la branche de base affichée par défaut et la cible pour les nouvelles pull requests et clones, communément appelée main",
       "rationaleHtml": "La branche par défaut est la branche principale présentée aux utilisateurs et la base par défaut pour les PR et les clones.<br><br>Référence : <a href=\"https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-branches-in-your-repository/changing-the-default-branch\">Modification de la branche par défaut - GitHub Docs</a>",
       "extraHtml": "Historiquement « maître », la branche par défaut est désormais généralement « main ». Vous pouvez renommer ou changer quelle branche est par défaut dans les paramètres du dépôt."
     },
     {
-      "id": "gh900-01282f4dd1ec",
+      "id": "gh900-132fe269ca5d",
       "examSlug": "gh900",
       "domain": "GitHubRepositories",
       "topic": "CodeOwners",
@@ -911,20 +911,20 @@
         },
         {
           "key": "B",
-          "label": "Le fichier CODEOWNERS, qui associe les chemins de fichiers aux propriétaires qui doivent automatiquement examiner les modifications correspondantes"
+          "label": "Le fichier SECURITY.md, qui documente comment signaler les vulnérabilités mais ne joue aucun rôle dans l’attribution de la révision"
         },
         {
           "key": "C",
-          "label": "Le fichier SECURITY.md, qui documente comment signaler les vulnérabilités mais ne joue aucun rôle dans l’attribution de la révision"
+          "label": "Le fichier CODEOWNERS, qui associe les chemins de fichiers aux propriétaires qui doivent automatiquement examiner les modifications correspondantes"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "C",
       "correctLabel": "Le fichier CODEOWNERS, qui associe les chemins de fichiers aux propriétaires qui doivent automatiquement examiner les modifications correspondantes",
       "rationaleHtml": "CODEOWNERS définit les propriétaires par chemin ; les pull requests correspondants demandent automatiquement ces relecteurs.<br><br>Référence : <a href=\"https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners\">À propos des propriétaires de code - GitHub Docs</a>",
-      "extraHtml": "Combinée à la protection des branches, la revue du code owner peut être rendue obligatoire. CONTRIBUTION et SÉCURITÉ guident les contributeurs mais n’assignent pas de réviseurs."
+      "extraHtml": "Combinée à la protection des branches, la revue par le propriétaire du code peut être rendue obligatoire. CONTRIBUTING et SECURITY guident les contributeurs mais n’assignent pas de réviseurs."
     },
     {
-      "id": "gh900-0b5ef3349b53",
+      "id": "gh900-9a1362d94a6f",
       "examSlug": "gh900",
       "domain": "GitHubRepositories",
       "topic": "Discoverability",
@@ -937,24 +937,24 @@
       "options": [
         {
           "key": "A",
-          "label": "En ajoutant des sujets de dépôt, qui sont des étiquettes catégorisant les dépôts et améliorant la découvrabilité dans la recherche"
-        },
-        {
-          "key": "B",
           "label": "En renommant la branche par défaut pour correspondre au sujet afin que les moteurs de recherche indexent le dépôt plus efficacement"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "En créant un numéro pour chaque domaine thématique et en épinglant ces numéros en haut de la liste des thèmes du dépôt"
+        },
+        {
+          "key": "C",
+          "label": "En ajoutant des sujets de dépôt, qui sont des étiquettes catégorisant les dépôts et améliorant la découvrabilité dans la recherche"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "En ajoutant des sujets de dépôt, qui sont des étiquettes catégorisant les dépôts et améliorant la découvrabilité dans la recherche",
       "rationaleHtml": "Les sujets sont des balises consultables ajoutées à un dépôt pour décrire son objectif, son langage ou son domaine.<br><br>Référence : <a href=\"https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/classifying-your-repository-with-topics\">Classification de votre dépôt avec des sujets - GitHub Docs</a>",
       "extraHtml": "Les sujets favorisent l’exploration à github.com/topics. Ils diffèrent des étiquettes de numéros, qui catégorisent les numéros et les PR au sein d’un seul dépôt."
     },
     {
-      "id": "gh900-b6dc5359a9b9",
+      "id": "gh900-8b0f054e9417",
       "examSlug": "gh900",
       "domain": "GitHubRepositories",
       "topic": "Engagement",
@@ -971,20 +971,20 @@
         },
         {
           "key": "B",
-          "label": "Mettre en place un dépôt et montrer de la reconnaissance, tandis que regarder vous abonne à ses notifications d’activité"
+          "label": "Starring vous donne un accès d’écriture au dépôt, tandis que regarder vous donne un accès en lecture seule à son code source"
         },
         {
           "key": "C",
-          "label": "Starring vous donne un accès d’écriture au dépôt, tandis que regarder vous donne un accès en lecture seule à son code source"
+          "label": "Mettre en place un dépôt et montrer de la reconnaissance, tandis que regarder vous abonne à ses notifications d’activité"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "C",
       "correctLabel": "Mettre en place un dépôt et montrer de la reconnaissance, tandis que regarder vous abonne à ses notifications d’activité",
       "rationaleHtml": "Les étoiles sont des signets/signaux d’intérêt ; le visionnage contrôle votre abonnement de notification pour l’activité de dépôt (dépo).<br><br>Référence : <a href=\"https://docs.github.com/en/get-started/exploring-projects-on-github/saving-repositories-with-stars\">Sauvegarder les dépôts avec étoiles - GitHub Docs</a>",
       "extraHtml": "Ni le fait de star ni de regarder ne modifient les permissions d’accès. Le visionnage peut être personnalisé selon toutes les activités, uniquement les participants ou certains types d’événements."
     },
     {
-      "id": "gh900-a60eefc492ea",
+      "id": "gh900-5f0d8530e8be",
       "examSlug": "gh900",
       "domain": "GitHubRepositories",
       "topic": "RepositoryManagement",
@@ -1001,20 +1001,20 @@
         },
         {
           "key": "B",
-          "label": "Changez la visibilité du dépôt en privée afin que seuls les mainteneurs d’origine puissent continuer à consulter le code"
+          "label": "Archivez le dépôt, ce qui le rend en lecture seule et le marque clairement comme n’étant plus activement maintenu"
         },
         {
           "key": "C",
-          "label": "Archivez le dépôt, ce qui le rend en lecture seule et le marque clairement comme n’étant plus activement maintenu"
+          "label": "Changez la visibilité du dépôt en privée afin que seuls les mainteneurs d’origine puissent continuer à consulter le code"
         }
       ],
-      "correctOption": "C",
+      "correctOption": "B",
       "correctLabel": "Archivez le dépôt, ce qui le rend en lecture seule et le marque clairement comme n’étant plus activement maintenu",
       "rationaleHtml": "L’archivage préserve le dépôt en lecture seule et affiche une bannière indiquant qu’il n’est plus maintenu.<br><br>Référence : <a href=\"https://docs.github.com/en/repositories/archiving-a-github-repository/archiving-repositories\">Archivage des dépôts - GitHub Docs</a>",
       "extraHtml": "Les dépôts archivés peuvent toujours être vus, clonés et mis en étoile mais pas modifiés. Vous pouvez désarchiver plus tard. Supprimer perd l’historique et les liens ; la visibilité n’a aucun rapport."
     },
     {
-      "id": "gh900-37f2389ecad2",
+      "id": "gh900-5e8a4f1b3eb8",
       "examSlug": "gh900",
       "domain": "GitHubRepositories",
       "topic": "GitHubPages",
@@ -1027,24 +1027,24 @@
       "options": [
         {
           "key": "A",
-          "label": "GitHub Pages, qui publie un site web statique hébergé directement depuis une branche ou un dossier dans le dépôt"
-        },
-        {
-          "key": "B",
           "label": "GitHub Codespaces, qui prévoit un environnement de développement cloud pour l’édition et l’exécution du code dans le navigateur"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "GitHub Packages, qui héberge et distribue des logiciels et des images de conteneurs liés au dépôt"
+        },
+        {
+          "key": "C",
+          "label": "GitHub Pages, qui publie un site web statique hébergé directement depuis une branche ou un dossier dans le dépôt"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "GitHub Pages, qui publie un site web statique hébergé directement depuis une branche ou un dossier dans le dépôt",
       "rationaleHtml": "GitHub Pages sert des sites statiques directement depuis une branche de dépôt ou un dossier /docs, éventuellement construits avec Jekyll.<br><br>Référence : <a href=\"https://docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages\">À propos de GitHub Pages - GitHub Docs</a>",
       "extraHtml": "Pages est destiné au contenu statique (HTML/CSS/JS). Codespaces est un environnement de développement, et Packages est un registre de paquets, aucun des deux n’hébergeant de site public."
     },
     {
-      "id": "gh900-fd6f9d4a9ebf",
+      "id": "gh900-f22cc7b585ac",
       "examSlug": "gh900",
       "domain": "GitHubRepositories",
       "topic": "Search",
@@ -1061,14 +1061,14 @@
         },
         {
           "key": "B",
-          "label": "Le qualificateur repo :owner/name, qui limite la recherche au code à l’intérieur de ce dépôt spécifique"
+          "label": "Le qualificateur du langage : qui filtre par langage de programmation mais ne limite pas les résultats à un seul dépôt"
         },
         {
           "key": "C",
-          "label": "Le qualificateur du langage : qui filtre par langage de programmation mais ne limite pas les résultats à un seul dépôt"
+          "label": "Le qualificateur repo :owner/name, qui limite la recherche au code à l’intérieur de ce dépôt spécifique"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "C",
       "correctLabel": "Le qualificateur repo :owner/name, qui limite la recherche au code à l’intérieur de ce dépôt spécifique",
       "rationaleHtml": "Le dépôt : qualifier enchaîne les recherches vers un dépôt spécifique par propriétaire et nom.<br><br>Référence : <a href=\"https://docs.github.com/en/search-github/searching-on-github/searching-code\">Recherche de code - GitHub Docs</a>",
       "extraHtml": "Combiner des qualificateurs pour affiner les résultats, par exemple, dépôt : propriétaire/nom langage : python. utilisateur : élargit à un compte ; langage : filtre par langage sur plusieurs dépôts."
@@ -1104,7 +1104,7 @@
       "extraHtml": "Blame est excellent pour comprendre pourquoi une ligne existe. Depuis une ligne de blâme, vous pouvez passer directement au commit et à sa pull request pour un contexte complet."
     },
     {
-      "id": "gh900-b5d161967109",
+      "id": "gh900-6b09ec26aa2f",
       "examSlug": "gh900",
       "domain": "GitHubRepositories",
       "topic": "Forking",
@@ -1117,18 +1117,18 @@
       "options": [
         {
           "key": "A",
-          "label": "Le fork télécharge le dépôt sur votre ordinateur, tandis que le clonage crée une copie côté serveur sous votre compte sur GitHub"
+          "label": "Le fork crée une copie serveur liée sous votre compte sur GitHub, tandis que le clonage télécharge un dépôt sur votre machine locale"
         },
         {
           "key": "B",
-          "label": "Le fork transfère définitivement la propriété du dépôt original, tandis que le clonage vous donne simplement un accès temporaire à la lecture"
+          "label": "Le fork télécharge le dépôt sur votre ordinateur, tandis que le clonage crée une copie côté serveur sous votre compte sur GitHub"
         },
         {
           "key": "C",
-          "label": "Le fork crée une copie serveur liée sous votre compte sur GitHub, tandis que le clonage télécharge un dépôt sur votre machine locale"
+          "label": "Le fork transfère définitivement la propriété du dépôt original, tandis que le clonage vous donne simplement un accès temporaire à la lecture"
         }
       ],
-      "correctOption": "C",
+      "correctOption": "A",
       "correctLabel": "Le fork crée une copie serveur liée sous votre compte sur GitHub, tandis que le clonage télécharge un dépôt sur votre machine locale",
       "rationaleHtml": "Un fork est une copie côté serveur sur GitHub liée à l’original ; un clone est un téléchargement local d’un dépôt.<br><br>Référence : <a href=\"https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/about-forks\">À propos des forks - GitHub Docs</a>",
       "extraHtml": "Un flux commun combine les deux : forker sur GitHub, puis cloner localement votre fork. Le fork ne transfère pas la propriété ; le dépôt original n’est pas affecté."
@@ -1161,10 +1161,10 @@
       "correctOption": "A",
       "correctLabel": "Dans un dépôt nommé .github appartenant au même compte ou organisation, qui fournit des fichiers de santé communautaire par défaut",
       "rationaleHtml": "Les fichiers de santé communautaire par défaut placés dans un dépôt .github spécial s’appliquent à tous les dépôts appartenant à ce compte ou organisation qui n’ont pas le sien.<br><br>Référence : <a href=\"https://docs.github.com/en/communities/setting-up-your-project-for-healthy-contributions/creating-a-default-community-health-file\">Création d’un fichier de santé communautaire par défaut - GitHub Docs</a>",
-      "extraHtml": "Cela centralise les modèles de CONTRIBUTION, de CODE_OF_CONDUCT et de publication sur de nombreux dépôts. Les propres fichiers d’un dépôt prennent toujours le dessus sur les valeurs par défaut."
+      "extraHtml": "Cela centralise CONTRIBUTING, CODE_OF_CONDUCT et les modèles d’issues pour de nombreux dépôts. Les fichiers propres à un dépôt prévalent toujours sur les valeurs par défaut."
     },
     {
-      "id": "gh900-651be065133f",
+      "id": "gh900-3bddd0575a65",
       "examSlug": "gh900",
       "domain": "CollaborationFeatures",
       "topic": "Issues",
@@ -1177,24 +1177,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Déploiement automatique en production de la dernière version d’une application chaque fois que la branche par défaut est mise à jour"
+          "label": "Pour suivre une tâche, un bug, une amélioration ou une question et permettre la discussion et l’attribution au sein d’un dépôt"
         },
         {
           "key": "B",
-          "label": "Pour suivre une tâche, un bug, une amélioration ou une question et permettre la discussion et l’attribution au sein d’un dépôt"
+          "label": "Déploiement automatique en production de la dernière version d’une application chaque fois que la branche par défaut est mise à jour"
         },
         {
           "key": "C",
           "label": "Stocker les artefacts de compilation et les binaires résultant d’une intégration continue réussie"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "A",
       "correctLabel": "Pour suivre une tâche, un bug, une amélioration ou une question et permettre la discussion et l’attribution au sein d’un dépôt",
       "rationaleHtml": "Les numéros suivent les éléments de travail et les discussions, en soutenant les étiquettes, les assignés, les étapes importantes et les références.<br><br>Référence : <a href=\"https://docs.github.com/en/issues/tracking-your-work-with-issues/about-issues\">À propos des problèmes - GitHub Docs</a>",
       "extraHtml": "Les questions sont l’unité de planification et de collaboration. Elles peuvent être liées à des pull requests et organisées sur les forums GitHub Projects."
     },
     {
-      "id": "gh900-ec3a2446feb1",
+      "id": "gh900-dcd13a3cab18",
       "examSlug": "gh900",
       "domain": "CollaborationFeatures",
       "topic": "Labels",
@@ -1211,20 +1211,20 @@
         },
         {
           "key": "B",
-          "label": "Ils catégorisent et filtrent les problèmes et les pull requests, par exemple « bug », « documentation » ou « bon premier numéro »"
+          "label": "Ils fusionnent automatiquement une pull request dès que toutes les vérifications de statut requises ont terminé de la transmettre"
         },
         {
           "key": "C",
-          "label": "Ils fusionnent automatiquement une pull request dès que toutes les vérifications de statut requises ont terminé de la transmettre"
+          "label": "Ils catégorisent et filtrent les problèmes et les pull requests, par exemple « bug », « documentation » ou « bon premier numéro »"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "C",
       "correctLabel": "Ils catégorisent et filtrent les problèmes et les pull requests, par exemple « bug », « documentation » ou « bon premier numéro »",
       "rationaleHtml": "Les étiquettes, les problèmes d’étiquettes et les PR pour la classification et le filtrage ; ils ne contrôlent pas les permissions ni la fusion.<br><br>Référence : <a href=\"https://docs.github.com/en/issues/using-labels-and-milestones-to-track-work/managing-labels\">Étiquettes de gestion - GitHub Docs</a>",
       "extraHtml": "Les labels sont délimités par le repo-scope et codés par couleur. « Good First Issue » aide les nouveaux venus à trouver des tâches accessibles. Ils organisent le travail mais n’accordent aucun accès."
     },
     {
-      "id": "gh900-b752e87856b1",
+      "id": "gh900-ca0beffa1cee",
       "examSlug": "gh900",
       "domain": "CollaborationFeatures",
       "topic": "Milestones",
@@ -1237,24 +1237,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Jalons, qui regroupe et pull requests vers un objectif et suit l’avancement de l’achèvement ainsi qu’une date d’échéance"
+          "label": "Réactions, qui permettent aux utilisateurs d’ajouter des réponses par des emojis aux commentaires pour exprimer leur accord sans ajouter de bruit supplémentaire"
         },
         {
           "key": "B",
-          "label": "Réactions, qui permettent aux utilisateurs d’ajouter des réponses par des emojis aux commentaires pour exprimer leur accord sans ajouter de bruit supplémentaire"
+          "label": "Jalons, qui regroupe et pull requests vers un objectif et suit l’avancement de l’achèvement ainsi qu’une date d’échéance"
         },
         {
           "key": "C",
           "label": "Réponses sauvegardées, qui stockent du texte réutilisable afin que les mainteneurs puissent répondre plus rapidement aux questions courantes"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Jalons, qui regroupe et pull requests vers un objectif et suit l’avancement de l’achèvement ainsi qu’une date d’échéance",
       "rationaleHtml": "Les jalons regroupent les problèmes/PR liés vers un objectif de sortie et affichent une barre de progression ainsi qu’une date d’échéance optionnelle.<br><br>Référence : <a href=\"https://docs.github.com/en/issues/using-labels-and-milestones-to-track-work/about-milestones\">À propos des jalons - GitHub Docs</a>",
       "extraHtml": "Les jalons sont idéaux pour le suivi des sprints ou des sorties. Les étiquettes catégorisent ; les jalons mesurent les progrès vers un objectif obsolète."
     },
     {
-      "id": "gh900-3a56e86549bb",
+      "id": "gh900-a50018a1588d",
       "examSlug": "gh900",
       "domain": "CollaborationFeatures",
       "topic": "Issues",
@@ -1271,20 +1271,20 @@
         },
         {
           "key": "B",
-          "label": "Il ferme automatiquement le problème et enregistre l’utilisateur assigné comme la personne ayant résolu le problème sous-jacent"
+          "label": "Il indique qui est responsable de la gestion du problème, rendant la propriété visible à toute l’équipe"
         },
         {
           "key": "C",
-          "label": "Il indique qui est responsable de la gestion du problème, rendant la propriété visible à toute l’équipe"
+          "label": "Il ferme automatiquement le problème et enregistre l’utilisateur assigné comme la personne ayant résolu le problème sous-jacent"
         }
       ],
-      "correctOption": "C",
+      "correctOption": "B",
       "correctLabel": "Il indique qui est responsable de la gestion du problème, rendant la propriété visible à toute l’équipe",
       "rationaleHtml": "Les cessionnaires indiquent qui possède un problème ou une pull request ; cela ne modifie pas les permissions ni le statut.<br><br>Référence : <a href=\"https://docs.github.com/en/issues/tracking-your-work-with-issues/assigning-issues-and-pull-requests-to-other-github-users\">Attribution des problèmes et des pull requests - GitHub Docs</a>",
       "extraHtml": "Plusieurs assignés sont autorisés. L’attribution clarifie la responsabilité mais ne modifie pas les droits d’accès ni ne ferme automatiquement quoi que ce soit."
     },
     {
-      "id": "gh900-032221c67b48",
+      "id": "gh900-894cfc343fdf",
       "examSlug": "gh900",
       "domain": "CollaborationFeatures",
       "topic": "PullRequests",
@@ -1297,24 +1297,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Proposer de fusionner les changements d’une branche dans une autre, permettant d’abord la révision, la discussion et les vérifications automatisées"
+          "label": "Supprimer définitivement une branche de fonctionnalité après la fin de son travail sans permettre la moindre révision des modifications"
         },
         {
           "key": "B",
-          "label": "Supprimer définitivement une branche de fonctionnalité après la fin de son travail sans permettre la moindre révision des modifications"
+          "label": "Proposer de fusionner les changements d’une branche dans une autre, permettant d’abord la révision, la discussion et les vérifications automatisées"
         },
         {
           "key": "C",
           "label": "Pour télécharger les dernières modifications d’un dépôt distant dans la copie locale du code du développeur"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Proposer de fusionner les changements d’une branche dans une autre, permettant d’abord la révision, la discussion et les vérifications automatisées",
       "rationaleHtml": "Une pull request propose des modifications à examiner avant la fusion, intégrant les vérifications de discussion et de statut.<br><br>Référence : <a href=\"https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests\">À propos des pull requests - GitHub Docs</a>",
       "extraHtml": "Les PR sont au cœur de la collaboration sur GitHub. Télécharger des modifications à distance est git pull ; supprimer une branche est une étape de nettoyage séparée après la fusion."
     },
     {
-      "id": "gh900-0a75eafb631a",
+      "id": "gh900-c859fd53829a",
       "examSlug": "gh900",
       "domain": "CollaborationFeatures",
       "topic": "PullRequests",
@@ -1327,24 +1327,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Quand ils veulent que la pull request contourne toutes les vérifications de statut requises et fusionne instantanément sans aucun contrôle"
+          "label": "Quand le travail est encore en cours et qu’ils veulent un retour mais signalent que ce n’est pas encore prêt à fusionner"
         },
         {
           "key": "B",
-          "label": "Quand le travail est encore en cours et qu’ils veulent un retour mais signalent que ce n’est pas encore prêt à fusionner"
+          "label": "Quand ils veulent que la pull request contourne toutes les vérifications de statut requises et fusionne instantanément sans aucun contrôle"
         },
         {
           "key": "C",
           "label": "Quand ils doivent archiver définitivement une succursale abandonnée afin qu’elle ne puisse jamais être rouverte ou fusionnée ultérieurement"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "A",
       "correctLabel": "Quand le travail est encore en cours et qu’ils veulent un retour mais signalent que ce n’est pas encore prêt à fusionner",
       "rationaleHtml": "Les projets de PR marquent les travaux comme non prêts à être fusionnés ; ils ne peuvent pas être fusionnés tant qu’ils ne sont pas marqués comme prêts à être examinés.<br><br>Référence : <a href=\"https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests#draft-pull-requests\">À propos des pull requests - GitHub Docs</a>",
       "extraHtml": "Les brouillons continuent d’exécuter des CI et permettent les commentaires mais permettent la fusion de blocs et (optionnellement) les demandes du propriétaire du code jusqu’à ce que vous cliquiez sur « Prêt pour la révision »."
     },
     {
-      "id": "gh900-fa61cda894d2",
+      "id": "gh900-a892b05fa487",
       "examSlug": "gh900",
       "domain": "CollaborationFeatures",
       "topic": "CodeReview",
@@ -1357,24 +1357,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Approuver, demander des modifications ou commenter"
+          "label": "Fusionnez immédiatement, supprimez la branche source ou verrouillez définitivement toute la conversation pour toute réponse ultérieure"
         },
         {
           "key": "B",
-          "label": "Fusionnez immédiatement, supprimez la branche source ou verrouillez définitivement toute la conversation pour toute réponse ultérieure"
+          "label": "Approuver, demander des modifications ou commenter"
         },
         {
           "key": "C",
           "label": "Attribuez une étape importante, ajoutez une étiquette, ou convertissez la requête de pull en un problème simple pour un triage ultérieur"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Approuver, demander des modifications ou commenter",
       "rationaleHtml": "Un avis peut approuver les modifications, demander des modifications (blocage) ou laisser des commentaires généraux.<br><br>Référence : <a href=\"https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/reviewing-changes-in-pull-requests/about-pull-request-reviews\">À propos des avis sur les pull requests - GitHub Docs</a>",
       "extraHtml": "« Demander des modifications » peut bloquer la fusion si nécessaire. Le commentaire laisse un retour sans approbation explicite ni blocage. Ce sont des verdicts de révision, pas des actions de fusion."
     },
     {
-      "id": "gh900-5a60ceb93512",
+      "id": "gh900-9b04325dd486",
       "examSlug": "gh900",
       "domain": "CollaborationFeatures",
       "topic": "BranchProtection",
@@ -1387,24 +1387,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Une étiquette de dépôt nommée « needs-review » que les mainteneurs doivent retirer manuellement avant que le bouton de fusion ne devienne actif"
+          "label": "Une règle de protection des branches qui exige un nombre défini d’examens de pull requests avant la fusion"
         },
         {
           "key": "B",
-          "label": "Une date d’échéance par jalon qui empêche automatiquement la fusion tant que la date de sortie cible configurée n’est pas passée"
+          "label": "Une étiquette de dépôt nommée « needs-review » que les mainteneurs doivent retirer manuellement avant que le bouton de fusion ne devienne actif"
         },
         {
           "key": "C",
-          "label": "Une règle de protection des branches qui exige un nombre défini d’examens de pull requests avant la fusion"
+          "label": "Une date d’échéance par jalon qui empêche automatiquement la fusion tant que la date de sortie cible configurée n’est pas passée"
         }
       ],
-      "correctOption": "C",
+      "correctOption": "A",
       "correctLabel": "Une règle de protection des branches qui exige un nombre défini d’examens de pull requests avant la fusion",
       "rationaleHtml": "Les règles de protection des branches peuvent nécessiter des approbations, des vérifications de statut et d’autres conditions avant qu’une fusion ne soit autorisée.<br><br>Référence : <a href=\"https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches\">À propos des branches protégées - GitHub Docs</a>",
       "extraHtml": "La protection des branches peut également nécessiter de réussir des vérifications, la revue du propriétaire du code et des branches à jour. Les étiquettes et jalons ne font pas respecter les règles de fusion."
     },
     {
-      "id": "gh900-3ac219b8faa2",
+      "id": "gh900-cd215e960416",
       "examSlug": "gh900",
       "domain": "CollaborationFeatures",
       "topic": "Discussions",
@@ -1417,18 +1417,18 @@
       "options": [
         {
           "key": "A",
-          "label": "Les discussions exécutent des pipelines CI automatisés, tandis que les problèmes se limitent au stockage de texte statique et de captures d’écran uniquement"
+          "label": "Les discussions offrent un forum pour des conversations ouvertes et des questions-réponses, tandis que les questions suivent les tâches concrètes"
         },
         {
           "key": "B",
-          "label": "Les discussions offrent un forum pour des conversations ouvertes et des questions-réponses, tandis que les questions suivent les tâches concrètes"
+          "label": "Les discussions exécutent des pipelines CI automatisés, tandis que les problèmes se limitent au stockage de texte statique et de captures d’écran uniquement"
         },
         {
           "key": "C",
           "label": "Les discussions sont privées aux administrateurs des dépôts, tandis que les problèmes sont toujours visibles sur l’ensemble de l’internet public"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "A",
       "correctLabel": "Les discussions offrent un forum pour des conversations ouvertes et des questions-réponses, tandis que les questions suivent les tâches concrètes",
       "rationaleHtml": "Les discussions correspondent aux questions, idées et annonces de la communauté ; les problèmes suivent des tâches concrètes et traçables.<br><br>Référence : <a href=\"https://docs.github.com/en/discussions/collaborating-with-your-community-using-discussions/about-discussions\">À propos des discussions - GitHub Docs</a>",
       "extraHtml": "Les discussions soutiennent les questions-réponses avec des réponses notées, des catégories et des votes positifs. Transformez une discussion en sujet lorsqu’elle devient un travail exploitable."
@@ -1464,7 +1464,7 @@
       "extraHtml": "Cela ne ferme le problème que lorsqu’il est fusionné dans la branche par défaut. Les mots-clés pris en charge incluent fermer, fermer, fermer, corriger, corriger, corriger, résolvre, résolu."
     },
     {
-      "id": "gh900-7cd4a9d76bd2",
+      "id": "gh900-c4364e97d366",
       "examSlug": "gh900",
       "domain": "CollaborationFeatures",
       "topic": "Mentions",
@@ -1481,20 +1481,20 @@
         },
         {
           "key": "B",
-          "label": "Il mentionne et informe cet utilisateur, attirant son attention sur le commentaire ou le fil de discussion"
+          "label": "Il accorde à cet utilisateur un accès temporaire en écriture au dépôt afin qu’il puisse envoyer des commits vers la branche"
         },
         {
           "key": "C",
-          "label": "Il accorde à cet utilisateur un accès temporaire en écriture au dépôt afin qu’il puisse envoyer des commits vers la branche"
+          "label": "Il mentionne et informe cet utilisateur, attirant son attention sur le commentaire ou le fil de discussion"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "C",
       "correctLabel": "Il mentionne et informe cet utilisateur, attirant son attention sur le commentaire ou le fil de discussion",
       "rationaleHtml": "@mentions notifier l’utilisateur référencé (ou son équipe) afin qu’il soit informé de la conversation.<br><br>Référence : <a href=\"https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax#mentioning-people-and-teams\">Syntaxe d’écriture et de mise en forme de base - GitHub Docs</a>",
       "extraHtml": "Vous pouvez aussi @mention équipes. Mentionner notifie, mais n’attribue pas ou n’accorde pas l’accès ; ce sont des actions distinctes."
     },
     {
-      "id": "gh900-6d6c4dee86eb",
+      "id": "gh900-5f86b6b85e25",
       "examSlug": "gh900",
       "domain": "CollaborationFeatures",
       "topic": "Linking",
@@ -1507,24 +1507,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Un lien croisé vers la demande d’émission ou de tirage numéro 123 dans le même dépôt"
+          "label": "Une nouvelle étiquette nommée 123 est immédiatement appliquée au numéro en cours pour un filtrage ultérieur"
         },
         {
           "key": "B",
-          "label": "Une nouvelle étiquette nommée 123 est immédiatement appliquée au numéro en cours pour un filtrage ultérieur"
+          "label": "Un lien croisé vers la demande d’émission ou de tirage numéro 123 dans le même dépôt"
         },
         {
           "key": "C",
           "label": "Un commit dont le message est le numéro 123, enregistré contre la branche par défaut du dépôt"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Un lien croisé vers la demande d’émission ou de tirage numéro 123 dans le même dépôt",
       "rationaleHtml": "La syntaxe #number renvoie automatiquement au numéro ou aux relations publiques référencées, construisant ainsi un réseau d’ouvrages connexes.<br><br>Référence : <a href=\"https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/autolinked-references-and-urls\">Références et URLs auto-liées - GitHub Docs</a>",
       "extraHtml": "Les références croisées apparaissent sous forme d’événements chronologiques sur l’élément référencé, aidant à retracer les relations entre les problèmes et les pull requests."
     },
     {
-      "id": "gh900-6e8a66266dae",
+      "id": "gh900-bf644ef1ac29",
       "examSlug": "gh900",
       "domain": "CollaborationFeatures",
       "topic": "TaskLists",
@@ -1537,24 +1537,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Ils affichent des cases interactives dont le pourcentage d’achèvement est affiché sur le numéro et dans les vues du projet"
+          "label": "Ils attribuent automatiquement chaque case à cocher à un collaborateur différent en fonction des autorisations d’écriture du dépôt"
         },
         {
           "key": "B",
-          "label": "Ils attribuent automatiquement chaque case à cocher à un collaborateur différent en fonction des autorisations d’écriture du dépôt"
+          "label": "Ils affichent des cases interactives dont le pourcentage d’achèvement est affiché sur le numéro et dans les vues du projet"
         },
         {
           "key": "C",
           "label": "Ils convertissent chaque élément non coché en un nouveau numéro distinct dès que le corps du numéro est enregistré pour la première fois"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Ils affichent des cases interactives dont le pourcentage d’achèvement est affiché sur le numéro et dans les vues du projet",
       "rationaleHtml": "Les éléments de la liste de tâches avec - [ ] et - [x] s’affichent sous forme de cases à cocher et affichent la progression de la fin de la fin.<br><br>Référence : <a href=\"https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/about-task-lists\">À propos des listes de tâches - GitHub Docs</a>",
       "extraHtml": "Cocher une case met à jour le problème en temps réel. Les listes de tâches sont un moyen léger de décomposer le travail en sous-étapes traçables au sein d’un seul problème."
     },
     {
-      "id": "gh900-70e3714b0e58",
+      "id": "gh900-7c07c774e608",
       "examSlug": "gh900",
       "domain": "CollaborationFeatures",
       "topic": "Notifications",
@@ -1567,24 +1567,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Les forks de dépôt, qui créent des copies indépendantes mais n’influencent pas les événements qui envoient les mises à jour de l’utilisateur"
+          "label": "Abonnements de notification et paramètres de montre, qui déterminent quels événements du dépôt génèrent des mises à jour pour l’utilisateur"
         },
         {
           "key": "B",
-          "label": "Abonnements de notification et paramètres de montre, qui déterminent quels événements du dépôt génèrent des mises à jour pour l’utilisateur"
+          "label": "Les forks de dépôt, qui créent des copies indépendantes mais n’influencent pas les événements qui envoient les mises à jour de l’utilisateur"
         },
         {
           "key": "C",
           "label": "Les revues de pull requests, qui enregistrent les approbations ou les demandes de modification mais ne gèrent pas les préférences de mise à jour de l’utilisateur"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "A",
       "correctLabel": "Abonnements de notification et paramètres de montre, qui déterminent quels événements du dépôt génèrent des mises à jour pour l’utilisateur",
       "rationaleHtml": "Les paramètres de surveillance et d’abonnement contrôlent quels événements (numéros, relations publiques, sorties) déclenchent les notifications.<br><br>Référence : <a href=\"https://docs.github.com/en/account-and-profile/managing-subscriptions-and-notifications-on-github/setting-up-notifications/about-notifications\">À propos des notifications - GitHub Docs</a>",
       "extraHtml": "Vous pouvez regarder toutes les activités, les participations uniquement, ou les types d’événements personnalisés. Les notifications arrivent dans la boîte mail et éventuellement par email."
     },
     {
-      "id": "gh900-f974c3d689e9",
+      "id": "gh900-daa9141622c8",
       "examSlug": "gh900",
       "domain": "CollaborationFeatures",
       "topic": "SavedReplies",
@@ -1597,24 +1597,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Réponses sauvegardées, qui stockent du texte réutilisable des commentaires pouvant être insérés dans les réponses issues des problèmes et des pull requests"
-        },
-        {
-          "key": "B",
           "label": "Jalons, qui regroupent les problèmes liés à une sortie mais ne stockent aucun texte de réponse réutilisable"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "Protection des branches, qui applique les règles de révision sur les fusions et n’a rien à voir avec la rédaction de commentaires répétés"
+        },
+        {
+          "key": "C",
+          "label": "Réponses sauvegardées, qui stockent du texte réutilisable des commentaires pouvant être insérés dans les réponses issues des problèmes et des pull requests"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Réponses sauvegardées, qui stockent du texte réutilisable des commentaires pouvant être insérés dans les réponses issues des problèmes et des pull requests",
       "rationaleHtml": "Les réponses sauvegardées permettent de stocker et d’insérer rapidement les réponses couramment utilisées dans les problèmes et les PR.<br><br>Référence : <a href=\"https://docs.github.com/en/get-started/writing-on-github/working-with-saved-replies/about-saved-replies\">À propos des réponses sauvegardées - GitHub Docs</a>",
       "extraHtml": "Les réponses sauvegardées sont au niveau du compte, donc elles fonctionnent sur tous vos dépôts. Elles coupent la saisie répétitive pour le triage et le soutien."
     },
     {
-      "id": "gh900-cb5d86371c06",
+      "id": "gh900-e7a6ebb772ee",
       "examSlug": "gh900",
       "domain": "CollaborationFeatures",
       "topic": "CodeReview",
@@ -1631,20 +1631,20 @@
         },
         {
           "key": "B",
-          "label": "Les propriétaires de codes listés sont automatiquement sollicités comme évaluateurs pour cette pull request"
+          "label": "La pull request est fusionnée automatiquement dès que les vérifications d’intégration continues se terminent, en sautant la revue humaine"
         },
         {
           "key": "C",
-          "label": "La pull request est fusionnée automatiquement dès que les vérifications d’intégration continues se terminent, en sautant la revue humaine"
+          "label": "Les propriétaires de codes listés sont automatiquement sollicités comme évaluateurs pour cette pull request"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "C",
       "correctLabel": "Les propriétaires de codes listés sont automatiquement sollicités comme évaluateurs pour cette pull request",
       "rationaleHtml": "Lorsqu’un PR touche un chemin possédé, GitHub demande automatiquement une relecture aux propriétaires du code correspondants.<br><br>Référence : <a href=\"https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners\">À propos des propriétaires de code - GitHub Docs</a>",
       "extraHtml": "Avec la protection des branches, l’approbation du propriétaire du code peut être requise. Pris seul, CODEOWNERS demande des réviseurs mais ne bloque pas l’ouverture ni la fusion automatique."
     },
     {
-      "id": "gh900-31f7326e988a",
+      "id": "gh900-7ab424c6f9e8",
       "examSlug": "gh900",
       "domain": "CollaborationFeatures",
       "topic": "Forking",
@@ -1657,24 +1657,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Ouvrir une pull request de la branche de leur fork vers la branche du dépôt d’origine pour que les mainteneurs puissent la revoir"
-        },
-        {
-          "key": "B",
           "label": "Envoyez aux mainteneurs une archive ZIP téléchargeable de leur fork afin qu’ils puissent copier les fichiers manuellement"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "Poussez la branche de leur fork directement sur la branche par défaut du dépôt d’origine en utilisant leur accès de lecture existant"
+        },
+        {
+          "key": "C",
+          "label": "Ouvrir une pull request de la branche de leur fork vers la branche du dépôt d’origine pour que les mainteneurs puissent la revoir"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Ouvrir une pull request de la branche de leur fork vers la branche du dépôt d’origine pour que les mainteneurs puissent la revoir",
       "rationaleHtml": "Les pull requests cross-fork permettent aux contributeurs de proposer des modifications de leur fork vers le dépôt en amont.<br><br>Référence : <a href=\"https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request-from-a-fork\">Créer une pull request à partir d’un fork - GitHub Docs</a>",
       "extraHtml": "L’accès en lecture n’autorise pas la poussée vers la branche par défaut en amont. Le modèle fork-and-PR est la façon dont les contributeurs externes participent à l’open source."
     },
     {
-      "id": "gh900-38fb133951ef",
+      "id": "gh900-9a75a984795f",
       "examSlug": "gh900",
       "domain": "CollaborationFeatures",
       "topic": "Wikis",
@@ -1687,18 +1687,18 @@
       "options": [
         {
           "key": "A",
-          "label": "Exécution de tâches d’automatisation planifiées qui construisent, testent et déploient le projet de manière récurrente chaque nuit"
+          "label": "Hébergement de documentation longue forme telle que guides et références dans des pages modifiables et contrôlées par version"
         },
         {
           "key": "B",
-          "label": "Hébergement de documentation longue forme telle que guides et références dans des pages modifiables et contrôlées par version"
+          "label": "Exécution de tâches d’automatisation planifiées qui construisent, testent et déploient le projet de manière récurrente chaque nuit"
         },
         {
           "key": "C",
           "label": "Stockage de secrets chiffrés et de clés API que les flux d’intégration continus lisent lors d’une compilation"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "A",
       "correctLabel": "Hébergement de documentation longue forme telle que guides et références dans des pages modifiables et contrôlées par version",
       "rationaleHtml": "Les wikis fournissent des pages de documentation collaboratives et versionnées distinctes de la base de code principale.<br><br>Référence : <a href=\"https://docs.github.com/en/communities/documenting-your-project-with-wikis/about-wikis\">À propos des wikis - GitHub Docs</a>",
       "extraHtml": "Les wikis sont eux-mêmes des dépôts Git. Pour la documentation versionnée avec du code, de nombreuses équipes préfèrent plutôt un dossier /docs ou des pages GitHub."
@@ -1764,7 +1764,7 @@
       "extraHtml": "Les réactions peuvent aider à mesurer l’intérêt de la communauté pour les demandes de fonctionnalités sans encombrer la discussion avec des commentaires en double."
     },
     {
-      "id": "gh900-e29500d64d3a",
+      "id": "gh900-1f89cc7e22b4",
       "examSlug": "gh900",
       "domain": "CollaborationFeatures",
       "topic": "Merging",
@@ -1777,24 +1777,24 @@
       "options": [
         {
           "key": "A",
-          "label": "L’option squash and merge, qui condense tous les commits de la requête pull en un seul commit sur la branche de base"
-        },
-        {
-          "key": "B",
           "label": "L’option rebase and merge, qui rejoue chaque commit individuel de la branche vers la pointe de la branche de base"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "L’option de création d’un commit de fusion qui préserve chaque commit de branche et ajoute un commit de fusion supplémentaire qui les rejoint"
+        },
+        {
+          "key": "C",
+          "label": "L’option squash and merge, qui condense tous les commits de la requête pull en un seul commit sur la branche de base"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "L’option squash and merge, qui condense tous les commits de la requête pull en un seul commit sur la branche de base",
       "rationaleHtml": "Squash and merge fusionne tous les engagements de PR en un seul, produisant une histoire de base propre et linéaire.<br><br>Référence : <a href=\"https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/incorporating-changes-from-a-pull-request/about-pull-request-merges\">À propos des fusions de pull requests - GitHub Docs</a>",
       "extraHtml": "Le commit de fusion conserve l’historique complet avec un nœud de fusion ; rebase rejoue les commits sans commit de fusion ; le squash donne un commit bien rangé. Choisissez selon la convention d’équipe."
     },
     {
-      "id": "gh900-bdc65c5e45a5",
+      "id": "gh900-bf5b64fd9657",
       "examSlug": "gh900",
       "domain": "CollaborationFeatures",
       "topic": "Issues",
@@ -1807,24 +1807,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Épingler les numéros, qui affiche un nombre limité de numéros sélectionnés en haut de la liste des numéros"
-        },
-        {
-          "key": "B",
           "label": "Ajout d’une étiquette « épinglée », qui modifie la couleur des numéros sélectionnés mais ne réorganise pas la liste des numéros"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "Attribuer les numéros à une étape importante, qui les regroupe par sortie sans les déplacer en haut de la liste"
+        },
+        {
+          "key": "C",
+          "label": "Épingler les numéros, qui affiche un nombre limité de numéros sélectionnés en haut de la liste des numéros"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Épingler les numéros, qui affiche un nombre limité de numéros sélectionnés en haut de la liste des numéros",
       "rationaleHtml": "Les problèmes épinglés font apparaître des éléments importants (comme les FAQ ou les feuilles de route) en haut de l’onglet des problèmes.<br><br>Référence : <a href=\"https://docs.github.com/en/issues/tracking-your-work-with-issues/pinning-an-issue-to-your-repository\">Épingler un problème - GitHub Docs</a>",
       "extraHtml": "Vous pouvez épingler jusqu’à trois numéros par dépôt. Les étiquettes catégorisent et les jalons regroupent par objectif, mais aucune ne réorganise la liste en haut."
     },
     {
-      "id": "gh900-6d092b82596c",
+      "id": "gh900-67036b6f1a4b",
       "examSlug": "gh900",
       "domain": "CollaborationFeatures",
       "topic": "Templates",
@@ -1837,24 +1837,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Ils résolvent automatiquement les bugs signalés en générant une correction de code et en ouvrant une pull request pour le mainteneur"
+          "label": "Ils incitent les journalistes à avoir une structure prédéfinie afin que les numéros soumis incluent les informations dont les mainteneurs ont besoin"
         },
         {
           "key": "B",
-          "label": "Ils incitent les journalistes à avoir une structure prédéfinie afin que les numéros soumis incluent les informations dont les mainteneurs ont besoin"
+          "label": "Ils résolvent automatiquement les bugs signalés en générant une correction de code et en ouvrant une pull request pour le mainteneur"
         },
         {
           "key": "C",
           "label": "Ils restreignent la création de problèmes aux administrateurs du dépôt afin que seuls les mainteneurs de confiance puissent déposer de nouveaux rapports"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "A",
       "correctLabel": "Ils incitent les journalistes à avoir une structure prédéfinie afin que les numéros soumis incluent les informations dont les mainteneurs ont besoin",
       "rationaleHtml": "Les modèles et formulaires de publication standardisent les soumissions, guidant les rapporteurs à inclure les détails nécessaires.<br><br>Référence : <a href=\"https://docs.github.com/en/communities/using-templates-to-encourage-useful-issues-and-pull-requests/about-issue-and-pull-request-templates\">À propos des modèles de problèmes et de pull requests - GitHub Docs</a>",
       "extraHtml": "Les modèles sont disponibles dans .github/ISSUE_TEMPLATE. Les formulaires de problème utilisent YAML pour créer des champs structurés et validés. Ils améliorent la qualité mais ne restreignent pas qui peut faire le classement."
     },
     {
-      "id": "gh900-82250e27133d",
+      "id": "gh900-82b1a40ae58c",
       "examSlug": "gh900",
       "domain": "CollaborationFeatures",
       "topic": "CodeReview",
@@ -1867,24 +1867,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Un changement suggéré, qui permet aux évaluateurs de proposer des modifications spécifiques que l’auteur peut soumettre directement à partir de la critique"
+          "label": "Un contrôle de statut obligatoire, qui bloque la fusion jusqu’à ce qu’un flux de test automatisé rapporte un résultat de passage"
         },
         {
           "key": "B",
-          "label": "Un contrôle de statut obligatoire, qui bloque la fusion jusqu’à ce qu’un flux de test automatisé rapporte un résultat de passage"
+          "label": "Un changement suggéré, qui permet aux évaluateurs de proposer des modifications spécifiques que l’auteur peut soumettre directement à partir de la critique"
         },
         {
           "key": "C",
           "label": "Une réponse sauvegardée, qui insère un texte de commentaire réutilisable mais ne peut pas appliquer de véritable modification de code au fichier"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Un changement suggéré, qui permet aux évaluateurs de proposer des modifications spécifiques que l’auteur peut soumettre directement à partir de la critique",
       "rationaleHtml": "Les modifications suggérées permettent aux évaluateurs d’écrire des modifications exactes dans un bloc de suggestion que l’auteur commit d’un seul clic.<br><br>Référence : <a href=\"https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/reviewing-changes-in-pull-requests/incorporating-feedback-in-your-pull-request\">Intégrer des retours dans votre pull request - GitHub Docs</a>",
       "extraHtml": "Les suggestions accélèrent les petites corrections comme les fautes de frappe. Plusieurs suggestions peuvent être regroupées en un seul commit. Les vérifications de statut et les réponses sauvegardées n’éditent pas le code."
     },
     {
-      "id": "gh900-e746b741feda",
+      "id": "gh900-8d921f37347b",
       "examSlug": "gh900",
       "domain": "CollaborationFeatures",
       "topic": "CodeReview",
@@ -1901,20 +1901,20 @@
         },
         {
           "key": "B",
-          "label": "Il efface le fil et le marque comme traité, aidant les évaluateurs à suivre quels retours restent ouverts"
+          "label": "Il fusionne immédiatement la requête de pull dans la branche de base, peu importe les autres fils de révision en attente"
         },
         {
           "key": "C",
-          "label": "Il fusionne immédiatement la requête de pull dans la branche de base, peu importe les autres fils de révision en attente"
+          "label": "Il efface le fil et le marque comme traité, aidant les évaluateurs à suivre quels retours restent ouverts"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "C",
       "correctLabel": "Il efface le fil et le marque comme traité, aidant les évaluateurs à suivre quels retours restent ouverts",
       "rationaleHtml": "Résoudre une conversation la fait s’effondrer et signale que le retour a été pris en compte, ce qui permet de garder les avis organisés.<br><br>Référence : <a href=\"https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/reviewing-changes-in-pull-requests/commenting-on-a-pull-request\">Commenter une pull request - GitHub Docs</a>",
       "extraHtml": "La protection des branches peut exiger que toutes les conversations soient résolues avant la fusion. La résolution préserve le thread (il n’est pas supprimé) et ne fusionne pas la PR."
     },
     {
-      "id": "gh900-c9a496e731d7",
+      "id": "gh900-e7bea9b56af4",
       "examSlug": "gh900",
       "domain": "ModernDevelopment",
       "topic": "GitHubActions",
@@ -1931,14 +1931,14 @@
         },
         {
           "key": "B",
-          "label": "Une plateforme CI/CD et d’automatisation qui exécute des flux de travail déclenchés par des événements dans un dépôt"
+          "label": "Un scanner de vulnérabilités qui examine les dépendances pour détecter des avis de sécurité connus et envoie des alertes à leur sujet"
         },
         {
           "key": "C",
-          "label": "Un scanner de vulnérabilités qui examine les dépendances pour détecter des avis de sécurité connus et envoie des alertes à leur sujet"
+          "label": "Une plateforme CI/CD et d’automatisation qui exécute des flux de travail déclenchés par des événements dans un dépôt"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "C",
       "correctLabel": "Une plateforme CI/CD et d’automatisation qui exécute des flux de travail déclenchés par des événements dans un dépôt",
       "rationaleHtml": "GitHub Actions automatise les flux de travail de compilation, de test et de déploiement en réponse aux événements du dépôt.<br><br>Référence : <a href=\"https://docs.github.com/en/actions/learn-github-actions/understanding-github-actions\">Comprendre les actions sur GitHub - GitHub Docs</a>",
       "extraHtml": "Les actions alimentent CI/CD et automatisation générale (étiquetage, releases, notifications). L’analyse des dépendances est Dependabot ; l’éditeur navigateur est github.dev."
@@ -1974,7 +1974,7 @@
       "extraHtml": "Vous pouvez avoir plusieurs fichiers de workflow, chacun déclenché par différents événements. YAML définit sur (déclencheurs), jobs et steps."
     },
     {
-      "id": "gh900-ae0847dcec2e",
+      "id": "gh900-963307dcbc05",
       "examSlug": "gh900",
       "domain": "ModernDevelopment",
       "topic": "GitHubActions",
@@ -1991,20 +1991,20 @@
         },
         {
           "key": "B",
-          "label": "La liste des collaborateurs du dépôt autorisés à déclencher et relancer manuellement les tâches du workflow"
+          "label": "Les événements qui déclenchent l’exécution du workflow, comme le push, le pull_request ou un planning"
         },
         {
           "key": "C",
-          "label": "Les événements qui déclenchent l’exécution du workflow, comme le push, le pull_request ou un planning"
+          "label": "La liste des collaborateurs du dépôt autorisés à déclencher et relancer manuellement les tâches du workflow"
         }
       ],
-      "correctOption": "C",
+      "correctOption": "B",
       "correctLabel": "Les événements qui déclenchent l’exécution du workflow, comme le push, le pull_request ou un planning",
       "rationaleHtml": "La touche 'on' précise quels événements lancent le workflow, comme push, pull_request ou cron programmé.<br><br>Référence : <a href=\"https://docs.github.com/en/actions/using-workflows/events-that-trigger-workflows\">Événements qui déclenchent des flux de travail - GitHub Docs</a>",
       "extraHtml": "Le système d’exploitation du runner est configuré avec runs-on, pas on. Les workflows peuvent répondre à de nombreux types d’événements, y compris les workflow_dispatch manuels."
     },
     {
-      "id": "gh900-b77d32598a54",
+      "id": "gh900-94f93b2bfb2e",
       "examSlug": "gh900",
       "domain": "ModernDevelopment",
       "topic": "GitHubActions",
@@ -2017,18 +2017,18 @@
       "options": [
         {
           "key": "A",
-          "label": "Les runners hébergés sur GitHub sont maintenus par GitHub sur de nouvelles machines virtuelles, tandis que les runners auto-hébergés tournent sur une infrastructure que vous gérez"
+          "label": "Les runners hébergés sur GitHub ne peuvent exécuter que des dépôts publics, tandis que les runners auto-hébergés sont la seule option disponible pour tout dépôt privé"
         },
         {
           "key": "B",
-          "label": "Les runners hébergés sur GitHub ne peuvent exécuter que des dépôts publics, tandis que les runners auto-hébergés sont la seule option disponible pour tout dépôt privé"
+          "label": "Les runners hébergés sur GitHub sont maintenus par GitHub sur de nouvelles machines virtuelles, tandis que les runners auto-hébergés tournent sur une infrastructure que vous gérez"
         },
         {
           "key": "C",
           "label": "Les runners hébergés sur GitHub exécutent les tâches de façon séquentielle indéfiniment, tandis que les runners auto-hébergés sont les seuls capables d’exécuter des tâches en parallèle"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Les runners hébergés sur GitHub sont maintenus par GitHub sur de nouvelles machines virtuelles, tandis que les runners auto-hébergés tournent sur une infrastructure que vous gérez",
       "rationaleHtml": "GitHub propose des runners gérés et éphémères ; les runners auto-hébergés permettent d’utiliser du matériel personnalisé ou des environnements que vous contrôlez.<br><br>Référence : <a href=\"https://docs.github.com/en/actions/using-github-hosted-runners/about-github-hosted-runners\">À propos des runners hébergés sur GitHub - GitHub Docs</a>",
       "extraHtml": "Les runners auto-hébergés conviennent à un matériel spécial, des réseaux privés ou des logiciels spécifiques. Les deux prennent en charge les dépôts privés et les tâches parallèles."
@@ -2124,7 +2124,7 @@
       "extraHtml": "Codespaces supprime la configuration « fonctionne sur ma machine » en standardisant les environnements. L’hébergement statique correspond à Pages ; l’hébergement de paquets, c’est à Package."
     },
     {
-      "id": "gh900-5c8d09890ebf",
+      "id": "gh900-9e15557aa69b",
       "examSlug": "gh900",
       "domain": "ModernDevelopment",
       "topic": "GitHubMobile",
@@ -2137,24 +2137,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Compiler et exécuter des compilations de production complètes de n’importe quel dépôt directement sur le téléphone sans aucune infrastructure cloud"
+          "label": "Trier les notifications, examiner et commenter les pull requests, et gérer les problèmes depuis un téléphone ou une tablette"
         },
         {
           "key": "B",
-          "label": "Trier les notifications, examiner et commenter les pull requests, et gérer les problèmes depuis un téléphone ou une tablette"
+          "label": "Compiler et exécuter des compilations de production complètes de n’importe quel dépôt directement sur le téléphone sans aucune infrastructure cloud"
         },
         {
           "key": "C",
           "label": "Remplacez l’ensemble de l’interface web de GitHub, y compris chaque réglage de facturation et de politique d’entreprise au niveau de l’organisation"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "A",
       "correctLabel": "Trier les notifications, examiner et commenter les pull requests, et gérer les problèmes depuis un téléphone ou une tablette",
       "rationaleHtml": "GitHub Mobile vous permet de gérer les notifications, les problèmes et les pull requests en déplacement.<br><br>Référence : <a href=\"https://docs.github.com/en/get-started/using-github/github-mobile\">GitHub Mobile - GitHub Docs</a>",
       "extraHtml": "Le mobile est excellent pour rester réactif aux avis et notifications. Il complète, mais ne remplace pas totalement, les expériences web et bureau."
     },
     {
-      "id": "gh900-cdb33f8f8892",
+      "id": "gh900-5bba63fe5147",
       "examSlug": "gh900",
       "domain": "ModernDevelopment",
       "topic": "Marketplace",
@@ -2171,20 +2171,20 @@
         },
         {
           "key": "B",
-          "label": "Héberger le code source de chaque dépôt public afin qu’il puisse être recherché et cloné en un seul endroit central"
+          "label": "Découvrir et installer des applications et des actions qui étendent et s’intègrent aux flux de travail GitHub"
         },
         {
           "key": "C",
-          "label": "Découvrir et installer des applications et des actions qui étendent et s’intègrent aux flux de travail GitHub"
+          "label": "Héberger le code source de chaque dépôt public afin qu’il puisse être recherché et cloné en un seul endroit central"
         }
       ],
-      "correctOption": "C",
+      "correctOption": "B",
       "correctLabel": "Découvrir et installer des applications et des actions qui étendent et s’intègrent aux flux de travail GitHub",
       "rationaleHtml": "Le Marketplace propose des applications et actions GitHub qui ajoutent des fonctionnalités et des intégrations à vos flux de travail.<br><br>Référence : <a href=\"https://docs.github.com/en/apps/github-marketplace/github-marketplace-overview/about-github-marketplace-for-apps\">À propos de GitHub Marketplace - GitHub Docs</a>",
       "extraHtml": "Les éléments du marché incluent des outils d’intégration continue, des applications de qualité de code et des actions réutilisables. Certaines sont gratuites ; d’autres sont payantes. Il étend GitHub, pas tout le code."
     },
     {
-      "id": "gh900-efb5ac5169bf",
+      "id": "gh900-f6463691174b",
       "examSlug": "gh900",
       "domain": "ModernDevelopment",
       "topic": "CICD",
@@ -2197,24 +2197,24 @@
       "options": [
         {
           "key": "A",
-          "label": "En compilant et testant automatiquement le code à chaque requête push ou pull et en rapportant les résultats sous forme de vérifications de statut"
+          "label": "En empêchant les développeurs de jamais pousser vers une branche avant qu’un administrateur ne revoie et approuve manuellement le changement"
         },
         {
           "key": "B",
-          "label": "En empêchant les développeurs de jamais pousser vers une branche avant qu’un administrateur ne revoie et approuve manuellement le changement"
+          "label": "En compilant et testant automatiquement le code à chaque requête push ou pull et en rapportant les résultats sous forme de vérifications de statut"
         },
         {
           "key": "C",
           "label": "En chiffreant tout le code source du dépôt au repos, de sorte que seuls les serveurs d’intégration continue authentifiés puissent le lire"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "En compilant et testant automatiquement le code à chaque requête push ou pull et en rapportant les résultats sous forme de vérifications de statut",
       "rationaleHtml": "Les workflows CI exécutent des compilations et des tests sur les événements et les résultats de réussite/échec de surface comme contrôles de statut sur les pull requests.<br><br>Référence : <a href=\"https://docs.github.com/en/actions/automating-builds-and-tests/about-continuous-integration\">À propos de l’intégration continue - GitHub Docs</a>",
       "extraHtml": "Les vérifications de statut requises peuvent bloquer les fusions jusqu’à ce que le CI soit passé. Le CI fournit un retour rapide afin que les problèmes soient détectés avant la fusion."
     },
     {
-      "id": "gh900-2c80aab5ee60",
+      "id": "gh900-967287daa5e0",
       "examSlug": "gh900",
       "domain": "ModernDevelopment",
       "topic": "GitHubCLI",
@@ -2231,20 +2231,20 @@
         },
         {
           "key": "B",
-          "label": "Un outil en ligne de commande qui vous permet de gérer les problèmes, les pull requests et d’autres fonctionnalités de GitHub depuis le terminal"
+          "label": "Un remplacement de Git lui-même qui stocke l’historique des commits dans un format propriétaire incompatible avec les clients Git standards"
         },
         {
           "key": "C",
-          "label": "Un remplacement de Git lui-même qui stocke l’historique des commits dans un format propriétaire incompatible avec les clients Git standards"
+          "label": "Un outil en ligne de commande qui vous permet de gérer les problèmes, les pull requests et d’autres fonctionnalités de GitHub depuis le terminal"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "C",
       "correctLabel": "Un outil en ligne de commande qui vous permet de gérer les problèmes, les pull requests et d’autres fonctionnalités de GitHub depuis le terminal",
-      "rationaleHtml": "La ligne de commande GitHub apporte les flux de travail GitHub (issues, PR, releases, actions) en ligne de commande.<br><br>Référence : <a href=\"https://docs.github.com/en/github-cli/github-cli/about-github-cli\">À propos de la ligne de ligne de ligne GitHub - Docs GitHub</a>",
+      "rationaleHtml": "GitHub CLI apporte les flux de travail GitHub (issues, PR, releases, Actions) à la ligne de commande.<br><br>Référence : <a href=\"https://docs.github.com/en/github-cli/github-cli/about-github-cli\">À propos de GitHub CLI - GitHub Docs</a>",
       "extraHtml": "gh complète Git, ne le remplace pas. Par exemple, « gh pr create » ouvre une pull request sans quitter le terminal."
     },
     {
-      "id": "gh900-5f75867187cd",
+      "id": "gh900-931ae083b004",
       "examSlug": "gh900",
       "domain": "ModernDevelopment",
       "topic": "Dependabot",
@@ -2257,24 +2257,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Il ouvre automatiquement les pull requests pour maintenir les dépendances d’un projet à jour avec les versions plus récentes"
-        },
-        {
-          "key": "B",
           "label": "Il analyse le code engagé à la recherche de secrets codés en dur comme les clés API et les révoque automatiquement auprès du fournisseur"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "Il exécute la suite de tests unitaires du projet à chaque poussée et la fusion de blocs lorsque l’un des tests échoue"
+        },
+        {
+          "key": "C",
+          "label": "Il ouvre automatiquement les pull requests pour maintenir les dépendances d’un projet à jour avec les versions plus récentes"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Il ouvre automatiquement les pull requests pour maintenir les dépendances d’un projet à jour avec les versions plus récentes",
       "rationaleHtml": "Les mises à jour de version de Dependabot surveillent les dépendances et ouvrent des PR pour les mettre à jour selon un calendrier.<br><br>Référence : <a href=\"https://docs.github.com/en/code-security/dependabot/dependabot-version-updates/about-dependabot-version-updates\">À propos des mises à jour de version de Dependabot - GitHub Docs</a>",
       "extraHtml": "Les mises à jour de sécurité de Dependabot ciblent spécifiquement les versions vulnérables. Le scan secret gère les identifiants fuités ; CI effectue des tests."
     },
     {
-      "id": "gh900-097e50f8a837",
+      "id": "gh900-79e3eb81cbaa",
       "examSlug": "gh900",
       "domain": "ModernDevelopment",
       "topic": "GitHubActions",
@@ -2291,14 +2291,14 @@
         },
         {
           "key": "B",
-          "label": "En les encommettant dans un fichier en clair dans la racine du dépôt et en lisant ce fichier au début de chaque tâche"
+          "label": "En les stockant sous forme de secrets chiffrés dans un dépôt ou une organisation et en les référençant dans le flux de travail"
         },
         {
           "key": "C",
-          "label": "En les stockant sous forme de secrets chiffrés dans un dépôt ou une organisation et en les référençant dans le flux de travail"
+          "label": "En les encommettant dans un fichier en clair dans la racine du dépôt et en lisant ce fichier au début de chaque tâche"
         }
       ],
-      "correctOption": "C",
+      "correctOption": "B",
       "correctLabel": "En les stockant sous forme de secrets chiffrés dans un dépôt ou une organisation et en les référençant dans le flux de travail",
       "rationaleHtml": "Les secrets chiffrés empêchent les identifiants d’entrer dans le code source et sont injectés dans les flux de travail à l’exécution.<br><br>Référence : <a href=\"https://docs.github.com/en/actions/security-guides/using-secrets-in-github-actions\">Utilisation des secrets dans les actions GitHub - Documents GitHub</a>",
       "extraHtml": "Les secrets sont masqués dans les journaux. Ne communiquez jamais les identifiants du dépôt ; le scan secret existe précisément parce que c’est une erreur courante et dangereuse."
@@ -2334,7 +2334,7 @@
       "extraHtml": "Les conteneurs de développement standardisent l’intégration afin que les contributeurs obtiennent des configurations identiques, prêtes à coder. Le suivi des dépendances est une préoccupation distincte prise en charge par Dependabot."
     },
     {
-      "id": "gh900-a87d6f4bc8be",
+      "id": "gh900-52d63355a73c",
       "examSlug": "gh900",
       "domain": "ModernDevelopment",
       "topic": "Integrations",
@@ -2347,24 +2347,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Un rappel HTTP que GitHub envoie à un service externe lorsqu’un événement de dépôt abonné survient"
+          "label": "Un paramètre de branchement protégé qui exige que toutes les pull requests passent des tests automatisés avant de pouvoir être fusionnées"
         },
         {
           "key": "B",
-          "label": "Un paramètre de branchement protégé qui exige que toutes les pull requests passent des tests automatisés avant de pouvoir être fusionnées"
+          "label": "Un rappel HTTP que GitHub envoie à un service externe lorsqu’un événement de dépôt abonné survient"
         },
         {
           "key": "C",
           "label": "Une syntaxe de commentaire spéciale qui relie un problème à une pull request et le ferme lors de la fusion du PR"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Un rappel HTTP que GitHub envoie à un service externe lorsqu’un événement de dépôt abonné survient",
       "rationaleHtml": "Les webhooks livrent des charges utiles d’événements vers une URL configurée, permettant des intégrations en temps réel avec des systèmes externes.<br><br>Référence : <a href=\"https://docs.github.com/en/webhooks/about-webhooks\">À propos des webhooks - GitHub Docs</a>",
       "extraHtml": "Les Webhooks alimentent les notifications de chat, les déclencheurs CI et l’automatisation personnalisée. Ils envoient les données vers votre endpoint lorsque des événements surviennent."
     },
     {
-      "id": "gh900-38f5f7eb11a5",
+      "id": "gh900-9d8d69479d8f",
       "examSlug": "gh900",
       "domain": "ProjectManagement",
       "topic": "Projects",
@@ -2377,24 +2377,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Fournir un outil flexible de planification basé sur des tableaux et des tableaux qui organise les problèmes et les requêtes en vues personnalisables"
-        },
-        {
-          "key": "B",
           "label": "Hébergez les binaires compilés du projet et les assets de publication afin que les utilisateurs finaux puissent télécharger des versions spécifiques du logiciel"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "Générer automatiquement le code source du projet à partir d’une description en langage naturel de l’application souhaitée"
+        },
+        {
+          "key": "C",
+          "label": "Fournir un outil flexible de planification basé sur des tableaux et des tableaux qui organise les problèmes et les requêtes en vues personnalisables"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Fournir un outil flexible de planification basé sur des tableaux et des tableaux qui organise les problèmes et les requêtes en vues personnalisables",
       "rationaleHtml": "Projects est un outil de planification adaptable qui relie les enjeux et les RP dans des tables, des tableaux et des feuilles de route.<br><br>Référence : <a href=\"https://docs.github.com/en/issues/planning-and-tracking-with-projects/learning-about-projects/about-projects\">À propos des projets - GitHub Docs</a>",
       "extraHtml": "Les projets peuvent se dérouler au niveau utilisateur ou organisationnel et s’étendre sur plusieurs dépôts. Il planifie le travail ; les versions distribuent les binaires."
     },
     {
-      "id": "gh900-0d422a40f65a",
+      "id": "gh900-27def4e4d8ad",
       "examSlug": "gh900",
       "domain": "ProjectManagement",
       "topic": "Projects",
@@ -2407,18 +2407,18 @@
       "options": [
         {
           "key": "A",
-          "label": "La disposition du tableau supprime définitivement les éléments fermés, tandis que la disposition du tableau est la seule qui conserve le travail terminé"
+          "label": "Le plateau affiche les éléments sous forme de cartes dans des colonnes pour un flux de style kanban, tandis que le tableau les montre comme des lignes triables et filtrables"
         },
         {
           "key": "B",
-          "label": "Le plateau affiche les éléments sous forme de cartes dans des colonnes pour un flux de style kanban, tandis que le tableau les montre comme des lignes triables et filtrables"
+          "label": "La disposition du tableau supprime définitivement les éléments fermés, tandis que la disposition du tableau est la seule qui conserve le travail terminé"
         },
         {
           "key": "C",
           "label": "Le tableau ne peut afficher que les problèmes, tandis que la table est la seule disposition capable d’afficher les pull requests dans un projet"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "A",
       "correctLabel": "Le plateau affiche les éléments sous forme de cartes dans des colonnes pour un flux de style kanban, tandis que le tableau les montre comme des lignes triables et filtrables",
       "rationaleHtml": "La disposition du tableau donne une vue kanban ; la disposition des tableaux donne une grille de type tableur. Les deux affichent les mêmes éléments sous-jacents.<br><br>Référence : <a href=\"https://docs.github.com/en/issues/planning-and-tracking-with-projects/customizing-views-in-your-project/changing-the-layout-of-a-view\">Modification de la disposition d’une vue - GitHub Docs</a>",
       "extraHtml": "Les mises en page sont simplement différentes vues d’un même jeu de données ; changer ne supprime rien. Les deux gèrent les problèmes et les PR."
@@ -2454,7 +2454,7 @@
       "extraHtml": "Les champs à sélection unique et itération sont particulièrement utiles pour les colonnes de statut et la planification des sprints. Les champs génèrent des vues, du regroupement et des insights."
     },
     {
-      "id": "gh900-231b4d53b647",
+      "id": "gh900-eca8e91be13d",
       "examSlug": "gh900",
       "domain": "ProjectManagement",
       "topic": "Projects",
@@ -2467,24 +2467,24 @@
       "options": [
         {
           "key": "A",
-          "label": "La mise en page de la feuille de route, qui trace les éléments sur une chronologie en utilisant leurs champs de date ou d’itération pour la planification dans le temps"
+          "label": "La disposition du tableau, qui organise les éléments en colonnes kanban mais ne les place pas sur une timeline de calendrier"
         },
         {
           "key": "B",
-          "label": "La disposition du tableau, qui organise les éléments en colonnes kanban mais ne les place pas sur une timeline de calendrier"
+          "label": "La mise en page de la feuille de route, qui trace les éléments sur une chronologie en utilisant leurs champs de date ou d’itération pour la planification dans le temps"
         },
         {
           "key": "C",
           "label": "La disposition des tableaux, qui liste les éléments sous forme de lignes et de colonnes mais ne rend pas de chronologie horizontale des dates"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "La mise en page de la feuille de route, qui trace les éléments sur une chronologie en utilisant leurs champs de date ou d’itération pour la planification dans le temps",
       "rationaleHtml": "La mise en page de la feuille de route visualise les éléments sur une timeline en fonction des champs de date et d’itération.<br><br>Référence : <a href=\"https://docs.github.com/en/issues/planning-and-tracking-with-projects/customizing-views-in-your-project/customizing-the-roadmap-layout\">Personnalisation de la mise en page de la feuille de route - GitHub Docs</a>",
       "extraHtml": "La feuille de route est idéale pour la planification à long terme et les dépendances dans le temps. Le tableau et la table manquent de visualisation du calendrier."
     },
     {
-      "id": "gh900-a0057c49f1d7",
+      "id": "gh900-80772c9bc4d9",
       "examSlug": "gh900",
       "domain": "ProjectManagement",
       "topic": "Automation",
@@ -2497,24 +2497,24 @@
       "options": [
         {
           "key": "A",
-          "label": "En utilisant des flux de travail intégrés qui mettent automatiquement à jour le statut d’un article, par exemple en déplaçant les issues fermées vers Terminé"
-        },
-        {
-          "key": "B",
           "label": "En exigeant qu’un mainteneur glisse manuellement chaque issue fermée dans la colonne Fait avant qu’elle ne disparaisse de la carte"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "En supprimant complètement le numéro fermé du dépôt pour qu’il n’apparaisse plus dans aucun projet ou résultat de recherche"
+        },
+        {
+          "key": "C",
+          "label": "En utilisant des flux de travail intégrés qui mettent automatiquement à jour le statut d’un article, par exemple en déplaçant les issues fermées vers Terminé"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "En utilisant des flux de travail intégrés qui mettent automatiquement à jour le statut d’un article, par exemple en déplaçant les issues fermées vers Terminé",
       "rationaleHtml": "Les projets intègrent des flux de travail automatisés qui définissent le statut lors de l’ajout d’éléments lors de l’ajout, de la fermeture ou de la fusion.<br><br>Référence : <a href=\"https://docs.github.com/en/issues/planning-and-tracking-with-projects/automating-your-project/using-the-built-in-automations\">Utilisation des automatisations intégrées - GitHub Docs</a>",
       "extraHtml": "Les automatisations réduisent la maintenance manuelle de la carte. Fermer un problème ne le supprime pas ; l’automatisation se contente de mettre à jour le statut de son projet."
     },
     {
-      "id": "gh900-61c4e112418f",
+      "id": "gh900-106ce26fe1b8",
       "examSlug": "gh900",
       "domain": "ProjectManagement",
       "topic": "Milestones",
@@ -2527,24 +2527,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Les jalons remplacent entièrement les projets en fournissant les mêmes tableaux et tables visuales personnalisables avec une automatisation"
+          "label": "Les jalons regroupent les problèmes et les demandes de tirage vers un objectif daté et affichent un pourcentage d’achèvement pour cet objectif"
         },
         {
           "key": "B",
-          "label": "Les jalons regroupent les problèmes et les demandes de tirage vers un objectif daté et affichent un pourcentage d’achèvement pour cet objectif"
+          "label": "Les jalons remplacent entièrement les projets en fournissant les mêmes tableaux et tables visuales personnalisables avec une automatisation"
         },
         {
           "key": "C",
           "label": "Les jalons stockent des identifiants de déploiement chiffrés que les flux de travail d’automatisation de projet utilisent pour publier une version"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "A",
       "correctLabel": "Les jalons regroupent les problèmes et les demandes de tirage vers un objectif daté et affichent un pourcentage d’achèvement pour cet objectif",
       "rationaleHtml": "Les jalons regroupent les problèmes/PR vers un objectif avec une date d’échéance et une barre de progression, ce qui est utile en parallèle avec les projets.<br><br>Référence : <a href=\"https://docs.github.com/en/issues/using-labels-and-milestones-to-track-work/about-milestones\">À propos des jalons - GitHub Docs</a>",
       "extraHtml": "Les jalons sont des objectifs à portée de dépôt ; Les projets sont des conseils de planification croisés flexibles. Les équipes utilisent souvent les deux ensemble."
     },
     {
-      "id": "gh900-26e40e4c7384",
+      "id": "gh900-f221edefcccd",
       "examSlug": "gh900",
       "domain": "ProjectManagement",
       "topic": "Projects",
@@ -2561,14 +2561,14 @@
         },
         {
           "key": "B",
-          "label": "En ajoutant le problème au projet depuis la barre latérale du problème ou en collant son URL dans la vue projet"
+          "label": "En convertissant le problème en pull request, c’est la seule façon prise en charge de le faire apparaître dans un projet"
         },
         {
           "key": "C",
-          "label": "En convertissant le problème en pull request, c’est la seule façon prise en charge de le faire apparaître dans un projet"
+          "label": "En ajoutant le problème au projet depuis la barre latérale du problème ou en collant son URL dans la vue projet"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "C",
       "correctLabel": "En ajoutant le problème au projet depuis la barre latérale du problème ou en collant son URL dans la vue projet",
       "rationaleHtml": "Les numéros peuvent être ajoutés à un projet via la barre latérale Projets du numéro ou en ajoutant leur URL dans le projet.<br><br>Référence : <a href=\"https://docs.github.com/en/issues/planning-and-tracking-with-projects/managing-items-in-your-project/adding-items-to-your-project\">Ajouter des éléments à votre projet - GitHub Docs</a>",
       "extraHtml": "Un problème peut appartenir à plusieurs projets. Le fork copie un dépôt, pas l’adhésion au projet, et les problèmes ne doivent pas nécessairement devenir des PR à suivre."
@@ -2604,7 +2604,7 @@
       "extraHtml": "Dans Projets, vous pouvez aussi utiliser des champs personnalisés à sélection unique pour le statut. Les étiquettes restent un moyen simple, à l’échelle du dépôt, de trier et filtrer."
     },
     {
-      "id": "gh900-95a84116006c",
+      "id": "gh900-3aaf5ea97da2",
       "examSlug": "gh900",
       "domain": "ProjectManagement",
       "topic": "Projects",
@@ -2617,18 +2617,18 @@
       "options": [
         {
           "key": "A",
-          "label": "Filtrer et regrouper la vue par valeurs de champ, comme le regroupement par assigné et le filtrage par un champ d’état"
+          "label": "Archiver le dépôt de façon à ce que seuls les éléments en cours restent visibles pour toute l’équipe dans le tableau du projet"
         },
         {
           "key": "B",
-          "label": "Archiver le dépôt de façon à ce que seuls les éléments en cours restent visibles pour toute l’équipe dans le tableau du projet"
+          "label": "Filtrer et regrouper la vue par valeurs de champ, comme le regroupement par assigné et le filtrage par un champ d’état"
         },
         {
           "key": "C",
           "label": "Créer un jalon distinct pour chaque assigné afin que les objets de chaque personne apparaissent dans son propre objectif de sortie"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Filtrer et regrouper la vue par valeurs de champ, comme le regroupement par assigné et le filtrage par un champ d’état",
       "rationaleHtml": "Les vues de projet permettent de filtrer par valeurs de champ et de regrouper les éléments par assigné, statut ou autres champs.<br><br>Référence : <a href=\"https://docs.github.com/en/issues/planning-and-tracking-with-projects/customizing-views-in-your-project/filtering-projects\">Filtrage des projets - GitHub Docs</a>",
       "extraHtml": "Les vues sauvegardées permettent à chaque membre de l’équipe de conserver une tranche préférée. Le regroupement et le filtrage sont bien plus flexibles que les jalons par assigné."
@@ -2664,7 +2664,7 @@
       "extraHtml": "Considérez les enjeux comme les tâches et les projets comme la surface de planification qui organise ces tâches en tableaux, tableaux et feuilles de route."
     },
     {
-      "id": "gh900-41b4e3c3960c",
+      "id": "gh900-18aec894b9ad",
       "examSlug": "gh900",
       "domain": "SecurityAndAdministration",
       "topic": "Authentication",
@@ -2677,18 +2677,18 @@
       "options": [
         {
           "key": "A",
-          "label": "Il chiffre automatiquement tous les dépôts privés appartenant au compte afin que leur contenu ne puisse pas être lu par d’autres membres"
+          "label": "Cela ajoute une seconde étape de vérification au-delà du mot de passe, réduisant considérablement le risque de compromission du compte"
         },
         {
           "key": "B",
-          "label": "Cela supprime la nécessité de faire tourner les jetons d’accès personnels car le second facteur maintient ces jetons valides indéfiniment"
+          "label": "Il chiffre automatiquement tous les dépôts privés appartenant au compte afin que leur contenu ne puisse pas être lu par d’autres membres"
         },
         {
           "key": "C",
-          "label": "Cela ajoute une seconde étape de vérification au-delà du mot de passe, réduisant considérablement le risque de compromission du compte"
+          "label": "Cela supprime la nécessité de faire tourner les jetons d’accès personnels car le second facteur maintient ces jetons valides indéfiniment"
         }
       ],
-      "correctOption": "C",
+      "correctOption": "A",
       "correctLabel": "Cela ajoute une seconde étape de vérification au-delà du mot de passe, réduisant considérablement le risque de compromission du compte",
       "rationaleHtml": "La 2FA nécessite un second facteur (code d’application, clé de sécurité ou clé d’accès) en plus du mot de passe, protégeant le compte.<br><br>Référence : <a href=\"https://docs.github.com/en/authentication/securing-your-account-with-two-factor-authentication-2fa/about-two-factor-authentication\">À propos de l’authentification à deux facteurs - GitHub Docs</a>",
       "extraHtml": "GitHub impose désormais la 2FA à de nombreux contributeurs. La 2FA protège la connexion ; elle ne chiffre pas les dépôts ni ne rend les tokens permanents."
@@ -2724,7 +2724,7 @@
       "extraHtml": "La protection push peut bloquer un commit contenant un secret avant qu’il ne soit atterri. Les partenaires peuvent être informés pour révoquer automatiquement les identifiants fuités."
     },
     {
-      "id": "gh900-22c68d8fc17a",
+      "id": "gh900-81d402afaa29",
       "examSlug": "gh900",
       "domain": "SecurityAndAdministration",
       "topic": "Dependabot",
@@ -2737,24 +2737,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Dépendances présentant des vulnérabilités de sécurité connues, permettant aux mainteneurs de mettre à jour vers une version correcte"
+          "label": "Des pull requests ouvertes depuis plus d’un certain nombre de jours configurés sans recevoir de révision"
         },
         {
           "key": "B",
-          "label": "Des pull requests ouvertes depuis plus d’un certain nombre de jours configurés sans recevoir de révision"
+          "label": "Dépendances présentant des vulnérabilités de sécurité connues, permettant aux mainteneurs de mettre à jour vers une version correcte"
         },
         {
           "key": "C",
           "label": "Collaborateurs qui n’ont pas activé l’authentification à deux facteurs sur leurs comptes au sein de l’organisation"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Dépendances présentant des vulnérabilités de sécurité connues, permettant aux mainteneurs de mettre à jour vers une version correcte",
       "rationaleHtml": "Les alertes Dependabot signalent les dépendances présentant des vulnérabilités connues à partir de la base de données de conseil.<br><br>Référence : <a href=\"https://docs.github.com/en/code-security/dependabot/dependabot-alerts/about-dependabot-alerts\">À propos des alertes Dependabot - GitHub Docs</a>",
       "extraHtml": "Les alertes peuvent être associées aux mises à jour de sécurité Dependabot qui ouvrent automatiquement les PR de correction. Elles reposent sur le graphe de dépendances et la base de données GitHub Advisor."
     },
     {
-      "id": "gh900-57186eb01922",
+      "id": "gh900-97f8c1cc5b9b",
       "examSlug": "gh900",
       "domain": "SecurityAndAdministration",
       "topic": "CodeScanning",
@@ -2767,24 +2767,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Analyser le code source pour détecter les vulnérabilités de sécurité et les erreurs de codage, puis les mettre en avant sous forme d’alertes"
-        },
-        {
-          "key": "B",
           "label": "Pour mesurer le nombre de lignes de code ajoutées par chaque contributeur, afin que les managers puissent classer la productivité des développeurs"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "Formater automatiquement le code source selon un guide de style à chaque fois qu’un commit est envoyé vers une branche"
+        },
+        {
+          "key": "C",
+          "label": "Analyser le code source pour détecter les vulnérabilités de sécurité et les erreurs de codage, puis les mettre en avant sous forme d’alertes"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Analyser le code source pour détecter les vulnérabilités de sécurité et les erreurs de codage, puis les mettre en avant sous forme d’alertes",
       "rationaleHtml": "Le balayage de code analyse statiquement le code (par exemple, avec CodeQL) pour détecter des problèmes de sécurité et des bugs, en signalant des alertes.<br><br>Référence : <a href=\"https://docs.github.com/en/code-security/code-scanning/introduction-to-code-scanning/about-code-scanning\">À propos de la numérisation de code - GitHub Docs</a>",
       "extraHtml": "Le balayage de code peut s’exécuter sur des pull requests pour détecter les problèmes avant la fusion. Il analyse le code pour détecter les défauts, contrairement à Dependabot qui vérifie les dépendances."
     },
     {
-      "id": "gh900-a50edde01b2a",
+      "id": "gh900-c3419aac27e8",
       "examSlug": "gh900",
       "domain": "SecurityAndAdministration",
       "topic": "SecurityAdvisories",
@@ -2797,24 +2797,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Cela permet aux mainteneurs de discuter, corriger puis publier les détails d’une vulnérabilité dans leur projet en privé"
+          "label": "Il déploie automatiquement une version correcte à tous les utilisateurs ayant installé la version affectée du logiciel"
         },
         {
           "key": "B",
-          "label": "Il déploie automatiquement une version correcte à tous les utilisateurs ayant installé la version affectée du logiciel"
+          "label": "Cela permet aux mainteneurs de discuter, corriger puis publier les détails d’une vulnérabilité dans leur projet en privé"
         },
         {
           "key": "C",
           "label": "Il bloque définitivement tout contributeur ayant signalé une vulnérabilité pour qu’il n’ouvre pas de futurs problèmes dans le dépôt"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Cela permet aux mainteneurs de discuter, corriger puis publier les détails d’une vulnérabilité dans leur projet en privé",
       "rationaleHtml": "Les avis de sécurité offrent un espace privé pour coordonner une correction puis divulguer la vulnérabilité de manière responsable.<br><br>Référence : <a href=\"https://docs.github.com/en/code-security/security-advisories/repository-security-advisories/about-repository-security-advisories\">À propos des avis de sécurité des dépôts - GitHub Docs</a>",
       "extraHtml": "Les avis prennent en charge les forks privés pour la collaboration et peuvent demander des identifiants CVE. La divulgation coordonnée protège les utilisateurs jusqu’à ce qu’une solution soit disponible."
     },
     {
-      "id": "gh900-c3e4d6df380e",
+      "id": "gh900-9e45a6c6c5e6",
       "examSlug": "gh900",
       "domain": "SecurityAndAdministration",
       "topic": "Permissions",
@@ -2831,14 +2831,14 @@
         },
         {
           "key": "B",
-          "label": "Le rôle Triage, qui permet de gérer les problèmes et les pull requests sans accorder l’accès en écriture au code"
+          "label": "Le rôle Lecture, qui permet de visualiser et cloner le dépôt sans gérer les problèmes ni les pull requests"
         },
         {
           "key": "C",
-          "label": "Le rôle Lecture, qui permet de visualiser et cloner le dépôt sans gérer les problèmes ni les pull requests"
+          "label": "Le rôle Triage, qui permet de gérer les problèmes et les pull requests sans accorder l’accès en écriture au code"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "C",
       "correctLabel": "Le rôle Triage, qui permet de gérer les problèmes et les pull requests sans accorder l’accès en écriture au code",
       "rationaleHtml": "Le triage permet à un utilisateur de gérer les problèmes/PR (étiqueter, assigner, fermer) sans accéder à la base de code par push (push).<br><br>Référence : <a href=\"https://docs.github.com/en/organizations/managing-user-access-to-your-organizations-repositories/managing-repository-roles/repository-roles-for-an-organization\">Rôles de dépôt pour une organisation - GitHub Docs</a>",
       "extraHtml": "Les rôles de dépôt s’intensifient : lire, trier, écrire, maintenir, administrer. Accorder le moins de privilèges nécessaires. La lecture ne peut pas gérer les problèmes ; l’administration est bien plus que nécessaire ici."
@@ -2874,7 +2874,7 @@
       "extraHtml": "Les équipes imbriquées héritent de l’accès parent, simplifiant ainsi la gestion. Les équipes peuvent aussi être @mentioned et définies comme propriétaires de code. Elles gèrent l’accès, pas la facturation."
     },
     {
-      "id": "gh900-59b4464400ed",
+      "id": "gh900-591bc23da51e",
       "examSlug": "gh900",
       "domain": "SecurityAndAdministration",
       "topic": "Permissions",
@@ -2887,18 +2887,18 @@
       "options": [
         {
           "key": "A",
-          "label": "Les propriétaires ne peuvent consulter que les dépôts, tandis que les membres ont la possibilité exclusive de modifier les paramètres de sécurité à l’échelle de l’organisation"
+          "label": "Les propriétaires ont un contrôle administratif total sur l’organisation, tandis que les membres ont un accès limité en fonction des rôles qui leur sont attribués"
         },
         {
           "key": "B",
-          "label": "Les propriétaires et les membres ont des autorisations identiques, et les étiquettes existent uniquement pour être affichées sur la page des personnes de l’organisation"
+          "label": "Les propriétaires ne peuvent consulter que les dépôts, tandis que les membres ont la possibilité exclusive de modifier les paramètres de sécurité à l’échelle de l’organisation"
         },
         {
           "key": "C",
-          "label": "Les propriétaires ont un contrôle administratif total sur l’organisation, tandis que les membres ont un accès limité en fonction des rôles qui leur sont attribués"
+          "label": "Les propriétaires et les membres ont des autorisations identiques, et les étiquettes existent uniquement pour être affichées sur la page des personnes de l’organisation"
         }
       ],
-      "correctOption": "C",
+      "correctOption": "A",
       "correctLabel": "Les propriétaires ont un contrôle administratif total sur l’organisation, tandis que les membres ont un accès limité en fonction des rôles qui leur sont attribués",
       "rationaleHtml": "Les propriétaires gèrent tous les paramètres de l’organisation, la facturation et les membres ; les membres ont accès selon les rôles de l’équipe et des repos.<br><br>Référence : <a href=\"https://docs.github.com/en/organizations/managing-peoples-access-to-your-organization-with-roles/roles-in-an-organization\">Rôles dans une organisation - GitHub Docs</a>",
       "extraHtml": "Limitez le nombre de propriétaires pour réduire les risques. Les membres peuvent obtenir des autorisations spécifiques de dépôt et d’équipe sans contrôle total de l’organisation."
@@ -2934,7 +2934,7 @@
       "extraHtml": "Les journaux d’audit aident à enquêter sur les incidents et à démontrer la conformité. Ils peuvent souvent être exportés ou diffusés vers des systèmes externes pour leur conservation."
     },
     {
-      "id": "gh900-79989e5b9086",
+      "id": "gh900-bdb2738b285d",
       "examSlug": "gh900",
       "domain": "SecurityAndAdministration",
       "topic": "Authentication",
@@ -2947,24 +2947,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Réutiliser le même mot de passe statique sur chaque appareil afin que les opérations Git restent simples et cohérentes à configurer"
+          "label": "Un jeton d’accès personnel (ou autre identifiant pris en charge) pouvant être délimité et révoqué indépendamment du mot de passe du compte"
         },
         {
           "key": "B",
-          "label": "Un jeton d’accès personnel (ou autre identifiant pris en charge) pouvant être délimité et révoqué indépendamment du mot de passe du compte"
+          "label": "Réutiliser le même mot de passe statique sur chaque appareil afin que les opérations Git restent simples et cohérentes à configurer"
         },
         {
           "key": "C",
           "label": "Désactiver entièrement l’authentification pour les dépôts privés afin que les collaborateurs de confiance n’aient jamais à se connecter"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "A",
       "correctLabel": "Un jeton d’accès personnel (ou autre identifiant pris en charge) pouvant être délimité et révoqué indépendamment du mot de passe du compte",
       "rationaleHtml": "GitHub nécessite une authentification basée sur des jetons (PAT, clés SSH ou jetons d’application GitHub) au lieu de mots de passe pour Git sur HTTPS.<br><br>Référence : <a href=\"https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens\">Gérer vos jetons d’accès personnels - GitHub Docs</a>",
       "extraHtml": "Les PAT à grain fin permettent d’accéder à des dépôts et permissions spécifiques et de définir des expirations. Les clés SSH sont une autre option prise en charge pour les opérations Git."
     },
     {
-      "id": "gh900-aaaefe2a331b",
+      "id": "gh900-71f412abb9a7",
       "examSlug": "gh900",
       "domain": "GitHubCommunity",
       "topic": "Sponsors",
@@ -2981,14 +2981,14 @@
         },
         {
           "key": "B",
-          "label": "Fournir un soutien financier aux développeurs et organisations open source directement via leurs profils GitHub"
+          "label": "Vendre des licences propriétaires, propriétaires, au nom d’un développeur et gérer toutes les demandes de facturation et de support client"
         },
         {
           "key": "C",
-          "label": "Vendre des licences propriétaires, propriétaires, au nom d’un développeur et gérer toutes les demandes de facturation et de support client"
+          "label": "Fournir un soutien financier aux développeurs et organisations open source directement via leurs profils GitHub"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "C",
       "correctLabel": "Fournir un soutien financier aux développeurs et organisations open source directement via leurs profils GitHub",
       "rationaleHtml": "GitHub Sponsors permet à la communauté de financer les mainteneurs et les projets avec des paiements récurrents ou ponctuels.<br><br>Référence : <a href=\"https://docs.github.com/en/sponsors/getting-started-with-github-sponsors/about-github-sponsors\">À propos des sponsors GitHub - Documents GitHub</a>",
       "extraHtml": "Le parrainage aide à soutenir financièrement l’open source. Il s’agit d’un financement volontaire, pas d’un partage des revenus publicitaires ni de la revente de licences."
@@ -3024,7 +3024,7 @@
       "extraHtml": "InnerSource apporte transparence et réutilisation open source au sein d’une organisation. Le public expose le code à l’extérieur ; le strict privé le scloisonne par équipe."
     },
     {
-      "id": "gh900-e8ee7f34698f",
+      "id": "gh900-b599a4e5afb1",
       "examSlug": "gh900",
       "domain": "GitHubCommunity",
       "topic": "Marketplace",
@@ -3037,18 +3037,18 @@
       "options": [
         {
           "key": "A",
-          "label": "Il offre un lieu central pour découvrir à la fois des outils gratuits et payants qui s’intègrent et étendent les flux de travail GitHub"
-        },
-        {
-          "key": "B",
           "label": "Il héberge la seule copie officielle de chaque dépôt open source, remplaçant ainsi le besoin de cloner les projets individuellement"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "Cela garantit que tous les outils listés sont maintenus par GitHub lui-même et ne nécessitent donc jamais de contrôle de sécurité"
+        },
+        {
+          "key": "C",
+          "label": "Il offre un lieu central pour découvrir à la fois des outils gratuits et payants qui s’intègrent et étendent les flux de travail GitHub"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Il offre un lieu central pour découvrir à la fois des outils gratuits et payants qui s’intègrent et étendent les flux de travail GitHub",
       "rationaleHtml": "Le Marketplace centralise la découverte d’outils communautaires et partenaires qui étendent GitHub à de nombreux flux de travail.<br><br>Référence : <a href=\"https://docs.github.com/en/apps/github-marketplace/github-marketplace-overview/about-github-marketplace-for-apps\">À propos de GitHub Marketplace - GitHub Docs</a>",
       "extraHtml": "Les annonces proviennent de nombreux éditeurs, pas seulement de GitHub, donc vous évaluez toujours la confiance et les permissions. Cela facilite la découverte, pas l’hébergement du code."

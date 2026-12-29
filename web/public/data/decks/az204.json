@@ -3,9 +3,9 @@
     "slug": "az204",
     "code": "AZ-204",
     "title": "Developing Solutions for Microsoft Azure",
-    "sourceFile": "az204_flashcards_2026-03-23.csv",
-    "deckVersion": "2026-03-23",
-    "updatedOn": "2026-03-23",
+    "sourceFile": "az204_flashcards_2026-12-29.csv",
+    "deckVersion": "2026-12-29",
+    "updatedOn": "2026-12-29",
     "questionCount": 101,
     "domains": [
       "Compute",
@@ -49,7 +49,7 @@
   },
   "questions": [
     {
-      "id": "az204-bf2323ad5f07",
+      "id": "az204-5eaea0eb6bee",
       "examSlug": "az204",
       "domain": "Compute",
       "topic": "Containers",
@@ -62,18 +62,18 @@
       "options": [
         {
           "key": "A",
-          "label": "Azure Kubernetes Service with KEDA autoscaler"
+          "label": "Azure Container Apps with HTTP scale rule and revision management"
         },
         {
           "key": "B",
-          "label": "Azure Container Apps with HTTP scale rule and revision management"
+          "label": "Azure Kubernetes Service with KEDA autoscaler"
         },
         {
           "key": "C",
           "label": "Azure Container Instances with Azure Front Door"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "A",
       "correctLabel": "Azure Container Apps with HTTP scale rule and revision management",
       "rationaleHtml": "",
       "extraHtml": "Container Apps provides built-in HTTP-based autoscaling (including scale-to-zero), native revision management for blue-green deployments, and is fully managed. AKS requires cluster management overhead. ACI doesn't natively autoscale based on HTTP traffic. Container Apps is purpose-built for microservices with minimal ops complexity."
@@ -109,7 +109,7 @@
       "extraHtml": "Container Apps supports cron-based scheduling with scale-to-zero between runs and no execution time limits. Functions Consumption has 5-minute timeout (10-minute max). Batch is ideal for HPC workloads but more complex. Container Apps provides serverless containers with flexible scheduling and long-running task support."
     },
     {
-      "id": "az204-e1915840942e",
+      "id": "az204-135909f2ea64",
       "examSlug": "az204",
       "domain": "Compute",
       "topic": "Containers",
@@ -122,24 +122,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Azure Container Registry with ACR Tasks and Microsoft Defender integration"
-        },
-        {
-          "key": "B",
           "label": "Docker Hub with manual vulnerability scanning"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "Azure DevOps with self-hosted agents running Docker"
+        },
+        {
+          "key": "C",
+          "label": "Azure Container Registry with ACR Tasks and Microsoft Defender integration"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Azure Container Registry with ACR Tasks and Microsoft Defender integration",
       "rationaleHtml": "",
       "extraHtml": "ACR Tasks builds images directly in Azure without Docker hosts (cloud-native builds), integrates with Microsoft Defender for vulnerability scanning. Docker Hub requires external service. Self-hosted agents need infrastructure management. ACR provides integrated build + security scanning in Azure-native workflow."
     },
     {
-      "id": "az204-f00b059b0207",
+      "id": "az204-9a7ae678dece",
       "examSlug": "az204",
       "domain": "Compute",
       "topic": "Containers",
@@ -152,24 +152,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Configure ACR Tasks with base image update triggers"
+          "label": "Use GitHub Actions workflows with nightly scheduled builds"
         },
         {
           "key": "B",
-          "label": "Use GitHub Actions with scheduled builds"
+          "label": "Enable Azure Security Center recommendations"
         },
         {
           "key": "C",
-          "label": "Enable Azure Security Center recommendations"
+          "label": "Configure ACR Tasks with base image update triggers"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Configure ACR Tasks with base image update triggers",
       "rationaleHtml": "",
       "extraHtml": "ACR Tasks monitors base image updates and automatically triggers rebuilds when dependencies change, ensuring containers stay patched. GitHub Actions requires manual scheduling (may miss critical patches). Security Center provides recommendations but doesn't rebuild. ACR Tasks automates base image dependency tracking and rebuilds."
     },
     {
-      "id": "az204-9470bfb2fba1",
+      "id": "az204-a3a4550dc3ac",
       "examSlug": "az204",
       "domain": "Compute",
       "topic": "Containers",
@@ -182,18 +182,18 @@
       "options": [
         {
           "key": "A",
-          "label": "Pass configuration via environment variables and use DefaultAzureCredential in SDK"
+          "label": "Mount an Azure Files share with per-environment config files containing the SQL password"
         },
         {
           "key": "B",
-          "label": "Mount Azure Files share with configuration files"
+          "label": "Store configuration in Docker image layers"
         },
         {
           "key": "C",
-          "label": "Store configuration in Docker image layers"
+          "label": "Pass configuration via environment variables and use DefaultAzureCredential in SDK"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Pass configuration via environment variables and use DefaultAzureCredential in SDK",
       "rationaleHtml": "",
       "extraHtml": "Environment variables are standard for container configuration; DefaultAzureCredential automatically uses ACI's managed identity. Mounting files adds complexity. Baking config into images violates 12-factor app principles and requires rebuilds for changes. Environment variables + managed identity is the cloud-native pattern."
@@ -229,7 +229,7 @@
       "extraHtml": "Container Apps supports Kubernetes-compatible APIs with built-in Dapr sidecar support for microservices patterns. While AKS fully supports sidecars, Container Apps provides this with less operational complexity. ACI container groups support multi-container deployments but lack advanced microservices features. Container Apps balances Kubernetes compatibility with managed simplicity."
     },
     {
-      "id": "az204-913ab6b3b59c",
+      "id": "az204-eefc8976005f",
       "examSlug": "az204",
       "domain": "Compute",
       "topic": "Containers",
@@ -242,24 +242,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Configure ACI with registry credentials using Azure Key Vault reference"
-        },
-        {
-          "key": "B",
           "label": "Use public registry with authentication tokens"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "Enable anonymous pull access on registry"
+        },
+        {
+          "key": "C",
+          "label": "Configure ACI with registry credentials using Azure Key Vault reference"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Configure ACI with registry credentials using Azure Key Vault reference",
       "rationaleHtml": "",
       "extraHtml": "ACI supports private registry authentication using credentials stored securely in Key Vault. Public registries expose proprietary images. Anonymous access removes security. Key Vault reference pattern secures registry credentials while allowing ACI to authenticate to private registries."
     },
     {
-      "id": "az204-bcf4a78a695d",
+      "id": "az204-df844dfb82be",
       "examSlug": "az204",
       "domain": "Compute",
       "topic": "Containers",
@@ -272,24 +272,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Azure Container Instances with Azure Files volume mount in container group"
-        },
-        {
-          "key": "B",
           "label": "Azure Container Apps with multiple replicas sharing Blob Storage"
         },
         {
+          "key": "B",
+          "label": "Azure Kubernetes Service with a separate ReadWriteOnce Azure Disk persistent volume claim per pod"
+        },
+        {
           "key": "C",
-          "label": "Azure Kubernetes Service with persistent volume claims"
+          "label": "Azure Container Instances with Azure Files volume mount in container group"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Azure Container Instances with Azure Files volume mount in container group",
       "rationaleHtml": "",
       "extraHtml": "ACI container groups allow multiple containers to share volumes (Azure Files supports read-write). Container Apps replicas don't share local storage. While AKS supports PVCs, ACI container groups provide simpler multi-container shared storage for this scenario. Container groups enable sidecar patterns with shared ephemeral or persistent volumes."
     },
     {
-      "id": "az204-639fdd9f2939",
+      "id": "az204-30f2074c4825",
       "examSlug": "az204",
       "domain": "Compute",
       "topic": "Containers",
@@ -302,18 +302,18 @@
       "options": [
         {
           "key": "A",
-          "label": "Use ACR repository tags with 'latest' and immutable commit SHA tags"
-        },
-        {
-          "key": "B",
           "label": "Store image information in Azure Table Storage"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "Use only 'latest' tag for all deployments"
+        },
+        {
+          "key": "C",
+          "label": "Use ACR repository tags with 'latest' and immutable commit SHA tags"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Use ACR repository tags with 'latest' and immutable commit SHA tags",
       "rationaleHtml": "",
       "extraHtml": "ACR supports multiple tags per image; use immutable SHA tags for traceability and mutable tags like 'latest' for convenience. Table Storage is external overhead. Using only 'latest' loses version history. Multi-tagging strategy combines traceability (SHA) with convenience (latest) while maintaining immutable audit trail."
@@ -349,7 +349,7 @@
       "extraHtml": "App Service Health Check monitors endpoint and automatically removes unhealthy instances from load balancer. Availability tests monitor externally but don't trigger instance removal. Custom logging requires manual intervention. Health Check provides automatic instance health monitoring and load balancer integration."
     },
     {
-      "id": "az204-2f71817f7d8b",
+      "id": "az204-9ecc5b3ca0cd",
       "examSlug": "az204",
       "domain": "Compute",
       "topic": "AppService",
@@ -370,7 +370,7 @@
         },
         {
           "key": "C",
-          "label": "Use Application Insights with continuous export"
+          "label": "Use Application Insights continuous export of request and exception telemetry to a storage account"
         }
       ],
       "correctOption": "A",
@@ -379,7 +379,7 @@
       "extraHtml": "App Service diagnostics can send logs to Storage with lifecycle management policies for cost-effective long-term retention. Log Analytics has retention costs. App Insights is for telemetry not comprehensive logging. Storage-based archival with lifecycle policies optimizes costs for compliance retention requirements."
     },
     {
-      "id": "az204-c6f86d27d571",
+      "id": "az204-fede5d73ec87",
       "examSlug": "az204",
       "domain": "Compute",
       "topic": "AppService",
@@ -400,7 +400,7 @@
         },
         {
           "key": "C",
-          "label": "Use Azure Load Balancer with static instance count"
+          "label": "Use Azure Load Balancer health probes across a fixed pool of 20 always-running App Service instances"
         }
       ],
       "correctOption": "A",
@@ -409,7 +409,7 @@
       "extraHtml": "App Service autoscale supports multiple metric-based rules (CPU, HTTP queue) with configurable min/max instances for automatic scaling. Manual scaling requires prediction and intervention. Static instances waste resources or underperform. Multi-metric autoscaling provides responsive, cost-effective scaling for variable workloads."
     },
     {
-      "id": "az204-2bfd68398a0d",
+      "id": "az204-f493d113ab07",
       "examSlug": "az204",
       "domain": "Compute",
       "topic": "AppService",
@@ -422,24 +422,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Deploy to staging slot, test, then swap with production slot"
+          "label": "Deploy directly to the production slot with rolling updates across instances"
         },
         {
           "key": "B",
-          "label": "Deploy directly to production with rolling updates"
+          "label": "Use Traffic Manager to route between old and new deployments"
         },
         {
           "key": "C",
-          "label": "Use Traffic Manager to route between old and new deployments"
+          "label": "Deploy to staging slot, test, then swap with production slot"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Deploy to staging slot, test, then swap with production slot",
       "rationaleHtml": "",
       "extraHtml": "Deployment slots enable zero-downtime deployments with slot swap (instant routing switch). Staging slot runs production code before swap. Rolling updates may have partial failures. Traffic Manager adds complexity. Slot swap provides instant rollback capability and production validation before traffic shift."
     },
     {
-      "id": "az204-007b51f25294",
+      "id": "az204-edcb7c85e346",
       "examSlug": "az204",
       "domain": "Compute",
       "topic": "AppService",
@@ -452,24 +452,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Configure TLS/SSL settings to minimum TLS version 1.3 in App Service configuration"
-        },
-        {
-          "key": "B",
           "label": "Implement TLS validation in application code"
         },
         {
+          "key": "B",
+          "label": "Use Azure Application Gateway with TLS termination and a custom SSL policy in front of the app"
+        },
+        {
           "key": "C",
-          "label": "Use Azure Application Gateway with TLS termination"
+          "label": "Configure TLS/SSL settings to minimum TLS version 1.3 in App Service configuration"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Configure TLS/SSL settings to minimum TLS version 1.3 in App Service configuration",
       "rationaleHtml": "",
       "extraHtml": "App Service allows configuring minimum TLS version at platform level, enforcing it for all inbound connections. Code-based validation is incomplete (doesn't cover all endpoints). Application Gateway is for inbound traffic. Platform-level TLS enforcement ensures consistent security policy across application."
     },
     {
-      "id": "az204-12d2ceef22f4",
+      "id": "az204-f9518589a8d5",
       "examSlug": "az204",
       "domain": "Compute",
       "topic": "AppService",
@@ -482,24 +482,24 @@
       "options": [
         {
           "key": "A",
-          "label": "App Service Premium P3V3 plan with VNet integration"
+          "label": "App Service Standard S3 plan (4 vCPU, 7 GB) with VNet integration"
         },
         {
           "key": "B",
-          "label": "App Service Standard S3 with VNet integration"
+          "label": "Azure Container Instances with VNet injection"
         },
         {
           "key": "C",
-          "label": "Azure Container Instances with VNet injection"
+          "label": "App Service Premium P3V3 plan with VNet integration"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "App Service Premium P3V3 plan with VNet integration",
       "rationaleHtml": "",
       "extraHtml": "Premium P3V3 provides 8 vCPU / 32GB RAM with VNet integration support. Standard plans lack sufficient resources and VNet integration. ACI doesn't provide the application hosting features of App Service. Premium plans deliver required compute capacity with networking isolation via VNet integration."
     },
     {
-      "id": "az204-0ff39112e99e",
+      "id": "az204-4929376086a3",
       "examSlug": "az204",
       "domain": "Compute",
       "topic": "AppService",
@@ -512,24 +512,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Configure VNet integration for App Service and VPN Gateway to on-premises network"
-        },
-        {
-          "key": "B",
           "label": "Use public endpoint with firewall rules"
         },
         {
+          "key": "B",
+          "label": "Implement an ExpressRoute circuit to on-premises without enabling App Service VNet integration"
+        },
+        {
           "key": "C",
-          "label": "Implement Express Route without VNet integration"
+          "label": "Configure VNet integration for App Service and VPN Gateway to on-premises network"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Configure VNet integration for App Service and VPN Gateway to on-premises network",
       "rationaleHtml": "",
       "extraHtml": "VNet integration connects App Service to VNet, then VPN Gateway extends connectivity to on-premises via private IPs. Public endpoints use internet routing. ExpressRoute without VNet integration doesn't enable App Service connectivity. VNet integration + VPN Gateway provides secure private connectivity to on-premises resources."
     },
     {
-      "id": "az204-13a89b7b1e3c",
+      "id": "az204-17d54e81ada3",
       "examSlug": "az204",
       "domain": "Compute",
       "topic": "AppService",
@@ -542,24 +542,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Use ARM templates or Bicep with parameterized App Service resource definitions"
-        },
-        {
-          "key": "B",
           "label": "Manually configure each environment after deployment"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "Use Azure Portal with export/import settings"
+        },
+        {
+          "key": "C",
+          "label": "Use ARM templates or Bicep with parameterized App Service resource definitions"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Use ARM templates or Bicep with parameterized App Service resource definitions",
       "rationaleHtml": "",
       "extraHtml": "ARM/Bicep templates enable infrastructure-as-code with parameterization for environment-specific values, ensuring consistent deployments. Manual configuration is error-prone. Portal export/import isn't automated. IaC templates provide repeatable, version-controlled, automated provisioning with environment-specific overrides."
     },
     {
-      "id": "az204-d824e9dc2425",
+      "id": "az204-5fc895bec1df",
       "examSlug": "az204",
       "domain": "Compute",
       "topic": "AppService",
@@ -580,7 +580,7 @@
         },
         {
           "key": "C",
-          "label": "Use App Service diagnostics logs"
+          "label": "Use App Service diagnostics logs with detailed error messages and failed request tracing"
         }
       ],
       "correctOption": "A",
@@ -619,7 +619,7 @@
       "extraHtml": "App Service slots support traffic percentage routing (e.g., 90% production, 10% staging) for gradual rollout and A/B testing. Traffic Manager operates at DNS level (slower). Code-based routing couples business logic with routing. Slot traffic routing provides platform-level traffic splitting for deployment strategies."
     },
     {
-      "id": "az204-bea01824219f",
+      "id": "az204-a53428e53adf",
       "examSlug": "az204",
       "domain": "Compute",
       "topic": "Functions",
@@ -632,24 +632,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Use Queue trigger binding with visibility timeout and built-in retry policies"
-        },
-        {
-          "key": "B",
           "label": "Implement manual polling with custom retry logic"
         },
         {
+          "key": "B",
+          "label": "Use Event Grid subscriptions to forward queue messages to an HTTP-triggered function endpoint"
+        },
+        {
           "key": "C",
-          "label": "Use Event Grid with message forwarding"
+          "label": "Use Queue trigger binding with visibility timeout and built-in retry policies"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Use Queue trigger binding with visibility timeout and built-in retry policies",
       "rationaleHtml": "",
       "extraHtml": "Queue trigger automatically handles message visibility, deletion after successful processing, and configurable retry policies. Manual polling adds complexity. Event Grid is for events not queued messages. Queue trigger binding provides built-in exactly-once processing with automatic retry and poison message handling."
     },
     {
-      "id": "az204-a1c98e034607",
+      "id": "az204-1be6970969ca",
       "examSlug": "az204",
       "domain": "Compute",
       "topic": "Functions",
@@ -662,24 +662,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Durable Functions with orchestrator pattern and human interaction pattern"
+          "label": "Timer-triggered Functions polling for approvals with workflow state in Table Storage"
         },
         {
           "key": "B",
-          "label": "Timer-triggered Functions with state in Azure Table Storage"
+          "label": "HTTP-triggered Functions with Azure Logic Apps"
         },
         {
           "key": "C",
-          "label": "HTTP-triggered Functions with Azure Logic Apps"
+          "label": "Durable Functions with orchestrator pattern and human interaction pattern"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Durable Functions with orchestrator pattern and human interaction pattern",
       "rationaleHtml": "",
       "extraHtml": "Durable Functions provides stateful orchestrations, built-in checkpointing, automatic retries, and human interaction pattern for approval scenarios. Timer-based polling is inefficient. Logic Apps adds external dependency. Durable Functions is purpose-built for long-running stateful workflows with resilience."
     },
     {
-      "id": "az204-aae6cad669e7",
+      "id": "az204-2b47adb4deab",
       "examSlug": "az204",
       "domain": "Compute",
       "topic": "Functions",
@@ -696,7 +696,7 @@
         },
         {
           "key": "B",
-          "label": "Synchronous function with Task.Run for background processing"
+          "label": "Synchronous HTTP function that starts the work with Task.Run and returns when it finishes"
         },
         {
           "key": "C",
@@ -709,7 +709,7 @@
       "extraHtml": "Durable Functions async HTTP pattern automatically returns 202 with statusQueryGetUri, sendEventPostUri, and terminatePostUri. Task.Run blocks thread pools. Queue + status endpoint requires custom state management. Durable Functions implements async HTTP API pattern with built-in status endpoints and state persistence."
     },
     {
-      "id": "az204-8c8a88a8663d",
+      "id": "az204-c1f1a487bd14",
       "examSlug": "az204",
       "domain": "Compute",
       "topic": "Functions",
@@ -722,24 +722,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Blob trigger binding with filter on path pattern and Event Grid integration"
+          "label": "Timer trigger that lists blobs in the 'uploads' container and checks creation timestamps"
         },
         {
           "key": "B",
-          "label": "Timer trigger polling blob container"
+          "label": "HTTP trigger called by Logic App"
         },
         {
           "key": "C",
-          "label": "HTTP trigger called by Logic App"
+          "label": "Blob trigger binding with filter on path pattern and Event Grid integration"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Blob trigger binding with filter on path pattern and Event Grid integration",
       "rationaleHtml": "",
       "extraHtml": "Blob trigger with Event Grid provides low-latency triggering with path filters (container/folder patterns). Polling adds latency and costs. HTTP trigger requires external orchestration. Blob trigger + Event Grid delivers event-driven blob processing with sub-second latency and path-based filtering."
     },
     {
-      "id": "az204-1c53247af839",
+      "id": "az204-e92dbc202b4f",
       "examSlug": "az204",
       "domain": "Compute",
       "topic": "Functions",
@@ -756,7 +756,7 @@
         },
         {
           "key": "B",
-          "label": "Store connection strings with passwords in local.settings.json and App Settings"
+          "label": "Store SQL connection strings with passwords in local.settings.json locally and in App Settings in Azure"
         },
         {
           "key": "C",
@@ -769,7 +769,7 @@
       "extraHtml": "DefaultAzureCredential automatically uses managed identity in Azure and developer credentials (Azure CLI, Visual Studio) locally without code changes. Storing passwords violates security best practices. Key Vault still requires credential for access. DefaultAzureCredential provides environment-adaptive authentication across dev and production."
     },
     {
-      "id": "az204-7332fcab7596",
+      "id": "az204-971b2f9849d5",
       "examSlug": "az204",
       "domain": "Compute",
       "topic": "Functions",
@@ -782,24 +782,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Premium plan with pre-warmed instances and Always Ready instances"
+          "label": "Consumption plan with default settings"
         },
         {
           "key": "B",
-          "label": "Consumption plan with default settings"
+          "label": "Premium plan with pre-warmed instances and Always Ready instances"
         },
         {
           "key": "C",
           "label": "Dedicated App Service plan with manual scaling"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Premium plan with pre-warmed instances and Always Ready instances",
       "rationaleHtml": "",
       "extraHtml": "Premium plan eliminates cold starts with Always Ready instances, supports VNet integration, and provides predictable performance. Consumption has cold starts. Dedicated requires manual scaling and wastes resources at low load. Premium balances elastic scaling with performance guarantees via pre-warmed workers."
     },
     {
-      "id": "az204-c4085d6c9a65",
+      "id": "az204-2b54e36ab513",
       "examSlug": "az204",
       "domain": "Compute",
       "topic": "Functions",
@@ -812,24 +812,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Configure multiple output bindings in function.json and use IAsyncCollector or return multi-output POCO"
+          "label": "Use the Cosmos DB and Service Bus SDK clients to manually write to each service from inside the function code"
         },
         {
           "key": "B",
-          "label": "Use SDK clients to manually write to each service"
+          "label": "Configure multiple output bindings in function.json and use IAsyncCollector or return multi-output POCO"
         },
         {
           "key": "C",
           "label": "Use Durable Functions activity pattern"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Configure multiple output bindings in function.json and use IAsyncCollector or return multi-output POCO",
       "rationaleHtml": "",
       "extraHtml": "Function output bindings declaratively define outputs; use multi-output POCO or IAsyncCollector for multiple targets. SDK clients lose binding benefits (retry, connection management). Durable Functions adds complexity for simple multi-output scenario. Output bindings simplify multi-target writes with declarative configuration."
     },
     {
-      "id": "az204-329a0d169d7a",
+      "id": "az204-7632d89fdace",
       "examSlug": "az204",
       "domain": "Compute",
       "topic": "Functions",
@@ -842,24 +842,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Use Application Insights with TrackMetric API for custom metrics and built-in telemetry"
+          "label": "Write custom metrics to Azure Table Storage from each function and query them with a dashboard"
         },
         {
           "key": "B",
-          "label": "Write custom metrics to Azure Table Storage"
+          "label": "Use Application Insights with TrackMetric API for custom metrics and built-in telemetry"
         },
         {
           "key": "C",
           "label": "Use function logging output only"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Use Application Insights with TrackMetric API for custom metrics and built-in telemetry",
       "rationaleHtml": "",
       "extraHtml": "Application Insights provides built-in function telemetry plus TrackMetric/TrackEvent for custom business metrics in unified dashboard. Table Storage requires custom querying. Logs lack aggregation and alerting. Application Insights unifies technical and business metrics with powerful analytics and alerting."
     },
     {
-      "id": "az204-ae8ada7c6bef",
+      "id": "az204-fefe03e20f98",
       "examSlug": "az204",
       "domain": "Cosmos",
       "topic": "DB Functions",
@@ -881,7 +881,7 @@
         },
         {
           "key": "C",
-          "label": "Event Grid with Cosmos DB source"
+          "label": "Event Grid subscription with Cosmos DB as the event source and a function handler"
         }
       ],
       "correctOption": "A",
@@ -890,7 +890,7 @@
       "extraHtml": "Cosmos DB trigger uses change feed with configurable batch processing and automatic checkpointing. Polling is inefficient and misses changes. Event Grid has throughput limits. Cosmos DB trigger provides native change feed integration with scalable batch processing for high-throughput scenarios."
     },
     {
-      "id": "az204-10d4dafc4fa9",
+      "id": "az204-21ef9c9249b5",
       "examSlug": "az204",
       "domain": "Storage",
       "topic": "CosmosDB",
@@ -903,24 +903,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Create composite index on deviceId and timestamp with proper ordering"
-        },
-        {
-          "key": "B",
           "label": "Use default indexing policy"
         },
         {
+          "key": "B",
+          "label": "Create separate range indexes on the deviceId and timestamp paths individually"
+        },
+        {
           "key": "C",
-          "label": "Create separate indexes on deviceId and timestamp individually"
+          "label": "Create composite index on deviceId and timestamp with proper ordering"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Create composite index on deviceId and timestamp with proper ordering",
       "rationaleHtml": "",
       "extraHtml": "Composite indexes optimize multi-property queries (especially range queries) by indexing combinations, reducing RU costs compared to multiple single-property indexes. Default policy indexes everything (may be inefficient). Separate indexes don't optimize combined queries. Composite indexes provide query-specific optimization for lowest RU consumption."
     },
     {
-      "id": "az204-0ddc078fbe62",
+      "id": "az204-13c9bc4480a6",
       "examSlug": "az204",
       "domain": "Storage",
       "topic": "CosmosDB",
@@ -933,24 +933,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Multi-region writes with eventual consistency"
+          "label": "Multi-region reads with session consistency and primary region writes"
         },
         {
           "key": "B",
-          "label": "Multi-region reads with session consistency and primary region writes"
+          "label": "Multi-region writes with eventual consistency"
         },
         {
           "key": "C",
           "label": "Single region with aggressive query caching"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "A",
       "correctLabel": "Multi-region reads with session consistency and primary region writes",
       "rationaleHtml": "",
       "extraHtml": "Multi-region reads replicate data to regions close to users (low read latency); single-region write reduces costs (no write conflicts). Session consistency balances performance and freshness. Multi-region writes increase costs without benefit for read-heavy workloads. Regional read replicas optimize global read performance while controlling write costs."
     },
     {
-      "id": "az204-6ce8dc40df9c",
+      "id": "az204-8c1580f652f1",
       "examSlug": "az204",
       "domain": "Storage",
       "topic": "CosmosDB",
@@ -963,24 +963,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Strong consistency level"
-        },
-        {
-          "key": "B",
           "label": "Bounded staleness consistency"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "Session consistency"
+        },
+        {
+          "key": "C",
+          "label": "Strong consistency level"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Strong consistency level",
       "rationaleHtml": "",
       "extraHtml": "Strong consistency guarantees reads return latest committed write across all regions, at cost of higher latency. Bounded staleness allows configurable lag. Session consistency guarantees only within session. Strong consistency ensures absolute data freshness when required for business logic (financial transactions, inventory)."
     },
     {
-      "id": "az204-b74ffea318e4",
+      "id": "az204-2a2fc02bb4fc",
       "examSlug": "az204",
       "domain": "Storage",
       "topic": "CosmosDB",
@@ -997,7 +997,7 @@
         },
         {
           "key": "B",
-          "label": "Use stored procedure for cross-partition transactions"
+          "label": "Use a stored procedure that runs cross-partition transactions across user documents"
         },
         {
           "key": "C",
@@ -1040,7 +1040,7 @@
       "extraHtml": "Change Feed Processor provides reliable, scalable change capture with lease management and checkpointing, ideal for high-throughput streaming scenarios. Functions Cosmos trigger is simpler but adds function overhead. Polling is inefficient and may miss changes. Change Feed Processor is purpose-built for continuous change data capture at scale."
     },
     {
-      "id": "az204-37fedafe06e6",
+      "id": "az204-0da972b6e4d8",
       "examSlug": "az204",
       "domain": "Storage",
       "topic": "CosmosDB",
@@ -1053,24 +1053,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Use SQL query with SELECT to project only required properties"
+          "label": "Query with SELECT * to return the full document and filter in application code"
         },
         {
           "key": "B",
-          "label": "Query the full document and filter in application code"
+          "label": "Use ReadItem with full document retrieval"
         },
         {
           "key": "C",
-          "label": "Use ReadItem with full document retrieval"
+          "label": "Use SQL query with SELECT to project only required properties"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Use SQL query with SELECT to project only required properties",
       "rationaleHtml": "",
       "extraHtml": "Projecting specific properties with SELECT reduces data transfer and RU consumption (charges based on response size). Full document retrieval wastes RUs and bandwidth. ReadItem is for point reads (single document by ID/partition key). Query projection optimizes RU costs by returning only necessary data."
     },
     {
-      "id": "az204-78e5813dda25",
+      "id": "az204-574c172464ce",
       "examSlug": "az204",
       "domain": "Storage",
       "topic": "CosmosDB",
@@ -1083,24 +1083,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Enable container-level TTL with DefaultTimeToLive and override per-document with ttl property"
+          "label": "Use Azure Function timer trigger to delete expired documents"
         },
         {
           "key": "B",
-          "label": "Use Azure Function timer trigger to delete expired documents"
+          "label": "Enable container-level TTL with DefaultTimeToLive and override per-document with ttl property"
         },
         {
           "key": "C",
           "label": "Implement application logic to delete old documents"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Enable container-level TTL with DefaultTimeToLive and override per-document with ttl property",
       "rationaleHtml": "",
       "extraHtml": "Cosmos DB TTL automatically expires documents without RU cost. Set DefaultTimeToLive at container level, override with per-document ttl property (set to -1 for no expiration). Timer-based deletion consumes RUs and adds complexity. TTL is declarative, automatic, and RU-free for document lifecycle management."
     },
     {
-      "id": "az204-eb8fdecc3709",
+      "id": "az204-eacc6975bcda",
       "examSlug": "az204",
       "domain": "Storage",
       "topic": "CosmosDB",
@@ -1113,24 +1113,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Session consistency level"
+          "label": "Strong consistency level"
         },
         {
           "key": "B",
-          "label": "Strong consistency level"
+          "label": "Session consistency level"
         },
         {
           "key": "C",
           "label": "Eventual consistency with custom logic"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Session consistency level",
       "rationaleHtml": "",
       "extraHtml": "Session consistency provides read-your-writes guarantee within session (user sees their updates immediately) with lower latency than strong consistency. Strong adds unnecessary latency for cross-user reads. Eventual lacks within-session guarantees. Session consistency balances user experience (consistency within session) and performance."
     },
     {
-      "id": "az204-87acd933a7f4",
+      "id": "az204-2406d76c1c97",
       "examSlug": "az204",
       "domain": "Storage",
       "topic": "CosmosDB",
@@ -1147,7 +1147,7 @@
         },
         {
           "key": "B",
-          "label": "Use order ID directly as partition key"
+          "label": "Use the sequential order ID directly as the partition key for each order document"
         },
         {
           "key": "C",
@@ -1220,7 +1220,7 @@
       "extraHtml": "Block blobs support uploading files in blocks (up to 50,000 blocks of 4000 MiB each), enabling parallel and resumable uploads. PutBlob has size limits and no resume capability. Page blobs are for random read/write (VHDs). Block blob staging provides resilient upload for large files with network reliability."
     },
     {
-      "id": "az204-1a9fbe143251",
+      "id": "az204-05dd0e6c07d8",
       "examSlug": "az204",
       "domain": "Storage",
       "topic": "BlobStorage",
@@ -1233,24 +1233,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Enable Azure CDN with blob storage endpoint as origin"
-        },
-        {
-          "key": "B",
           "label": "Replicate blobs to multiple storage accounts manually"
         },
         {
+          "key": "B",
+          "label": "Switch the image storage account to read-access geo-redundant storage (RA-GRS)"
+        },
+        {
           "key": "C",
-          "label": "Use read-access geo-redundant storage (RA-GRS)"
+          "label": "Enable Azure CDN with blob storage endpoint as origin"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Enable Azure CDN with blob storage endpoint as origin",
       "rationaleHtml": "",
       "extraHtml": "Azure CDN caches blob content at edge locations globally, reducing latency for distant users. Manual replication adds management overhead. RA-GRS provides disaster recovery not performance. CDN delivers low-latency content distribution via edge caching for globally distributed users."
     },
     {
-      "id": "az204-f5fbb657d43f",
+      "id": "az204-e80f4c6a36c7",
       "examSlug": "az204",
       "domain": "Storage",
       "topic": "BlobStorage",
@@ -1263,24 +1263,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Configure lifecycle management policy with version delete and tier transition rules"
+          "label": "Use Azure Function with timer trigger to manage blobs"
         },
         {
           "key": "B",
-          "label": "Use Azure Function with timer trigger to manage blobs"
+          "label": "Configure lifecycle management policy with version delete and tier transition rules"
         },
         {
           "key": "C",
           "label": "Manually archive blobs periodically"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Configure lifecycle management policy with version delete and tier transition rules",
       "rationaleHtml": "",
       "extraHtml": "Lifecycle management policies automate blob tiering and deletion based on age or access patterns without code. Function-based management consumes compute and requires maintenance. Manual processes are error-prone. Lifecycle policies provide declarative, cost-effective blob lifecycle automation."
     },
     {
-      "id": "az204-b692938daeb6",
+      "id": "az204-181388886890",
       "examSlug": "az204",
       "domain": "Storage",
       "topic": "BlobStorage",
@@ -1293,24 +1293,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Use ETag with If-Match header in upload request"
+          "label": "Acquire a blob lease for exclusive access before each upload"
         },
         {
           "key": "B",
-          "label": "Use blob leases for exclusive access"
+          "label": "Implement custom locking in database"
         },
         {
           "key": "C",
-          "label": "Implement custom locking in database"
+          "label": "Use ETag with If-Match header in upload request"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Use ETag with If-Match header in upload request",
       "rationaleHtml": "",
       "extraHtml": "ETags provide version tokens; If-Match header ensures operations succeed only if ETag matches (no concurrent modification). Leases provide pessimistic locking (not optimistic). Database locking adds external dependency. ETag-based conditional requests implement optimistic concurrency natively in Blob Storage."
     },
     {
-      "id": "az204-9c301c121bf4",
+      "id": "az204-f5e48b0db645",
       "examSlug": "az204",
       "domain": "Storage",
       "topic": "BlobStorage",
@@ -1327,7 +1327,7 @@
         },
         {
           "key": "B",
-          "label": "Change blob access level to public temporarily"
+          "label": "Change the container access level to public blob access temporarily, then revert it later"
         },
         {
           "key": "C",
@@ -1340,7 +1340,7 @@
       "extraHtml": "SAS tokens grant granular, time-limited access to specific blobs without exposing account keys. Public access removes security. Sharing account keys is dangerous. SAS provides fine-grained, time-bound delegated access with revocability via stored access policies."
     },
     {
-      "id": "az204-de5bc1ec0ed4",
+      "id": "az204-89773825461f",
       "examSlug": "az204",
       "domain": "Storage",
       "topic": "BlobStorage",
@@ -1353,24 +1353,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Use RA-GRS (read-access geo-redundant storage) with secondary endpoint"
-        },
-        {
-          "key": "B",
           "label": "Use LRS (locally redundant storage) with application-level replication"
         },
         {
+          "key": "B",
+          "label": "Use ZRS (zone-redundant storage) across three availability zones in the region"
+        },
+        {
           "key": "C",
-          "label": "Use ZRS (zone-redundant storage)"
+          "label": "Use RA-GRS (read-access geo-redundant storage) with secondary endpoint"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Use RA-GRS (read-access geo-redundant storage) with secondary endpoint",
       "rationaleHtml": "",
       "extraHtml": "RA-GRS replicates data to paired region with read access to secondary endpoint during primary outage. LRS is single-region only. ZRS is within single region. RA-GRS provides geo-redundancy with read access to secondary replica for disaster recovery scenarios."
     },
     {
-      "id": "az204-bf47aba383e7",
+      "id": "az204-c419a84d11ef",
       "examSlug": "az204",
       "domain": "Storage",
       "topic": "BlobStorage",
@@ -1383,18 +1383,18 @@
       "options": [
         {
           "key": "A",
-          "label": "Use blob index tags with FindBlobsByTags query"
+          "label": "Store metadata in blob properties and enumerate blobs"
         },
         {
           "key": "B",
-          "label": "Store metadata in blob properties and enumerate blobs"
+          "label": "Use blob index tags with FindBlobsByTags query"
         },
         {
           "key": "C",
           "label": "Maintain separate database index of blobs"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Use blob index tags with FindBlobsByTags query",
       "rationaleHtml": "",
       "extraHtml": "Blob index tags enable efficient tag-based queries across storage account without enumeration. Blob metadata requires listing all blobs. External database adds consistency overhead. Blob index tags provide queryable metadata directly in Blob Storage for efficient filtering and searching."
@@ -1430,7 +1430,7 @@
       "extraHtml": "Time-based retention policies enforce WORM (write once, read many) semantics, preventing modification/deletion for specified period. Soft delete allows eventual deletion. IAM doesn't enforce immutability. Immutable storage with retention policies provides regulatory-compliant data protection against all modification including administrator actions."
     },
     {
-      "id": "az204-b09eb842a9a9",
+      "id": "az204-9a46bb806a24",
       "examSlug": "az204",
       "domain": "Security",
       "topic": "Authentication",
@@ -1443,24 +1443,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Configure Azure AD B2C with social identity provider federation"
+          "label": "Implement OAuth flow manually in application code"
         },
         {
           "key": "B",
-          "label": "Implement OAuth flow manually in application code"
+          "label": "Configure Azure AD B2C with social identity provider federation"
         },
         {
           "key": "C",
           "label": "Use Azure AD with guest accounts"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Configure Azure AD B2C with social identity provider federation",
       "rationaleHtml": "",
       "extraHtml": "Azure AD B2C provides built-in social identity provider integration (Google, Facebook, etc.) with user management and flows. Manual OAuth adds complexity and security risks. Azure AD guest accounts are for B2B scenarios not consumer social login. B2C is purpose-built for consumer identity with social federation."
     },
     {
-      "id": "az204-bbcff9e122c0",
+      "id": "az204-8adac8d6118b",
       "examSlug": "az204",
       "domain": "Security",
       "topic": "ManagedIdentity",
@@ -1473,24 +1473,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Configure managed identity for Function App and grant RBAC role on storage account"
-        },
-        {
-          "key": "B",
           "label": "Store connection string in Key Vault and retrieve at runtime"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "Use storage account key in application settings"
+        },
+        {
+          "key": "C",
+          "label": "Configure managed identity for Function App and grant RBAC role on storage account"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Configure managed identity for Function App and grant RBAC role on storage account",
       "rationaleHtml": "",
       "extraHtml": "Managed identity eliminates credentials entirely; Azure AD provides tokens automatically. Key Vault still involves secrets. Account keys require manual rotation. Managed identity + RBAC delivers credential-free authentication with automatic token rotation and lifecycle management."
     },
     {
-      "id": "az204-c90a3839aec6",
+      "id": "az204-51e1b893f0f3",
       "examSlug": "az204",
       "domain": "Security",
       "topic": "Authentication",
@@ -1503,24 +1503,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Use JWT Bearer authentication middleware validating issuer, audience, and claims"
+          "label": "Manually parse the JWT with a Base64 decoder and verify its signature against a stored key"
         },
         {
           "key": "B",
-          "label": "Manually parse JWT and verify signature"
+          "label": "Use JWT Bearer authentication middleware validating issuer, audience, and claims"
         },
         {
           "key": "C",
           "label": "Accept tokens without validation"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Use JWT Bearer authentication middleware validating issuer, audience, and claims",
       "rationaleHtml": "",
       "extraHtml": "JWT Bearer middleware validates signature, expiration, issuer, audience, and claims declaratively. Manual validation is error-prone (crypto complexity). No validation is insecure. Middleware-based JWT validation provides robust, standardized token verification with claims-based authorization."
     },
     {
-      "id": "az204-5dc725e597da",
+      "id": "az204-7179119a50dd",
       "examSlug": "az204",
       "domain": "Security",
       "topic": "ManagedIdentity",
@@ -1533,24 +1533,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Use DefaultAzureCredential which chains managed identity, Azure CLI, and Visual Studio credentials"
+          "label": "Use ManagedIdentityCredential in Azure and AzureCliCredential locally, selected by environment-specific code"
         },
         {
           "key": "B",
-          "label": "Use separate credential types with environment-specific code"
+          "label": "Use DefaultAzureCredential which chains managed identity, Azure CLI, and Visual Studio credentials"
         },
         {
           "key": "C",
           "label": "Store credentials in environment variables"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Use DefaultAzureCredential which chains managed identity, Azure CLI, and Visual Studio credentials",
       "rationaleHtml": "",
       "extraHtml": "DefaultAzureCredential tries multiple credential sources in order (managed identity in Azure, developer credentials locally) without code changes. Environment-specific code increases complexity. Environment variables expose credentials. DefaultAzureCredential provides environment-adaptive authentication with unified API."
     },
     {
-      "id": "az204-e515842863a4",
+      "id": "az204-621a1f74bf83",
       "examSlug": "az204",
       "domain": "Security",
       "topic": "Authentication",
@@ -1563,24 +1563,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Implement Azure AD multi-tenant application registration with tenant ID claim routing"
+          "label": "Use a single-tenant Azure AD app registration and invite each customer's users as guests"
         },
         {
           "key": "B",
-          "label": "Use single-tenant Azure AD with guest users"
+          "label": "Implement Azure AD multi-tenant application registration with tenant ID claim routing"
         },
         {
           "key": "C",
           "label": "Implement custom authentication per customer"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Implement Azure AD multi-tenant application registration with tenant ID claim routing",
       "rationaleHtml": "",
       "extraHtml": "Multi-tenant Azure AD app registration allows users from any Azure AD tenant to sign in; use tenant ID claim to route to customer-specific resources. Guest users don't scale for SaaS. Custom auth lacks Azure AD integration benefits. Multi-tenant app registration enables SaaS authentication with tenant isolation."
     },
     {
-      "id": "az204-47232676c159",
+      "id": "az204-7050c3eac066",
       "examSlug": "az204",
       "domain": "Security",
       "topic": "KeyVault",
@@ -1593,24 +1593,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Use Key Vault SDK with in-memory cache and 1-hour TTL"
-        },
-        {
-          "key": "B",
           "label": "Store secret in variable on first retrieval without expiration"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "Query Key Vault on every database connection"
+        },
+        {
+          "key": "C",
+          "label": "Use Key Vault SDK with in-memory cache and 1-hour TTL"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Use Key Vault SDK with in-memory cache and 1-hour TTL",
       "rationaleHtml": "",
       "extraHtml": "Caching secrets balances security and performance; TTL ensures eventual password rotation. Permanent caching ignores rotation. Per-connection queries increase costs and latency. Time-limited caching optimizes Key Vault costs while supporting secret rotation operations."
     },
     {
-      "id": "az204-e8a7fc494884",
+      "id": "az204-abf0d4655848",
       "examSlug": "az204",
       "domain": "Security",
       "topic": "KeyVault",
@@ -1623,24 +1623,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Store certificates in Key Vault with auto-rotation policy configured with certificate issuer"
-        },
-        {
-          "key": "B",
           "label": "Store certificate files in Blob Storage with manual rotation"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "Embed certificates in application code"
+        },
+        {
+          "key": "C",
+          "label": "Store certificates in Key Vault with auto-rotation policy configured with certificate issuer"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Store certificates in Key Vault with auto-rotation policy configured with certificate issuer",
       "rationaleHtml": "",
       "extraHtml": "Key Vault stores certificates as managed secrets with auto-renewal via integrated issuers (e.g., DigiCert, Let's Encrypt). Blob Storage lacks rotation features. Embedded certificates require redeployment. Key Vault provides centralized certificate lifecycle management with automatic renewal."
     },
     {
-      "id": "az204-e91b98436146",
+      "id": "az204-a1bac1d35fae",
       "examSlug": "az204",
       "domain": "Security",
       "topic": "KeyVault",
@@ -1661,7 +1661,7 @@
         },
         {
           "key": "C",
-          "label": "Share Key Vault contributor role"
+          "label": "Assign the Key Vault Contributor role to the service principal and enable diagnostic logs"
         }
       ],
       "correctOption": "A",
@@ -1670,7 +1670,7 @@
       "extraHtml": "RBAC provides granular permissions (Secret User grants read-only secret access). Diagnostic logs audit all operations. Access policies are legacy (RBAC is recommended). Contributor grants excessive permissions. RBAC + audit logging implements least privilege with security monitoring."
     },
     {
-      "id": "az204-57b432aca505",
+      "id": "az204-b508ae0b84a2",
       "examSlug": "az204",
       "domain": "Security",
       "topic": "AppConfiguration",
@@ -1683,24 +1683,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Use Azure App Configuration with labels for environment-specific values"
-        },
-        {
-          "key": "B",
           "label": "Use separate Key Vaults per environment"
         },
         {
+          "key": "B",
+          "label": "Use Azure App Configuration with labels for environment-specific values"
+        },
+        {
           "key": "C",
-          "label": "Hard-code connection strings per environment in application"
+          "label": "Hard-code per-environment connection strings in application code with build flags"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Use Azure App Configuration with labels for environment-specific values",
       "rationaleHtml": "",
       "extraHtml": "App Configuration labels enable environment-specific values for same key (e.g., 'Production', 'Development' labels). Multiple Key Vaults add management overhead. Hard-coding violates configuration management best practices. App Configuration with labels provides centralized, environment-specific configuration management."
     },
     {
-      "id": "az204-f9962d3b9ab3",
+      "id": "az204-d6ac21815fa5",
       "examSlug": "az204",
       "domain": "Monitoring",
       "topic": "Troubleshooting",
@@ -1713,24 +1713,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Use Application Insights with Performance blade and transaction search filtering by duration"
+          "label": "Check the average server response time chart in Azure Monitor metrics and split it by instance"
         },
         {
           "key": "B",
-          "label": "Check average response time in Azure Monitor metrics"
+          "label": "Use Application Insights with Performance blade and transaction search filtering by duration"
         },
         {
           "key": "C",
           "label": "Review application logs for errors"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Use Application Insights with Performance blade and transaction search filtering by duration",
       "rationaleHtml": "",
       "extraHtml": "Application Insights tracks every request telemetry; Performance blade shows percentile distributions and transaction search enables filtering outliers. Average metrics hide outliers. Logs don't provide performance distribution analysis. Application Insights provides detailed performance diagnostics with outlier identification."
     },
     {
-      "id": "az204-29a59052b25a",
+      "id": "az204-f4836adf79dd",
       "examSlug": "az204",
       "domain": "Monitoring",
       "topic": "Troubleshooting",
@@ -1743,18 +1743,18 @@
       "options": [
         {
           "key": "A",
-          "label": "Use Application Insights distributed tracing and Application Map"
+          "label": "Manually correlate timestamps across separate logs"
         },
         {
           "key": "B",
-          "label": "Manually correlate timestamps across separate logs"
+          "label": "Use Application Insights distributed tracing and Application Map"
         },
         {
           "key": "C",
           "label": "Increase logging verbosity in application"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Use Application Insights distributed tracing and Application Map",
       "rationaleHtml": "",
       "extraHtml": "Application Insights automatically tracks operations across components with correlation IDs, visualizing dependencies in Application Map. Manual correlation is time-consuming. Verbose logging adds noise. Distributed tracing provides automatic end-to-end request tracking across distributed system components."
@@ -1820,7 +1820,7 @@
       "extraHtml": "Application Insights integrates with Azure Functions to automatically capture exceptions, including stack traces, custom properties, and dependencies. Try-catch adds boilerplate. Diagnostics logs lack structured exception tracking. Application Insights provides automatic exception tracking with rich context."
     },
     {
-      "id": "az204-693abdd027cd",
+      "id": "az204-d31425c5394f",
       "examSlug": "az204",
       "domain": "Monitoring",
       "topic": "CustomTelemetry",
@@ -1833,24 +1833,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Use TrackEvent API in Application Insights with custom properties dictionary"
+          "label": "Write events to Azure Table Storage"
         },
         {
           "key": "B",
-          "label": "Write events to Azure Table Storage"
+          "label": "Use TrackEvent API in Application Insights with custom properties dictionary"
         },
         {
           "key": "C",
           "label": "Add custom dimensions to existing telemetry only"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Use TrackEvent API in Application Insights with custom properties dictionary",
       "rationaleHtml": "",
       "extraHtml": "TrackEvent sends custom events with properties to Application Insights for analytics, querying, and visualization. Table Storage requires custom analysis pipeline. Attaching to existing telemetry loses event semantics. TrackEvent provides structured custom telemetry with Application Insights analytics integration."
     },
     {
-      "id": "az204-597c0349c007",
+      "id": "az204-8385b1e93079",
       "examSlug": "az204",
       "domain": "Monitoring",
       "topic": "Profiling",
@@ -1863,18 +1863,18 @@
       "options": [
         {
           "key": "A",
-          "label": "Enable Application Insights Profiler for production performance analysis"
+          "label": "Add manual timing code throughout application"
         },
         {
           "key": "B",
-          "label": "Add manual timing code throughout application"
+          "label": "Enable Application Insights Profiler for production performance analysis"
         },
         {
           "key": "C",
           "label": "Use Visual Studio debugger in production"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Enable Application Insights Profiler for production performance analysis",
       "rationaleHtml": "",
       "extraHtml": "Application Insights Profiler captures production performance traces showing method-level timing without code changes. Manual timing adds overhead and clutter. Production debugging is dangerous and not scalable. Profiler provides low-overhead production profiling with detailed call stack analysis."
@@ -1940,7 +1940,7 @@
       "extraHtml": "Application Insights availability tests (URL ping, multi-step) run from distributed Azure locations with automatic alerting. Function-based polling is single-region and requires custom logic. Service Health monitors Azure platform not custom apps. Availability tests provide global synthetic monitoring with alerting."
     },
     {
-      "id": "az204-58f1c2daefe7",
+      "id": "az204-f6eb24957082",
       "examSlug": "az204",
       "domain": "Integration",
       "topic": "APIM",
@@ -1957,7 +1957,7 @@
         },
         {
           "key": "B",
-          "label": "Implement rate limiting in application code"
+          "label": "Implement rate limiting in application code with ASP.NET Core rate-limiting middleware"
         },
         {
           "key": "C",
@@ -1970,7 +1970,7 @@
       "extraHtml": "API Management provides subscription keys, rate limiting policies, quotas, and client portal for key management. Code-based rate limiting lacks centralized management. Front Door WAF lacks API-specific features. API Management delivers comprehensive API gateway capabilities with declarative policies."
     },
     {
-      "id": "az204-b62ef1c75c47",
+      "id": "az204-3eac042e86a2",
       "examSlug": "az204",
       "domain": "Integration",
       "topic": "APIM",
@@ -1983,24 +1983,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Use API Management validate-content policy with JSON schema"
+          "label": "Implement JSON schema validation in each backend service after requests are forwarded"
         },
         {
           "key": "B",
-          "label": "Implement validation logic in each backend service"
+          "label": "Use Azure Function proxy with custom validation"
         },
         {
           "key": "C",
-          "label": "Use Azure Function proxy with custom validation"
+          "label": "Use API Management validate-content policy with JSON schema"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Use API Management validate-content policy with JSON schema",
       "rationaleHtml": "",
       "extraHtml": "API Management validate-content policy enforces JSON schema validation at gateway, rejecting invalid requests before backend. Backend validation doesn't prevent unnecessary calls. Function proxies add latency and complexity. Gateway-level validation protects backends and enforces API contracts centrally."
     },
     {
-      "id": "az204-55fee0128568",
+      "id": "az204-5a1466e1af4a",
       "examSlug": "az204",
       "domain": "Integration",
       "topic": "APIM",
@@ -2013,24 +2013,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Use API Management with xml-to-json policy in outbound section"
-        },
-        {
-          "key": "B",
           "label": "Implement transformation in client applications"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "Create transformation service middleware"
+        },
+        {
+          "key": "C",
+          "label": "Use API Management with xml-to-json policy in outbound section"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Use API Management with xml-to-json policy in outbound section",
       "rationaleHtml": "",
       "extraHtml": "API Management transformation policies (xml-to-json, json-to-xml) enable declarative format transformation at gateway. Client-side transformation increases client complexity. Middleware service adds latency. Gateway transformation provides protocol mediation without backend or client changes."
     },
     {
-      "id": "az204-31b6eb7156d2",
+      "id": "az204-0cb031cf931a",
       "examSlug": "az204",
       "domain": "Integration",
       "topic": "APIM",
@@ -2043,24 +2043,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Use API Management with ip-filter policy on specific operations or APIs"
-        },
-        {
-          "key": "B",
           "label": "Implement IP filtering in backend service"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "Use network security groups on API Management subnet"
+        },
+        {
+          "key": "C",
+          "label": "Use API Management with ip-filter policy on specific operations or APIs"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Use API Management with ip-filter policy on specific operations or APIs",
       "rationaleHtml": "",
       "extraHtml": "API Management ip-filter policy restricts access at operation level based on client IP. Backend filtering loses centralized control. NSGs apply to entire APIM instance not specific operations. Operation-level IP filtering enables granular access control per API endpoint."
     },
     {
-      "id": "az204-217e95ca6a69",
+      "id": "az204-3a0294d9ab08",
       "examSlug": "az204",
       "domain": "Integration",
       "topic": "APIM",
@@ -2081,7 +2081,7 @@
         },
         {
           "key": "C",
-          "label": "Deploy multiple API Management instances"
+          "label": "Deploy multiple API Management instances, one per backend service, behind a shared DNS name"
         }
       ],
       "correctOption": "A",
@@ -2090,7 +2090,7 @@
       "extraHtml": "API Management operations can have unique backend policies, enabling path-based routing (e.g., /api/v1/* → backend1, /api/v2/* → backend2). Application code couples routing with business logic. Multiple APIM instances increase costs. Operation-level backend configuration provides flexible request routing."
     },
     {
-      "id": "az204-4b8426988e72",
+      "id": "az204-7c9d97ea2ecd",
       "examSlug": "az204",
       "domain": "Integration",
       "topic": "EventGrid",
@@ -2103,24 +2103,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Use Azure Event Grid with blob storage event subscription and webhook/Azure Function handler"
+          "label": "Use a Functions blob trigger in each storage account, which detects new blobs by scanning containers"
         },
         {
           "key": "B",
-          "label": "Use blob trigger polling storage accounts"
+          "label": "Use Azure Event Grid with blob storage event subscription and webhook/Azure Function handler"
         },
         {
           "key": "C",
           "label": "Implement timer-based blob listing"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Use Azure Event Grid with blob storage event subscription and webhook/Azure Function handler",
       "rationaleHtml": "",
       "extraHtml": "Event Grid delivers blob events (creation, deletion) within seconds via push notification. Blob trigger has polling delay. Timer-based listing is inefficient and misses rapid changes. Event Grid provides reactive event-driven architecture with sub-second latency for storage events."
     },
     {
-      "id": "az204-6103fe5f3d7d",
+      "id": "az204-20464b7078ee",
       "examSlug": "az204",
       "domain": "Integration",
       "topic": "EventHubs",
@@ -2133,24 +2133,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Use Azure Event Hubs with partition key on device ID and Stream Analytics or Functions"
-        },
-        {
-          "key": "B",
           "label": "Use Azure Service Bus queues"
         },
         {
+          "key": "B",
+          "label": "Use Azure Event Hubs with partition key on device ID and Stream Analytics or Functions"
+        },
+        {
           "key": "C",
-          "label": "Use Azure Event Grid with multiple subscriptions"
+          "label": "Use Azure Event Grid custom topics with multiple subscriptions and Functions handlers per device"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Use Azure Event Hubs with partition key on device ID and Stream Analytics or Functions",
       "rationaleHtml": "",
       "extraHtml": "Event Hubs is purpose-built for high-throughput event ingestion with partitioning for ordering per key (device). Service Bus is for messaging not telemetry at scale. Event Grid lacks throughput capacity for 100K+ events/sec. Event Hubs provides massive-scale event ingestion with ordering and retention."
     },
     {
-      "id": "az204-4cdc6ea66743",
+      "id": "az204-9d367840d849",
       "examSlug": "az204",
       "domain": "Integration",
       "topic": "EventHubs",
@@ -2163,24 +2163,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Use Event Hubs Capture feature with time-based windowing to Blob Storage"
+          "label": "Use an Azure Function with Event Hub trigger and manual batching into blob files"
         },
         {
           "key": "B",
-          "label": "Use Azure Function with Event Hub trigger and manual batching"
+          "label": "Use Event Hubs Capture feature with time-based windowing to Blob Storage"
         },
         {
           "key": "C",
           "label": "Use Logic App with scheduled polling"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Use Event Hubs Capture feature with time-based windowing to Blob Storage",
       "rationaleHtml": "",
       "extraHtml": "Event Hubs Capture automatically batches and stores events to Blob Storage or Data Lake based on time/size windows without code. Function-based capture requires manual batching logic. Logic Apps poll (not real-time). Capture provides zero-code event archival with windowing configuration."
     },
     {
-      "id": "az204-f236ea8b3ae8",
+      "id": "az204-93c380cf96b8",
       "examSlug": "az204",
       "domain": "Integration",
       "topic": "ServiceBus",
@@ -2193,18 +2193,18 @@
       "options": [
         {
           "key": "A",
-          "label": "Use Azure Service Bus queues with MaxDeliveryCount and dead-letter queue"
+          "label": "Use Azure Event Grid with retry policy"
         },
         {
           "key": "B",
-          "label": "Use Azure Event Grid with retry policy"
+          "label": "Use Azure Service Bus queues with MaxDeliveryCount and dead-letter queue"
         },
         {
           "key": "C",
           "label": "Use Azure Storage Queues with manual retry code"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Use Azure Service Bus queues with MaxDeliveryCount and dead-letter queue",
       "rationaleHtml": "",
       "extraHtml": "Service Bus provides enterprise messaging with built-in retry policies, MaxDeliveryCount, and automatic dead-letter queue for poison messages. Event Grid has limited retry (24 hours). Storage Queues lack dead-letter features. Service Bus delivers reliable messaging with comprehensive failure handling."
@@ -2240,7 +2240,7 @@
       "extraHtml": "Service Bus topics with subscriptions enable pub/sub pattern where each subscription receives message copy. Queues distribute messages (competing consumers not broadcast). Event Hubs is for telemetry not enterprise messaging. Topics provide message fan-out for independent concurrent processing."
     },
     {
-      "id": "az204-014cbb8fa73e",
+      "id": "az204-aa859be1ba37",
       "examSlug": "az204",
       "domain": "Integration",
       "topic": "ServiceBus",
@@ -2253,24 +2253,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Use Azure Service Bus with message deferral and sequence number-based retrieval"
-        },
-        {
-          "key": "B",
           "label": "Use Azure Storage Queue with visibility timeout"
         },
         {
+          "key": "B",
+          "label": "Use Azure Event Grid with scheduled delivery and a retry policy on the event subscription"
+        },
+        {
           "key": "C",
-          "label": "Use Azure Event Grid with scheduled delivery"
+          "label": "Use Azure Service Bus with message deferral and sequence number-based retrieval"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Use Azure Service Bus with message deferral and sequence number-based retrieval",
       "rationaleHtml": "",
       "extraHtml": "Service Bus supports message deferral (park message with sequence number, retrieve later) for sophisticated workflows. Storage Queue visibility timeout is fixed delay not conditional. Event Grid lacks deferral. Service Bus message deferral enables complex message processing patterns with state management."
     },
     {
-      "id": "az204-6ffef1fbd888",
+      "id": "az204-d2250a34d112",
       "examSlug": "az204",
       "domain": "Integration",
       "topic": "ServiceBus",
@@ -2283,24 +2283,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Service Bus sessions with PeekLock receive mode and Complete operation"
+          "label": "ReceiveAndDelete mode for automatic completion"
         },
         {
           "key": "B",
-          "label": "ReceiveAndDelete mode for automatic completion"
+          "label": "Service Bus sessions with PeekLock receive mode and Complete operation"
         },
         {
           "key": "C",
           "label": "Manual message deletion after processing"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Service Bus sessions with PeekLock receive mode and Complete operation",
       "rationaleHtml": "",
       "extraHtml": "PeekLock mode locks message during processing; Complete operation confirms success (message deleted), automatic retry on failure. ReceiveAndDelete lacks failure recovery. Manual deletion adds complexity. PeekLock + Complete implements exactly-once processing with automatic retry and idempotency."
     },
     {
-      "id": "az204-efa9e9012518",
+      "id": "az204-ba08ea7994da",
       "examSlug": "az204",
       "domain": "Integration",
       "topic": "EventGrid",
@@ -2313,24 +2313,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Use Azure Event Grid for lightweight event notifications with custom event schema"
+          "label": "Use Azure Service Bus topics carrying the full entity state in large message payloads"
         },
         {
           "key": "B",
-          "label": "Use Azure Service Bus with large message payloads"
+          "label": "Use Azure Event Grid for lightweight event notifications with custom event schema"
         },
         {
           "key": "C",
           "label": "Use Azure Event Hubs for event streaming"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Use Azure Event Grid for lightweight event notifications with custom event schema",
       "rationaleHtml": "",
       "extraHtml": "Event Grid is optimized for lightweight discrete events (notifications) with pub/sub routing. Service Bus is for complex messaging workflows. Event Hubs is for high-throughput streams. Event Grid provides reactive event distribution for loosely coupled microservices communication."
     },
     {
-      "id": "az204-ea6fe625d94f",
+      "id": "az204-7eabc14e3c95",
       "examSlug": "az204",
       "domain": "Integration",
       "topic": "StorageQueue",
@@ -2343,24 +2343,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Use Azure Function with Queue trigger and built-in retry policy and KEDA scaling"
+          "label": "Implement worker role with manual polling and threading"
         },
         {
           "key": "B",
-          "label": "Implement worker role with manual polling and threading"
+          "label": "Use Azure Function with Queue trigger and built-in retry policy and KEDA scaling"
         },
         {
           "key": "C",
           "label": "Use Logic App with recurrence trigger"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Use Azure Function with Queue trigger and built-in retry policy and KEDA scaling",
       "rationaleHtml": "",
       "extraHtml": "Queue trigger automatically polls, processes, and scales based on queue depth with built-in retry. Worker roles require infrastructure management. Logic Apps scheduled polling adds latency. Queue trigger provides serverless queue processing with automatic scaling and retry."
     },
     {
-      "id": "az204-23f7eca4d038",
+      "id": "az204-0dd191e7cf9d",
       "examSlug": "az204",
       "domain": "Integration",
       "topic": "EventGrid",
@@ -2381,7 +2381,7 @@
         },
         {
           "key": "C",
-          "label": "Disable validation for faster setup"
+          "label": "Disable endpoint validation on the event subscription and accept all events posted to the webhook"
         }
       ],
       "correctOption": "A",
@@ -2390,7 +2390,7 @@
       "extraHtml": "Event Grid requires webhook validation (respond with validation code) to prove endpoint ownership. Manual validation isn't automated. Disabling validation isn't possible. Webhook validation ensures event subscriptions are created only by authorized endpoint owners."
     },
     {
-      "id": "az204-f9543290dcba",
+      "id": "az204-2c649812f248",
       "examSlug": "az204",
       "domain": "Integration",
       "topic": "ServiceBus",
@@ -2403,24 +2403,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Configure subscription filters with SQL-like expressions on message properties"
+          "label": "Implement filtering logic in each consumer that receives every message and discards non-matching ones"
         },
         {
           "key": "B",
-          "label": "Implement filtering logic in message consumers"
+          "label": "Configure subscription filters with SQL-like expressions on message properties"
         },
         {
           "key": "C",
           "label": "Create separate topics per message type"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Configure subscription filters with SQL-like expressions on message properties",
       "rationaleHtml": "",
       "extraHtml": "Service Bus subscription filters evaluate message properties server-side, delivering only matching messages. Consumer filtering wastes bandwidth. Multiple topics add management overhead. Subscription filters provide declarative server-side message routing without consumer logic."
     },
     {
-      "id": "az204-a315665d7ad8",
+      "id": "az204-e74aa064f5c8",
       "examSlug": "az204",
       "domain": "Storage",
       "topic": "Redis",
@@ -2433,24 +2433,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Azure Cache for Redis Premium tier with geo-replication and TTL settings"
-        },
-        {
-          "key": "B",
           "label": "Azure Table Storage with cached queries"
         },
         {
+          "key": "B",
+          "label": "In-memory caching with IMemoryCache in each App Service instance and 10-minute expiration"
+        },
+        {
           "key": "C",
-          "label": "In-memory caching in App Service instances"
+          "label": "Azure Cache for Redis Premium tier with geo-replication and TTL settings"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Azure Cache for Redis Premium tier with geo-replication and TTL settings",
       "rationaleHtml": "",
       "extraHtml": "Redis Premium provides sub-millisecond latency, geo-replication for failover, and per-key TTL settings. Table Storage has higher latency. In-memory caching in App Service doesn't provide cross-instance consistency or failover. Redis Premium delivers enterprise-grade caching with high availability and flexible expiration policies."
     },
     {
-      "id": "az204-5b25b8a7ce07",
+      "id": "az204-c289d3e3003f",
       "examSlug": "az204",
       "domain": "Storage",
       "topic": "Redis",
@@ -2463,24 +2463,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Configure Redis data persistence with AOF (Append Only File) or RDB snapshots"
+          "label": "Use Standard tier with its built-in primary/replica pair and no data persistence configured"
         },
         {
           "key": "B",
-          "label": "Use Standard tier without persistence"
+          "label": "Store sessions in Blob Storage instead of Redis"
         },
         {
           "key": "C",
-          "label": "Store sessions in Blob Storage instead of Redis"
+          "label": "Configure Redis data persistence with AOF (Append Only File) or RDB snapshots"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Configure Redis data persistence with AOF (Append Only File) or RDB snapshots",
       "rationaleHtml": "",
       "extraHtml": "Redis persistence (AOF for durability, RDB for backups) writes data to disk, enabling recovery after failures. Standard tier doesn't prevent data loss from failures. Moving to Blob Storage loses sub-millisecond performance. Persistence ensures cache durability for critical data like sessions."
     },
     {
-      "id": "az204-50783a45944c",
+      "id": "az204-391fe9434d92",
       "examSlug": "az204",
       "domain": "Security",
       "topic": "CORS",
@@ -2497,7 +2497,7 @@
         },
         {
           "key": "B",
-          "label": "Add Access-Control-Allow-Origin header manually in application code for all responses"
+          "label": "Add the Access-Control-Allow-Origin header manually in application code for all GET and POST responses"
         },
         {
           "key": "C",
@@ -2510,7 +2510,7 @@
       "extraHtml": "Platform-level CORS configuration handles preflight OPTIONS requests automatically with proper headers. Manual header setting in code doesn't handle preflight correctly. Disabling browser validation isn't possible. Declarative CORS configuration ensures proper preflight handling and security."
     },
     {
-      "id": "az204-df2da4b985fa",
+      "id": "az204-b1e9deb501c7",
       "examSlug": "az204",
       "domain": "Security",
       "topic": "Authentication",
@@ -2523,24 +2523,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Enable App Service Authentication with Azure AD provider and implement custom API key middleware"
+          "label": "Use Azure AD authentication only with guest accounts for legacy clients"
         },
         {
           "key": "B",
-          "label": "Use Azure AD authentication only with guest accounts for legacy clients"
+          "label": "Enable App Service Authentication with Azure AD provider and implement custom API key middleware"
         },
         {
           "key": "C",
           "label": "Disable built-in authentication and implement custom solution"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Enable App Service Authentication with Azure AD provider and implement custom API key middleware",
       "rationaleHtml": "",
       "extraHtml": "App Service Authentication handles Azure AD flows; custom middleware can validate API keys for requests bypassing Easy Auth. Guest accounts don't solve API key requirement. Custom-only solution duplicates platform features. Hybrid approach combines platform authentication with custom logic for legacy support."
     },
     {
-      "id": "az204-4017ccc258f5",
+      "id": "az204-de158d7cd4bb",
       "examSlug": "az204",
       "domain": "Storage",
       "topic": "AzureSQL",
@@ -2553,24 +2553,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Configure serverless compute tier with auto-pause and auto-scale"
-        },
-        {
-          "key": "B",
           "label": "Use vCore provisioned tier with manual scaling"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "Implement DTU-based tier with fixed resources"
+        },
+        {
+          "key": "C",
+          "label": "Configure serverless compute tier with auto-pause and auto-scale"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Configure serverless compute tier with auto-pause and auto-scale",
       "rationaleHtml": "",
       "extraHtml": "Serverless tier automatically scales compute based on workload and pauses during inactivity for cost savings. vCore/DTU require manual scaling. Serverless is ideal for unpredictable workloads with intermittent usage patterns requiring automatic scale and cost optimization."
     },
     {
-      "id": "az204-fc21faaac4c2",
+      "id": "az204-dd4b405ee3ed",
       "examSlug": "az204",
       "domain": "Storage",
       "topic": "AzureSQL",
@@ -2591,7 +2591,7 @@
         },
         {
           "key": "C",
-          "label": "Add read replicas for all queries"
+          "label": "Add read scale-out replicas and route read queries using ApplicationIntent=ReadOnly connections"
         }
       ],
       "correctOption": "A",
@@ -2600,7 +2600,7 @@
       "extraHtml": "Indexes dramatically improve query performance by reducing scans. Scaling up increases cost without addressing query efficiency. Read replicas help scale out but indexes are primary optimization. Strategic indexing on join and filter columns optimizes query execution plans without code changes."
     },
     {
-      "id": "az204-2eab070c7bda",
+      "id": "az204-e17629f4b718",
       "examSlug": "az204",
       "domain": "Storage",
       "topic": "AzureSQL",
@@ -2613,24 +2613,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Use Azure SQL Database elastic jobs or Azure Data Factory with batch processing"
+          "label": "Execute import in application code with synchronous calls"
         },
         {
           "key": "B",
-          "label": "Execute import in application code with synchronous calls"
+          "label": "Use Azure SQL Database elastic jobs or Azure Data Factory with batch processing"
         },
         {
           "key": "C",
           "label": "Use stored procedure with transaction isolation"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Use Azure SQL Database elastic jobs or Azure Data Factory with batch processing",
       "rationaleHtml": "",
       "extraHtml": "Elastic jobs and Data Factory provide orchestrated, resilient batch processing separate from application. Synchronous code blocks application. Stored procedures run in database engine (still block). Elastic jobs/Data Factory enable long-running operations with retry, scheduling, and monitoring."
     },
     {
-      "id": "az204-516f7662e4bc",
+      "id": "az204-d674dbdb7fae",
       "examSlug": "az204",
       "domain": "Storage",
       "topic": "TableStorage",
@@ -2651,7 +2651,7 @@
         },
         {
           "key": "C",
-          "label": "Cosmos DB with composite partition key"
+          "label": "Cosmos DB with composite partition key and provisioned throughput"
         }
       ],
       "correctOption": "A",
@@ -2660,7 +2660,7 @@
       "extraHtml": "Table Storage provides extremely low-cost NoSQL storage with fast point-reads via partition/row keys. SQL Database has higher cost for infrequent access. Cosmos DB is more expensive than Table Storage for simple key/value scenarios. Table Storage optimizes cost for infrequent structured data access."
     },
     {
-      "id": "az204-9ad756cb4c26",
+      "id": "az204-e14de9a5a55a",
       "examSlug": "az204",
       "domain": "Storage",
       "topic": "AzureFiles",
@@ -2673,24 +2673,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Azure Files with SMB shares and Azure AD Domain Services integration"
+          "label": "Blob Storage with NFS 3.0 protocol mounted on the VMs and App Service instances"
         },
         {
           "key": "B",
-          "label": "Blob Storage with NFS protocol"
+          "label": "Azure Files with SMB shares and Azure AD Domain Services integration"
         },
         {
           "key": "C",
           "label": "Shared disk attached to VMs"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Azure Files with SMB shares and Azure AD Domain Services integration",
       "rationaleHtml": "",
       "extraHtml": "Azure Files provides fully managed SMB shares with Azure AD DS authentication mountable by Windows/Linux VMs and App Service. Blob NFS is for Linux-specific scenarios without SMB. Shared disks have attachment limits. Azure Files delivers cloud-native SMB file sharing with identity integration."
     },
     {
-      "id": "az204-45fc935f09ef",
+      "id": "az204-13eee0539e78",
       "examSlug": "az204",
       "domain": "Integration",
       "topic": "APIManagement",
@@ -2703,24 +2703,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Configure API versioning with path-based versioning scheme in API Management"
+          "label": "Deploy separate API Management instances for each version"
         },
         {
           "key": "B",
-          "label": "Deploy separate API Management instances for each version"
+          "label": "Configure API versioning with path-based versioning scheme in API Management"
         },
         {
           "key": "C",
           "label": "Use query string parameter for version selection"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Configure API versioning with path-based versioning scheme in API Management",
       "rationaleHtml": "",
       "extraHtml": "API Management versioning supports path-based schemes (e.g., /api/v1/, /api/v2/) with single API definition. Multiple instances increase cost and complexity. Query strings are less RESTful than path-based. Built-in versioning enables side-by-side version deployment with flexible routing."
     },
     {
-      "id": "az204-540ac1a3203e",
+      "id": "az204-ef1549c1ca0d",
       "examSlug": "az204",
       "domain": "Integration",
       "topic": "APIManagement",
@@ -2733,24 +2733,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Create API revision in API Management and test before making it current"
+          "label": "Create a new API version in API Management and test it before retiring the old version"
         },
         {
           "key": "B",
-          "label": "Create new API version for testing"
+          "label": "Deploy changes directly to production API"
         },
         {
           "key": "C",
-          "label": "Deploy changes directly to production API"
+          "label": "Create API revision in API Management and test before making it current"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Create API revision in API Management and test before making it current",
       "rationaleHtml": "",
       "extraHtml": "API revisions enable safe changes within same version without affecting consumers (accessed via revision identifier). Versions are for breaking changes with different version numbers. Direct production deployment is risky. Revisions provide safe iteration with promotion workflow for non-breaking changes."
     },
     {
-      "id": "az204-f50a9528049a",
+      "id": "az204-7f39a06058c7",
       "examSlug": "az204",
       "domain": "Integration",
       "topic": "APIManagement",
@@ -2767,7 +2767,7 @@
         },
         {
           "key": "B",
-          "label": "Use separate API Management instances per tier"
+          "label": "Use separate API Management instances per tier, each with its own set of subscription keys"
         },
         {
           "key": "C",
@@ -2780,7 +2780,7 @@
       "extraHtml": "Products group APIs with unified access policies, subscriptions, and rate limits for different customer tiers. Multiple instances increase overhead. Backend access control bypasses API gateway capabilities. Products provide business-oriented API grouping with tier-based access and billing."
     },
     {
-      "id": "az204-804658a3ce4e",
+      "id": "az204-1706f120bb71",
       "examSlug": "az204",
       "domain": "Integration",
       "topic": "LogicApps",
@@ -2793,24 +2793,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Use Logic Apps with built-in connectors and retry policies"
+          "label": "Use Azure Functions with manual state management in storage"
         },
         {
           "key": "B",
-          "label": "Use Azure Functions with manual state management in storage"
+          "label": "Use Logic Apps with built-in connectors and retry policies"
         },
         {
           "key": "C",
           "label": "Use Service Bus with message deferral"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Use Logic Apps with built-in connectors and retry policies",
       "rationaleHtml": "",
       "extraHtml": "Logic Apps provides visual workflow orchestration with 400+ connectors, built-in retry policies, and automatic state management. Functions require custom orchestration code (Durable Functions is better but not listed). Service Bus handles messaging not orchestration. Logic Apps simplifies complex workflow automation."
     },
     {
-      "id": "az204-3cf58d0e7413",
+      "id": "az204-57e5ae52ce54",
       "examSlug": "az204",
       "domain": "Compute",
       "topic": "Containers",
@@ -2827,7 +2827,7 @@
         },
         {
           "key": "B",
-          "label": "Use public access with IP filtering only"
+          "label": "Keep anonymous pull enabled and restrict registry access with IP firewall rules on public network access"
         },
         {
           "key": "C",
@@ -2870,7 +2870,7 @@
       "extraHtml": "ACR geo-replication (Premium tier) automatically syncs images across regions with regional endpoints for fast pulls. Manual copying is complex and error-prone. Traffic Manager doesn't replicate data. Geo-replication provides managed multi-region image distribution with regional access."
     },
     {
-      "id": "az204-a780f39cb6d5",
+      "id": "az204-6d868789a404",
       "examSlug": "az204",
       "domain": "Storage",
       "topic": "Redis",
@@ -2883,24 +2883,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Check cache for data; if miss, query database, populate cache with TTL, return data"
+          "label": "Query database always and update cache asynchronously"
         },
         {
           "key": "B",
-          "label": "Query database always and update cache asynchronously"
+          "label": "Check cache for data; if miss, query database, populate cache with TTL, return data"
         },
         {
           "key": "C",
           "label": "Use cache only without database fallback"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Check cache for data; if miss, query database, populate cache with TTL, return data",
       "rationaleHtml": "",
       "extraHtml": "Cache-aside pattern: application checks cache first, loads from database on miss, populates cache with TTL. Always querying database negates cache benefits. Cache-only fails when data missing. Cache-aside balances performance (cache hits) and data availability (database fallback) with freshness (TTL)."
     },
     {
-      "id": "az204-b059f8f9bfc0",
+      "id": "az204-4f45de708d32",
       "examSlug": "az204",
       "domain": "Compute",
       "topic": "Functions",
@@ -2917,7 +2917,7 @@
         },
         {
           "key": "B",
-          "label": "Use queue-triggered functions with manual coordination"
+          "label": "Use separate queue-triggered functions per task with hand-written result coordination"
         },
         {
           "key": "C",
@@ -2930,7 +2930,7 @@
       "extraHtml": "Durable Functions orchestrator can call multiple activity functions in parallel (WhenAll) and aggregate results with built-in state management. Queue-based coordination is complex. Timer batching doesn't provide orchestration. Durable Functions provides declarative fan-out/fan-in with automatic state persistence."
     },
     {
-      "id": "az204-5491c8d85ed1",
+      "id": "az204-24af9486af7f",
       "examSlug": "az204",
       "domain": "Security",
       "topic": "KeyVault",
@@ -2943,24 +2943,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Use Azure Key Vault with version management and diagnostic logging to Log Analytics"
-        },
-        {
-          "key": "B",
           "label": "Store secrets in environment variables"
         },
         {
+          "key": "B",
+          "label": "Use Azure Key Vault with version management and diagnostic logging to Log Analytics"
+        },
+        {
           "key": "C",
-          "label": "Use Azure App Configuration for all secret types"
+          "label": "Use Azure App Configuration for all secret types, keys, and certificates with labeled revisions"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Use Azure Key Vault with version management and diagnostic logging to Log Analytics",
       "rationaleHtml": "",
       "extraHtml": "Key Vault provides versioned secret/key/certificate storage with full access logging and built-in audit capabilities. Environment variables lack versioning and auditing. App Configuration isn't designed for secrets (use Key Vault reference). Key Vault is purpose-built for secret lifecycle management with compliance features."
     },
     {
-      "id": "az204-08925ff03bac",
+      "id": "az204-8bd72845ab3d",
       "examSlug": "az204",
       "domain": "Security",
       "topic": "Authentication",
@@ -2973,18 +2973,18 @@
       "options": [
         {
           "key": "A",
-          "label": "Configure JWT Bearer authentication with Azure AD B2C issuer and validate custom claims in authorization policies"
-        },
-        {
-          "key": "B",
           "label": "Accept tokens without validation"
         },
         {
+          "key": "B",
+          "label": "Replace the Azure AD B2C access tokens with API Management subscription keys and map each key to an authorization role"
+        },
+        {
           "key": "C",
-          "label": "Use API keys instead of OAuth tokens"
+          "label": "Configure JWT Bearer authentication with Azure AD B2C issuer and validate custom claims in authorization policies"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Configure JWT Bearer authentication with Azure AD B2C issuer and validate custom claims in authorization policies",
       "rationaleHtml": "",
       "extraHtml": "JWT middleware validates B2C tokens (signature, issuer, expiration); authorization policies evaluate custom claims for role decisions. No validation is insecure. API keys lack B2C integration. Token validation + custom claims provide secure identity-based authorization with Azure AD B2C."
@@ -3020,7 +3020,7 @@
       "extraHtml": "PeekMessages retrieves messages for inspection without affecting queue state or visibility. GetMessages dequeues (even with zero timeout). Manual dequeue/re-queue changes message state. Peek provides non-destructive queue inspection for conditional processing scenarios."
     },
     {
-      "id": "az204-026e97545b9b",
+      "id": "az204-c0465058e3eb",
       "examSlug": "az204",
       "domain": "Security",
       "topic": "Networking",
@@ -3037,7 +3037,7 @@
         },
         {
           "key": "B",
-          "label": "Use firewall rules allowing Azure services"
+          "label": "Use SQL Database firewall rules with 'Allow Azure services and resources to access this server' enabled"
         },
         {
           "key": "C",
@@ -3050,7 +3050,7 @@
       "extraHtml": "VNet integration connects App Service to VNet; Private Link exposes SQL Database on private IP in VNet (no internet). Firewall rules still use public endpoints. TLS encrypts but uses public routing. Private Link + VNet integration provides fully private connectivity over Microsoft backbone."
     },
     {
-      "id": "az204-1b10b63735f8",
+      "id": "az204-33204b793c55",
       "examSlug": "az204",
       "domain": "Storage",
       "topic": "BlobStorage",
@@ -3063,18 +3063,18 @@
       "options": [
         {
           "key": "A",
-          "label": "Configure Azure Storage SDK retry policy with exponential backoff strategy"
+          "label": "Implement a custom retry loop that calls Thread.Sleep with a fixed delay between attempts"
         },
         {
           "key": "B",
-          "label": "Implement custom retry loop with Thread.Sleep"
+          "label": "Increase operation timeout without retry logic"
         },
         {
           "key": "C",
-          "label": "Increase operation timeout without retry logic"
+          "label": "Configure Azure Storage SDK retry policy with exponential backoff strategy"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Configure Azure Storage SDK retry policy with exponential backoff strategy",
       "rationaleHtml": "",
       "extraHtml": "Azure Storage SDK includes built-in retry policies with exponential backoff, jitter, and circuit breaker patterns. Custom retry loops are error-prone. Timeout increase doesn't address transient failures. SDK retry policies provide production-grade transient fault handling with configurable strategies."

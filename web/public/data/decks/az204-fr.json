@@ -3,8 +3,9 @@
     "slug": "az204",
     "code": "AZ-204",
     "title": "Développer des solutions pour Microsoft Azure",
-    "sourceFile": "az204_flashcards_2026-03-23.csv",
-    "updatedOn": "2026-03-23",
+    "sourceFile": "az204_flashcards_2026-12-29.csv",
+    "deckVersion": "2026-12-29",
+    "updatedOn": "2026-12-29",
     "questionCount": 101,
     "domains": [
       "Compute",
@@ -48,7 +49,7 @@
   },
   "questions": [
     {
-      "id": "az204-bf2323ad5f07",
+      "id": "az204-5eaea0eb6bee",
       "examSlug": "az204",
       "domain": "Compute",
       "topic": "Containers",
@@ -61,18 +62,18 @@
       "options": [
         {
           "key": "A",
-          "label": "Azure Kubernetes Service with KEDA autoscaler"
+          "label": "Azure Container Apps avec gestion HTTP des règles d’échelle et des versions"
         },
         {
           "key": "B",
-          "label": "Azure Container Apps avec gestion HTTP des règles d’échelle et des versions"
+          "label": "Azure Kubernetes Service with KEDA autoscaler"
         },
         {
           "key": "C",
           "label": "Azure Container Instances with Azure Front Door"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "A",
       "correctLabel": "Azure Container Apps avec gestion HTTP des règles d’échelle et des versions",
       "rationaleHtml": "",
       "extraHtml": "Container Apps propose une mise à l’échelle automatique intégrée basée sur HTTP (y compris le scaling à zéro), une gestion native des versions pour les déploiements bleu-vert, et est entièrement géré. AKS nécessite une surcharge de gestion de cluster. ACI ne fait pas d’autoscale nativement en fonction du trafic HTTP. Container Apps est conçu spécialement pour les microservices avec une complexité opérationnelle minimale."
@@ -108,7 +109,7 @@
       "extraHtml": "Container Apps prend en charge la planification basée sur des crons avec une mise à l’échelle à zéro entre les exécutions et sans limite de temps d’exécution. La consommation de fonctions nécessite un délai d’attente de 5 minutes (maximum 10 minutes). Le Batch est idéal pour les charges HPC mais plus complexe. Container Apps offre des conteneurs serverless avec une planification flexible et un support de tâches durable."
     },
     {
-      "id": "az204-e1915840942e",
+      "id": "az204-135909f2ea64",
       "examSlug": "az204",
       "domain": "Compute",
       "topic": "Containers",
@@ -121,24 +122,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Azure Container Registry avec ACR Tasks et intégration Microsoft Defender"
-        },
-        {
-          "key": "B",
           "label": "Docker Hub avec analyse manuelle des vulnérabilités"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "Azure DevOps avec des agents auto-hébergés exécutant Docker"
+        },
+        {
+          "key": "C",
+          "label": "Azure Container Registry avec ACR Tasks et intégration Microsoft Defender"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Azure Container Registry avec ACR Tasks et intégration Microsoft Defender",
       "rationaleHtml": "",
       "extraHtml": "ACR Tasks construit les images directement dans Azure sans hôtes Docker (builds cloud-natives), s’intègre avec Microsoft Defender pour l’analyse des vulnérabilités. Docker Hub nécessite un service externe. Les agents auto-hébergés ont besoin d’une gestion d’infrastructure. ACR propose un balayage intégré de compilation + de sécurité dans le flux de travail natif Azure."
     },
     {
-      "id": "az204-f00b059b0207",
+      "id": "az204-9a7ae678dece",
       "examSlug": "az204",
       "domain": "Compute",
       "topic": "Containers",
@@ -151,24 +152,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Configurez les tâches ACR avec les déclencheurs de mise à jour de l’image de base"
+          "label": "Utilisez les flux de travail GitHub Actions avec des compilations nocturnes planifiées"
         },
         {
           "key": "B",
-          "label": "Utilisez les actions GitHub avec les compilations planifiées"
+          "label": "Activer les recommandations Azure Security Center"
         },
         {
           "key": "C",
-          "label": "Activer les recommandations Azure Security Center"
+          "label": "Configurez les tâches ACR avec les déclencheurs de mise à jour de l’image de base"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Configurez les tâches ACR avec les déclencheurs de mise à jour de l’image de base",
       "rationaleHtml": "",
       "extraHtml": "ACR Tasks surveille les mises à jour des images de base et déclenche automatiquement les reconstructions lorsque les dépendances changent, garantissant que les conteneurs restent corrects. GitHub Actions nécessite une planification manuelle (peut manquer des correctifs critiques). Le Centre de sécurité fournit des recommandations mais ne reconstruit pas. ACR Tasks automatise le suivi des dépendances d’images de base et les reconstructions."
     },
     {
-      "id": "az204-9470bfb2fba1",
+      "id": "az204-a3a4550dc3ac",
       "examSlug": "az204",
       "domain": "Compute",
       "topic": "Containers",
@@ -181,18 +182,18 @@
       "options": [
         {
           "key": "A",
-          "label": "Passer la configuration via les variables d’environnement et utiliser DefaultAzureCredential dans le SDK"
+          "label": "Monter un partage Azure Files avec des fichiers de configuration par environnement contenant le mot de passe SQL"
         },
         {
           "key": "B",
-          "label": "Partager les fichiers Azure avec les fichiers de configuration"
+          "label": "Stocker la configuration dans les calques d’image Docker"
         },
         {
           "key": "C",
-          "label": "Stocker la configuration dans les calques d’image Docker"
+          "label": "Passer la configuration via les variables d’environnement et utiliser DefaultAzureCredential dans le SDK"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Passer la configuration via les variables d’environnement et utiliser DefaultAzureCredential dans le SDK",
       "rationaleHtml": "",
       "extraHtml": "Les variables d’environnement sont standard pour la configuration des conteneurs ; DefaultAzureCredential utilise automatiquement l’identité gérée par ACI. Le montage de fichiers ajoute de la complexité. Intégrer la configuration dans des images viole les principes de l’application à 12 facteurs et nécessite des reconstructions pour les modifications. Les variables d’environnement + l’identité gérée sont le modèle natif cloud."
@@ -228,7 +229,7 @@
       "extraHtml": "Container Apps prend en charge les API compatibles Kubernetes avec un support intégré du sidecar Dapr pour les motifs de microservices. Alors qu’AKS prend entièrement en charge les sidecars, Container Apps offre cela avec moins de complexité opérationnelle. Les groupes de conteneurs ACI supportent les déploiements multi-conteneurs mais manquent de fonctionnalités avancées de microservices. Container Apps équilibre compatibilité Kubernetes avec simplicité gérée."
     },
     {
-      "id": "az204-913ab6b3b59c",
+      "id": "az204-eefc8976005f",
       "examSlug": "az204",
       "domain": "Compute",
       "topic": "Containers",
@@ -241,24 +242,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Configurez ACI avec les identifiants du registre en utilisant la référence Azure Key Vault"
-        },
-        {
-          "key": "B",
           "label": "Utilisez un registre public avec des jetons d’authentification"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "Activez l’accès anonyme via le registre"
+        },
+        {
+          "key": "C",
+          "label": "Configurez ACI avec les identifiants du registre en utilisant la référence Azure Key Vault"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Configurez ACI avec les identifiants du registre en utilisant la référence Azure Key Vault",
       "rationaleHtml": "",
       "extraHtml": "ACI prend en charge l’authentification des registres privés à l’aide de identifiants stockés de manière sécurisée dans Key Vault. Les registres publics exposent des images propriétaires. L’accès anonyme enlève la sécurité. Le motif de référence Key Vault sécurise les identifiants du registre tout en permettant à l’ACI de s’authentifier auprès des registres privés."
     },
     {
-      "id": "az204-bcf4a78a695d",
+      "id": "az204-df844dfb82be",
       "examSlug": "az204",
       "domain": "Compute",
       "topic": "Containers",
@@ -271,24 +272,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Azure Container Instances with Azure Files volume mount in container group"
-        },
-        {
-          "key": "B",
           "label": "Azure Container Apps avec plusieurs répliques partageant le stockage Blob"
         },
         {
+          "key": "B",
+          "label": "Azure Kubernetes Service avec une revendication de volume persistant Azure Disk ReadWriteOnce distincte par pod"
+        },
+        {
           "key": "C",
-          "label": "Azure Kubernetes Service avec affirmations de volume persistantes"
+          "label": "Azure Container Instances with Azure Files volume mount in container group"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Azure Container Instances with Azure Files volume mount in container group",
       "rationaleHtml": "",
       "extraHtml": "Les groupes de conteneurs ACI permettent à plusieurs conteneurs de partager des volumes (Azure Files prend en charge la lecture-écriture). Les répliques des applications conteneurs ne partagent pas de stockage local. Alors qu’AKS prend en charge les PVC, les groupes de conteneurs ACI offrent un stockage partagé multi-conteneurs plus simple pour ce scénario. Les groupes de conteneurs permettent des motifs sidecar avec des volumes éphémères ou persistants partagés."
     },
     {
-      "id": "az204-639fdd9f2939",
+      "id": "az204-30f2074c4825",
       "examSlug": "az204",
       "domain": "Compute",
       "topic": "Containers",
@@ -301,18 +302,18 @@
       "options": [
         {
           "key": "A",
-          "label": "Utilisez des balises de dépôt ACR avec des balises SHA de commit « plus récentes » et immutables"
-        },
-        {
-          "key": "B",
           "label": "Stockez les informations d’image dans Azure Table Storage"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "Utilisez uniquement le tag « plus récent » pour tous les déploiements"
+        },
+        {
+          "key": "C",
+          "label": "Utilisez des balises de dépôt ACR avec des balises SHA de commit « plus récentes » et immutables"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Utilisez des balises de dépôt ACR avec des balises SHA de commit « plus récentes » et immutables",
       "rationaleHtml": "",
       "extraHtml": "ACR prend en charge plusieurs balises par image ; Utilisez des balises SHA immuables pour la traçabilité et des balises mutables comme « latest » pour la commodité. Le stockage de table est une surcharge externe. Utiliser uniquement la version « la dernière » perd l’historique des versions. La stratégie de multi-étiquetage combine traçabilité (SHA) et commodité (la dernière version) tout en maintenant une trace d’audit immuable."
@@ -348,7 +349,7 @@
       "extraHtml": "App Service Health Check surveille le point de terminaison et supprime automatiquement les instances malsaines de l’équilibreur de charge. Les tests de disponibilité surveillent en externe mais ne déclenchent pas la suppression d’instance. La journalisation personnalisée nécessite une intervention manuelle. Health Check fournit une surveillance automatique de la santé des instances et une intégration de l’équilibreur de charge."
     },
     {
-      "id": "az204-2f71817f7d8b",
+      "id": "az204-9ecc5b3ca0cd",
       "examSlug": "az204",
       "domain": "Compute",
       "topic": "AppService",
@@ -369,7 +370,7 @@
         },
         {
           "key": "C",
-          "label": "Utilisez Application Insights avec une exportation continue"
+          "label": "Utilisez l’exportation continue d’Application Insights pour envoyer la télémétrie des requêtes et des exceptions vers un compte de stockage"
         }
       ],
       "correctOption": "A",
@@ -378,7 +379,7 @@
       "extraHtml": "Les diagnostics des services d’applications peuvent envoyer des journaux au stockage avec des politiques de gestion du cycle de vie pour une conservation à long terme rentable. Log Analytics comporte des coûts de rétention. App Insights est destiné à la télémétrie, pas à la journalisation complète. L’archivage basé sur le stockage avec des politiques de cycle de vie optimise les coûts pour les exigences de conservation de conformité."
     },
     {
-      "id": "az204-c6f86d27d571",
+      "id": "az204-fede5d73ec87",
       "examSlug": "az204",
       "domain": "Compute",
       "topic": "AppService",
@@ -387,7 +388,7 @@
         "Compute",
         "AppService"
       ],
-      "promptHtml": "Une application web sur App Service doit gérer les pics de trafic pendant les ventes flash en passant à 20 instances, mais fonctionne généralement 2 instances. La mise à l’échelle doit être basée sur la longueur du processeur et de la file d’attente HTTP.",
+      "promptHtml": "Une application web sur App Service doit gérer les pics de trafic pendant les ventes flash en effectuant un scale-out jusqu’à 20 instances, mais exécute normalement 2 instances. La mise à l’échelle doit être basée sur le CPU et la longueur de la file d’attente HTTP.",
       "options": [
         {
           "key": "A",
@@ -399,7 +400,7 @@
         },
         {
           "key": "C",
-          "label": "Utilisez Azure Load Balancer avec un nombre d’instances statique"
+          "label": "Utilisez les sondes de santé Azure Load Balancer sur un pool fixe de 20 instances App Service toujours en cours d’exécution"
         }
       ],
       "correctOption": "A",
@@ -408,7 +409,7 @@
       "extraHtml": "L’autoscale App Service prend en charge plusieurs règles basées sur des métriques (CPU, file d’attente HTTP) avec des instances min/max configurables pour une mise à l’échelle automatique. L’échelle manuelle nécessite prédiction et intervention. Les instances statiques gaspillent des ressources ou sous-performent. L’autoscaling multimétrique offre une mise à l’échelle réactive et rentable pour des charges de travail variables."
     },
     {
-      "id": "az204-2bfd68398a0d",
+      "id": "az204-f493d113ab07",
       "examSlug": "az204",
       "domain": "Compute",
       "topic": "AppService",
@@ -421,24 +422,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Déploie dans le slot de staging, teste, puis échange avec le slot de production"
+          "label": "Déployer directement sur le slot de production avec des mises à jour continues entre les instances"
         },
         {
           "key": "B",
-          "label": "Déploiement direct en production avec des mises à jour continues"
+          "label": "Utilisez Traffic Manager pour acheminer entre les anciens et les nouveaux déploiements"
         },
         {
           "key": "C",
-          "label": "Utilisez Traffic Manager pour acheminer entre les anciens et les nouveaux déploiements"
+          "label": "Déploie dans le slot de staging, teste, puis échange avec le slot de production"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Déploie dans le slot de staging, teste, puis échange avec le slot de production",
       "rationaleHtml": "",
       "extraHtml": "Les emplacements de déploiement permettent des déploiements sans interruption grâce à un échange de slot (commutateur de routage instantané). Le slot de staging exécute du code de production avant le swap. Les mises à jour progressives peuvent contenir des échecs partiels. Le Traffic Manager ajoute de la complexité. Le swap de slot offre une capacité instantanée de retour en arrière et une validation de production avant le transfert de trafic."
     },
     {
-      "id": "az204-007b51f25294",
+      "id": "az204-edcb7c85e346",
       "examSlug": "az204",
       "domain": "Compute",
       "topic": "AppService",
@@ -451,24 +452,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Configurez les paramètres TLS/SSL au minimum la version TLS 1.3 dans la configuration des services d’application"
-        },
-        {
-          "key": "B",
           "label": "Implémenter la validation TLS dans le code applicatif"
         },
         {
+          "key": "B",
+          "label": "Utilisez Azure Application Gateway avec terminaison TLS et une stratégie SSL personnalisée devant l’application"
+        },
+        {
           "key": "C",
-          "label": "Utilisez Azure Application Gateway avec terminaison TLS"
+          "label": "Configurez les paramètres TLS/SSL au minimum la version TLS 1.3 dans la configuration des services d’application"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Configurez les paramètres TLS/SSL au minimum la version TLS 1.3 dans la configuration des services d’application",
       "rationaleHtml": "",
       "extraHtml": "App Service permet de configurer la version minimale de TLS au niveau de la plateforme, en la faisant respecter pour toutes les connexions entrantes. La validation basée sur le code est incomplète (elle ne couvre pas tous les points de terminaison). Application Gateway est destiné au trafic entrant. L’application TLS au niveau de la plateforme garantit une politique de sécurité cohérente à travers l’application."
     },
     {
-      "id": "az204-12d2ceef22f4",
+      "id": "az204-f9518589a8d5",
       "examSlug": "az204",
       "domain": "Compute",
       "topic": "AppService",
@@ -481,24 +482,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Plan App Service Premium P3V3 avec intégration VNet"
+          "label": "Plan App Service Standard S3 (4 vCPU, 7 Go) avec intégration VNet"
         },
         {
           "key": "B",
-          "label": "App Service Standard S3 avec intégration VNet"
+          "label": "Azure Container Instances with VNet injection"
         },
         {
           "key": "C",
-          "label": "Azure Container Instances with VNet injection"
+          "label": "Plan App Service Premium P3V3 avec intégration VNet"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Plan App Service Premium P3V3 avec intégration VNet",
       "rationaleHtml": "",
       "extraHtml": "Premium P3V3 offre 8 vCPU / 32 Go de RAM avec support de l’intégration VNet. Les plans standards manquent de ressources suffisantes et d’intégration VNet. ACI ne fournit pas les fonctionnalités d’hébergement d’applications d’App Service. Les forfaits premium offrent la capacité de calcul requise avec une isolation réseau via l’intégration VNet."
     },
     {
-      "id": "az204-0ff39112e99e",
+      "id": "az204-4929376086a3",
       "examSlug": "az204",
       "domain": "Compute",
       "topic": "AppService",
@@ -511,24 +512,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Configurez l’intégration VNet pour App Service et VPN Gateway vers le réseau local"
-        },
-        {
-          "key": "B",
           "label": "Utilisez un point de terminaison public avec des règles de pare-feu"
         },
         {
+          "key": "B",
+          "label": "Implémentez un circuit ExpressRoute vers l’environnement local sans activer l’intégration VNet d’App Service"
+        },
+        {
           "key": "C",
-          "label": "Implémenter Express Route sans intégration VNet"
+          "label": "Configurez l’intégration VNet pour App Service et VPN Gateway vers le réseau local"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Configurez l’intégration VNet pour App Service et VPN Gateway vers le réseau local",
       "rationaleHtml": "",
       "extraHtml": "L’intégration VNet connecte App Service à VNet, puis VPN Gateway étend la connectivité aux locaux via des IP privées. Les points publics utilisent le routage internet. ExpressRoute sans intégration VNet n’active pas la connectivité des services d’applications. Intégration VNet + VPN Gateway offre une connectivité privée sécurisée aux ressources sur site."
     },
     {
-      "id": "az204-13a89b7b1e3c",
+      "id": "az204-17d54e81ada3",
       "examSlug": "az204",
       "domain": "Compute",
       "topic": "AppService",
@@ -541,24 +542,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Utilisez des modèles ARM ou Bicep avec des définitions paramétrées des ressources de service d’applications"
-        },
-        {
-          "key": "B",
           "label": "Configurez manuellement chaque environnement après le déploiement"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "Utilisez Azure Portal avec les paramètres d’exportation/importation"
+        },
+        {
+          "key": "C",
+          "label": "Utilisez des modèles ARM ou Bicep avec des définitions paramétrées des ressources de service d’applications"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Utilisez des modèles ARM ou Bicep avec des définitions paramétrées des ressources de service d’applications",
       "rationaleHtml": "",
       "extraHtml": "Les modèles ARM/Bicep permettent l’infrastructure en tant que code avec paramétration selon les valeurs spécifiques à l’environnement, garantissant des déploiements cohérents. La configuration manuelle est sujette aux erreurs. L’exportation/importation du portail n’est pas automatisée. Les modèles IaC offrent un provisionnement automatisé et contrôlé par version, reproductible, avec des overrides spécifiques à l’environnement."
     },
     {
-      "id": "az204-d824e9dc2425",
+      "id": "az204-5fc895bec1df",
       "examSlug": "az204",
       "domain": "Compute",
       "topic": "AppService",
@@ -579,7 +580,7 @@
         },
         {
           "key": "C",
-          "label": "Utiliser les journaux de diagnostic des services d’applications"
+          "label": "Utilisez les journaux de diagnostic App Service avec des messages d’erreur détaillés et le traçage des requêtes échouées"
         }
       ],
       "correctOption": "A",
@@ -618,7 +619,7 @@
       "extraHtml": "Les emplacements App Service supportent le routage en pourcentage de trafic (par exemple, 90 % de production, 10 % de staging) pour un déploiement progressif et des tests A/B. Le gestionnaire de trafic fonctionne au niveau DNS (plus lentement). Le routage basé sur le code associe la logique métier au routage. Le routage du trafic de slot permet une répartition du trafic au niveau de la plateforme pour les stratégies de déploiement."
     },
     {
-      "id": "az204-bea01824219f",
+      "id": "az204-a53428e53adf",
       "examSlug": "az204",
       "domain": "Compute",
       "topic": "Functions",
@@ -631,24 +632,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Utilisez la liaison des déclencheurs de file d’attente avec une expiration de visibilité et des politiques de réessayage intégrées"
-        },
-        {
-          "key": "B",
           "label": "Implémentez un polling manuel avec une logique de réessayage personnalisée"
         },
         {
+          "key": "B",
+          "label": "Utilisez les abonnements Event Grid pour transférer les messages de file d’attente vers un point de terminaison de fonction déclenché par HTTP"
+        },
+        {
           "key": "C",
-          "label": "Utiliser la grille d’événements avec le transfert de messages"
+          "label": "Utilisez la liaison des déclencheurs de file d’attente avec une expiration de visibilité et des politiques de réessayage intégrées"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Utilisez la liaison des déclencheurs de file d’attente avec une expiration de visibilité et des politiques de réessayage intégrées",
       "rationaleHtml": "",
       "extraHtml": "Le déclencheur de file gère automatiquement la visibilité des messages, la suppression après traitement réussi et les politiques de réessayage configurables. Le sondage manuel ajoute de la complexité. La grille d’événements est destinée aux événements, pas aux messages en file d’attente. La liaison par déclenchement de file d’attente offre un traitement intégré à une seule fois avec une réévaluation automatique et une gestion des messages poison."
     },
     {
-      "id": "az204-a1c98e034607",
+      "id": "az204-1be6970969ca",
       "examSlug": "az204",
       "domain": "Compute",
       "topic": "Functions",
@@ -661,24 +662,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Fonctions durables avec le motif orchestrateur et le modèle d’interaction humaine"
+          "label": "Azure Functions déclenchées par minuteur interrogeant les approbations, avec l’état du workflow dans Table Storage"
         },
         {
           "key": "B",
-          "label": "Fonctions déclenchées par timer avec état dans Azure Table Storage"
+          "label": "Fonctions déclenchées HTTP avec Azure Logic Apps"
         },
         {
           "key": "C",
-          "label": "Fonctions déclenchées HTTP avec Azure Logic Apps"
+          "label": "Fonctions durables avec le motif orchestrateur et le modèle d’interaction humaine"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Fonctions durables avec le motif orchestrateur et le modèle d’interaction humaine",
       "rationaleHtml": "",
       "extraHtml": "Durable Functions propose des orchestrations avec état, des points de contrôle intégrés, des essais automatiques et un schéma d’interaction humaine pour les scénarios d’approbation. Le sondage basé sur le minuteur est inefficace. Logic Apps ajoute une dépendance externe. Durable Functions est conçu spécialement pour des flux de travail à état de longue durée et résilients."
     },
     {
-      "id": "az204-aae6cad669e7",
+      "id": "az204-2b47adb4deab",
       "examSlug": "az204",
       "domain": "Compute",
       "topic": "Functions",
@@ -695,7 +696,7 @@
         },
         {
           "key": "B",
-          "label": "Fonction synchrone avec Task.Run pour le traitement en arrière-plan"
+          "label": "Fonction HTTP synchrone qui lance le travail avec Task.Run et ne répond qu’une fois le travail terminé"
         },
         {
           "key": "C",
@@ -708,7 +709,7 @@
       "extraHtml": "Le motif HTTP asynchrone des Fonctions durables retourne automatiquement 202 avec statusQueryGetUri, sendEventPostUri et terminatePostUri. Task.Run bloque les pools de threads. File d’attente + point de terminaison d’état nécessite une gestion d’état personnalisée. Durable Functions implémente un patron API HTTP asynchrone avec des terminaux d’état intégrés et une persistance d’état."
     },
     {
-      "id": "az204-8c8a88a8663d",
+      "id": "az204-c1f1a487bd14",
       "examSlug": "az204",
       "domain": "Compute",
       "topic": "Functions",
@@ -721,24 +722,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Liaison de déclencheurs blobés avec filtre sur path pattern et intégration à Event Grid"
+          "label": "Déclencheur de minuterie qui liste les blobs dans le conteneur « uploads » et vérifie les horodatages de création"
         },
         {
           "key": "B",
-          "label": "Conteneur de blob de sondage à déclencheur de minuterie"
+          "label": "Déclencheur HTTP appelé par Logic App"
         },
         {
           "key": "C",
-          "label": "Déclencheur HTTP appelé par Logic App"
+          "label": "Liaison de déclencheurs blobés avec filtre sur path pattern et intégration à Event Grid"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Liaison de déclencheurs blobés avec filtre sur path pattern et intégration à Event Grid",
       "rationaleHtml": "",
       "extraHtml": "Le déclencheur blob avec grille d’événements offre un déclenchement à faible latence avec des filtres de chemin (motifs conteneur/dossier). Le sondage ajoute de la latence et des coûts. HTTP trigger nécessite une orchestration externe. Blob trigger + Event Grid offre un traitement blob piloté par événements avec une latence de moins de seconde et un filtrage basé sur les chemins."
     },
     {
-      "id": "az204-1c53247af839",
+      "id": "az204-e92dbc202b4f",
       "examSlug": "az204",
       "domain": "Compute",
       "topic": "Functions",
@@ -755,7 +756,7 @@
         },
         {
           "key": "B",
-          "label": "Stockez les chaînes de connexion avec les mots de passe dans local.settings.json et dans les paramètres de l’application"
+          "label": "Stockez les chaînes de connexion SQL avec mots de passe dans local.settings.json en local et dans les paramètres d’application dans Azure"
         },
         {
           "key": "C",
@@ -768,7 +769,7 @@
       "extraHtml": "DefaultAzureCredential utilise automatiquement l’identité gérée dans Azure et les identifiants développeur (Azure CLI, Visual Studio) localement sans modification de code. Stocker les mots de passe viole les meilleures pratiques de sécurité. Key Vault nécessite toujours une accréditation pour y accéder. DefaultAzureCredential fournit une authentification adaptative à l’environnement pour le développement et la production."
     },
     {
-      "id": "az204-7332fcab7596",
+      "id": "az204-971b2f9849d5",
       "examSlug": "az204",
       "domain": "Compute",
       "topic": "Functions",
@@ -781,24 +782,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Forfait Premium avec des instances préchauffées et des instances Always Ready"
+          "label": "Plan de consommation avec réglages par défaut"
         },
         {
           "key": "B",
-          "label": "Plan de consommation avec réglages par défaut"
+          "label": "Forfait Premium avec des instances préchauffées et des instances Always Ready"
         },
         {
           "key": "C",
           "label": "Plan dédié de service d’application avec mise à l’échelle manuelle"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Forfait Premium avec des instances préchauffées et des instances Always Ready",
       "rationaleHtml": "",
       "extraHtml": "Le forfait Premium élimine les démarrages à froid avec les instances Always Ready, prend en charge l’intégration VNet et offre des performances prévisibles. La consommation a des démarrages à froid. Le dédié nécessite une mise à l’échelle manuelle et gaspille des ressources à faible charge. Premium équilibre l’échelle élastique avec des garanties de performance via des ouvriers préchauffés."
     },
     {
-      "id": "az204-c4085d6c9a65",
+      "id": "az204-2b54e36ab513",
       "examSlug": "az204",
       "domain": "Compute",
       "topic": "Functions",
@@ -811,24 +812,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Configurez plusieurs liaisons de sortie dans function.json et utilisez IAsyncCollector ou retournez un POCO multi-sortie"
+          "label": "Utilisez les clients SDK Cosmos DB et Service Bus pour écrire manuellement dans chaque service depuis le code de la fonction"
         },
         {
           "key": "B",
-          "label": "Utilisez les clients SDK pour écrire manuellement sur chaque service"
+          "label": "Configurez plusieurs liaisons de sortie dans function.json et utilisez IAsyncCollector ou retournez un POCO multi-sortie"
         },
         {
           "key": "C",
           "label": "Utilisez le schéma d’activité Fonctions durables"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Configurez plusieurs liaisons de sortie dans function.json et utilisez IAsyncCollector ou retournez un POCO multi-sortie",
       "rationaleHtml": "",
       "extraHtml": "Les liaisons de sortie de fonction définissent déclarativement les sorties ; utiliser POCO multi-sortie ou IAsyncCollector pour plusieurs cibles. Les clients SDK perdent des avantages liés (réessayage, gestion de connexion). Durable Functions ajoute de la complexité pour des scénarios simples à sorties multiples. Les liaisons de sortie simplifient les écritures multi-cibles avec une configuration déclarative."
     },
     {
-      "id": "az204-329a0d169d7a",
+      "id": "az204-7632d89fdace",
       "examSlug": "az204",
       "domain": "Compute",
       "topic": "Functions",
@@ -841,24 +842,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Utilisez Application Insights avec l’API TrackMetric pour des métriques personnalisées et une télémétrie intégrée"
+          "label": "Écrivez des métriques personnalisées dans Azure Table Storage depuis chaque fonction et interrogez-les via un tableau de bord"
         },
         {
           "key": "B",
-          "label": "Écrire des métriques personnalisées sur Azure Table Storage"
+          "label": "Utilisez Application Insights avec l’API TrackMetric pour des métriques personnalisées et une télémétrie intégrée"
         },
         {
           "key": "C",
           "label": "Utiliser uniquement la sortie de journalisation des fonctions"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Utilisez Application Insights avec l’API TrackMetric pour des métriques personnalisées et une télémétrie intégrée",
       "rationaleHtml": "",
       "extraHtml": "Application Insights propose une télémétrie fonctionnelle intégrée ainsi que TrackMetric/TrackEvent pour des métriques métier personnalisées dans un tableau de bord unifié. Le stockage de table nécessite des requêtes personnalisées. Les journaux manquent d’agrégation et d’alertes. Application Insights unifie les indicateurs techniques et métier avec des analyses puissantes et des alertes."
     },
     {
-      "id": "az204-ae8ada7c6bef",
+      "id": "az204-fefe03e20f98",
       "examSlug": "az204",
       "domain": "Cosmos",
       "topic": "DB Functions",
@@ -880,7 +881,7 @@
         },
         {
           "key": "C",
-          "label": "Grille d’événements avec la source Cosmos DB"
+          "label": "Abonnement Event Grid avec Cosmos DB comme source d’événements et gestionnaire de fonction"
         }
       ],
       "correctOption": "A",
@@ -889,7 +890,7 @@
       "extraHtml": "Le déclencheur de la base de données Cosmos utilise le flux de changements avec un traitement par lots configurable et un checkpoint automatique. Les sondages sont inefficaces et manquent les changements. Event Grid a des limites de débit. Cosmos DB Trigger offre une intégration native des flux de changements avec un traitement batch évolutif pour des scénarios à haut débit."
     },
     {
-      "id": "az204-10d4dafc4fa9",
+      "id": "az204-21ef9c9249b5",
       "examSlug": "az204",
       "domain": "Storage",
       "topic": "CosmosDB",
@@ -902,24 +903,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Créez un index composite sur deviceId et un horodatage avec un ordre approprié"
-        },
-        {
-          "key": "B",
           "label": "Utiliser la politique d’indexation par défaut"
         },
         {
+          "key": "B",
+          "label": "Créez individuellement des index de plage distincts sur les chemins deviceId et timestamp"
+        },
+        {
           "key": "C",
-          "label": "Créez des index séparés sur l’identifiant du dispositif et l’horodatage individuellement"
+          "label": "Créez un index composite sur deviceId et un horodatage avec un ordre approprié"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Créez un index composite sur deviceId et un horodatage avec un ordre approprié",
       "rationaleHtml": "",
       "extraHtml": "Les index composites optimisent les requêtes multi-propriétés (en particulier les requêtes par plage) en indexant les combinaisons, réduisant ainsi les coûts d’U par rapport à plusieurs indices à propriété unique. La politique par défaut indexe tout (ce qui peut être inefficace). Les index séparés n’optimisent pas les requêtes combinées. Les indices composites offrent une optimisation spécifique à la requête pour la plus faible consommation d’UR."
     },
     {
-      "id": "az204-0ddc078fbe62",
+      "id": "az204-13c9bc4480a6",
       "examSlug": "az204",
       "domain": "Storage",
       "topic": "CosmosDB",
@@ -932,24 +933,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Écriture multi-région avec une cohérence éventuelle"
+          "label": "Lectures multi-régions avec cohérence de session et écritures en région primaire"
         },
         {
           "key": "B",
-          "label": "Lectures multi-régions avec cohérence de session et écritures en région primaire"
+          "label": "Écriture multi-région avec une cohérence éventuelle"
         },
         {
           "key": "C",
           "label": "Région unique avec mise en cache agressive des requêtes"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "A",
       "correctLabel": "Lectures multi-régions avec cohérence de session et écritures en région primaire",
       "rationaleHtml": "",
       "extraHtml": "Les lectures multi-régions répliquent les données vers les régions proches des utilisateurs (faible latence de lecture) ; L’écriture en une seule région réduit les coûts (aucun conflit d’écriture). La régularité des séances équilibre performance et fraîcheur. Les écritures multi-régions augmentent les coûts sans bénéficier pour des charges de travail très lourdes en lecture. Les répliques de lecture régionales optimisent la performance globale de lecture tout en contrôlant les coûts d’écriture."
     },
     {
-      "id": "az204-6ce8dc40df9c",
+      "id": "az204-8c1580f652f1",
       "examSlug": "az204",
       "domain": "Storage",
       "topic": "CosmosDB",
@@ -962,24 +963,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Un fort niveau de régularité"
-        },
-        {
-          "key": "B",
           "label": "Constance bornée de la stagnation"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "Régularité des sessions"
+        },
+        {
+          "key": "C",
+          "label": "Un fort niveau de régularité"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Un fort niveau de régularité",
       "rationaleHtml": "",
       "extraHtml": "Une forte cohérence garantit que les lectures retournent la dernière écriture engagée dans toutes les régions, au prix d’une latence plus élevée. L’impasse limitée permet un délai configurable. La cohérence des sessions ne garantit qu’au sein de la session. Une forte cohérence garantit une fraîcheur absolue des données lorsque la logique métier (transactions financières, stock) est requise."
     },
     {
-      "id": "az204-b74ffea318e4",
+      "id": "az204-2a2fc02bb4fc",
       "examSlug": "az204",
       "domain": "Storage",
       "topic": "CosmosDB",
@@ -996,7 +997,7 @@
         },
         {
           "key": "B",
-          "label": "Utiliser la procédure stockée pour les transactions croisées"
+          "label": "Utilisez une procédure stockée qui exécute des transactions inter-partitions à travers les documents utilisateurs"
         },
         {
           "key": "C",
@@ -1039,7 +1040,7 @@
       "extraHtml": "Change Feed Processor offre une capture de modifications fiable et évolutive avec gestion de bail et points de contrôle, idéale pour les scénarios de streaming à haut débit. Fonctions : Cosmos déclenche un système plus simple mais ajoute une surcharge de fonction. Les sondages sont inefficaces et peuvent manquer des changements. Change Feed Processor est conçu spécialement pour la capture continue de données de changement à grande échelle."
     },
     {
-      "id": "az204-37fedafe06e6",
+      "id": "az204-0da972b6e4d8",
       "examSlug": "az204",
       "domain": "Storage",
       "topic": "CosmosDB",
@@ -1052,24 +1053,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Utilisez SQL query avec SELECT pour projeter uniquement les propriétés requises"
+          "label": "Interroger avec SELECT * pour renvoyer le document complet et filtrer dans le code de l’application"
         },
         {
           "key": "B",
-          "label": "Interrogez le document complet et filtrez dans le code de l’application"
+          "label": "Utilisez ReadItem avec la récupération complète des documents"
         },
         {
           "key": "C",
-          "label": "Utilisez ReadItem avec la récupération complète des documents"
+          "label": "Utilisez SQL query avec SELECT pour projeter uniquement les propriétés requises"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Utilisez SQL query avec SELECT pour projeter uniquement les propriétés requises",
       "rationaleHtml": "",
       "extraHtml": "Projeter des propriétés spécifiques avec SELECT réduit le transfert de données et la consommation d’Us (charges basées sur la taille de la réponse). La récupération complète des documents gaspille les RUs et la bande passante. ReadItem est destiné aux lectures ponctuelles (document unique par ID/clé de partition). La projection de requête optimise les coûts de l’UR en ne retournant que les données nécessaires."
     },
     {
-      "id": "az204-78e5813dda25",
+      "id": "az204-574c172464ce",
       "examSlug": "az204",
       "domain": "Storage",
       "topic": "CosmosDB",
@@ -1082,24 +1083,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Activez TTL au niveau conteneur avec DefaultTimeToLive et supplantez par document avec la propriété ttl"
+          "label": "Utilisez le déclencheur du minuteur Azure Function pour supprimer des documents expirés"
         },
         {
           "key": "B",
-          "label": "Utilisez le déclencheur du minuteur Azure Function pour supprimer des documents expirés"
+          "label": "Activez TTL au niveau conteneur avec DefaultTimeToLive et supplantez par document avec la propriété ttl"
         },
         {
           "key": "C",
           "label": "Implémenter la logique d’application pour supprimer les anciens documents"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Activez TTL au niveau conteneur avec DefaultTimeToLive et supplantez par document avec la propriété ttl",
       "rationaleHtml": "",
       "extraHtml": "Cosmos DB TTL expire automatiquement les documents sans coût de RU. Définissez DefaultTimeToLive au niveau conteneur, suppliez avec la propriété ttl par document (réglée à -1 pour absence d’expiration). La suppression basée sur le minuteur consomme les RUs et ajoute de la complexité. TTL est déclaratif, automatique et sans RU pour la gestion du cycle de vie des documents."
     },
     {
-      "id": "az204-eb8fdecc3709",
+      "id": "az204-eacc6975bcda",
       "examSlug": "az204",
       "domain": "Storage",
       "topic": "CosmosDB",
@@ -1112,24 +1113,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Niveau de cohérence des sessions"
+          "label": "Un fort niveau de régularité"
         },
         {
           "key": "B",
-          "label": "Un fort niveau de régularité"
+          "label": "Niveau de cohérence des sessions"
         },
         {
           "key": "C",
           "label": "Cohérence éventuelle avec la logique personnalisée"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Niveau de cohérence des sessions",
       "rationaleHtml": "",
       "extraHtml": "La cohérence de la session garantit la lecture de ses écritures au sein de la session (l’utilisateur voit immédiatement ses mises à jour) avec une latence inférieure à une forte cohérence. Strong ajoute une latence inutile pour les lectures inter-utilisateurs. À terme, il manque de garanties en session à terme. La cohérence des sessions équilibre expérience utilisateur (cohérence au sein de la session) et performance."
     },
     {
-      "id": "az204-87acd933a7f4",
+      "id": "az204-2406d76c1c97",
       "examSlug": "az204",
       "domain": "Storage",
       "topic": "CosmosDB",
@@ -1146,7 +1147,7 @@
         },
         {
           "key": "B",
-          "label": "Utilisez l’ID d’ordre directement comme clé de partition"
+          "label": "Utilisez directement l’ID de commande séquentiel comme clé de partition pour chaque document de commande"
         },
         {
           "key": "C",
@@ -1216,10 +1217,10 @@
       "correctOption": "A",
       "correctLabel": "Utilisez BlockBlob avec des blocs en étapes et la liste de blocs de validation",
       "rationaleHtml": "",
-      "extraHtml": "Les blobs de blocs supportent le téléchargement de fichiers en blocs (jusqu’à 50 000 blocs de 4000 Mo chacun), permettant des téléchargements parallèles et reprenables. PutBlob a des limites de taille et aucune capacité de reprise. Les taches de page sont destinées à la lecture/écriture aléatoire (VHD). Le staging en bloc par blocs offre un envoi résilient pour les gros fichiers avec une fiabilité réseau."
+      "extraHtml": "Les blobs de blocs prennent en charge le téléversement de fichiers en blocs (jusqu’à 50 000 blocs de 4 000 MiB chacun), permettant ainsi des téléversements parallèles et reprenables. PutBlob a des limites de taille et aucune capacité de reprise. Les blobs de page sont destinés à la lecture/écriture aléatoire (VHD). Le staging de blobs de blocs offre un téléversement résilient pour les fichiers volumineux avec fiabilité réseau."
     },
     {
-      "id": "az204-1a9fbe143251",
+      "id": "az204-05dd0e6c07d8",
       "examSlug": "az204",
       "domain": "Storage",
       "topic": "BlobStorage",
@@ -1232,24 +1233,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Activez Azure CDN avec un point de terminaison de stockage blob comme origine"
-        },
-        {
-          "key": "B",
           "label": "Répliquer manuellement des blobs vers plusieurs comptes de stockage"
         },
         {
+          "key": "B",
+          "label": "Basculez le compte de stockage d’images vers un stockage géo-redondant en accès en lecture (RA-GRS)"
+        },
+        {
           "key": "C",
-          "label": "Utiliser le stockage géo-redondant en accès en lecture (RA-GRS)"
+          "label": "Activez Azure CDN avec un point de terminaison de stockage blob comme origine"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Activez Azure CDN avec un point de terminaison de stockage blob comme origine",
       "rationaleHtml": "",
       "extraHtml": "Azure CDN met en cache le contenu blob aux emplacements en périphérie à l’échelle mondiale, réduisant la latence pour les utilisateurs éloignés. La réplication manuelle ajoute une surcharge de gestion. RA-GRS fournit la reprise après sinistre et non la performance. CDN offre une distribution de contenu à faible latence via un cache en bordure pour les utilisateurs distribués globalement."
     },
     {
-      "id": "az204-f5fbb657d43f",
+      "id": "az204-e80f4c6a36c7",
       "examSlug": "az204",
       "domain": "Storage",
       "topic": "BlobStorage",
@@ -1262,24 +1263,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Configurez la politique de gestion du cycle de vie avec des règles de suppression de version et de transition par paliers"
+          "label": "Utilisez Azure Function avec un déclencheur de minuterie pour gérer les blobs"
         },
         {
           "key": "B",
-          "label": "Utilisez Azure Function avec un déclencheur de minuterie pour gérer les blobs"
+          "label": "Configurez la politique de gestion du cycle de vie avec des règles de suppression de version et de transition par paliers"
         },
         {
           "key": "C",
           "label": "Archiver manuellement les blobs périodiquement"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Configurez la politique de gestion du cycle de vie avec des règles de suppression de version et de transition par paliers",
       "rationaleHtml": "",
       "extraHtml": "Les politiques de gestion du cycle de vie automatisent le tiering et la suppression des blobs en fonction de l’âge ou des schémas d’accès sans code. La gestion basée sur les fonctions consomme du calcul et nécessite de la maintenance. Les processus manuels sont sujets aux erreurs. Les politiques du cycle de vie fournissent une automatisation déclarative et rentable du cycle de vie des blocs."
     },
     {
-      "id": "az204-b692938daeb6",
+      "id": "az204-181388886890",
       "examSlug": "az204",
       "domain": "Storage",
       "topic": "BlobStorage",
@@ -1292,24 +1293,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Utilisez ETag avec l’en-tête If-Match dans la requête de téléversement"
+          "label": "Acquérir un bail de blob pour un accès exclusif avant chaque téléversement"
         },
         {
           "key": "B",
-          "label": "Utilisez les baux blob pour un accès exclusif"
+          "label": "Implémenter la base de données verrouillée personnalisée"
         },
         {
           "key": "C",
-          "label": "Implémenter la base de données verrouillée personnalisée"
+          "label": "Utilisez ETag avec l’en-tête If-Match dans la requête de téléversement"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Utilisez ETag avec l’en-tête If-Match dans la requête de téléversement",
       "rationaleHtml": "",
       "extraHtml": "Les ETags fournissent des jetons de version ; L’en-tête If-Match garantit que les opérations ne réussissent que si ETag correspond (sans modification concurrente). Les baux offrent un verrouillage pessimiste (pas optimiste). Le verrouillage de la base de données ajoute une dépendance externe. Les requêtes conditionnelles basées sur ETag implémentent nativement la concurrence optimiste dans le stockage en blob."
     },
     {
-      "id": "az204-9c301c121bf4",
+      "id": "az204-f5e48b0db645",
       "examSlug": "az204",
       "domain": "Storage",
       "topic": "BlobStorage",
@@ -1326,7 +1327,7 @@
         },
         {
           "key": "B",
-          "label": "Modifier temporairement le niveau d’accès des blobs au public"
+          "label": "Modifiez temporairement le niveau d’accès au conteneur en accès public au blob, puis rétablissez-le plus tard"
         },
         {
           "key": "C",
@@ -1339,7 +1340,7 @@
       "extraHtml": "Les jetons SAS accordent un accès granulaire et limité dans le temps à des blobs spécifiques sans exposer les clés de compte. L’accès public supprime la sécurité. Partager les clés de compte est dangereux. SAS fournit un accès délégué détaillé, à durée limitée, avec révocabilité via des politiques d’accès stockées."
     },
     {
-      "id": "az204-de5bc1ec0ed4",
+      "id": "az204-89773825461f",
       "examSlug": "az204",
       "domain": "Storage",
       "topic": "BlobStorage",
@@ -1352,24 +1353,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Utilisez RA-GRS (stockage géo-redondant en lecture) avec un point d’extrémité secondaire"
-        },
-        {
-          "key": "B",
           "label": "Utilisez LRS (stockage localement redundant) avec réplication au niveau applicatif"
         },
         {
+          "key": "B",
+          "label": "Utilisez ZRS (stockage redondant par zone) réparti sur trois zones de disponibilité de la région"
+        },
+        {
           "key": "C",
-          "label": "Utiliser ZRS (stockage redondant de zone)"
+          "label": "Utilisez RA-GRS (stockage géo-redondant en lecture) avec un point d’extrémité secondaire"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Utilisez RA-GRS (stockage géo-redondant en lecture) avec un point d’extrémité secondaire",
       "rationaleHtml": "",
       "extraHtml": "RA-GRS réplique les données vers une région appariée avec accès en lecture au point de terminaison secondaire lors de la coupure primaire. LRS est uniquement à une seule région. ZRS se trouve dans une seule région. RA-GRS offre une redondance géographique avec accès en lecture à la réplique secondaire pour les scénarios de reprise après sinistre."
     },
     {
-      "id": "az204-bf47aba383e7",
+      "id": "az204-c419a84d11ef",
       "examSlug": "az204",
       "domain": "Storage",
       "topic": "BlobStorage",
@@ -1382,18 +1383,18 @@
       "options": [
         {
           "key": "A",
-          "label": "Utilisez des balises d’index blob avec la requête FindBlobsByTags"
+          "label": "Stockez les métadonnées dans les propriétés des blobs et énumérez les blobs"
         },
         {
           "key": "B",
-          "label": "Stockez les métadonnées dans les propriétés des blobs et énumérez les blobs"
+          "label": "Utilisez des balises d’index blob avec la requête FindBlobsByTags"
         },
         {
           "key": "C",
           "label": "Maintenir un index de base de données séparé des blobs"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Utilisez des balises d’index blob avec la requête FindBlobsByTags",
       "rationaleHtml": "",
       "extraHtml": "Les balises d’index blob permettent des requêtes efficaces basées sur des tags à travers les comptes de stockage sans énumération. Les métadonnées de blob nécessitent de lister tous les blobs. La base de données externe ajoute une surcharge de cohérence. Les balises d’index blob fournissent des métadonnées interrogables directement dans Blob Storage pour un filtrage et une recherche efficaces."
@@ -1429,7 +1430,7 @@
       "extraHtml": "Les politiques de rétention basée sur le temps appliquent la sémantique WORM (écrire une fois, lire plusieurs), empêchant la modification ou la suppression pendant une période spécifiée. La suppression progressive permet la suppression éventuelle. L’IAM n’impose pas l’immuabilité. Le stockage immuable avec des politiques de conservation offre une protection des données conforme à la réglementation contre toute modification, y compris les actions des administrateurs."
     },
     {
-      "id": "az204-b09eb842a9a9",
+      "id": "az204-9a46bb806a24",
       "examSlug": "az204",
       "domain": "Security",
       "topic": "Authentication",
@@ -1442,24 +1443,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Configurez Azure AD B2C avec la fédération des fournisseurs d’identité sociale"
+          "label": "Implémenter manuellement le flux OAuth dans le code de l’application"
         },
         {
           "key": "B",
-          "label": "Implémenter manuellement le flux OAuth dans le code de l’application"
+          "label": "Configurez Azure AD B2C avec la fédération des fournisseurs d’identité sociale"
         },
         {
           "key": "C",
           "label": "Utilisez Azure AD avec des comptes invités"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Configurez Azure AD B2C avec la fédération des fournisseurs d’identité sociale",
       "rationaleHtml": "",
       "extraHtml": "Azure AD B2C offre une intégration intégrée aux fournisseurs d’identité sociale (Google, Facebook, etc.) avec la gestion et les flux utilisateurs. L’OAuth manuel ajoute de la complexité et des risques de sécurité. Les comptes invités Azure AD sont destinés aux scénarios B2B, pas à la connexion sociale des consommateurs. Le B2C est conçu spécialement pour l’identité du consommateur avec une fédération sociale."
     },
     {
-      "id": "az204-bbcff9e122c0",
+      "id": "az204-8adac8d6118b",
       "examSlug": "az204",
       "domain": "Security",
       "topic": "ManagedIdentity",
@@ -1472,24 +1473,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Configurez l’identité gérée pour Function App et accordez un rôle RBAC sur le compte de stockage"
-        },
-        {
-          "key": "B",
           "label": "Stockez la chaîne de connexion dans Key Vault et récupérez à l’exécution"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "Utiliser la clé de compte de stockage dans les paramètres de l’application"
+        },
+        {
+          "key": "C",
+          "label": "Configurez l’identité gérée pour Function App et accordez un rôle RBAC sur le compte de stockage"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Configurez l’identité gérée pour Function App et accordez un rôle RBAC sur le compte de stockage",
       "rationaleHtml": "",
       "extraHtml": "L’identité gérée élimine complètement les identifiants ; Azure AD fournit automatiquement des jetons. Key Vault contient toujours des secrets. Les clés de compte nécessitent une rotation manuelle. Identité gérée + RBAC offre une authentification sans identifiants avec rotation automatique des jetons et gestion du cycle de vie."
     },
     {
-      "id": "az204-c90a3839aec6",
+      "id": "az204-51e1b893f0f3",
       "examSlug": "az204",
       "domain": "Security",
       "topic": "Authentication",
@@ -1502,24 +1503,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Utilisez le middleware d’authentification JWT Bearer validant l’émetteur, l’audience et les revendications"
+          "label": "Analysez manuellement le JWT avec un décodeur Base64 et vérifiez sa signature par rapport à une clé stockée"
         },
         {
           "key": "B",
-          "label": "Analysez manuellement JWT et vérifiez la signature"
+          "label": "Utilisez le middleware d’authentification JWT Bearer validant l’émetteur, l’audience et les revendications"
         },
         {
           "key": "C",
           "label": "Accepter les jetons sans validation"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Utilisez le middleware d’authentification JWT Bearer validant l’émetteur, l’audience et les revendications",
       "rationaleHtml": "",
       "extraHtml": "Le middleware JWT Bearer valide de manière déclarative la signature, l’expiration, l’émetteur, l’audience et les revendications. La validation manuelle est sujette aux erreurs (complexité cryptographique). Aucune validation n’est sûre de l’insécurité. La validation JWT basée sur middleware offre une vérification robuste et standardisée des jetons avec une autorisation basée sur les revendications."
     },
     {
-      "id": "az204-5dc725e597da",
+      "id": "az204-7179119a50dd",
       "examSlug": "az204",
       "domain": "Security",
       "topic": "ManagedIdentity",
@@ -1532,24 +1533,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Utilisez DefaultAzureCredential qui enchaîne l’identité gérée, la CLI Azure et les identifiants Visual Studio"
+          "label": "Utilisez ManagedIdentityCredential dans Azure et AzureCliCredential localement, sélectionnés par un code spécifique à l’environnement"
         },
         {
           "key": "B",
-          "label": "Utilisez des types d’identifiants séparés avec un code spécifique à l’environnement"
+          "label": "Utilisez DefaultAzureCredential qui enchaîne l’identité gérée, la CLI Azure et les identifiants Visual Studio"
         },
         {
           "key": "C",
           "label": "Stockez les identifiants dans les variables d’environnement"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Utilisez DefaultAzureCredential qui enchaîne l’identité gérée, la CLI Azure et les identifiants Visual Studio",
       "rationaleHtml": "",
       "extraHtml": "DefaultAzureCredential essaie plusieurs sources d’identifiants dans l’ordre (identité gérée dans Azure, identifiants développeur localement) sans modifications de code. Le code spécifique à l’environnement augmente la complexité. Les variables d’environnement exposent les références. DefaultAzureCredential fournit une authentification adaptative à l’environnement avec une API unifiée."
     },
     {
-      "id": "az204-e515842863a4",
+      "id": "az204-621a1f74bf83",
       "examSlug": "az204",
       "domain": "Security",
       "topic": "Authentication",
@@ -1562,24 +1563,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Implémentez l’enregistrement multi-locataire Azure AD avec routage de revendication d’ID locataire"
+          "label": "Utilisez une inscription d’application Azure AD monolocataire et invitez les utilisateurs de chaque client en tant qu’invités"
         },
         {
           "key": "B",
-          "label": "Utilisez Azure AD monolocataire avec des utilisateurs invités"
+          "label": "Implémentez l’enregistrement multi-locataire Azure AD avec routage de revendication d’ID locataire"
         },
         {
           "key": "C",
           "label": "Implémenter une authentification personnalisée par client"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Implémentez l’enregistrement multi-locataire Azure AD avec routage de revendication d’ID locataire",
       "rationaleHtml": "",
       "extraHtml": "L’enregistrement multi-locataire de l’application Azure AD permet aux utilisateurs de n’importe quel locataire Azure AD de se connecter ; utiliser la revendication d’identifiant locataire pour acheminer vers des ressources spécifiques au client. Les utilisateurs invités ne sont pas adaptés pour le SaaS. L’authentification personnalisée manque d’avantages d’intégration Azure AD. L’enregistrement multi-locataire permet l’authentification SaaS avec isolation des locataires."
     },
     {
-      "id": "az204-47232676c159",
+      "id": "az204-7050c3eac066",
       "examSlug": "az204",
       "domain": "Security",
       "topic": "KeyVault",
@@ -1592,24 +1593,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Utilisez le SDK Key Vault avec cache en mémoire et TTL d’une heure"
-        },
-        {
-          "key": "B",
           "label": "Stockage secret dans la variable lors de la première extraction sans expiration"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "Requête du Key Vault sur chaque connexion de base de données"
+        },
+        {
+          "key": "C",
+          "label": "Utilisez le SDK Key Vault avec cache en mémoire et TTL d’une heure"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Utilisez le SDK Key Vault avec cache en mémoire et TTL d’une heure",
       "rationaleHtml": "",
       "extraHtml": "La mise en cache des secrets équilibre sécurité et performance ; TTL garantit une rotation éventuelle des mots de passe. La mise en cache permanente ignore la rotation. Les requêtes par connexion augmentent les coûts et la latence. La mise en cache à limitation temporelle optimise les coûts du Key Vault tout en supportant les opérations de rotation secrète."
     },
     {
-      "id": "az204-e8a7fc494884",
+      "id": "az204-abf0d4655848",
       "examSlug": "az204",
       "domain": "Security",
       "topic": "KeyVault",
@@ -1622,24 +1623,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Stockez les certificats dans Key Vault avec une politique de rotation automatique configurée avec l’émetteur de certificats"
-        },
-        {
-          "key": "B",
           "label": "Stockez les fichiers de certificat dans le stockage Blob avec rotation manuelle"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "Intégrer les certificats dans le code applicatif"
+        },
+        {
+          "key": "C",
+          "label": "Stockez les certificats dans Key Vault avec une politique de rotation automatique configurée avec l’émetteur de certificats"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Stockez les certificats dans Key Vault avec une politique de rotation automatique configurée avec l’émetteur de certificats",
       "rationaleHtml": "",
       "extraHtml": "Key Vault stocke les certificats sous forme de secrets gérés avec renouvellement automatique via des émetteurs intégrés (par exemple, DigiCert, Let’s Encrypt). Le stockage en blob manque de fonctionnalités de rotation. Les certificats embarqués nécessitent un redéploiement. Key Vault offre une gestion centralisée du cycle de vie des certificats avec renouvellement automatique."
     },
     {
-      "id": "az204-e91b98436146",
+      "id": "az204-a1bac1d35fae",
       "examSlug": "az204",
       "domain": "Security",
       "topic": "KeyVault",
@@ -1660,7 +1661,7 @@
         },
         {
           "key": "C",
-          "label": "Rôle de contributeur dans le coffre-fort de clés à partager"
+          "label": "Attribuer le rôle Key Vault Contributor au principal de service et activer les journaux de diagnostic"
         }
       ],
       "correctOption": "A",
@@ -1669,7 +1670,7 @@
       "extraHtml": "RBAC fournit des permissions granulaires (Secret User accorde un accès secret en lecture seule). Les journaux de diagnostic auditent toutes les opérations. Les politiques d’accès sont héritées (le RBAC est recommandé). Le contributeur accorde des autorisations excessives. RBAC + journalisation d’audit met en place le moindre privilège avec surveillance de la sécurité."
     },
     {
-      "id": "az204-57b432aca505",
+      "id": "az204-b508ae0b84a2",
       "examSlug": "az204",
       "domain": "Security",
       "topic": "AppConfiguration",
@@ -1682,24 +1683,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Utilisez Azure App Configuration avec des étiquettes pour les valeurs spécifiques à l’environnement"
-        },
-        {
-          "key": "B",
           "label": "Utilisez des coffres de clés séparés par environnement"
         },
         {
+          "key": "B",
+          "label": "Utilisez Azure App Configuration avec des étiquettes pour les valeurs spécifiques à l’environnement"
+        },
+        {
           "key": "C",
-          "label": "Chaînes de connexion en code dur par environnement dans l’application"
+          "label": "Codez en dur les chaînes de connexion par environnement dans le code applicatif avec des indicateurs de compilation"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Utilisez Azure App Configuration avec des étiquettes pour les valeurs spécifiques à l’environnement",
       "rationaleHtml": "",
       "extraHtml": "Les labels de configuration d’application permettent des valeurs spécifiques à l’environnement pour la même clé (par exemple, étiquettes « Production », « Développement »). Les coffres à clés multiples ajoutent une surcharge de gestion. Le codage en dur viole les meilleures pratiques de gestion de configuration. La configuration d’applications avec étiquettes offre une gestion centralisée et spécifique à l’environnement."
     },
     {
-      "id": "az204-f9962d3b9ab3",
+      "id": "az204-d6ac21815fa5",
       "examSlug": "az204",
       "domain": "Monitoring",
       "topic": "Troubleshooting",
@@ -1712,24 +1713,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Utilisez Application Insights avec Performance Blade et le filtrage de recherche transactionnelle par durée"
+          "label": "Vérifiez le graphique du temps de réponse moyen du serveur dans les métriques Azure Monitor et divisez-le par instance"
         },
         {
           "key": "B",
-          "label": "Vérifiez le temps de réponse moyen dans les métriques Azure Monitor"
+          "label": "Utilisez Application Insights avec Performance Blade et le filtrage de recherche transactionnelle par durée"
         },
         {
           "key": "C",
           "label": "Vérifier les journaux d’application pour détecter des erreurs"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Utilisez Application Insights avec Performance Blade et le filtrage de recherche transactionnelle par durée",
       "rationaleHtml": "",
       "extraHtml": "Application Insights suit chaque télémétrie de requête ; La palette performance affiche les distributions en pourcentage et la recherche de transactions permet de filtrer les valeurs aberrantes. Les métriques moyennes masquent les valeurs aberrantes. Les journaux ne fournissent pas d’analyse de la répartition des performances. Application Insights fournit des diagnostics détaillés de performance avec identification des valeurs aberrantes."
     },
     {
-      "id": "az204-29a59052b25a",
+      "id": "az204-f4836adf79dd",
       "examSlug": "az204",
       "domain": "Monitoring",
       "topic": "Troubleshooting",
@@ -1742,18 +1743,18 @@
       "options": [
         {
           "key": "A",
-          "label": "Utilisez Application Insights distributed tracing et application map"
+          "label": "Corrélation manuelle des horodatages entre des journaux séparés"
         },
         {
           "key": "B",
-          "label": "Corrélation manuelle des horodatages entre des journaux séparés"
+          "label": "Utilisez Application Insights distributed tracing et application map"
         },
         {
           "key": "C",
           "label": "Augmentation de la verbosité de la journalisation dans l’application"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Utilisez Application Insights distributed tracing et application map",
       "rationaleHtml": "",
       "extraHtml": "Application Insights suit automatiquement les opérations entre composants avec des identifiants de corrélation, visualisant les dépendances dans Application Map. La corrélation manuelle prend du temps. La journalisation verbale ajoute du bruit. Le traçage distribué fournit un suivi automatique des requêtes de bout en bout entre les composants du système distribué."
@@ -1819,7 +1820,7 @@
       "extraHtml": "Application Insights s’intègre à Azure Functions pour capturer automatiquement les exceptions, y compris les traces de pile, les propriétés personnalisées et les dépendances. Try-catch ajoute le code standard. Les journaux de diagnostic manquent de suivi structuré des exceptions. Application Insights fournit un suivi automatique des exceptions avec un contexte riche."
     },
     {
-      "id": "az204-693abdd027cd",
+      "id": "az204-d31425c5394f",
       "examSlug": "az204",
       "domain": "Monitoring",
       "topic": "CustomTelemetry",
@@ -1832,24 +1833,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Utilisez l’API TrackEvent dans Application Insights avec un dictionnaire de propriétés personnalisé"
+          "label": "Écrire des événements sur Azure Table Storage"
         },
         {
           "key": "B",
-          "label": "Écrire des événements sur Azure Table Storage"
+          "label": "Utilisez l’API TrackEvent dans Application Insights avec un dictionnaire de propriétés personnalisé"
         },
         {
           "key": "C",
           "label": "Ajouter des dimensions personnalisées uniquement à la télémétrie existante"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Utilisez l’API TrackEvent dans Application Insights avec un dictionnaire de propriétés personnalisé",
       "rationaleHtml": "",
       "extraHtml": "TrackEvent envoie des événements personnalisés avec des propriétés à Application Insights pour l’analyse, les requêtes et la visualisation. Le stockage de tables nécessite un pipeline d’analyse personnalisé. L’attachement à une télémétrie existante perd la sémantique des événements. TrackEvent propose une télémétrie personnalisée structurée avec une intégration à l’analyse d’applications Insights."
     },
     {
-      "id": "az204-597c0349c007",
+      "id": "az204-8385b1e93079",
       "examSlug": "az204",
       "domain": "Monitoring",
       "topic": "Profiling",
@@ -1862,18 +1863,18 @@
       "options": [
         {
           "key": "A",
-          "label": "Activez le profileur Application Insights pour l’analyse de la performance en production"
+          "label": "Ajouter un code de synchronisation manuel tout au long de l’application"
         },
         {
           "key": "B",
-          "label": "Ajouter un code de synchronisation manuel tout au long de l’application"
+          "label": "Activez le profileur Application Insights pour l’analyse de la performance en production"
         },
         {
           "key": "C",
           "label": "Utiliser le débogueur Visual Studio en production"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Activez le profileur Application Insights pour l’analyse de la performance en production",
       "rationaleHtml": "",
       "extraHtml": "Application Insights Profiler capture des traces de performance en production montrant le timing au niveau de la méthode sans modification de code. Le timing manuel ajoute des surcharges et du désordre. Le débogage en production est dangereux et pas évolutif. Profiler propose un profilage de production à faible coût avec une analyse détaillée de la pile d’appels."
@@ -1939,7 +1940,7 @@
       "extraHtml": "Les tests de disponibilité Application Insights (ping URL, multi-étapes) s’exécutent depuis des emplacements Azure distribués avec alertes automatiques. Le sondage basé sur des fonctions est à une seule région et nécessite une logique personnalisée. Service Health surveille la plateforme Azure, pas les applications personnalisées. Les tests de disponibilité fournissent une surveillance synthétique mondiale avec alertes."
     },
     {
-      "id": "az204-58f1c2daefe7",
+      "id": "az204-f6eb24957082",
       "examSlug": "az204",
       "domain": "Integration",
       "topic": "APIM",
@@ -1956,7 +1957,7 @@
         },
         {
           "key": "B",
-          "label": "Implémenter la limitation de taux dans le code applicatif"
+          "label": "Implémentez la limitation de débit dans le code applicatif avec le middleware de limitation de débit d’ASP.NET Core"
         },
         {
           "key": "C",
@@ -1969,7 +1970,7 @@
       "extraHtml": "API Management fournit des clés d’abonnement, des politiques de limitation de débit, des quotas et un portail client pour la gestion des clés. La limitation de débit basée sur le code manque de gestion centralisée. Front Door WAF manque de fonctionnalités spécifiques à l’API. La gestion des API offre des fonctionnalités complètes de passerelle API avec des politiques déclaratives."
     },
     {
-      "id": "az204-b62ef1c75c47",
+      "id": "az204-3eac042e86a2",
       "examSlug": "az204",
       "domain": "Integration",
       "topic": "APIM",
@@ -1982,24 +1983,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Utilisez la politique de validation du contenu de gestion API avec un schéma JSON"
+          "label": "Implémentez la validation de schéma JSON dans chaque service backend après le transfert des requêtes"
         },
         {
           "key": "B",
-          "label": "Implémenter la logique de validation dans chaque service backend"
+          "label": "Utilisez le proxy Azure Function avec validation personnalisée"
         },
         {
           "key": "C",
-          "label": "Utilisez le proxy Azure Function avec validation personnalisée"
+          "label": "Utilisez la politique de validation du contenu de gestion API avec un schéma JSON"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Utilisez la politique de validation du contenu de gestion API avec un schéma JSON",
       "rationaleHtml": "",
       "extraHtml": "La politique de validation du contenu de gestion API applique la validation du schéma JSON à la passerelle, rejetant les requêtes invalides avant le backend. La validation backend n’empêche pas les appels inutiles. Les proxies de fonction ajoutent de la latence et de la complexité. La validation au niveau de la passerelle protège les backends et applique les contrats API de manière centralisée."
     },
     {
-      "id": "az204-55fee0128568",
+      "id": "az204-5a1466e1af4a",
       "examSlug": "az204",
       "domain": "Integration",
       "topic": "APIM",
@@ -2012,24 +2013,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Utilisez la gestion API avec la politique xml-à-json dans la section sortante"
-        },
-        {
-          "key": "B",
           "label": "Implémenter la transformation dans les applications clients"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "Créer un middleware de service de transformation"
+        },
+        {
+          "key": "C",
+          "label": "Utilisez la gestion API avec la politique xml-à-json dans la section sortante"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Utilisez la gestion API avec la politique xml-à-json dans la section sortante",
       "rationaleHtml": "",
       "extraHtml": "Les politiques de transformation de gestion API (xml-vers-json, json-vers-xml) permettent la transformation déclarative des formats au gateway. La transformation côté client augmente la complexité client. Le service middleware ajoute de la latence. La transformation de passerelle permet la médiation de protocole sans modifications de backend ou de clients."
     },
     {
-      "id": "az204-31b6eb7156d2",
+      "id": "az204-0cb031cf931a",
       "examSlug": "az204",
       "domain": "Integration",
       "topic": "APIM",
@@ -2042,24 +2043,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Utilisez la gestion d’API avec une politique de filtre IP sur des opérations ou API spécifiques"
-        },
-        {
-          "key": "B",
           "label": "Implémenter le filtrage IP dans le service backend"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "Utilisez les groupes de sécurité réseau sur le sous-réseau de gestion d’API"
+        },
+        {
+          "key": "C",
+          "label": "Utilisez la gestion d’API avec une politique de filtre IP sur des opérations ou API spécifiques"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Utilisez la gestion d’API avec une politique de filtre IP sur des opérations ou API spécifiques",
       "rationaleHtml": "",
       "extraHtml": "La politique de filtrage IP de gestion d’API limite l’accès au niveau opérationnel en fonction de l’IP client. Le filtrage backend perd un contrôle centralisé. Les NSG s’appliquent à l’ensemble de l’instance APIM, pas à des opérations spécifiques. Le filtrage IP au niveau opérationnel permet un contrôle d’accès granulaire par terminaison API."
     },
     {
-      "id": "az204-217e95ca6a69",
+      "id": "az204-3a0294d9ab08",
       "examSlug": "az204",
       "domain": "Integration",
       "topic": "APIM",
@@ -2080,7 +2081,7 @@
         },
         {
           "key": "C",
-          "label": "Déploie plusieurs instances de gestion d’API"
+          "label": "Déployer plusieurs instances API Management, une par service backend, derrière un nom DNS partagé"
         }
       ],
       "correctOption": "A",
@@ -2089,7 +2090,7 @@
       "extraHtml": "Les opérations de gestion d’API peuvent avoir des politiques backend uniques, permettant un routage basé sur des chemins (par exemple, /api/v1/* → backend1, /api/v2/* → backend2). Le code applicatif associe le routage à la logique métier. Plusieurs instances APIM augmentent les coûts. La configuration backend au niveau opérationnel offre un routage flexible des requêtes."
     },
     {
-      "id": "az204-4b8426988e72",
+      "id": "az204-7c9d97ea2ecd",
       "examSlug": "az204",
       "domain": "Integration",
       "topic": "EventGrid",
@@ -2102,24 +2103,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Utilisez Azure Event Grid avec abonnement à l’événement de stockage blob et gestionnaire de fonction webhook/Azure Function"
+          "label": "Utilisez un déclencheur de blob Azure Functions dans chaque compte de stockage, qui détecte de nouveaux blobs en analysant les conteneurs"
         },
         {
           "key": "B",
-          "label": "Utilisez des comptes de stockage par polling blob"
+          "label": "Utilisez Azure Event Grid avec abonnement à l’événement de stockage blob et gestionnaire de fonction webhook/Azure Function"
         },
         {
           "key": "C",
           "label": "Implémenter la liste des blobs basée sur un minuteur"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Utilisez Azure Event Grid avec abonnement à l’événement de stockage blob et gestionnaire de fonction webhook/Azure Function",
       "rationaleHtml": "",
       "extraHtml": "Event Grid diffuse des événements blob (création, suppression) en quelques secondes via une notification push. Le déclencheur de blob a un délai de sondage. La liste basée sur minuterie est inefficace et manque des changements rapides. Event Grid offre une architecture réactive pilotée par événements avec une latence inférieure à la seconde pour les événements de stockage."
     },
     {
-      "id": "az204-6103fe5f3d7d",
+      "id": "az204-20464b7078ee",
       "examSlug": "az204",
       "domain": "Integration",
       "topic": "EventHubs",
@@ -2132,24 +2133,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Utilisez Azure Event Hubs avec clé de partition sur l’ID de l’appareil et Stream Analytics ou Fonctions"
-        },
-        {
-          "key": "B",
           "label": "Utilisez les files d’attente Azure Service Bus"
         },
         {
+          "key": "B",
+          "label": "Utilisez Azure Event Hubs avec clé de partition sur l’ID de l’appareil et Stream Analytics ou Fonctions"
+        },
+        {
           "key": "C",
-          "label": "Utilisez Azure Event Grid avec plusieurs abonnements"
+          "label": "Utilisez des rubriques personnalisées Azure Event Grid avec plusieurs abonnements et gestionnaires de fonctions par appareil"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Utilisez Azure Event Hubs avec clé de partition sur l’ID de l’appareil et Stream Analytics ou Fonctions",
       "rationaleHtml": "",
       "extraHtml": "Event Hubs est conçu spécialement pour l’ingestion d’événements à haut débit avec partitionnement pour l’ordre par clé (appareil). Service Bus est destiné à la messagerie, pas à la télémétrie à grande échelle. Event Grid manque de capacité de débit pour 100K+ événements par seconde. Event Hubs offre une ingestion massive d’événements avec commande et rétention."
     },
     {
-      "id": "az204-4cdc6ea66743",
+      "id": "az204-9d367840d849",
       "examSlug": "az204",
       "domain": "Integration",
       "topic": "EventHubs",
@@ -2162,24 +2163,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Utilisez la fonction de capture des hubs d’événements avec une fenêtrage basée sur le temps vers le stockage de blobs"
+          "label": "Utilisez une fonction Azure avec déclencheur Event Hub et un traitement par lots manuel dans des fichiers blob"
         },
         {
           "key": "B",
-          "label": "Utilisez Azure Function avec déclencheur Event Hub et batching manuel"
+          "label": "Utilisez la fonction de capture des hubs d’événements avec une fenêtrage basée sur le temps vers le stockage de blobs"
         },
         {
           "key": "C",
           "label": "Utilisez l’application Logic avec des sondages programmés"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Utilisez la fonction de capture des hubs d’événements avec une fenêtrage basée sur le temps vers le stockage de blobs",
       "rationaleHtml": "",
       "extraHtml": "La capture des hubs d’événements regroupe automatiquement et stocke les événements sur Blob Storage ou Data Lake en fonction des fenêtres temporelles/taille sans code. La capture basée sur les fonctions nécessite une logique de batching manuelle. Logic Apps sondent (pas en temps réel). Capture fournit l’archivage d’événements zéro code avec une configuration de fenêtrement."
     },
     {
-      "id": "az204-f236ea8b3ae8",
+      "id": "az204-93c380cf96b8",
       "examSlug": "az204",
       "domain": "Integration",
       "topic": "ServiceBus",
@@ -2192,18 +2193,18 @@
       "options": [
         {
           "key": "A",
-          "label": "Utilisez les files d’attente Azure Service Bus avec MaxDeliveryCount et la file d’attente à lettres mortes"
+          "label": "Utilisez Azure Event Grid avec la politique de réessayage"
         },
         {
           "key": "B",
-          "label": "Utilisez Azure Event Grid avec la politique de réessayage"
+          "label": "Utilisez les files d’attente Azure Service Bus avec MaxDeliveryCount et la file d’attente à lettres mortes"
         },
         {
           "key": "C",
           "label": "Utilisez les files d’attente Azure Storage avec un code de réessai manuel"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Utilisez les files d’attente Azure Service Bus avec MaxDeliveryCount et la file d’attente à lettres mortes",
       "rationaleHtml": "",
       "extraHtml": "Service Bus fournit la messagerie d’entreprise avec des politiques de réessayage intégrées, MaxDeliveryCount et une file d’attente automatique pour les messages poison. Event Grid a une durée limitée de réessayage (24 heures). Les files de stockage manquent de fonctionnalités de lettre morte. Service Bus fournit des messages fiables avec une gestion complète des pannes."
@@ -2239,7 +2240,7 @@
       "extraHtml": "Les sujets du Service Bus avec abonnements permettent un patron pub/sub où chaque abonnement reçoit une copie de message. Les files d’attente distribuent les messages (les consommateurs concurrents ne sont pas diffusés). Event Hubs est dédié à la télémétrie, pas à la messagerie d’entreprise. Les sujets offrent un répandissement des messages pour un traitement simultané indépendant."
     },
     {
-      "id": "az204-014cbb8fa73e",
+      "id": "az204-aa859be1ba37",
       "examSlug": "az204",
       "domain": "Integration",
       "topic": "ServiceBus",
@@ -2252,24 +2253,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Utilisez Azure Service Bus avec report de message et récupération basée sur les numéros de séquence"
-        },
-        {
-          "key": "B",
           "label": "Utilisez Azure Storage Queue avec délai de visibilité"
         },
         {
+          "key": "B",
+          "label": "Utilisez Azure Event Grid avec remise planifiée et une stratégie de nouvelle tentative sur l’abonnement d’événement"
+        },
+        {
           "key": "C",
-          "label": "Utilisez Azure Event Grid avec livraison programmée"
+          "label": "Utilisez Azure Service Bus avec report de message et récupération basée sur les numéros de séquence"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Utilisez Azure Service Bus avec report de message et récupération basée sur les numéros de séquence",
       "rationaleHtml": "",
       "extraHtml": "Service Bus prend en charge le report de message (stationnement du message avec numéro de séquence, récupération ultérieure) pour des flux de travail sophistiqués. Le délai d’expiration de la visibilité de la file d’attente de stockage est un délai fixe, pas conditionnel. Event Grid manque de report. Le report des messages par bus de service permet des schémas complexes de traitement des messages grâce à la gestion de l’état."
     },
     {
-      "id": "az204-6ffef1fbd888",
+      "id": "az204-d2250a34d112",
       "examSlug": "az204",
       "domain": "Integration",
       "topic": "ServiceBus",
@@ -2282,24 +2283,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Sessions de bus de service avec mode de réception PeekLock et fonctionnement complet"
+          "label": "Mode ReceiveAndDelete pour la complétion automatique"
         },
         {
           "key": "B",
-          "label": "Mode ReceiveAndDelete pour la complétion automatique"
+          "label": "Sessions de bus de service avec mode de réception PeekLock et fonctionnement complet"
         },
         {
           "key": "C",
           "label": "Suppression manuelle des messages après traitement"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Sessions de bus de service avec mode de réception PeekLock et fonctionnement complet",
       "rationaleHtml": "",
       "extraHtml": "Le mode PeekLock verrouille le message pendant le traitement ; L’opération complète confirme le succès (message supprimé), réessai automatique en cas d’échec. ReceiveAndDelete ne permet pas de récupérer les défaillances. La suppression manuelle ajoute de la complexité. PeekLock + Complete implémente un traitement exactement une fois avec une tentative automatique et une idempotence."
     },
     {
-      "id": "az204-efa9e9012518",
+      "id": "az204-ba08ea7994da",
       "examSlug": "az204",
       "domain": "Integration",
       "topic": "EventGrid",
@@ -2312,24 +2313,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Utilisez Azure Event Grid pour des notifications d’événements légères avec un schéma d’événements personnalisé"
+          "label": "Utilisez les rubriques Azure Service Bus transportant l’état complet de l’entité dans des charges utiles de messages volumineuses"
         },
         {
           "key": "B",
-          "label": "Utilisez Azure Service Bus avec de grandes charges utiles de messages"
+          "label": "Utilisez Azure Event Grid pour des notifications d’événements légères avec un schéma d’événements personnalisé"
         },
         {
           "key": "C",
           "label": "Utilisez Azure Event Hubs pour le streaming d’événements"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Utilisez Azure Event Grid pour des notifications d’événements légères avec un schéma d’événements personnalisé",
       "rationaleHtml": "",
       "extraHtml": "Event Grid est optimisé pour des événements discrets légers (notifications) avec routage pub/sub. Service Bus est destiné aux flux de travail de messagerie complexes. Event Hubs est destiné aux flux à haut débit. Event Grid fournit une distribution réactive d’événements pour une communication microservices faiblement couplée."
     },
     {
-      "id": "az204-ea6fe625d94f",
+      "id": "az204-7eabc14e3c95",
       "examSlug": "az204",
       "domain": "Integration",
       "topic": "StorageQueue",
@@ -2342,24 +2343,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Utilisez Azure Function avec déclencheur de file d’attente, politique de réessayage intégrée et échelle KEDA"
+          "label": "Implémenter le rôle de l’ouvrier avec un polling manuel et un threading"
         },
         {
           "key": "B",
-          "label": "Implémenter le rôle de l’ouvrier avec un polling manuel et un threading"
+          "label": "Utilisez Azure Function avec déclencheur de file d’attente, politique de réessayage intégrée et échelle KEDA"
         },
         {
           "key": "C",
           "label": "Utilisez l’application Logic avec déclencheur de récurrence"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Utilisez Azure Function avec déclencheur de file d’attente, politique de réessayage intégrée et échelle KEDA",
       "rationaleHtml": "",
       "extraHtml": "Le déclencheur de file d’attente interroge, traite et évolue automatiquement en fonction de la profondeur de la file avec une réévaluation intégrée. Les postes de travailleurs nécessitent une gestion des infrastructures. Le sondage programmé par Logic Apps ajoute de la latence. Queue trigger offre un traitement de file d’attente sans serveur avec mise à l’échelle et réessaisis automatiques."
     },
     {
-      "id": "az204-23f7eca4d038",
+      "id": "az204-0dd191e7cf9d",
       "examSlug": "az204",
       "domain": "Integration",
       "topic": "EventGrid",
@@ -2380,7 +2381,7 @@
         },
         {
           "key": "C",
-          "label": "Désactivez la validation pour une configuration plus rapide"
+          "label": "Désactiver la validation du point de terminaison sur l’abonnement d’événement et accepter tous les événements publiés sur le webhook"
         }
       ],
       "correctOption": "A",
@@ -2389,7 +2390,7 @@
       "extraHtml": "Event Grid nécessite une validation par webhook (répondre par un code de validation) pour prouver la propriété du point de terminaison. La validation manuelle n’est pas automatisée. Désactiver la validation n’est pas possible. La validation Webhook garantit que les abonnements aux événements ne sont créés que par les propriétaires autorisés des points de terminaison."
     },
     {
-      "id": "az204-f9543290dcba",
+      "id": "az204-2c649812f248",
       "examSlug": "az204",
       "domain": "Integration",
       "topic": "ServiceBus",
@@ -2402,24 +2403,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Configurez des filtres d’abonnement avec des expressions de type SQL sur les propriétés des messages"
+          "label": "Implémenter une logique de filtrage chez chaque consommateur qui reçoit chaque message et élimine ceux qui ne correspondent pas"
         },
         {
           "key": "B",
-          "label": "Implémenter la logique de filtrage dans les consommateurs de messages"
+          "label": "Configurez des filtres d’abonnement avec des expressions de type SQL sur les propriétés des messages"
         },
         {
           "key": "C",
           "label": "Créez des sujets séparés par type de message"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Configurez des filtres d’abonnement avec des expressions de type SQL sur les propriétés des messages",
       "rationaleHtml": "",
       "extraHtml": "Les filtres d’abonnement Service Bus évaluent les propriétés des messages côté serveur, ne livrant que les messages correspondants. Le filtrage par le consommateur gaspille de la bande passante. Plusieurs sujets engendrent des surcharges de gestion. Les filtres d’abonnement fournissent un routage déclaratif des messages côté serveur sans logique consommateur."
     },
     {
-      "id": "az204-a315665d7ad8",
+      "id": "az204-e74aa064f5c8",
       "examSlug": "az204",
       "domain": "Storage",
       "topic": "Redis",
@@ -2432,24 +2433,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Azure Cache for Redis niveau Premium avec géo-réplication et paramètres TTL"
-        },
-        {
-          "key": "B",
           "label": "Azure Table Storage avec requêtes en cache"
         },
         {
+          "key": "B",
+          "label": "Mise en cache en mémoire avec IMemoryCache dans chaque instance App Service et expiration de 10 minutes"
+        },
+        {
           "key": "C",
-          "label": "Mise en cache en mémoire dans les instances de services d’applications"
+          "label": "Azure Cache for Redis niveau Premium avec géo-réplication et paramètres TTL"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Azure Cache for Redis niveau Premium avec géo-réplication et paramètres TTL",
       "rationaleHtml": "",
       "extraHtml": "Redis Premium offre une latence inférieure à la milliseconde, une géoréplication pour le basculement et des réglages TTL par clé. Le stockage de table a une latence plus élevée. La mise en cache en mémoire dans App Service ne garantit pas de cohérence inter-instances ni de basculement. Redis Premium propose une mise en cache de qualité entreprise avec une grande disponibilité et des politiques d’expiration flexibles."
     },
     {
-      "id": "az204-5b25b8a7ce07",
+      "id": "az204-c289d3e3003f",
       "examSlug": "az204",
       "domain": "Storage",
       "topic": "Redis",
@@ -2462,24 +2463,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Configurez la persistance des données Redis avec des instantanés AOF (Append Only File) ou RDB"
+          "label": "Utilisez le niveau Standard avec sa paire primaire/réplique intégrée et sans persistance de données configurée"
         },
         {
           "key": "B",
-          "label": "Utilisez le niveau Standard sans persistance"
+          "label": "Stockez les sessions dans Blob Storage au lieu de Redis"
         },
         {
           "key": "C",
-          "label": "Stockez les sessions dans Blob Storage au lieu de Redis"
+          "label": "Configurez la persistance des données Redis avec des instantanés AOF (Append Only File) ou RDB"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Configurez la persistance des données Redis avec des instantanés AOF (Append Only File) ou RDB",
       "rationaleHtml": "",
       "extraHtml": "La persistance Redis (AOF pour la durabilité, RDB pour les sauvegardes) écrit les données sur le disque, permettant la récupération après les défaillances. Le niveau standard ne prévient pas la perte de données due aux défaillances. Passer au stockage en blob perd des performances en moins de la milliseconde. La persistance garantit la durabilité du cache pour les données critiques comme les sessions."
     },
     {
-      "id": "az204-50783a45944c",
+      "id": "az204-391fe9434d92",
       "examSlug": "az204",
       "domain": "Security",
       "topic": "CORS",
@@ -2496,7 +2497,7 @@
         },
         {
           "key": "B",
-          "label": "Ajoutez manuellement l’en-tête Access-Control-Allow-Origin dans le code de l’application pour toutes les réponses"
+          "label": "Ajoutez manuellement l’en-tête Access-Control-Allow-Origin dans le code de l’application pour toutes les réponses GET et POST"
         },
         {
           "key": "C",
@@ -2509,7 +2510,7 @@
       "extraHtml": "La configuration CORS au niveau de la plateforme gère automatiquement les requêtes OPTIONS de prévol avec les en-têtes appropriés. Le réglage manuel de l’en-tête dans le code ne gère pas correctement le prévol. Désactiver la validation du navigateur n’est pas possible. La configuration CORS déclarative garantit une gestion et une sécurité adéquates avant le vol."
     },
     {
-      "id": "az204-df2da4b985fa",
+      "id": "az204-b1e9deb501c7",
       "examSlug": "az204",
       "domain": "Security",
       "topic": "Authentication",
@@ -2522,24 +2523,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Activez l’authentification des services d’application avec le fournisseur Azure AD et implémentez un middleware personnalisé à clé API"
+          "label": "Utilisez l’authentification Azure AD uniquement avec les comptes invités pour les clients hérités"
         },
         {
           "key": "B",
-          "label": "Utilisez l’authentification Azure AD uniquement avec les comptes invités pour les clients hérités"
+          "label": "Activez l’authentification des services d’application avec le fournisseur Azure AD et implémentez un middleware personnalisé à clé API"
         },
         {
           "key": "C",
           "label": "Désactivez l’authentification intégrée et implémentez une solution personnalisée"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Activez l’authentification des services d’application avec le fournisseur Azure AD et implémentez un middleware personnalisé à clé API",
       "rationaleHtml": "",
       "extraHtml": "App Service Authentication gère les flux Azure AD ; un middleware personnalisé peut valider les clés API pour les requêtes en contournant l’Auth facile. Les comptes invités ne résolvent pas les exigences de clé API. La solution uniquement personnalisée duplique les fonctionnalités de la plateforme. L’approche hybride combine l’authentification de plateforme avec une logique personnalisée pour le support hérité."
     },
     {
-      "id": "az204-4017ccc258f5",
+      "id": "az204-de158d7cd4bb",
       "examSlug": "az204",
       "domain": "Storage",
       "topic": "AzureSQL",
@@ -2552,24 +2553,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Configurez le niveau de calcul serverless avec pause automatique et auto-échelle"
-        },
-        {
-          "key": "B",
           "label": "Utilisez le niveau provisionné vCore avec une mise à l’échelle manuelle"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "Implémenter un niveau basé sur DTU avec des ressources fixes"
+        },
+        {
+          "key": "C",
+          "label": "Configurez le niveau de calcul serverless avec pause automatique et auto-échelle"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Configurez le niveau de calcul serverless avec pause automatique et auto-échelle",
       "rationaleHtml": "",
       "extraHtml": "Le niveau serverless scale automatiquement le calcul en fonction de la charge de travail et fait une pause pendant l’inactivité pour économiser des coûts. vCore/DTU nécessitent une mise à l’échelle manuelle. Le serverless est idéal pour des charges de travail imprévisibles avec des usages intermittents nécessitant une mise à l’échelle automatique et une optimisation des coûts."
     },
     {
-      "id": "az204-fc21faaac4c2",
+      "id": "az204-dd4b405ee3ed",
       "examSlug": "az204",
       "domain": "Storage",
       "topic": "AzureSQL",
@@ -2590,7 +2591,7 @@
         },
         {
           "key": "C",
-          "label": "Ajouter des répliques de lecture pour toutes les requêtes"
+          "label": "Ajouter des réplicas de lecture (read scale-out) et acheminer les requêtes de lecture via des connexions ApplicationIntent=ReadOnly"
         }
       ],
       "correctOption": "A",
@@ -2599,7 +2600,7 @@
       "extraHtml": "Les index améliorent considérablement les performances des requêtes en réduisant les scans. Augmenter la taille augmente les coûts sans traiter l’efficacité des requêtes. Les répliques lues aident à évoluer mais les indices sont l’optimisation principale. L’indexation stratégique sur les colonnes de jointure et de filtre optimise les plans d’exécution des requêtes sans modification de code."
     },
     {
-      "id": "az204-2eab070c7bda",
+      "id": "az204-e17629f4b718",
       "examSlug": "az204",
       "domain": "Storage",
       "topic": "AzureSQL",
@@ -2612,24 +2613,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Utilisez Azure SQL Database Elastic Jobs ou Azure Data Factory avec traitement batch"
+          "label": "Exécuter l’importation dans le code applicatif avec des appels synchrones"
         },
         {
           "key": "B",
-          "label": "Exécuter l’importation dans le code applicatif avec des appels synchrones"
+          "label": "Utilisez Azure SQL Database Elastic Jobs ou Azure Data Factory avec traitement batch"
         },
         {
           "key": "C",
           "label": "Utilisez la procédure stockée avec isolation des transactions"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Utilisez Azure SQL Database Elastic Jobs ou Azure Data Factory avec traitement batch",
       "rationaleHtml": "",
       "extraHtml": "Elastic Jobs et Data Factory offrent un traitement par lots orchestré et résilient, distinct de l’application. Le code synchrone bloque l’application. Les procédures stockées s’exécutent dans un moteur de base de données (bloc de conservation). Les emplois élastiques/Data Factory permettent des opérations de longue durée avec des réessayages, une planification et une surveillance."
     },
     {
-      "id": "az204-516f7662e4bc",
+      "id": "az204-d674dbdb7fae",
       "examSlug": "az204",
       "domain": "Storage",
       "topic": "TableStorage",
@@ -2650,7 +2651,7 @@
         },
         {
           "key": "C",
-          "label": "Cosmos DB avec clé de partition composite"
+          "label": "Cosmos DB avec clé de partition composite et débit provisionné"
         }
       ],
       "correctOption": "A",
@@ -2659,7 +2660,7 @@
       "extraHtml": "Le stockage de table offre un stockage NoSQL extrêmement peu coûteux avec des lectures rapides via des touches de partition/ligne. SQL Database a un coût plus élevé pour un accès peu fréquent. Cosmos DB est plus cher que le stockage de tables pour des scénarios clé/valeur simples. Le stockage de tables optimise le coût pour un accès peu fréquent aux données structurées."
     },
     {
-      "id": "az204-9ad756cb4c26",
+      "id": "az204-e14de9a5a55a",
       "examSlug": "az204",
       "domain": "Storage",
       "topic": "AzureFiles",
@@ -2672,24 +2673,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Fichiers Azure avec partages SMB et intégration Azure AD Domain Services"
+          "label": "Stockage Blob avec le protocole NFS 3.0 monté sur les VM et les instances App Service"
         },
         {
           "key": "B",
-          "label": "Stockage de blobs avec protocole NFS"
+          "label": "Fichiers Azure avec partages SMB et intégration Azure AD Domain Services"
         },
         {
           "key": "C",
           "label": "Disque partagé attaché aux machines virtuelles"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Fichiers Azure avec partages SMB et intégration Azure AD Domain Services",
       "rationaleHtml": "",
       "extraHtml": "Azure Files fournit des partages SMB entièrement gérés avec une authentification Azure AD DS, montable par les machines virtuelles Windows/Linux et les services d’applications. Blob NFS est destiné aux scénarios spécifiques à Linux sans SMB. Les disques partagés ont des limites d’attachement. Azure Files propose le partage de fichiers SMB natif cloud avec intégration d’identité."
     },
     {
-      "id": "az204-45fc935f09ef",
+      "id": "az204-13eee0539e78",
       "examSlug": "az204",
       "domain": "Integration",
       "topic": "APIManagement",
@@ -2702,24 +2703,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Configurez le versionnement API avec un schéma de versionnement basé sur les chemins dans API Management"
+          "label": "Déploie des instances de gestion d’API séparées pour chaque version"
         },
         {
           "key": "B",
-          "label": "Déploie des instances de gestion d’API séparées pour chaque version"
+          "label": "Configurez le versionnement API avec un schéma de versionnement basé sur les chemins dans API Management"
         },
         {
           "key": "C",
           "label": "Utilisez le paramètre de chaîne de requête pour la sélection des versions"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Configurez le versionnement API avec un schéma de versionnement basé sur les chemins dans API Management",
       "rationaleHtml": "",
       "extraHtml": "Le système de gestion des versions API prend en charge les schémas basés sur les chemins (par exemple, /api/v1/, /api/v2/) avec une seule définition d’API. Plusieurs instances augmentent le coût et la complexité. Les chaînes de requêtes sont moins RESTful que les chaînes de chemin. Le versionnement intégré permet un déploiement de versions côte à côte avec un routage flexible."
     },
     {
-      "id": "az204-540ac1a3203e",
+      "id": "az204-ef1549c1ca0d",
       "examSlug": "az204",
       "domain": "Integration",
       "topic": "APIManagement",
@@ -2732,24 +2733,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Créez une version API dans API Management et testez avant de la rendre à jour"
+          "label": "Créez une nouvelle version d’API dans API Management et testez-la avant de retirer l’ancienne version"
         },
         {
           "key": "B",
-          "label": "Créer une nouvelle version d’API pour les tests"
+          "label": "Déploie les modifications directement sur l’API de production"
         },
         {
           "key": "C",
-          "label": "Déploie les modifications directement sur l’API de production"
+          "label": "Créez une version API dans API Management et testez avant de la rendre à jour"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Créez une version API dans API Management et testez avant de la rendre à jour",
       "rationaleHtml": "",
       "extraHtml": "Les révisions API permettent des modifications sûres dans la même version sans affecter les consommateurs (accessible via l’identifiant de version). Les versions servent à casser les changements avec des numéros de version différents. Le déploiement direct en production est risqué. Les révisions offrent une itération sécurisée avec un flux de travail promotionnel pour les changements non interrompus."
     },
     {
-      "id": "az204-f50a9528049a",
+      "id": "az204-7f39a06058c7",
       "examSlug": "az204",
       "domain": "Integration",
       "topic": "APIManagement",
@@ -2766,7 +2767,7 @@
         },
         {
           "key": "B",
-          "label": "Utilisez des instances de gestion d’API séparées par niveau"
+          "label": "Utilisez des instances API Management distinctes par niveau, chacune avec son propre ensemble de clés d’abonnement"
         },
         {
           "key": "C",
@@ -2779,7 +2780,7 @@
       "extraHtml": "Les API de produits regroupent avec des politiques d’accès unifiées, des abonnements et des limites de débit pour différents niveaux clients. Plusieurs cas augmentent la surcharge. Le contrôle d’accès backend contourne les capacités de passerelle API. Les produits offrent un regroupement d’API orienté business avec un accès et une facturation par niveaux."
     },
     {
-      "id": "az204-804658a3ce4e",
+      "id": "az204-1706f120bb71",
       "examSlug": "az204",
       "domain": "Integration",
       "topic": "LogicApps",
@@ -2792,24 +2793,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Utilisez des applications logiques avec des connecteurs intégrés et des politiques de réessayage"
+          "label": "Utilisez Azure Functions avec une gestion manuelle de l’état en stockage"
         },
         {
           "key": "B",
-          "label": "Utilisez Azure Functions avec une gestion manuelle de l’état en stockage"
+          "label": "Utilisez des applications logiques avec des connecteurs intégrés et des politiques de réessayage"
         },
         {
           "key": "C",
           "label": "Utiliser Service Bus avec report de message"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Utilisez des applications logiques avec des connecteurs intégrés et des politiques de réessayage",
       "rationaleHtml": "",
       "extraHtml": "Logic Apps propose une orchestration visuelle du flux de travail avec 400+ connecteurs, des politiques de réessayage intégrées et une gestion automatique de l’état. Les fonctions nécessitent un code d’orchestration personnalisé (Durable Functions est meilleure mais non listée). Service Bus gère la messagerie, pas l’orchestration. Logic Apps simplifie l’automatisation complexe des flux de travail."
     },
     {
-      "id": "az204-3cf58d0e7413",
+      "id": "az204-57e5ae52ce54",
       "examSlug": "az204",
       "domain": "Compute",
       "topic": "Containers",
@@ -2826,7 +2827,7 @@
         },
         {
           "key": "B",
-          "label": "Utilisez l’accès public uniquement avec filtrage IP"
+          "label": "Maintenez l’extraction (pull) anonyme activée et restreignez l’accès au registre avec les règles du pare-feu IP sur l’accès au réseau public"
         },
         {
           "key": "C",
@@ -2869,7 +2870,7 @@
       "extraHtml": "La géo-réplication ACR (niveau Premium) synchronise automatiquement les images entre les régions avec les points d’extrémité régionaux pour des tirages rapides. La copie manuelle est complexe et sujette aux erreurs. Traffic Manager ne réplique pas les données. La géo-réplication offre une distribution d’images multi-régions gérée avec un accès régional."
     },
     {
-      "id": "az204-a780f39cb6d5",
+      "id": "az204-6d868789a404",
       "examSlug": "az204",
       "domain": "Storage",
       "topic": "Redis",
@@ -2882,24 +2883,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Vérifiez le cache pour les données ; si vous manquez, interrogez la base de données, remplissez le cache avec TTL, retournez les données"
+          "label": "Interrogez toujours la base de données et mettez à jour le cache de manière asynchrone"
         },
         {
           "key": "B",
-          "label": "Interrogez toujours la base de données et mettez à jour le cache de manière asynchrone"
+          "label": "Vérifiez le cache pour les données ; si vous manquez, interrogez la base de données, remplissez le cache avec TTL, retournez les données"
         },
         {
           "key": "C",
           "label": "Utiliser uniquement le cache sans recours à la base de données"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Vérifiez le cache pour les données ; si vous manquez, interrogez la base de données, remplissez le cache avec TTL, retournez les données",
       "rationaleHtml": "",
       "extraHtml": "Motif cache-side-side : l’application vérifie d’abord le cache, charge depuis la base de données en cas de ratage, et remplit le cache avec TTL. Interroger toujours la base de données annule les avantages du cache. Le cache seul échoue en cas de données manquantes. Le cache à part équilibre performance (impacts de cache) et disponibilité des données (repli de base de données) avec la fraîcheur (TTL)."
     },
     {
-      "id": "az204-b059f8f9bfc0",
+      "id": "az204-4f45de708d32",
       "examSlug": "az204",
       "domain": "Compute",
       "topic": "Functions",
@@ -2916,7 +2917,7 @@
         },
         {
           "key": "B",
-          "label": "Utilisez des fonctions déclenchées par la file d’attente avec une coordination manuelle"
+          "label": "Utilisez des fonctions déclenchées par file d’attente séparées par tâche avec une coordination des résultats codée à la main"
         },
         {
           "key": "C",
@@ -2929,7 +2930,7 @@
       "extraHtml": "Durable Functions Orchestrator peut appeler plusieurs fonctions d’activité en parallèle (WhenAll) et agréger les résultats grâce à une gestion d’état intégrée. La coordination basée sur la file d’attente est complexe. Le regroupement de minuterie ne fournit pas d’orchestration. Durable Functions offre un dégagement déclaratif de la sortie/fan-in avec persistance automatique de l’état."
     },
     {
-      "id": "az204-5491c8d85ed1",
+      "id": "az204-24af9486af7f",
       "examSlug": "az204",
       "domain": "Security",
       "topic": "KeyVault",
@@ -2942,24 +2943,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Utilisez Azure Key Vault avec gestion de versions et journalisation de diagnostic pour Log Analytics"
-        },
-        {
-          "key": "B",
           "label": "Stocker les secrets dans les variables d’environnement"
         },
         {
+          "key": "B",
+          "label": "Utilisez Azure Key Vault avec gestion de versions et journalisation de diagnostic pour Log Analytics"
+        },
+        {
           "key": "C",
-          "label": "Utilisez Azure App Configuration pour tous les types de secrets"
+          "label": "Utilisez Azure App Configuration pour tous les types de secrets, clés et certificats avec des révisions étiquetées"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Utilisez Azure Key Vault avec gestion de versions et journalisation de diagnostic pour Log Analytics",
       "rationaleHtml": "",
       "extraHtml": "Key Vault offre un stockage versionné de secrets/clés/certificats avec une journalisation d’accès complète et des capacités d’audit intégrées. Les variables d’environnement manquent de versionnement et d’audit. App Configuration n’est pas conçue pour les secrets (utilisez la référence Key Vault). Key Vault est conçu spécialement pour la gestion du cycle de vie secret avec des fonctionnalités de conformité."
     },
     {
-      "id": "az204-08925ff03bac",
+      "id": "az204-8bd72845ab3d",
       "examSlug": "az204",
       "domain": "Security",
       "topic": "Authentication",
@@ -2972,18 +2973,18 @@
       "options": [
         {
           "key": "A",
-          "label": "Configurez l’authentification JWT Bearer avec l’émetteur Azure AD B2C et validez les revendications personnalisées dans les politiques d’autorisation"
-        },
-        {
-          "key": "B",
           "label": "Accepter les jetons sans validation"
         },
         {
+          "key": "B",
+          "label": "Remplacez les jetons d’accès Azure AD B2C par des clés d’abonnement API Management et associez chaque clé à un rôle d’autorisation"
+        },
+        {
           "key": "C",
-          "label": "Utilisez des clés API au lieu des jetons OAuth"
+          "label": "Configurez l’authentification JWT Bearer avec l’émetteur Azure AD B2C et validez les revendications personnalisées dans les politiques d’autorisation"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Configurez l’authentification JWT Bearer avec l’émetteur Azure AD B2C et validez les revendications personnalisées dans les politiques d’autorisation",
       "rationaleHtml": "",
       "extraHtml": "Le middleware JWT valide les jetons B2C (signature, émetteur, expiration) ; Les politiques d’autorisation évaluent les demandes personnalisées pour les décisions de rôle. Aucune validation n’est sûre de l’insécurité. Les clés API manquent d’intégration B2C. La validation du token + les revendications personnalisées fournissent une autorisation sécurisée basée sur l’identité avec Azure AD B2C."
@@ -3019,7 +3020,7 @@
       "extraHtml": "PeekMessages récupère les messages pour inspection sans affecter l’état de la file d’attente ni la visibilité. GetMessages se défile (même sans aucun timeout). La déqueue/re-file manuelle modifie l’état du message. Peek fournit une inspection non destructive des files d’attente pour les scénarios de traitement conditionnel."
     },
     {
-      "id": "az204-026e97545b9b",
+      "id": "az204-c0465058e3eb",
       "examSlug": "az204",
       "domain": "Security",
       "topic": "Networking",
@@ -3036,7 +3037,7 @@
         },
         {
           "key": "B",
-          "label": "Utilisez des règles de pare-feu permettant les services Azure"
+          "label": "Utilisez les règles de pare-feu SQL Database avec « Autoriser les services et ressources Azure à accéder à ce serveur » activé"
         },
         {
           "key": "C",
@@ -3049,7 +3050,7 @@
       "extraHtml": "L’intégration VNet connecte App Service à VNet ; Private Link expose la base de données SQL sur une IP privée dans VNet (sans internet). Les règles de pare-feu utilisent toujours les points publics. TLS chiffre mais utilise un routage public. L’intégration Private Link + VNet offre une connectivité entièrement privée via la dorsale Microsoft."
     },
     {
-      "id": "az204-1b10b63735f8",
+      "id": "az204-33204b793c55",
       "examSlug": "az204",
       "domain": "Storage",
       "topic": "BlobStorage",
@@ -3062,18 +3063,18 @@
       "options": [
         {
           "key": "A",
-          "label": "Configurez la politique de réessayage du SDK de stockage Azure avec une stratégie de backoff exponentiel"
+          "label": "Implémentez une boucle de réessai personnalisée qui appelle Thread.Sleep avec un délai fixe entre les tentatives"
         },
         {
           "key": "B",
-          "label": "Implémenter une boucle de tentative personnalisée avec Thread.Sleep"
+          "label": "Augmenter le délai d’attente d’opération sans logique de réessai"
         },
         {
           "key": "C",
-          "label": "Augmenter le délai d’attente d’opération sans logique de réessai"
+          "label": "Configurez la politique de réessayage du SDK de stockage Azure avec une stratégie de backoff exponentiel"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Configurez la politique de réessayage du SDK de stockage Azure avec une stratégie de backoff exponentiel",
       "rationaleHtml": "",
       "extraHtml": "Azure Storage SDK inclut des politiques de réessayage intégrées avec des motifs de backoff exponentiel, de gigue et de disjoncteurs. Les boucles de tentative personnalisées sont sujettes aux erreurs. L’augmentation du délai d’attente ne règle pas les pannes transitoires. Les politiques de tentative SDK fournissent une gestion des défauts transitoires de qualité production avec des stratégies configurables."
