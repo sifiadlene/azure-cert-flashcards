@@ -3,9 +3,9 @@
     "slug": "ai102",
     "code": "AI-102",
     "title": "Microsoft Azure AI Engineer Associate",
-    "sourceFile": "ai102_flashcards_2026-03-24.csv",
-    "deckVersion": "2026-03-24",
-    "updatedOn": "2026-03-24",
+    "sourceFile": "ai102_flashcards_2026-12-29.csv",
+    "deckVersion": "2026-12-29",
+    "updatedOn": "2026-12-29",
     "questionCount": 100,
     "domains": [
       "Agentic",
@@ -119,7 +119,7 @@
   },
   "questions": [
     {
-      "id": "ai102-cf0159d2396d",
+      "id": "ai102-9faf5c74757c",
       "examSlug": "ai102",
       "domain": "PlanManage",
       "topic": "ServiceSelection",
@@ -132,24 +132,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Deploy Azure OpenAI and Azure AI Vision separately with individual authentication"
+          "label": "Create an Azure AI Services multi-service resource"
         },
         {
           "key": "B",
-          "label": "Create an Azure AI Services multi-service resource"
+          "label": "Deploy Azure OpenAI and Azure AI Vision separately with individual authentication"
         },
         {
           "key": "C",
           "label": "Use Azure Kubernetes Service to containerize all models"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "A",
       "correctLabel": "Create an Azure AI Services multi-service resource",
-      "rationaleHtml": "Azure AI Services multi-service resources provide a unified endpoint, single key management, and consolidated billing/monitoring across multiple AI capabilities. Option A creates management overhead with separate endpoints. Option C adds unnecessary infrastructure complexity for managed services.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-services/multi-service-resource\">Multi-service resource overview</a>",
+      "rationaleHtml": "Azure AI Services multi-service resources provide a unified endpoint, single key management, and consolidated billing/monitoring across multiple AI capabilities. Option B creates management overhead with separate endpoints. Option C adds unnecessary infrastructure complexity for managed services.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-services/multi-service-resource\">Multi-service resource overview</a>",
       "extraHtml": "Multi-service resources simplify authentication (one key for all services), provide unified monitoring in Azure Monitor, and enable consolidated cost tracking. Separate resources require managing multiple endpoints, keys, and monitoring streams. Use multi-service for production deployments; use single-service only when strict cost isolation per capability is required."
     },
     {
-      "id": "ai102-8079885ef67a",
+      "id": "ai102-fdb1aee40409",
       "examSlug": "ai102",
       "domain": "PlanManage",
       "topic": "ResponsibleAI",
@@ -162,24 +162,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Implement Azure Content Safety with custom blocklists and prompt shields"
+          "label": "Use Azure API Management rate limiting and throttling policies on the chatbot's API endpoints"
         },
         {
           "key": "B",
-          "label": "Use Azure API Management rate limiting and throttling"
+          "label": "Implement Azure Content Safety with custom blocklists and prompt shields"
         },
         {
           "key": "C",
           "label": "Configure Azure Application Gateway with WAF rules"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Implement Azure Content Safety with custom blocklists and prompt shields",
-      "rationaleHtml": "Azure Content Safety provides AI-specific protections including prompt shields (detects jailbreak attempts), content filters (blocks harmful outputs), and custom blocklists (prevents specific sensitive terms). APIM throttling (B) only limits request volume. WAF (C) protects against web attacks but lacks AI-specific threat detection like prompt injection.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-services/content-safety/concepts/jailbreak-detection\">Prompt shields documentation</a>",
+      "rationaleHtml": "Azure Content Safety provides AI-specific protections including prompt shields (detects jailbreak attempts), content filters (blocks harmful outputs), and custom blocklists (prevents specific sensitive terms). APIM throttling (A) only limits request volume. WAF (C) protects against web attacks but lacks AI-specific threat detection like prompt injection.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-services/content-safety/concepts/jailbreak-detection\">Prompt shields documentation</a>",
       "extraHtml": "Prompt shields detect direct and indirect attacks (user prompt injections and document-embedded attacks). Custom blocklists enable domain-specific filtering (e.g., \"account number\", \"SSN\"). Content Safety integrates with Azure OpenAI and monitors in real-time. WAF protects infrastructure but doesn't understand LLM-specific attacks like jailbreaks or adversarial prompts."
     },
     {
-      "id": "ai102-0444225fba99",
+      "id": "ai102-a01151bd5578",
       "examSlug": "ai102",
       "domain": "PlanManage",
       "topic": "Deployment",
@@ -192,20 +192,20 @@
       "options": [
         {
           "key": "A",
-          "label": "Deploy Provisioned Throughput Units with autoscaling"
+          "label": "Use Standard deployment with Azure Front Door load balancing"
         },
         {
           "key": "B",
-          "label": "Use Standard deployment with Azure Front Door load balancing"
+          "label": "Deploy Provisioned Throughput Units with autoscaling"
         },
         {
           "key": "C",
           "label": "Implement Container Instances with horizontal pod autoscaling"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "A",
       "correctLabel": "Use Standard deployment with Azure Front Door load balancing",
-      "rationaleHtml": "Standard (pay-per-token) deployments automatically scale to demand without provisioning capacity and only charge for actual usage. Front Door provides multi-region routing with health probes for failover. PTU (A) requires upfront capacity commitment not suited for 20x variance. Container deployments (C) aren't applicable to Azure OpenAI managed service.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-services/openai/how-to/deployment-types\">Azure OpenAI deployment types</a>",
+      "rationaleHtml": "Standard (pay-per-token) deployments automatically scale to demand without provisioning capacity and only charge for actual usage. Front Door provides multi-region routing with health probes for failover. PTU (B) requires upfront capacity commitment not suited for 20x variance. Container deployments (C) aren't applicable to Azure OpenAI managed service.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-services/openai/how-to/deployment-types\">Azure OpenAI deployment types</a>",
       "extraHtml": "Standard deployments suit variable workloads (pay-per-token, no upfront commitment). Provisioned Throughput Units (PTU) suit predictable high-volume workloads needing guaranteed capacity and lower per-token costs at scale. PTU minimum commitment is typically 50,000 TPM monthly. For 20x daily variance, Standard is more cost-effective; for sustained 100k+ TPM, PTU provides cost savings."
     },
     {
@@ -239,7 +239,7 @@
       "extraHtml": "Document Intelligence charges per page analyzed. Optimization strategies: (1) Downscale images to 150-200 DPI (sufficient for printed text), (2) Use Read model for simple text extraction instead of Layout model when structure isn't needed, (3) Batch processing for volume discounts. Vision OCR is cheaper but doesn't extract tables/forms/structure. Choose based on whether you need structured data extraction."
     },
     {
-      "id": "ai102-4b766f6acb7b",
+      "id": "ai102-540d6402e5ef",
       "examSlug": "ai102",
       "domain": "PlanManage",
       "topic": "Security",
@@ -252,24 +252,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Configure system-assigned managed identity for each resource with Azure OpenAI RBAC role"
-        },
-        {
-          "key": "B",
           "label": "Use Azure Key Vault to store API keys and reference them at runtime"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "Generate SAS tokens with limited time-to-live for each request"
+        },
+        {
+          "key": "C",
+          "label": "Configure system-assigned managed identity for each resource with Azure OpenAI RBAC role"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Configure system-assigned managed identity for each resource with Azure OpenAI RBAC role",
-      "rationaleHtml": "System-assigned managed identities eliminate credential management entirely. Both Functions and Logic Apps support managed identities. Assign \"Cognitive Services OpenAI User\" role at Azure OpenAI resource scope. Key Vault (B) still requires managing secrets and retrieval logic. SAS tokens (C) aren't supported for Azure OpenAI authentication.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-services/openai/how-to/managed-identity\">Managed identity with Azure OpenAI</a>",
+      "rationaleHtml": "System-assigned managed identities eliminate credential management entirely. Both Functions and Logic Apps support managed identities. Assign \"Cognitive Services OpenAI User\" role at Azure OpenAI resource scope. Key Vault (A) still requires managing secrets and retrieval logic. SAS tokens (B) aren't supported for Azure OpenAI authentication.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-services/openai/how-to/managed-identity\">Managed identity with Azure OpenAI</a>",
       "extraHtml": "System-assigned identities: Automatically managed lifecycle (deleted with resource), scoped to single resource. User-assigned identities: Independent lifecycle, reusable across multiple resources. For Azure OpenAI, assign \"Cognitive Services OpenAI User\" (inference) or \"Cognitive Services OpenAI Contributor\" (management) roles. Managed identities eliminate key rotation requirements and credential exposure risks."
     },
     {
-      "id": "ai102-593747d72125",
+      "id": "ai102-ca9383cffbad",
       "examSlug": "ai102",
       "domain": "PlanManage",
       "topic": "ResponsibleAI",
@@ -290,7 +290,7 @@
         },
         {
           "key": "C",
-          "label": "Deploy Azure Functions with Custom Content Safety evaluator in the prompt flow"
+          "label": "Deploy Azure Functions hosting a custom Content Safety evaluator that runs as a step in the prompt flow"
         }
       ],
       "correctOption": "A",
@@ -299,7 +299,7 @@
       "extraHtml": "Custom blocklists support exact match and wildcard patterns. Apply to: prompts (prevent users mentioning competitors), completions (prevent model generating competitor names), or both. Native integration adds minimal latency. For semantic filtering (concepts vs keywords), use Content Safety custom categories. Blocklists complement default content filters (hate, violence, sexual, self-harm) which continue operating."
     },
     {
-      "id": "ai102-ab09fec507ce",
+      "id": "ai102-ef6fac1e7652",
       "examSlug": "ai102",
       "domain": "GenerativeAI",
       "topic": "RAGPattern",
@@ -312,20 +312,20 @@
       "options": [
         {
           "key": "A",
-          "label": "Use Azure AI Search with semantic ranking and vector search, index SharePoint content"
+          "label": "Implement Azure Cosmos DB for MongoDB vCore with vector embeddings of the SharePoint pages"
         },
         {
           "key": "B",
-          "label": "Implement Azure Cosmos DB for MongoDB vCore with vector embeddings"
+          "label": "Use Azure AI Search with semantic ranking and vector search, index SharePoint content"
         },
         {
           "key": "C",
           "label": "Deploy Azure Database for PostgreSQL with pgvector extension"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Use Azure AI Search with semantic ranking and vector search, index SharePoint content",
-      "rationaleHtml": "Azure AI Search provides native hybrid search (combining keyword BM25 + vector similarity), semantic ranking powered by Microsoft AI, built-in SharePoint connector, and skillsets for document cracking. Cosmos DB MongoDB (B) requires custom indexing and ranking logic. PostgreSQL pgvector (C) lacks document processing and ranking capabilities.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/search/search-what-is-azure-search\">Azure AI Search overview</a>",
+      "rationaleHtml": "Azure AI Search provides native hybrid search (combining keyword BM25 + vector similarity), semantic ranking powered by Microsoft AI, built-in SharePoint connector, and skillsets for document cracking. Cosmos DB MongoDB (A) requires custom indexing and ranking logic. PostgreSQL pgvector (C) lacks document processing and ranking capabilities.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/search/search-what-is-azure-search\">Azure AI Search overview</a>",
       "extraHtml": "Hybrid search combines: (1) Keyword search (BM25 algorithm) for exact term matches, (2) Vector search (cosine similarity) for semantic meaning, (3) Semantic ranking for result reordering using deep learning models. Azure AI Search also provides: document cracking (PDF, Office), skillsets (custom enrichment), knowledge store (projections). For RAG, AI Search is purpose-built; vector databases require building search infrastructure."
     },
     {
@@ -359,7 +359,7 @@
       "extraHtml": "Prompt template management strategies: (1) App Configuration: versioned, feature-flagged, dynamic refresh; (2) Azure Storage: simple, requires app restart; (3) Azure Cosmos DB: queryable metadata, versioning. For production, use App Configuration for: hot-reload capability, built-in feature flags, access control. Templates should include: system message (role/behavior), few-shot examples (output format), constraints (length, style)."
     },
     {
-      "id": "ai102-17b92736fb4f",
+      "id": "ai102-a8199f7f6433",
       "examSlug": "ai102",
       "domain": "GenerativeAI",
       "topic": "Optimization",
@@ -372,24 +372,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Set temperature=0.0, implement prompt flow with validation tool that queries medical knowledge base"
+          "label": "Set temperature=1.0 for creativity, use top_p=0.95 for diversity"
         },
         {
           "key": "B",
-          "label": "Set temperature=1.0 for creativity, use top_p=0.95 for diversity"
+          "label": "Set temperature=0.0, implement prompt flow with validation tool that queries medical knowledge base"
         },
         {
           "key": "C",
           "label": "Enable streaming responses with real-time human review"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Set temperature=0.0, implement prompt flow with validation tool that queries medical knowledge base",
-      "rationaleHtml": "Temperature=0.0 produces deterministic, factual responses (minimizes hallucination). Prompt flow validation tools enable model reflection by querying authoritative sources (e.g., medical KB) before final response. Temperature=1.0 (B) increases randomness/creativity (wrong for factual accuracy). Streaming with human review (C) doesn't prevent initial generation of hallucinations.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-services/openai/how-to/completions\">Completion parameters</a>",
+      "rationaleHtml": "Temperature=0.0 produces deterministic, factual responses (minimizes hallucination). Prompt flow validation tools enable model reflection by querying authoritative sources (e.g., medical KB) before final response. Temperature=1.0 (A) increases randomness/creativity (wrong for factual accuracy). Streaming with human review (C) doesn't prevent initial generation of hallucinations.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-services/openai/how-to/completions\">Completion parameters</a>",
       "extraHtml": "Temperature controls randomness: 0.0 = deterministic (factual tasks), 1.0 = creative (ideation). Top_p (nucleus sampling): 0.1 = conservative, 1.0 = diverse. For high-accuracy scenarios: temperature=0.0-0.3, top_p=0.1-0.5. Model reflection pattern: (1) Generate draft response, (2) Use validation tool/prompt to check facts, (3) Revise or reject response. Implement in Azure Prompt Flow with custom Python tools."
     },
     {
-      "id": "ai102-e57a0f10fd5b",
+      "id": "ai102-9061f265fe17",
       "examSlug": "ai102",
       "domain": "GenerativeAI",
       "topic": "Monitoring",
@@ -402,24 +402,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Enable Azure OpenAI diagnostic settings to Log Analytics, use Application Insights for client telemetry"
+          "label": "Add custom logging in the IDE extension that writes team IDs, estimated token counts, and client-observed request timings to Azure Table Storage"
         },
         {
           "key": "B",
-          "label": "Implement custom logging in application code only"
+          "label": "Enable Azure OpenAI diagnostic settings to Log Analytics, use Application Insights for client telemetry"
         },
         {
           "key": "C",
           "label": "Use Azure Monitor workbooks without detailed logging"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Enable Azure OpenAI diagnostic settings to Log Analytics, use Application Insights for client telemetry",
-      "rationaleHtml": "Azure OpenAI diagnostic logs capture: token counts, latency, model version, prompt filter results. Log Analytics enables Kusto queries for per-team analysis. Application Insights traces end-to-end request flow (client→API→response). Option B misses service-side metrics. Option C provides visualization but lacks granular data for cost allocation.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-services/openai/how-to/monitor-openai\">Monitor Azure OpenAI</a>",
+      "rationaleHtml": "Azure OpenAI diagnostic logs capture: token counts, latency, model version, prompt filter results. Log Analytics enables Kusto queries for per-team analysis. Application Insights traces end-to-end request flow (client→API→response). Option A misses service-side metrics. Option C provides visualization but lacks granular data for cost allocation.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-services/openai/how-to/monitor-openai\">Monitor Azure OpenAI</a>",
       "extraHtml": "Key metrics to monitor: (1) PTU utilization (for provisioned deployments), (2) Token usage by dimension (team, application), (3) HTTP status codes (429 = rate limit), (4) E2E latency breakdown (network, model processing, post-processing). Use Log Analytics queries to: aggregate usage by custom dimensions, identify slow requests, forecast capacity needs. Application Insights dependency tracking shows Azure OpenAI as dependency with timing."
     },
     {
-      "id": "ai102-dae4d0e230a8",
+      "id": "ai102-8c5ba3f5fe57",
       "examSlug": "ai102",
       "domain": "Agentic",
       "topic": "MultiAgent",
@@ -440,7 +440,7 @@
         },
         {
           "key": "C",
-          "label": "Deploy Azure Durable Functions with activity functions for each agent"
+          "label": "Deploy Azure Durable Functions with a fan-out/fan-in orchestrator and one activity function per agent"
         }
       ],
       "correctOption": "A",
@@ -449,7 +449,7 @@
       "extraHtml": "Multi-agent patterns: (1) Sequential: Agents execute in order (A→B→C), (2) Hierarchical: Manager agent coordinates specialists, (3) Group chat: Agents collaborate interactively. Autogen provides: conversation patterns, built-in retry/error handling, code execution (sandboxed), human-in-loop. Use Azure Foundry for: complex workflows, tool integration, state persistence. Use single agent for: simple Q&A, content generation."
     },
     {
-      "id": "ai102-56732a7da677",
+      "id": "ai102-9b37e8c9922b",
       "examSlug": "ai102",
       "domain": "Agentic",
       "topic": "AgentDevelopment",
@@ -462,24 +462,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Create agent in Azure Foundry with custom tools for each API, use Cosmos DB for conversation state"
-        },
-        {
-          "key": "B",
           "label": "Implement Azure Bot Framework with LUIS for intent recognition"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "Deploy standalone Azure OpenAI with custom application code"
+        },
+        {
+          "key": "C",
+          "label": "Create agent in Azure Foundry with custom tools for each API, use Cosmos DB for conversation state"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Create agent in Azure Foundry with custom tools for each API, use Cosmos DB for conversation state",
-      "rationaleHtml": "Azure Foundry agents support: custom tools (Python functions wrapping APIs), conversation memory (Cosmos DB integration), and built-in confidence scoring. Bot Framework (B) lacks native LLM integration and tool orchestration. Standalone OpenAI (C) requires building agent orchestration, memory, tool execution from scratch.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-studio/how-to/develop-agents\">Agent development in Foundry</a>",
+      "rationaleHtml": "Azure Foundry agents support: custom tools (Python functions wrapping APIs), conversation memory (Cosmos DB integration), and built-in confidence scoring. Bot Framework (A) lacks native LLM integration and tool orchestration. Standalone OpenAI (B) requires building agent orchestration, memory, tool execution from scratch.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-studio/how-to/develop-agents\">Agent development in Foundry</a>",
       "extraHtml": "Agent components: (1) Tools: Functions agent can call (APIs, databases, calculators), (2) Memory: Conversation history + semantic memory (vector DB for relevant past interactions), (3) Planning: Break complex tasks into steps, (4) Reflection: Evaluate actions and revise. Azure Foundry provides: tool registration, automatic function calling, state management. For confidence threshold, evaluate: retrieval scores, model confidence (logprobs), validation tool results."
     },
     {
-      "id": "ai102-2c9254849c4b",
+      "id": "ai102-6043c75b2b7d",
       "examSlug": "ai102",
       "domain": "ComputerVision",
       "topic": "DocumentAI",
@@ -492,24 +492,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Use Azure Document Intelligence prebuilt invoice model with custom post-processing"
+          "label": "Train Azure AI Vision custom model with labeled invoice images"
         },
         {
           "key": "B",
-          "label": "Train Azure AI Vision custom model with labeled invoice images"
+          "label": "Use Azure Document Intelligence prebuilt invoice model with custom post-processing"
         },
         {
           "key": "C",
           "label": "Use Azure AI Search OCR skillset with cognitive skills"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Use Azure Document Intelligence prebuilt invoice model with custom post-processing",
-      "rationaleHtml": "Document Intelligence prebuilt invoice model is trained on millions of invoices globally, extracts 30+ common fields with confidence scores, and supports multiple languages. Vision custom model (B) requires extensive training data and lacks document structure understanding. AI Search OCR (C) extracts text but doesn't understand invoice semantics (totals, line items).<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-services/document-intelligence/concept-invoice\">Invoice model overview</a>",
+      "rationaleHtml": "Document Intelligence prebuilt invoice model is trained on millions of invoices globally, extracts 30+ common fields with confidence scores, and supports multiple languages. Vision custom model (A) requires extensive training data and lacks document structure understanding. AI Search OCR (C) extracts text but doesn't understand invoice semantics (totals, line items).<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-services/document-intelligence/concept-invoice\">Invoice model overview</a>",
       "extraHtml": "Document Intelligence hierarchy: (1) Read model: Basic OCR, returns text and layout, (2) Layout model: Adds tables, selection marks, structure, (3) Prebuilt models: Domain-specific extraction (invoices, receipts, IDs, W-2s), (4) Custom models: Train on your document types. For invoices: use prebuilt model when fields match common patterns; train custom model for company-specific fields or unique layouts. Prebuilt supports 30+ field types with built-in validation."
     },
     {
-      "id": "ai102-4e4c91b7e379",
+      "id": "ai102-2d5cd38df6bf",
       "examSlug": "ai102",
       "domain": "ComputerVision",
       "topic": "CustomVision",
@@ -522,24 +522,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Train Azure AI Custom Vision classification model, export to TensorFlow Lite for mobile"
+          "label": "Call the Azure AI Vision Image Analysis API from the mobile app to generate tags and captions for each photographed item"
         },
         {
           "key": "B",
-          "label": "Use Azure AI Vision image analysis with custom tags"
+          "label": "Train Azure AI Custom Vision classification model, export to TensorFlow Lite for mobile"
         },
         {
           "key": "C",
           "label": "Implement Azure AI Video Indexer with custom models"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Train Azure AI Custom Vision classification model, export to TensorFlow Lite for mobile",
-      "rationaleHtml": "Custom Vision supports multi-class classification for thousands of SKUs, exports models to TensorFlow Lite/CoreML for offline mobile inference, and enables iterative retraining with new images. Vision API image analysis (B) requires online connectivity and doesn't support training on custom SKUs. Video Indexer (C) is for video content, not still image classification.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-services/custom-vision-service/overview\">Custom Vision overview</a>",
+      "rationaleHtml": "Custom Vision supports multi-class classification for thousands of SKUs, exports models to TensorFlow Lite/CoreML for offline mobile inference, and enables iterative retraining with new images. Vision API image analysis (A) requires online connectivity and doesn't support training on custom SKUs. Video Indexer (C) is for video content, not still image classification.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-services/custom-vision-service/overview\">Custom Vision overview</a>",
       "extraHtml": "Custom Vision supports: (1) Classification: Assign labels to entire image (single-label or multi-label), (2) Object detection: Locate and classify multiple objects with bounding boxes. Export formats: TensorFlow (mobile/IoT), ONNX (cross-platform), CoreML (iOS). Model size tradeoffs: Compact models (faster, mobile-optimized) vs. Standard (higher accuracy, cloud inference). Retraining strategy: Start with 30-50 images per class, add misclassified examples iteratively."
     },
     {
-      "id": "ai102-dccf0a1ec15f",
+      "id": "ai102-253e58f3cc32",
       "examSlug": "ai102",
       "domain": "ComputerVision",
       "topic": "SpatialAnalysis",
@@ -552,24 +552,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Deploy Azure Vision Spatial Analysis containers on-premises with zone definitions"
-        },
-        {
-          "key": "B",
           "label": "Stream video to Azure AI Video Indexer for analysis"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "Use Azure AI Vision image analysis API on extracted frames"
+        },
+        {
+          "key": "C",
+          "label": "Deploy Azure Vision Spatial Analysis containers on-premises with zone definitions"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Deploy Azure Vision Spatial Analysis containers on-premises with zone definitions",
-      "rationaleHtml": "Spatial Analysis provides real-time people detection, zone-based counting, and line-crossing events with low latency (<1s). On-premises containers eliminate network latency for safety-critical scenarios. Video Indexer (B) is for content analysis (faces, labels, transcripts) not real-time spatial analytics. Frame-by-frame API calls (C) add latency and cost.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-services/computer-vision/intro-to-spatial-analysis-public-preview\">Spatial Analysis overview</a>",
+      "rationaleHtml": "Spatial Analysis provides real-time people detection, zone-based counting, and line-crossing events with low latency (<1s). On-premises containers eliminate network latency for safety-critical scenarios. Video Indexer (A) is for content analysis (faces, labels, transcripts) not real-time spatial analytics. Frame-by-frame API calls (B) add latency and cost.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-services/computer-vision/intro-to-spatial-analysis-public-preview\">Spatial Analysis overview</a>",
       "extraHtml": "Spatial Analysis operations: (1) PersonCount: Count people in zone, (2) PersonCrossingLine: Directional line crossing, (3) PersonZoneCrossing: Entry/exit zones, (4) PersonDistance: Social distancing monitoring. Deploy on: IoT Edge devices with GPU (NVIDIA T4, V100) for on-premises real-time processing. Use cases: occupancy monitoring, queue analytics, safety zones. Latency: <500ms per frame. For PPE detection, combine with Custom Vision model."
     },
     {
-      "id": "ai102-550bef27c37d",
+      "id": "ai102-6fb7ba445500",
       "examSlug": "ai102",
       "domain": "NLP",
       "topic": "Speech",
@@ -582,24 +582,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Use Azure Speech Service with custom speech model and speaker profiles"
+          "label": "Implement the Azure OpenAI Whisper model to transcribe recorded audio segments from each call"
         },
         {
           "key": "B",
-          "label": "Implement Azure OpenAI Whisper model for transcription"
+          "label": "Use Azure Speech Service with custom speech model and speaker profiles"
         },
         {
           "key": "C",
           "label": "Deploy Azure Video Indexer audio analysis"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Use Azure Speech Service with custom speech model and speaker profiles",
-      "rationaleHtml": "Azure Speech STT supports: 100+ languages, custom speech models (train on domain vocabulary), speaker diarization (identify who spoke when), and real-time streaming with <100ms latency. Whisper (B) lacks custom vocabulary support and real-time streaming. Video Indexer (C) is for pre-recorded content analysis, not live transcription.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-services/speech-service/speech-to-text\">Speech-to-text overview</a>",
+      "rationaleHtml": "Azure Speech STT supports: 100+ languages, custom speech models (train on domain vocabulary), speaker diarization (identify who spoke when), and real-time streaming with <100ms latency. Whisper (A) lacks custom vocabulary support and real-time streaming. Video Indexer (C) is for pre-recorded content analysis, not live transcription.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-services/speech-service/speech-to-text\">Speech-to-text overview</a>",
       "extraHtml": "Custom Speech improves accuracy for: domain-specific vocabulary, accents, acoustic environments. Training requires: (1) Plain text (product names, jargon), (2) Audio + human-labeled transcripts (optional but improves further). Speaker diarization returns: speaker ID per segment (\"Speaker 1: hello\"). Real-time vs. Batch: Real-time streaming for live transcription (<100ms), Batch for pre-recorded audio (higher accuracy, slower). Use Speech SDK for streaming audio."
     },
     {
-      "id": "ai102-2a4690bb0f8a",
+      "id": "ai102-c69744a700b6",
       "examSlug": "ai102",
       "domain": "NLP",
       "topic": "LanguageUnderstanding",
@@ -612,24 +612,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Build Conversational Language Understanding (CLU) project with slot filling and multilingual training"
-        },
-        {
-          "key": "B",
           "label": "Use Azure OpenAI GPT-4 function calling for intent and entity extraction"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "Implement LUIS with entity extractors"
+        },
+        {
+          "key": "C",
+          "label": "Build Conversational Language Understanding (CLU) project with slot filling and multilingual training"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Build Conversational Language Understanding (CLU) project with slot filling and multilingual training",
-      "rationaleHtml": "CLU is the successor to LUIS, offers: multilingual models (train once, deploy across languages), slot filling (extract entities in context), and conversation projects (multi-turn flows). Sub-200ms latency at scale. GPT-4 (B) adds latency (1-3s) and cost for simple intent classification. LUIS (C) is being deprecated in favor of CLU.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-services/language-service/conversational-language-understanding/overview\">CLU overview</a>",
+      "rationaleHtml": "CLU is the successor to LUIS, offers: multilingual models (train once, deploy across languages), slot filling (extract entities in context), and conversation projects (multi-turn flows). Sub-200ms latency at scale. GPT-4 (A) adds latency (1-3s) and cost for simple intent classification. LUIS (B) is being deprecated in favor of CLU.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-services/language-service/conversational-language-understanding/overview\">CLU overview</a>",
       "extraHtml": "CLU vs. LUIS: CLU offers better multilingual support, improved entity extraction, orchestration workflows. Training: Provide utterances (sample user inputs) with labeled intents and entities. Entities types: (1) Learned: ML-extracted from context (\"cheap laptop\" → price_range=low, category=laptop), (2) List: Exact match synonyms, (3) Prebuilt: numbers, dates, temperature. Multi-turn: Use dialog orchestration to track conversation state and context variables."
     },
     {
-      "id": "ai102-2415dc7d9162",
+      "id": "ai102-73358894eaf7",
       "examSlug": "ai102",
       "domain": "NLP",
       "topic": "QuestionAnswering",
@@ -642,20 +642,20 @@
       "options": [
         {
           "key": "A",
-          "label": "Create Custom Question Answering project with multi-turn conversations and active learning"
+          "label": "Implement Azure OpenAI with RAG pattern using Azure AI Search"
         },
         {
           "key": "B",
-          "label": "Implement Azure OpenAI with RAG pattern using Azure AI Search"
+          "label": "Create Custom Question Answering project with multi-turn conversations and active learning"
         },
         {
           "key": "C",
           "label": "Deploy Azure Bot Service with QnA Maker"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "A",
       "correctLabel": "Implement Azure OpenAI with RAG pattern using Azure AI Search",
-      "rationaleHtml": "RAG with OpenAI provides: natural conversational responses, source citations, dynamic content updates (no retraining), and handles follow-up questions with conversation context. Custom QA (A) provides rigid Q&A pairs (less natural). QnA Maker (C) is deprecated, migrated to Custom Question Answering which still has limitations vs. GPT+RAG for complex conversations.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/search/retrieval-augmented-generation-overview\">RAG with Azure AI Search</a>",
+      "rationaleHtml": "RAG with OpenAI provides: natural conversational responses, source citations, dynamic content updates (no retraining), and handles follow-up questions with conversation context. Custom QA (B) provides rigid Q&A pairs (less natural). QnA Maker (C) is deprecated, migrated to Custom Question Answering which still has limitations vs. GPT+RAG for complex conversations.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/search/retrieval-augmented-generation-overview\">RAG with Azure AI Search</a>",
       "extraHtml": "Choose QA approach: (1) Custom QA: Structured FAQ, exact/similar question matching, multi-turn prompts, good for defined Q&A pairs; (2) GPT+RAG: Natural language, handles paraphrasing, complex follow-ups, generates answers from retrieved context. RAG implementation: Index documents in AI Search → User query → Retrieve relevant docs (hybrid search) → Send to GPT with context → GPT generates answer + cites sources. Confidence: Check retrieval scores + response validation."
     },
     {
@@ -689,7 +689,7 @@
       "extraHtml": "Azure AI Language capabilities: (1) Sentiment: Document/sentence-level with opinion mining targets (\"the medication [target] was effective [positive]\"), (2) NER: General (person, location, org) + Healthcare domain (conditions, medications, dosages), (3) PII detection: Identifies and redacts SSN, medical record numbers, dates, names. Healthcare entities include: medication names, dosages, routes (oral, IV), conditions, symptoms, procedures. Use for: compliance, clinical insights, safety monitoring."
     },
     {
-      "id": "ai102-6e1eb118f87e",
+      "id": "ai102-20425712e86f",
       "examSlug": "ai102",
       "domain": "NLP",
       "topic": "Translation",
@@ -702,24 +702,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Use Azure Translator with custom models and dictionaries for domain terminology"
+          "label": "Implement Azure OpenAI GPT-4 for translation with prompt engineering that lists glossary terms per category"
         },
         {
           "key": "B",
-          "label": "Implement Azure OpenAI GPT-4 for translation with prompt engineering"
+          "label": "Deploy open-source translation models in Azure ML"
         },
         {
           "key": "C",
-          "label": "Deploy open-source translation models in Azure ML"
+          "label": "Use Azure Translator with custom models and dictionaries for domain terminology"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Use Azure Translator with custom models and dictionaries for domain terminology",
-      "rationaleHtml": "Azure Translator provides: 100+ languages, custom models trained on parallel texts, custom dictionaries (term-by-term glossaries), document translation (preserves formatting), and high throughput. GPT-4 translation (B) is slower and more expensive for high-volume batch translation. Azure ML custom models (C) require training data, infrastructure management.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-services/translator/custom-translator/overview\">Custom Translator overview</a>",
+      "rationaleHtml": "Azure Translator provides: 100+ languages, custom models trained on parallel texts, custom dictionaries (term-by-term glossaries), document translation (preserves formatting), and high throughput. GPT-4 translation (A) is slower and more expensive for high-volume batch translation. Azure ML custom models (B) require training data, infrastructure management.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-services/translator/custom-translator/overview\">Custom Translator overview</a>",
       "extraHtml": "Translation approaches: (1) Azure Translator: Fast, cost-effective, custom terminology, document translation; (2) GPT-4: Contextual awareness, creative/marketing content, lower volume; (3) Custom models: Ultimate control, requires ML expertise. Custom Translator: Train with parallel texts (source+target pairs) for domain adaptation. Custom dictionaries: Override specific terms (\"Azure Functions\" → don't translate). Document translation: PDF, Word, HTML with layout preservation."
     },
     {
-      "id": "ai102-bd62739dd554",
+      "id": "ai102-254ff61d1795",
       "examSlug": "ai102",
       "domain": "KnowledgeMining",
       "topic": "Search",
@@ -736,7 +736,7 @@
         },
         {
           "key": "B",
-          "label": "Use Azure Cosmos DB with vector embeddings and custom ranking"
+          "label": "Use Azure Cosmos DB with vector embeddings of case documents and custom ranking code"
         },
         {
           "key": "C",
@@ -749,7 +749,7 @@
       "extraHtml": "Semantic ranking enhances results using: (1) Query understanding: Interprets intent, (2) Document relevance: L2 reranking with semantic models, (3) Captions: Extracts relevant passage explaining match. Hybrid search combines: BM25 (keyword) + vector search (embeddings) + semantic ranking. Query flow: User query → Hybrid retrieval (BM25 + vectors) → Top 50 results → Semantic reranking → Final results with captions/answers. Enable for: conceptual search, question answering, natural language queries."
     },
     {
-      "id": "ai102-838c9a709e31",
+      "id": "ai102-7f382ece1950",
       "examSlug": "ai102",
       "domain": "KnowledgeMining",
       "topic": "Indexing",
@@ -762,24 +762,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Create Azure AI Search indexer with built-in cognitive skills and change detection"
+          "label": "Implement an Azure Data Factory nightly pipeline with custom OCR and NLP activities per document"
         },
         {
           "key": "B",
-          "label": "Implement Azure Data Factory with custom OCR and NLP activities"
+          "label": "Use Azure Functions to process blobs and write to Cosmos DB"
         },
         {
           "key": "C",
-          "label": "Use Azure Functions to process blobs and write to Cosmos DB"
+          "label": "Create Azure AI Search indexer with built-in cognitive skills and change detection"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Create Azure AI Search indexer with built-in cognitive skills and change detection",
-      "rationaleHtml": "AI Search indexers provide: automatic scheduling, built-in cognitive skillsets (OCR, entity recognition, key phrases, language detection), incremental indexing (tracks changes via timestamps/etags), error handling with retries. ADF (B) requires custom integration and lacks search index capabilities. Functions (C) requires building entire pipeline and index management.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/search/search-indexer-overview\">Indexers in Azure AI Search</a>",
+      "rationaleHtml": "AI Search indexers provide: automatic scheduling, built-in cognitive skillsets (OCR, entity recognition, key phrases, language detection), incremental indexing (tracks changes via timestamps/etags), error handling with retries. ADF (A) requires custom integration and lacks search index capabilities. Functions (B) requires building entire pipeline and index management.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/search/search-indexer-overview\">Indexers in Azure AI Search</a>",
       "extraHtml": "Indexer components: (1) Data source: Blob Storage, SQL, Cosmos DB with credentials, (2) Skillset: Cognitive enrichment pipeline (OCR → language → entities → key phrases), (3) Index: Schema with fields, analyzers, suggesters, (4) Indexer: Orchestration with schedule, field mappings, change detection. Change detection types: High water mark (timestamp), integrated (etag), soft delete. Skillset built-in: OCR, entity recognition, sentiment, key phrase, language, image analysis, translation."
     },
     {
-      "id": "ai102-392fe292f704",
+      "id": "ai102-bc50b39c34de",
       "examSlug": "ai102",
       "domain": "KnowledgeMining",
       "topic": "DocumentIntelligence",
@@ -792,24 +792,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Train Azure Document Intelligence custom model with 50 labeled samples"
+          "label": "Use Document Intelligence prebuilt invoice and layout models with custom post-processing"
         },
         {
           "key": "B",
-          "label": "Use Document Intelligence prebuilt models with custom post-processing"
+          "label": "Implement Azure Vision OCR with template matching"
         },
         {
           "key": "C",
-          "label": "Implement Azure Vision OCR with template matching"
+          "label": "Train Azure Document Intelligence custom model with 50 labeled samples"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Train Azure Document Intelligence custom model with 50 labeled samples",
-      "rationaleHtml": "Document Intelligence custom models learn form structure and field locations from labeled examples, achieve 95%+ accuracy with 50-100 training documents, and generalize to quality variations. Prebuilt models (B) don't support company-specific field types. Vision OCR + templates (C) are brittle to layout changes and require extensive rule engineering.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-services/document-intelligence/concept-custom\">Custom models for Document Intelligence</a>",
+      "rationaleHtml": "Document Intelligence custom models learn form structure and field locations from labeled examples, achieve 95%+ accuracy with 50-100 training documents, and generalize to quality variations. Prebuilt models (A) don't support company-specific field types. Vision OCR + templates (B) are brittle to layout changes and require extensive rule engineering.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-services/document-intelligence/concept-custom\">Custom models for Document Intelligence</a>",
       "extraHtml": "Custom model types: (1) Custom template: Fixed layout forms (insurance forms, invoices from single vendor), (2) Custom neural: Varying layouts with same semantic fields (invoices from multiple vendors). Training: Label 5 samples minimum, 50+ for production accuracy. Compose models: Combine multiple custom models (different form types) into single endpoint that auto-classifies and routes. Labeling: Mark fields and tables in Studio, SDK auto-generates features."
     },
     {
-      "id": "ai102-225d8f989b11",
+      "id": "ai102-f02f3f432e37",
       "examSlug": "ai102",
       "domain": "KnowledgeMining",
       "topic": "VideoAnalysis",
@@ -822,20 +822,20 @@
       "options": [
         {
           "key": "A",
-          "label": "Use Azure AI Video Indexer with custom person and brand models"
+          "label": "Implement Azure Speech Service for transcription + Azure Vision for frame analysis"
         },
         {
           "key": "B",
-          "label": "Implement Azure Speech Service for transcription + Azure Vision for frame analysis"
+          "label": "Use Azure AI Video Indexer with custom person and brand models"
         },
         {
           "key": "C",
           "label": "Deploy Azure Media Services with custom AI models"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Use Azure AI Video Indexer with custom person and brand models",
-      "rationaleHtml": "Video Indexer provides integrated: multi-language transcription with speaker diarization, topic extraction, visual content recognition (faces, logos, text), emotion detection, and custom models for company-specific people/brands. Option B requires custom orchestration across services. Media Services (C) lacks AI analysis capabilities.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/azure-video-indexer/video-indexer-overview\">Video Indexer overview</a>",
+      "rationaleHtml": "Video Indexer provides integrated: multi-language transcription with speaker diarization, topic extraction, visual content recognition (faces, logos, text), emotion detection, and custom models for company-specific people/brands. Option A requires custom orchestration across services. Media Services (C) lacks AI analysis capabilities.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/azure-video-indexer/video-indexer-overview\">Video Indexer overview</a>",
       "extraHtml": "Video Indexer insights: (1) Audio: Transcription, speaker identification, language detection, emotion, (2) Visual: Face recognition, OCR, logo detection, scenes/shots, (3) Content: Topics, keywords, sentiment, brands. Custom models: Train person model (upload face images) and brand model (company-specific brands). Output: JSON with timestamps for all insights. Integration: Embed player widget, use REST API for programmatic access, export to Azure AI Search for unified search."
     },
     {
@@ -869,7 +869,7 @@
       "extraHtml": "Vector search implementation: (1) Generate embeddings: Use Azure OpenAI text-embedding-ada-002 or text-embedding-3-large, (2) Index definition: Add vector field with HNSW or Exhaustive KNN algorithm, (3) Query: Send vector(query_embedding) + filters. HNSW: Approximate nearest neighbors, fast, scalable. Exhaustive KNN: Exact results, slower, small datasets. Hybrid queries: Combine vector similarity + full-text BM25 + filters using @search.score parameter for ranking."
     },
     {
-      "id": "ai102-536c7735c1bb",
+      "id": "ai102-6f2329cefdb2",
       "examSlug": "ai102",
       "domain": "NLP",
       "topic": "EntityRecognition",
@@ -882,24 +882,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Use Azure AI Language text analytics with entity recognition and sentiment analysis"
+          "label": "Implement Azure OpenAI GPT-4 with custom entity extraction and sentiment prompts for each article"
         },
         {
           "key": "B",
-          "label": "Implement Azure OpenAI GPT-4 with custom entity extraction prompts"
+          "label": "Use Azure AI Language text analytics with entity recognition and sentiment analysis"
         },
         {
           "key": "C",
           "label": "Deploy custom BERT model on Azure ML for NER and sentiment"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Use Azure AI Language text analytics with entity recognition and sentiment analysis",
-      "rationaleHtml": "Azure AI Language provides: named entity recognition (NER) with financial entities prebuilt, sentiment analysis at document/sentence level with confidence scores, 100+ language support, and high-throughput batch processing (<1s per document). GPT-4 (B) adds latency (2-5s) and cost for large-scale extraction. Custom BERT (C) requires training data, ML infrastructure, and expertise.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-services/language-service/named-entity-recognition/overview\">NER overview</a>",
+      "rationaleHtml": "Azure AI Language provides: named entity recognition (NER) with financial entities prebuilt, sentiment analysis at document/sentence level with confidence scores, 100+ language support, and high-throughput batch processing (<1s per document). GPT-4 (A) adds latency (2-5s) and cost for large-scale extraction. Custom BERT (C) requires training data, ML infrastructure, and expertise.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-services/language-service/named-entity-recognition/overview\">NER overview</a>",
       "extraHtml": "Azure AI Language NER categories: Person, Organization, Location, DateTime, Quantity, plus domain-specific (healthcare, financial). Entity linking connects entities to Wikipedia knowledge base. For financial: detects tickers, currency amounts, percentages. Sentiment returns: positive/negative/neutral/mixed with confidence scores. Opinion mining extracts target-opinion pairs (\"the stock [target] fell sharply [negative]\"). Batch processing: Send up to 1000 documents per request for throughput optimization."
     },
     {
-      "id": "ai102-d9ffe921d1b1",
+      "id": "ai102-14fe4ba72dcd",
       "examSlug": "ai102",
       "domain": "NLP",
       "topic": "TextClassification",
@@ -912,24 +912,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Train Azure AI Custom Text Classification with active learning enabled"
+          "label": "Use Azure OpenAI GPT-4 with zero-shot classification prompts listing all 50 categories"
         },
         {
           "key": "B",
-          "label": "Use Azure OpenAI GPT-4 with zero-shot classification prompts"
+          "label": "Implement Azure AI Language CLU with intent classification"
         },
         {
           "key": "C",
-          "label": "Implement Azure AI Language CLU with intent classification"
+          "label": "Train Azure AI Custom Text Classification with active learning enabled"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Train Azure AI Custom Text Classification with active learning enabled",
-      "rationaleHtml": "Custom Text Classification supports: multi-class and multi-label classification for 50+ categories, training on labeled documents, active learning (retraining with corrected predictions), deployment at scale. GPT-4 zero-shot (B) lacks consistent accuracy for 50 classes without fine-tuning and adds cost. CLU (C) is for conversational intent/entity extraction, not document classification.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-services/language-service/custom-text-classification/overview\">Custom Text Classification overview</a>",
+      "rationaleHtml": "Custom Text Classification supports: multi-class and multi-label classification for 50+ categories, training on labeled documents, active learning (retraining with corrected predictions), deployment at scale. GPT-4 zero-shot (A) lacks consistent accuracy for 50 classes without fine-tuning and adds cost. CLU (B) is for conversational intent/entity extraction, not document classification.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-services/language-service/custom-text-classification/overview\">Custom Text Classification overview</a>",
       "extraHtml": "Classification types: (1) Single-label: One category per document (contract XOR invoice), (2) Multi-label: Multiple categories per document (contract AND legal AND HR). Training: Requires 50+ labeled examples per class minimum, 200+ for high accuracy. Active learning loop: User corrections → retrain model → deploy updated version. Alternative: For simple categorization rules, use Azure Logic Apps with text analytics; for complex/ambiguous categories requiring reasoning, use Custom Text Classification."
     },
     {
-      "id": "ai102-c0e9399f10b9",
+      "id": "ai102-45633496fd17",
       "examSlug": "ai102",
       "domain": "GenerativeAI",
       "topic": "Summarization",
@@ -946,20 +946,20 @@
         },
         {
           "key": "B",
-          "label": "Implement Azure OpenAI GPT-4 with custom summarization prompts"
+          "label": "Deploy T5 summarization model on Azure ML endpoints"
         },
         {
           "key": "C",
-          "label": "Deploy T5 summarization model on Azure ML endpoints"
+          "label": "Implement Azure OpenAI GPT-4 with custom summarization prompts"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "C",
       "correctLabel": "Implement Azure OpenAI GPT-4 with custom summarization prompts",
-      "rationaleHtml": "GPT-4 provides: flexible abstractive summarization with custom structure (issue, sentiment, actions, urgency), handles long contexts (32k tokens = ~24k words), and generates consistent format via prompt engineering. Azure AI Language summarization (A) provides extractive summaries (sentence extraction) lacking custom structure for complex requirements. T5 ML deployment (C) requires model management and lacks GPT-4's reasoning capabilities.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-services/openai/how-to/summarization\">Summarization with Azure OpenAI</a>",
+      "rationaleHtml": "GPT-4 provides: flexible abstractive summarization with custom structure (issue, sentiment, actions, urgency), handles long contexts (32k tokens = ~24k words), and generates consistent format via prompt engineering. Azure AI Language summarization (A) provides extractive summaries (sentence extraction) lacking custom structure for complex requirements. T5 ML deployment (B) requires model management and lacks GPT-4's reasoning capabilities.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-services/openai/how-to/summarization\">Summarization with Azure OpenAI</a>",
       "extraHtml": "Summarization approaches: (1) Extractive: Select key sentences from original text (preserves exact wording, Azure AI Language), (2) Abstractive: Generate new summary text (paraphrases, adds context, GPT-4). For structured summaries with specific fields: Use GPT-4 with system prompt defining output schema + few-shot examples. For simple sentence extraction: Use Azure AI Language extractive summarization. Token limits: GPT-4-32k handles 24k words; for longer documents, implement recursive summarization (chunk → summarize → combine)."
     },
     {
-      "id": "ai102-3a1251314083",
+      "id": "ai102-649635bdc980",
       "examSlug": "ai102",
       "domain": "ComputerVision",
       "topic": "ResponsibleAI",
@@ -972,24 +972,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Train Azure AI Custom Vision object detection model with data augmentation"
+          "label": "Train an Azure AI Custom Vision object detection model with data augmentation for rare conditions"
         },
         {
           "key": "B",
-          "label": "Implement Azure Machine Learning with GRAD-CAM explainability and model registry"
+          "label": "Use Azure AI Vision image analysis with custom tags"
         },
         {
           "key": "C",
-          "label": "Use Azure AI Vision image analysis with custom tags"
+          "label": "Implement Azure Machine Learning with GRAD-CAM explainability and model registry"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "C",
       "correctLabel": "Implement Azure Machine Learning with GRAD-CAM explainability and model registry",
-      "rationaleHtml": "Azure ML provides: complete MLOps for training custom models with class imbalance handling (weighted loss, oversampling), GRAD-CAM for visual explainability (heat maps), model registry with versioning/lineage for FDA compliance, and responsible AI dashboard. Custom Vision (A) is for simpler scenarios without advanced explainability. Vision image analysis (C) uses prebuilt models without healthcare-specific training.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/machine-learning/concept-responsible-ai\">Responsible AI in Azure ML</a>",
+      "rationaleHtml": "Azure ML provides: complete MLOps for training custom models with class imbalance handling (weighted loss, oversampling), GRAD-CAM for visual explainability (heat maps), model registry with versioning/lineage for FDA compliance, and responsible AI dashboard. Custom Vision (A) is for simpler scenarios without advanced explainability. Vision image analysis (B) uses prebuilt models without healthcare-specific training.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/machine-learning/concept-responsible-ai\">Responsible AI in Azure ML</a>",
       "extraHtml": "Model explainability for images: (1) GRAD-CAM: Generates heat map showing important regions, (2) LIME: Perturbs image regions to measure impact on predictions, (3) Integrated Gradients: Attributes prediction to input pixels. For healthcare AI: FDA requires model cards documenting: intended use, training data, performance metrics (sensitivity, specificity), limitations, and explainability. Azure ML Responsible AI dashboard provides: error analysis, fairness metrics, model explainability, counterfactual analysis. Class imbalance solutions: focal loss, oversampling minority classes, multi-stage training."
     },
     {
-      "id": "ai102-0d36808accad",
+      "id": "ai102-46000ed69881",
       "examSlug": "ai102",
       "domain": "ComputerVision",
       "topic": "VideoAnalytics",
@@ -1002,24 +1002,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Deploy Azure Vision Spatial Analysis with zone analytics and privacy mode enabled"
-        },
-        {
-          "key": "B",
           "label": "Use Azure Video Indexer with face detection and tracking"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "Implement Azure AI Vision with custom person detection model"
+        },
+        {
+          "key": "C",
+          "label": "Deploy Azure Vision Spatial Analysis with zone analytics and privacy mode enabled"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Deploy Azure Vision Spatial Analysis with zone analytics and privacy mode enabled",
-      "rationaleHtml": "Spatial Analysis provides: people tracking across zones, dwell time measurement, heat map generation, and privacy-preserving mode (no image storage, anonymized detection). Deployed on IoT Edge for real-time processing. Video Indexer (B) stores video and identifies faces (violates privacy). Custom Vision model (C) requires building tracking and analytics logic from scratch.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-services/computer-vision/intro-to-spatial-analysis-public-preview\">Spatial Analysis operations</a>",
+      "rationaleHtml": "Spatial Analysis provides: people tracking across zones, dwell time measurement, heat map generation, and privacy-preserving mode (no image storage, anonymized detection). Deployed on IoT Edge for real-time processing. Video Indexer (A) stores video and identifies faces (violates privacy). Custom Vision model (B) requires building tracking and analytics logic from scratch.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-services/computer-vision/intro-to-spatial-analysis-public-preview\">Spatial Analysis operations</a>",
       "extraHtml": "Spatial Analysis operations: (1) PersonCount: Zone occupancy over time, (2) PersonCrossingLine: Count directional entries/exits, (3) PersonZoneDwellTime: Measure time spent in areas, (4) PersonDistance: Social distancing monitoring. Privacy features: No video/image storage, only metadata (coordinates, timestamps), anonymized IDs. Deployment: IoT Edge module on NVIDIA GPU hardware. Use cases: retail analytics (customer journey, conversion funnels), facility management (occupancy limits), safety monitoring (restricted areas). Output: JSON events with zone IDs, person IDs (non-identifiable), timestamps."
     },
     {
-      "id": "ai102-a733774230c8",
+      "id": "ai102-58759ce2e5e1",
       "examSlug": "ai102",
       "domain": "NLP",
       "topic": "SpeechTranslation",
@@ -1032,24 +1032,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Use Azure Speech Service with custom speech model, speaker diarization, and neural TTS"
+          "label": "Implement Azure Video Indexer with multi-language indexing"
         },
         {
           "key": "B",
-          "label": "Implement Azure Video Indexer with multi-language indexing"
+          "label": "Use Azure Speech Service with custom speech model, speaker diarization, and neural TTS"
         },
         {
           "key": "C",
           "label": "Deploy Azure Translator with document translation API"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Use Azure Speech Service with custom speech model, speaker diarization, and neural TTS",
-      "rationaleHtml": "Azure Speech provides: STT in 100+ languages with custom speech models (improve accuracy for domain vocabulary), speaker diarization (identify speakers), and neural TTS (generate descriptive audio with natural voices in 100+ languages/voices). Video Indexer (B) provides transcription but lacks custom pronunciation and TTS integration. Translator (C) only handles text translation, not speech or audio generation.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-services/speech-service/custom-speech-overview\">Custom Speech overview</a>",
+      "rationaleHtml": "Azure Speech provides: STT in 100+ languages with custom speech models (improve accuracy for domain vocabulary), speaker diarization (identify speakers), and neural TTS (generate descriptive audio with natural voices in 100+ languages/voices). Video Indexer (A) provides transcription but lacks custom pronunciation and TTS integration. Translator (C) only handles text translation, not speech or audio generation.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-services/speech-service/custom-speech-overview\">Custom Speech overview</a>",
       "extraHtml": "Custom Speech training: (1) Plain text: Add domain vocabulary (brand names, jargon), (2) Audio + transcripts: Improve acoustic model for accents/environments, (3) Pronunciation: Define phonetic rules. Speaker diarization: Identifies who spoke when (\"Speaker 1: [0:00-0:05]\"). Neural TTS: 400+ voices across languages with SSML for pronunciation control. Workflow: Video → Speech STT (transcribe with diarization) → Translator (caption translation) → Speech TTS (descriptive audio generation). Use Speech SDK batch transcription for pre-recorded content (higher accuracy than real-time)."
     },
     {
-      "id": "ai102-c46dd8a7447e",
+      "id": "ai102-cdefc038951e",
       "examSlug": "ai102",
       "domain": "Conversational",
       "topic": "BotDevelopment",
@@ -1062,24 +1062,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Build bot with Azure Bot Framework SDK with Direct Line API and Azure AD authentication"
-        },
-        {
-          "key": "B",
           "label": "Implement Azure OpenAI Assistants API with function calling"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "Use Azure AI Language CLU with custom webhooks"
+        },
+        {
+          "key": "C",
+          "label": "Build bot with Azure Bot Framework SDK with Direct Line API and Azure AD authentication"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Build bot with Azure Bot Framework SDK with Direct Line API and Azure AD authentication",
-      "rationaleHtml": "Bot Framework provides: multi-channel support (Teams, Web Chat, SMS, Slack), conversation state management (Cosmos DB/Blob Storage), Direct Line for custom clients, OAuth authentication, and adaptive cards. OpenAI Assistants (B) lack channel adapters and conversation management for Teams/multi-channel. CLU (C) is for intent/entity extraction, not bot orchestration.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/bot-service/bot-service-overview\">Azure Bot Service overview</a>",
+      "rationaleHtml": "Bot Framework provides: multi-channel support (Teams, Web Chat, SMS, Slack), conversation state management (Cosmos DB/Blob Storage), Direct Line for custom clients, OAuth authentication, and adaptive cards. OpenAI Assistants (A) lack channel adapters and conversation management for Teams/multi-channel. CLU (B) is for intent/entity extraction, not bot orchestration.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/bot-service/bot-service-overview\">Azure Bot Service overview</a>",
       "extraHtml": "Bot Framework architecture: (1) Bot Service: Manages channels, authentication, hosting, (2) Bot SDK: C#/Python/JS for dialog management and state, (3) Channels: Teams, Web Chat, Slack, SMS via adapters, (4) Storage: Conversation/user state in Cosmos DB or Blob. Authentication: OAuth 2.0 with Azure AD for SSO. Dialogs: Component-based conversation flows (waterfall, prompt, adaptive). For sentiment tracking: Call Azure AI Language sentiment API during turns, trigger handoff when negative. Use Application Insights for telemetry (conversation analytics, user drop-off)."
     },
     {
-      "id": "ai102-0833f432d033",
+      "id": "ai102-26707ddf46d9",
       "examSlug": "ai102",
       "domain": "NLP",
       "topic": "CustomNER",
@@ -1092,24 +1092,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Train Azure AI Language custom named entity recognition with entity linking"
+          "label": "Use Azure OpenAI GPT-4 with few-shot prompts that send each full contract for entity extraction"
         },
         {
           "key": "B",
-          "label": "Use Azure OpenAI GPT-4 with few-shot prompts for entity extraction"
+          "label": "Implement Azure Document Intelligence with custom extraction model"
         },
         {
           "key": "C",
-          "label": "Implement Azure Document Intelligence with custom extraction model"
+          "label": "Train Azure AI Language custom named entity recognition with entity linking"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Train Azure AI Language custom named entity recognition with entity linking",
-      "rationaleHtml": "Custom NER enables: defining custom entity types (parties, obligations, clauses), training on labeled legal documents, extracting entities with confidence scores, and entity linking (resolving references across document). GPT-4 (B) lacks fine-tuning for consistent extraction at 90% F1 and hits token limits on 200-page contracts. Document Intelligence (C) is for form-based extraction, not entity-relationship extraction in unstructured text.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-services/language-service/custom-named-entity-recognition/overview\">Custom NER overview</a>",
+      "rationaleHtml": "Custom NER enables: defining custom entity types (parties, obligations, clauses), training on labeled legal documents, extracting entities with confidence scores, and entity linking (resolving references across document). GPT-4 (A) lacks fine-tuning for consistent extraction at 90% F1 and hits token limits on 200-page contracts. Document Intelligence (B) is for form-based extraction, not entity-relationship extraction in unstructured text.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-services/language-service/custom-named-entity-recognition/overview\">Custom NER overview</a>",
       "extraHtml": "Custom NER development: (1) Schema design: Define entity types (Person, Obligation, Date, Amount, Jurisdiction), (2) Labeling: Annotate 200+ documents in Language Studio, (3) Training: Automatic split for train/test, (4) Evaluation: Precision, recall, F1 per entity type. For long documents: Use chunking strategy (process sections, deduplicate entities). Entity relationships: Custom NER extracts entities; use GPT-4 for relationship extraction (\"Company A [party] must pay $10M [amount] by Dec 2024 [date]\"). Alternative: Combine Custom NER (structured extraction) + GPT-4 (relationship reasoning + validation)."
     },
     {
-      "id": "ai102-a8c4b836e17b",
+      "id": "ai102-a7c228d75258",
       "examSlug": "ai102",
       "domain": "NLP",
       "topic": "PIIDetection",
@@ -1126,7 +1126,7 @@
         },
         {
           "key": "B",
-          "label": "Implement regex-based detection with Azure Functions"
+          "label": "Implement regex-based detection in Azure Functions with a pattern library for each PII type and employee ID format, writing matches to an audit table"
         },
         {
           "key": "C",
@@ -1139,7 +1139,7 @@
       "extraHtml": "PII categories detected: SSN, credit card, passport, driver license, bank account, email, phone, IP address, date of birth, age, physical/email addresses, authentication credentials. Redaction modes: (1) Replace with placeholder (\"****\"), (2) Replace with category [PERSON], (3) Custom mask. For custom entities: Train separate Custom NER model for employee IDs/customer refs, combine with PII detection. Compliance workflow: Detect PII → Log occurrence to audit trail → Redact from content → Store anonymized version. Use Azure Policy to enforce PII scanning on data stores."
     },
     {
-      "id": "ai102-cf5f46f7af55",
+      "id": "ai102-d1017cfba18e",
       "examSlug": "ai102",
       "domain": "ComputerVision",
       "topic": "BusinessCardOCR",
@@ -1160,7 +1160,7 @@
         },
         {
           "key": "C",
-          "label": "Implement Azure Vision OCR with custom parsing logic"
+          "label": "Implement Azure AI Vision Read OCR with custom parsing logic for each contact field"
         }
       ],
       "correctOption": "A",
@@ -1169,7 +1169,7 @@
       "extraHtml": "Document Intelligence prebuilt models: (1) Business card: Contact extraction, (2) Invoice: 30+ invoice fields, (3) Receipt: Purchase details, (4) ID document: Driver license/passport fields, (5) W-2: Tax form fields. Business card fields: ContactNames, JobTitles, Departments, Emails, Websites, Addresses (with sub-fields: street, city, state, postal code), MobilePhones, Faxes, CompanyNames, Websites. Use case: Event networking apps (scan cards → CRM), contact management. For custom card types with unique fields, train custom extraction model."
     },
     {
-      "id": "ai102-c1e4fe48082e",
+      "id": "ai102-5f860e56e8d3",
       "examSlug": "ai102",
       "domain": "ComputerVision",
       "topic": "ObjectDetection",
@@ -1190,7 +1190,7 @@
         },
         {
           "key": "C",
-          "label": "Use Azure Vision image analysis with default object detection"
+          "label": "Use Azure Vision image analysis with its default prebuilt object detection on each frame"
         }
       ],
       "correctOption": "A",
@@ -1229,7 +1229,7 @@
       "extraHtml": "Face API capabilities: (1) Detection: Find faces in images with attributes (age, emotion, pose), (2) Verification: 1:1 matching (is this person X?), (3) Identification: 1:N search (who is this person from group?), (4) Grouping: Cluster similar faces, (5) Find Similar: Nearest neighbors in face list. Liveness detection: User performs random gestures (blink, turn head) captured in video to prove physical presence. Person management: Create PersonGroup → Add persons → Add face samples per person (3-5 angles) → Train model → Identify. Privacy: Limited Access policy requires approval, face data encrypted at rest, Azure Stack for on-premises control."
     },
     {
-      "id": "ai102-2888ae6a611b",
+      "id": "ai102-efba996b5521",
       "examSlug": "ai102",
       "domain": "ComputerVision",
       "topic": "VisualSearch",
@@ -1242,24 +1242,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Use Azure AI Vision image retrieval with vector search in Azure AI Search"
-        },
-        {
-          "key": "B",
           "label": "Train Azure AI Custom Vision with similarity ranking"
         },
         {
+          "key": "B",
+          "label": "Implement Azure Cognitive Search over AI-generated image tags with color and category filters"
+        },
+        {
           "key": "C",
-          "label": "Implement Azure Cognitive Search with image tags and filters"
+          "label": "Use Azure AI Vision image retrieval with vector search in Azure AI Search"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Use Azure AI Vision image retrieval with vector search in Azure AI Search",
-      "rationaleHtml": "Azure Vision Image Retrieval generates: image embeddings (vectors) representing visual features, enables similarity search via vector search in AI Search with sub-500ms latency, incremental updates (add new product embeddings without retraining). Custom Vision (B) is for classification/detection, not similarity ranking. Cognitive Search with tags (C) relies on text metadata, not visual similarity.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-services/computer-vision/how-to/image-retrieval\">Image retrieval overview</a>",
+      "rationaleHtml": "Azure Vision Image Retrieval generates: image embeddings (vectors) representing visual features, enables similarity search via vector search in AI Search with sub-500ms latency, incremental updates (add new product embeddings without retraining). Custom Vision (A) is for classification/detection, not similarity ranking. Cognitive Search with tags (B) relies on text metadata, not visual similarity.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-services/computer-vision/how-to/image-retrieval\">Image retrieval overview</a>",
       "extraHtml": "Visual search architecture: (1) Offline: Generate embeddings for all inventory images using Vision Image Retrieval API (4096-dim vectors), index in Azure AI Search vector field, (2) Online: User uploads image → Generate query embedding → Vector search returns top K similar products by cosine similarity. Vector search algorithms: HNSW (fast, approximate) or Exhaustive KNN (exact, slower). Incremental updates: Add new products by generating embeddings and indexing without retraining. Use cases: Fashion (find similar outfits), furniture (visual style matching), parts identification (find replacement components)."
     },
     {
-      "id": "ai102-b51c0120ee3d",
+      "id": "ai102-9ffea15344f5",
       "examSlug": "ai102",
       "domain": "ComputerVision",
       "topic": "BrandDetection",
@@ -1272,24 +1272,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Train Azure AI Custom Vision object detection model with logo domain and data augmentation"
+          "label": "Use Azure Video Indexer with custom brand model"
         },
         {
           "key": "B",
-          "label": "Use Azure Video Indexer with custom brand model"
+          "label": "Train Azure AI Custom Vision object detection model with logo domain and data augmentation"
         },
         {
           "key": "C",
           "label": "Implement Azure Vision image analysis with custom logo detection"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Train Azure AI Custom Vision object detection model with logo domain and data augmentation",
-      "rationaleHtml": "Custom Vision object detection with Logo domain: Optimized for detecting logos in challenging conditions, returns bounding boxes with confidence scores, handles occlusion and scale variation, trains on labeled examples. Video Indexer brand model (B) is for video indexing (slower, not optimized for high-volume image batches). Vision image analysis (C) doesn't support custom logo training.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-services/custom-vision-service/getting-started-improving-your-classifier\">Improve Custom Vision model</a>",
+      "rationaleHtml": "Custom Vision object detection with Logo domain: Optimized for detecting logos in challenging conditions, returns bounding boxes with confidence scores, handles occlusion and scale variation, trains on labeled examples. Video Indexer brand model (A) is for video indexing (slower, not optimized for high-volume image batches). Vision image analysis (C) doesn't support custom logo training.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-services/custom-vision-service/getting-started-improving-your-classifier\">Improve Custom Vision model</a>",
       "extraHtml": "Custom Vision domain options: (1) General: Versatile object detection, (2) Logo: Optimized for brand/logo detection in diverse conditions, (3) Products: Items on shelves, (4) Compact domains: Mobile/IoT deployment. Data augmentation: Custom Vision automatically applies: rotation, scaling, flipping, brightness/contrast variation to training data (improves robustness). For 90% recall: Collect negative examples (scenes without logos), balance training data across 50 brands, use advanced training (longer training time, better accuracy). Deployment: Batch prediction API for high-volume processing (100k images), export to edge for real-time monitoring."
     },
     {
-      "id": "ai102-1fda615c33d9",
+      "id": "ai102-67c295de641f",
       "examSlug": "ai102",
       "domain": "ResponsibleAI",
       "topic": "ContentModeration",
@@ -1302,24 +1302,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Use Azure Content Safety with custom categories, severity thresholds, and human review queue"
+          "label": "Implement Azure AI Vision with adult content detection and Azure AI Language profanity filters"
         },
         {
           "key": "B",
-          "label": "Implement Azure AI Vision with adult content detection and Azure AI Language profanity filters"
+          "label": "Use Azure Content Safety with custom categories, severity thresholds, and human review queue"
         },
         {
           "key": "C",
           "label": "Deploy third-party content moderation API with custom rules"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Use Azure Content Safety with custom categories, severity thresholds, and human review queue",
-      "rationaleHtml": "Azure Content Safety provides: unified image and text moderation, 4 harm categories (violent, hate, sexual, self-harm) with severity levels 0-7, custom categories for domain-specific content, blocklists, and integrates with human review workflows. Option B requires separate services without unified severity scoring. Third-party APIs (C) lack Azure ecosystem integration and compliance certifications.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-services/content-safety/overview\">Content Safety overview</a>",
+      "rationaleHtml": "Azure Content Safety provides: unified image and text moderation, 4 harm categories (violent, hate, sexual, self-harm) with severity levels 0-7, custom categories for domain-specific content, blocklists, and integrates with human review workflows. Option A requires separate services without unified severity scoring. Third-party APIs (C) lack Azure ecosystem integration and compliance certifications.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-services/content-safety/overview\">Content Safety overview</a>",
       "extraHtml": "Content Safety categories: (1) Violence: Graphic violence, weapons, (2) Hate: Discrimination based on identity, (3) Sexual: Sexually explicit content, (4) Self-harm: Suicide, self-injury content. Severity: 0-1 (safe) to 6-7 (high severity). Custom categories: Train on domain-specific samples (e.g., gambling content, medical misinformation). Prompt shields: Detect jailbreak attempts, user/document prompt injection attacks. Workflow: Content → Content Safety API → If severity > threshold, block publication → If borderline (medium severity), queue for human review → Log decisions for audit. Compliance: GDPR, regional content laws via configurable thresholds."
     },
     {
-      "id": "ai102-2f1cd32b0a78",
+      "id": "ai102-54d13c07eac9",
       "examSlug": "ai102",
       "domain": "NLP",
       "topic": "TranslationAPI",
@@ -1332,20 +1332,20 @@
       "options": [
         {
           "key": "A",
-          "label": "Use Azure Translator with custom dictionary, language detection, and document translation"
+          "label": "Implement Azure OpenAI GPT-4 for translation with prompt engineering"
         },
         {
           "key": "B",
-          "label": "Implement Azure OpenAI GPT-4 for translation with prompt engineering"
+          "label": "Use Azure Translator with custom dictionary, language detection, and document translation"
         },
         {
           "key": "C",
           "label": "Deploy Azure AI Language with translation skills in cognitive search"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Use Azure Translator with custom dictionary, language detection, and document translation",
-      "rationaleHtml": "Azure Translator provides: 100+ language pairs, automatic language detection including mixed-language content, custom dictionaries (preserve product terminology), conversation translation API (maintains context), and integrates with ticketing systems. GPT-4 (B) is slower/costlier for high-volume translation. AI Language translation skills (C) are for document enrichment in search pipelines, not real-time ticket translation.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-services/translator/language-support\">Translator language support</a>",
+      "rationaleHtml": "Azure Translator provides: 100+ language pairs, automatic language detection including mixed-language content, custom dictionaries (preserve product terminology), conversation translation API (maintains context), and integrates with ticketing systems. GPT-4 (A) is slower/costlier for high-volume translation. AI Language translation skills (C) are for document enrichment in search pipelines, not real-time ticket translation.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-services/translator/language-support\">Translator language support</a>",
       "extraHtml": "Language detection: Returns language code + confidence score, detects multiple languages in single text. Custom dictionary: Define term translations (\"Azure Functions\" → \"Azure Functions\" [unchanged], \"account\" → \"cuenta\" [Spanish]). Document translation: Preserves formatting (HTML, Office, PDF) during translation. Conversation translation: Maintains speaker context across turns. Workflow: Incoming ticket → Detect language → Route to agent pool by language → Agent responds → Translate response to customer language → Send reply. For technical content: Use custom dictionary + custom translation models (domain adaptation) trained on support documentation."
     },
     {
@@ -1379,7 +1379,7 @@
       "extraHtml": "On Your Data architecture: (1) Data ingestion: Connects to Azure Storage/SharePoint → Chunks documents → Generates embeddings → Indexes in Azure AI Search, (2) Query flow: User question → Semantic/vector search retrieves relevant chunks (respecting user permissions) → GPT generates response with citations. Role-based security: Azure AI Search security trimming filters results based on user AAD identity before sending to OpenAI. Conversation history: Stored in Cosmos DB with user sessions. Custom dimensions: Tag requests with user/dept/project for usage allocation (Log Analytics queries). Alternative: For simpler scenarios without RLS, use Prompt Flow with Azure AI Search indexer."
     },
     {
-      "id": "ai102-7bbc22ac32a9",
+      "id": "ai102-b710ea4a3faf",
       "examSlug": "ai102",
       "domain": "PlanManage",
       "topic": "RateLimiting",
@@ -1392,24 +1392,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Implement Azure API Management with rate limiting policies, quota management, and Azure Monitor alerts"
+          "label": "Use Azure OpenAI built-in rate limits and Azure Cost Management budgets"
         },
         {
           "key": "B",
-          "label": "Use Azure OpenAI built-in rate limits and Azure Cost Management budgets"
+          "label": "Implement Azure API Management with rate limiting policies, quota management, and Azure Monitor alerts"
         },
         {
           "key": "C",
           "label": "Deploy custom middleware with Redis-based token counting"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Implement Azure API Management with rate limiting policies, quota management, and Azure Monitor alerts",
-      "rationaleHtml": "Azure APIM provides: rate limiting per user/IP (requests per minute), quota policies (monthly token limits per subscription key), usage analytics per user, and triggers alerts at threshold. Built-in OpenAI limits (B) are service-level, not user-level. Custom middleware (C) requires infrastructure management and lacks enterprise policy features.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/api-management/api-management-howto-policies\">APIM policies</a>",
+      "rationaleHtml": "Azure APIM provides: rate limiting per user/IP (requests per minute), quota policies (monthly token limits per subscription key), usage analytics per user, and triggers alerts at threshold. Built-in OpenAI limits (A) are service-level, not user-level. Custom middleware (C) requires infrastructure management and lacks enterprise policy features.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/api-management/api-management-howto-policies\">APIM policies</a>",
       "extraHtml": "APIM policies for Azure OpenAI: (1) Rate limit: `<rate-limit calls=\"100\" renewal-period=\"60\" />` (100 calls/min), (2) Quota: `<quota calls=\"50000\" bandwidth=\"40960\" renewal-period=\"2629800\" />` (monthly limits), (3) Usage tracking: Extract token counts from OpenAI response headers, log to Application Insights with user dimensions. Cost control: Configure Azure Cost Management budget → Alert at 80% threshold → APIM policy blocks requests at 100% quota. Fairness: Assign subscription keys per user/team with individual quotas. Circuit breaker: When OpenAI returns 429 (rate limit), return cached responses or queue requests."
     },
     {
-      "id": "ai102-5a11791e9ef5",
+      "id": "ai102-0d329da56343",
       "examSlug": "ai102",
       "domain": "GenerativeAI",
       "topic": "FunctionCalling",
@@ -1426,7 +1426,7 @@
         },
         {
           "key": "B",
-          "label": "Use Azure Logic Apps to orchestrate model calls and tool integrations"
+          "label": "Use Azure Logic Apps workflows to call the model and then invoke documentation, repository, and database connectors in a fixed sequence, with run history for auditing"
         },
         {
           "key": "C",
@@ -1469,7 +1469,7 @@
       "extraHtml": "Enrichment pipeline stages: (1) Document cracking: Extract text/images from PDFs, Office docs, emails, HTML, JSON, (2) Image enrichment: OCR, image analysis, (3) Text enrichment: Language detection, key phrases, entities, sentiment, translation, (4) Custom skills: Call Azure Functions/ML endpoints for domain-specific enrichment, (5) Knowledge store: Project enriched data to tables/objects for analytics. Built-in skills: 15+ cognitive skills covering vision, language, search. Skillset caching: Stores intermediate enrichment results in storage account, reuses for unchanged documents (reduces cost and time). Error handling: Configure max retry attempts, failed documents logged to indexer status."
     },
     {
-      "id": "ai102-84d7ddd23e27",
+      "id": "ai102-f117f9f59cea",
       "examSlug": "ai102",
       "domain": "KnowledgeMining",
       "topic": "TableExtraction",
@@ -1486,7 +1486,7 @@
         },
         {
           "key": "B",
-          "label": "Implement Azure Vision OCR with custom table parsing logic"
+          "label": "Implement Azure Vision Read OCR with custom table parsing logic based on word coordinates"
         },
         {
           "key": "C",
@@ -1499,7 +1499,7 @@
       "extraHtml": "Layout model extracts: (1) Text: Lines, words with bounding boxes, (2) Tables: Cell values, row/column positions, column/row spans for merged cells, (3) Selection marks: Checkboxes, radio buttons, (4) Structure: Paragraphs, sections. Table structure: RowIndex, ColumnIndex, RowSpan, ColumnSpan, Content, BoundingBox. Multi-page tables: Layout tracks table continuation across pages. Use cases: Invoice line items (extract product, quantity, price columns), financial statements (complex tables with calculations), forms with nested tables. Export: Parse JSON → Convert to Excel using OpenPyXL/pandas → Send to financial systems via API integration."
     },
     {
-      "id": "ai102-181c33664e47",
+      "id": "ai102-8dbc7ec84670",
       "examSlug": "ai102",
       "domain": "ResponsibleAI",
       "topic": "PromptShields",
@@ -1512,24 +1512,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Implement Azure Content Safety prompt shields, custom blocklists, and diagnostic logging to Log Analytics"
-        },
-        {
-          "key": "B",
           "label": "Use Azure OpenAI content filters with Azure Application Gateway WAF"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "Deploy Azure Firewall with custom threat intelligence and DDoS protection"
+        },
+        {
+          "key": "C",
+          "label": "Implement Azure Content Safety prompt shields, custom blocklists, and diagnostic logging to Log Analytics"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Implement Azure Content Safety prompt shields, custom blocklists, and diagnostic logging to Log Analytics",
-      "rationaleHtml": "Azure Content Safety provides: prompt shields (detect direct and indirect prompt injection/jailbreak), custom blocklists (block competitor names, sensitive terms), severity scoring, and integrates with Azure Monitor for audit logging. Application Gateway WAF (B) protects infrastructure but doesn't understand LLM-specific attacks. Azure Firewall (C) is network-level protection, not content-aware AI security.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-services/content-safety/concepts/jailbreak-detection\">Prompt shields documentation</a>",
+      "rationaleHtml": "Azure Content Safety provides: prompt shields (detect direct and indirect prompt injection/jailbreak), custom blocklists (block competitor names, sensitive terms), severity scoring, and integrates with Azure Monitor for audit logging. Application Gateway WAF (A) protects infrastructure but doesn't understand LLM-specific attacks. Azure Firewall (B) is network-level protection, not content-aware AI security.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-services/content-safety/concepts/jailbreak-detection\">Prompt shields documentation</a>",
       "extraHtml": "Azure Content Safety for LLMs: (1) Prompt shields: Detect user input attacks (jailbreaks, role-playing to bypass rules) and document attacks (malicious instructions embedded in retrieved context), (2) Content filters: Analyze model outputs for harmful content (violence, hate, sexual, self-harm), (3) Blocklists: Custom term lists (up to 10,000 terms per list), supports wildcards. Security architecture: User input → Prompt shield analysis → Blocklist check → Send to LLM → Output content filter → Return to user. All blocks logged with: timestamp, user ID, attack type, severity, blocked content (for audit). Compliance: Logs meet regulatory requirements (SOC 2, GDPR) for AI safety documentation."
     },
     {
-      "id": "ai102-4ea432e11ab5",
+      "id": "ai102-aa99ea63d91c",
       "examSlug": "ai102",
       "domain": "GenerativeAI",
       "topic": "FineTuning",
@@ -1542,24 +1542,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Prepare JSONL training data with prompt-completion pairs, use Azure OpenAI fine-tuning API, validate with evaluation dataset"
+          "label": "Implement prompt engineering with few-shot medical examples in the system message and a RAG pattern over clinical guidelines indexed in Azure AI Search"
         },
         {
           "key": "B",
-          "label": "Implement prompt engineering with few-shot examples and RAG pattern"
+          "label": "Prepare JSONL training data with prompt-completion pairs, use Azure OpenAI fine-tuning API, validate with evaluation dataset"
         },
         {
           "key": "C",
           "label": "Deploy custom pre-trained medical BERT model on Azure ML"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Prepare JSONL training data with prompt-completion pairs, use Azure OpenAI fine-tuning API, validate with evaluation dataset",
-      "rationaleHtml": "Azure OpenAI fine-tuning: Customizes model behavior on domain-specific data (100-500+ examples), improves factual accuracy and terminology consistency, reduces hallucinations through exposure to correct responses. Validation measures: accuracy on held-out exam questions vs. baseline. Prompt engineering (B) helps but doesn't fundamentally adapt model weights. Custom BERT (C) requires significant ML infrastructure and lacks GPT-4's reasoning capabilities.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-services/openai/how-to/fine-tuning\">Fine-tuning Azure OpenAI models</a>",
+      "rationaleHtml": "Azure OpenAI fine-tuning: Customizes model behavior on domain-specific data (100-500+ examples), improves factual accuracy and terminology consistency, reduces hallucinations through exposure to correct responses. Validation measures: accuracy on held-out exam questions vs. baseline. Prompt engineering (A) helps but doesn't fundamentally adapt model weights. Custom BERT (C) requires significant ML infrastructure and lacks GPT-4's reasoning capabilities.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-services/openai/how-to/fine-tuning\">Fine-tuning Azure OpenAI models</a>",
       "extraHtml": "Fine-tuning process: (1) Data preparation: Create JSONL with {\"prompt\": \"question\", \"completion\": \"answer\"} pairs, minimum 100 examples (500+ for production), (2) Baseline: Evaluate base model performance on validation set, (3) Training: Upload data → Create fine-tuning job → Monitor training loss, (4) Validation: Test fine-tuned model on held-out questions → Compare accuracy to baseline, (5) Deployment: Deploy as custom model in Azure OpenAI resource. Medical use case: Collect Q&A pairs from medical guidelines, clinical protocols, rare disease documentation. Safety: Fine-tuning doesn't replace content safety - still apply Content Safety filters on outputs. Cost: Training charges per 1000 tokens, inference same as base model."
     },
     {
-      "id": "ai102-a328ef27e31c",
+      "id": "ai102-81cb8f4fd4a0",
       "examSlug": "ai102",
       "domain": "ComputerVision",
       "topic": "VideoUnderstanding",
@@ -1572,24 +1572,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Use Azure Video Indexer with custom language model, scene detection, OCR, and sentiment analysis"
+          "label": "Implement Azure Speech Service and Azure Vision for parallel audio and video processing with custom timeline merging"
         },
         {
           "key": "B",
-          "label": "Implement Azure Speech Service with Azure Vision for parallel audio-video processing"
+          "label": "Use Azure Video Indexer with custom language model, scene detection, OCR, and sentiment analysis"
         },
         {
           "key": "C",
           "label": "Deploy Azure Media Services with Azure OpenAI for transcript analysis"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Use Azure Video Indexer with custom language model, scene detection, OCR, and sentiment analysis",
-      "rationaleHtml": "Video Indexer provides: automatic scene/shot detection (chapter markers), transcription with custom models (technical terms), OCR in frames (visual aids), emotion detection, and unified insights timeline. Separate Speech+Vision (B) requires custom orchestration and correlation. Media Services (C) provide streaming but lack AI analysis capabilities.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/azure-video-indexer/video-indexer-overview\">Video Indexer overview</a>",
+      "rationaleHtml": "Video Indexer provides: automatic scene/shot detection (chapter markers), transcription with custom models (technical terms), OCR in frames (visual aids), emotion detection, and unified insights timeline. Separate Speech+Vision (A) requires custom orchestration and correlation. Media Services (C) provide streaming but lack AI analysis capabilities.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/azure-video-indexer/video-indexer-overview\">Video Indexer overview</a>",
       "extraHtml": "Video Indexer insights for education: (1) Transcription: Speaker-separated transcripts with custom vocabulary (technical terms), (2) Topics/Keywords: Extracts main subjects discussed (chapter markers), (3) OCR: Reads text from slides/diagrams, (4) Visual content: Detects scene changes, identifies visual content types, (5) Sentiment: Tracks speaker emotion (enthusiasm, confusion). Custom language model: Train on course materials to improve domain term accuracy. Quiz generation pattern: Extract keywords/topics from insights → Generate questions using Azure OpenAI GPT-4 with transcript chunks as context → Validate answer accuracy against source. Workflow: Upload video → Video Indexer processing → Export insights JSON → Generate chapter markers + quiz questions → Store in learning platform."
     },
     {
-      "id": "ai102-2802b63bcb93",
+      "id": "ai102-3ba923641e09",
       "examSlug": "ai102",
       "domain": "PlanManage",
       "topic": "ModelMonitoring",
@@ -1606,7 +1606,7 @@
         },
         {
           "key": "B",
-          "label": "Use Azure Monitor with custom metrics and alert rules"
+          "label": "Use Azure Monitor with custom metrics for accuracy and latency emitted by each endpoint, plus alert rules that start a retraining pipeline below 85%"
         },
         {
           "key": "C",
@@ -1619,7 +1619,7 @@
       "extraHtml": "Model monitoring components: (1) Data drift: Detects statistical distribution changes in features (covariate shift) using Wasserstein distance, population stability index (PSI), (2) Prediction drift: Monitors output distribution changes, (3) Performance: Tracks accuracy/F1/AUC if ground truth labels available, (4) Fairness: Compares metrics across demographic groups (disparity in false positive rates). Monitoring workflow: Production predictions logged → Scheduled monitoring job compares against baseline → Drift score calculated → If threshold exceeded, trigger alert + retraining pipeline. Azure OpenAI monitoring: Track token usage, latency, content filter blocks, error rates using diagnostic logs to Log Analytics. Set up alerts: Accuracy < threshold, drift score > 0.3, latency > 2s."
     },
     {
-      "id": "ai102-9980b86f380a",
+      "id": "ai102-28f73816a8a5",
       "examSlug": "ai102",
       "domain": "ComputerVision",
       "topic": "DocumentIntelligence",
@@ -1632,24 +1632,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Use Form Recognizer prebuilt invoice model with confidence score validation"
-        },
-        {
-          "key": "B",
           "label": "Train 100 separate custom template models (one per vendor)"
         },
         {
+          "key": "B",
+          "label": "Use a Form Recognizer custom neural model trained on 500 labeled invoices across all vendors"
+        },
+        {
           "key": "C",
-          "label": "Use Form Recognizer custom neural model with 500 labeled samples"
+          "label": "Use Form Recognizer prebuilt invoice model with confidence score validation"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Use Form Recognizer prebuilt invoice model with confidence score validation",
-      "rationaleHtml": "The prebuilt invoice model is trained on millions of global invoices with varying layouts and automatically extracts 30+ standard fields including vendor, date, total, line items. It handles rotation and poor quality automatically. Training 100 custom models (B) is unnecessary and creates management overhead. Custom neural (C) is only needed when prebuilt model's field coverage is insufficient.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/applied-ai-services/form-recognizer/concept-invoice\">Prebuilt invoice model</a>",
+      "rationaleHtml": "The prebuilt invoice model is trained on millions of global invoices with varying layouts and automatically extracts 30+ standard fields including vendor, date, total, line items. It handles rotation and poor quality automatically. Training 100 custom models (A) is unnecessary and creates management overhead. Custom neural (B) is only needed when prebuilt model's field coverage is insufficient.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/applied-ai-services/form-recognizer/concept-invoice\">Prebuilt invoice model</a>",
       "extraHtml": "Prebuilt invoice model supports: automatic layout variance handling, 30+ fields (VendorName, InvoiceTotal, InvoiceDate, DueDate, CustomerName, LineItems with description/quantity/unitPrice), confidence scores for validation. Use prebuilt when: extracting standard invoice fields across varying layouts. Use custom template when: fixed vendor-specific layout with non-standard fields. Use custom neural when: semantic field extraction needed (\"installation fee\" means \"ServiceCharge\"). Rotation and quality: Form Recognizer automatically corrects rotation and enhances poor scans."
     },
     {
-      "id": "ai102-56925bdd0ef1",
+      "id": "ai102-eb47b44d8e85",
       "examSlug": "ai102",
       "domain": "NLP",
       "topic": "PIIRedaction",
@@ -1662,24 +1662,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Azure AI Language PII detection combined with custom regex patterns and Azure Event Grid for audit logging"
-        },
-        {
-          "key": "B",
           "label": "Azure Cognitive Search with built-in PII detection and custom skills for employee IDs"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "Custom NER model in Azure Machine Learning with regex post-processing"
+        },
+        {
+          "key": "C",
+          "label": "Azure AI Language PII detection combined with custom regex patterns and Azure Event Grid for audit logging"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Azure AI Language PII detection combined with custom regex patterns and Azure Event Grid for audit logging",
-      "rationaleHtml": "Azure AI Language PII detection identifies 30+ standard PII types including SSN, credit cards, passport, medical records, IPs. For custom patterns (employee IDs), add regex validation in processing pipeline. Event Grid publishes redaction events for audit trail. Cognitive Search (B) is for indexing, not batch PII redaction at 200k scale. Custom NER (C) requires training data and ML infrastructure for standard PII types already handled by PII API.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-services/language-service/personally-identifiable-information/overview\">PII detection</a>",
+      "rationaleHtml": "Azure AI Language PII detection identifies 30+ standard PII types including SSN, credit cards, passport, medical records, IPs. For custom patterns (employee IDs), add regex validation in processing pipeline. Event Grid publishes redaction events for audit trail. Cognitive Search (A) is for indexing, not batch PII redaction at 200k scale. Custom NER (B) requires training data and ML infrastructure for standard PII types already handled by PII API.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-services/language-service/personally-identifiable-information/overview\">PII detection</a>",
       "extraHtml": "PII categories: Person, Organization, Address, Email, URL, IP, Phone, SSN, Credit card, Passport, Driver license, Medical record number, Bank account, Date of birth. Redaction strategies: (1) Replace with category [SSN], (2) Replace with asterisks (**-**-****), (3) Hash for referential integrity. Audit trail: Log {document_id, pii_type, position, redaction_timestamp, user_context}. Custom patterns: Use Named Entity Recognition regex for company-specific IDs, combine with PII API results. Compliance: GDPR Right to Erasure, CCPA, HIPAA require PII identification and protective measures."
     },
     {
-      "id": "ai102-deb11ec7a68f",
+      "id": "ai102-a6feb15595b9",
       "examSlug": "ai102",
       "domain": "ComputerVision",
       "topic": "BrandMonitoring",
@@ -1692,20 +1692,20 @@
       "options": [
         {
           "key": "A",
-          "label": "Deploy Azure Video Indexer with custom brands model and live ingestion APIs"
-        },
-        {
-          "key": "B",
           "label": "Use Azure Vision Custom Vision object detection with real-time streaming SDK"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "Implement Azure Media Services with Azure Cognitive Search for metadata indexing"
+        },
+        {
+          "key": "C",
+          "label": "Deploy Azure Video Indexer with custom brands model and live ingestion APIs"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Deploy Azure Video Indexer with custom brands model and live ingestion APIs",
-      "rationaleHtml": "Video Indexer provides: custom brands model (train on product images), live video ingestion, audio transcription with brand detection in speech, timeline correlation of visual and audio insights, duration tracking. Custom Vision (B) detects objects but lacks audio analysis and timeline correlation. Media Services (C) provides streaming infrastructure without AI analysis.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/azure-video-indexer/customize-brands-model-overview\">Custom brands model</a>",
+      "rationaleHtml": "Video Indexer provides: custom brands model (train on product images), live video ingestion, audio transcription with brand detection in speech, timeline correlation of visual and audio insights, duration tracking. Custom Vision (A) detects objects but lacks audio analysis and timeline correlation. Media Services (B) provides streaming infrastructure without AI analysis.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/azure-video-indexer/customize-brands-model-overview\">Custom brands model</a>",
       "extraHtml": "Video Indexer brands detection: Visual (logo/product detection in frames) + Audio (brand name mentions in transcription). Custom brands model: Upload product images → Train visual detection; Add brand names/aliases → Detect in audio. Timeline insights: Correlate visual appearance + audio mentions with timestamps. Live ingestion: Ingest RTMP stream → Real-time processing → Streaming insights API. Use cases: Product placement ROI (visibility duration × reach), sponsorship validation (contracted vs actual airtime), competitive monitoring (competitor product appearances). Output: JSON insights with {brand, appearance_type (visual/audio/both), duration, confidence}."
     },
     {
@@ -1799,7 +1799,7 @@
       "extraHtml": "Document translation vs text translation: Text API translates strings (requires format preservation logic), Document API translates files (preserves formatting automatically). Supported formats: PDF, HTML, DOCX, XLSX, Markdown, plain text. Custom dictionary: Define term mappings {\"API\": \"API\", \"async/await\": \"async/await\"} to prevent translation. Batch workflow: Upload source docs to Blob Storage → Submit translation job with target languages + glossary → Monitor status → Download translated docs from output container. Cost: Charged per character translated. Mixed content: Detected language spans handled separately (code blocks remain unchanged if marked). Glossary size limit: 10MB per dictionary."
     },
     {
-      "id": "ai102-4e11b63ed221",
+      "id": "ai102-cb26aaa21799",
       "examSlug": "ai102",
       "domain": "KnowledgeMining",
       "topic": "SemanticSearch",
@@ -1812,24 +1812,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Enable semantic search and answers features in Azure AI Search"
-        },
-        {
-          "key": "B",
           "label": "Implement Azure OpenAI with RAG pattern querying the search index"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "Deploy Azure AI Language custom question answering trained on all documents"
+        },
+        {
+          "key": "C",
+          "label": "Enable semantic search and answers features in Azure AI Search"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Enable semantic search and answers features in Azure AI Search",
-      "rationaleHtml": "Azure AI Search semantic search uses deep learning models to understand query intent beyond keywords, ranks results by semantic relevance, extracts answers from documents, and provides captions (highlighted passages). Sub-second latency at scale. RAG with OpenAI (B) adds 2-5s latency for generation. Custom QA (C) requires extracting Q&A pairs (not scalable for 5M general documents).<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/search/semantic-search-overview\">Semantic search</a>",
+      "rationaleHtml": "Azure AI Search semantic search uses deep learning models to understand query intent beyond keywords, ranks results by semantic relevance, extracts answers from documents, and provides captions (highlighted passages). Sub-second latency at scale. RAG with OpenAI (A) adds 2-5s latency for generation. Custom QA (B) requires extracting Q&A pairs (not scalable for 5M general documents).<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/search/semantic-search-overview\">Semantic search</a>",
       "extraHtml": "Semantic search architecture: User query → BM25 retrieval (top 1000) → Semantic L2 reranking (top 50 using ML models) → Results with captions + answers. Semantic ranking: Uses transformer models trained on web data to understand query meaning and match semantically similar content. Captions: Extracts relevant passage (200 chars) from document explaining why it matched. Answers: Extracts direct answer to question-style queries (\"What is X?\" → \"X is...\"). Enable steps: Upgrade to Standard tier → Enable semantic configuration → Add \"semantic\" query type. Latency: Adds 100-300ms vs keyword search. Cost: Charged per 1000 semantic queries. Best for: Question answering, conceptual search (\"documents about cost reduction\")."
     },
     {
-      "id": "ai102-ebd33f3ff117",
+      "id": "ai102-e52b98520817",
       "examSlug": "ai102",
       "domain": "KnowledgeMining",
       "topic": "CustomSkills",
@@ -1842,24 +1842,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Train Azure AI Language custom NER model, deploy as custom skill in Azure Cognitive Search skillset"
-        },
-        {
-          "key": "B",
           "label": "Use Azure Form Recognizer composed models for each contract type"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "Implement Azure Functions with regex patterns as custom search skill"
+        },
+        {
+          "key": "C",
+          "label": "Train Azure AI Language custom NER model, deploy as custom skill in Azure Cognitive Search skillset"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Train Azure AI Language custom NER model, deploy as custom skill in Azure Cognitive Search skillset",
-      "rationaleHtml": "Custom NER extracts domain-specific entities from unstructured text with trained model (learns from labeled examples), deploys as a web API that can be called from Cognitive Search custom web API skill during indexing. Form Recognizer (B) is for structured form extraction, not entity extraction from unstructured contract clauses. Regex (C) is brittle and doesn't learn entity patterns from context.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/search/cognitive-search-custom-skill-web-api\">Custom skills</a>",
+      "rationaleHtml": "Custom NER extracts domain-specific entities from unstructured text with trained model (learns from labeled examples), deploys as a web API that can be called from Cognitive Search custom web API skill during indexing. Form Recognizer (A) is for structured form extraction, not entity extraction from unstructured contract clauses. Regex (B) is brittle and doesn't learn entity patterns from context.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/search/cognitive-search-custom-skill-web-api\">Custom skills</a>",
       "extraHtml": "Custom skill integration: (1) Train custom NER model in Language Studio with entity types (CaseNumber, Statute, Party, Jurisdiction), (2) Deploy model to endpoint, (3) Create custom web API skill in search skillset calling NER endpoint, (4) Map extracted entities to index fields, (5) Enable facets on entity fields for filtering. Skillset execution: Document cracking → Built-in skills (OCR, language detection) → Custom NER skill (entity extraction) → Output field mapping → Index document. Continuous improvement: New contract types → Label additional examples → Retrain model → Redeploy → Incremental reindex. Faceted search: Users filter by {Jurisdiction: California, Party: Acme Corp}."
     },
     {
-      "id": "ai102-2240f153fbf6",
+      "id": "ai102-a7a21036416c",
       "examSlug": "ai102",
       "domain": "KnowledgeMining",
       "topic": "HybridSearch",
@@ -1876,7 +1876,7 @@
         },
         {
           "key": "B",
-          "label": "Use separate indexes for text (Azure AI Search) and vectors (Azure Cosmos DB), merge results in application"
+          "label": "Use separate indexes for text (Azure AI Search) and vectors (Azure Cosmos DB), merge and re-rank results in application code"
         },
         {
           "key": "C",
@@ -1889,7 +1889,7 @@
       "extraHtml": "Hybrid search implementation: (1) Indexing: Text fields (description) + vector field (image_embedding from Azure Vision), (2) Query execution: Text query → BM25 scoring + Image upload → Generate embedding → Vector similarity scoring → RRF combines scores → Apply filters → Return results. RRF (Reciprocal Rank Fusion): Merges rankings from multiple search systems (text + vector) by computing 1/(rank+k) for each result in each ranking, then summing. Vector indexing algorithms: HNSW (approximate nearest neighbor, fast) or Exhaustive KNN (exact results, slower). Filtering: Applied before vector search (pre-filtering) or after (post-filtering) based on performance needs. Image embeddings: Generate using Azure Computer Vision Image Retrieval API (4096-dim vectors)."
     },
     {
-      "id": "ai102-578abfeede85",
+      "id": "ai102-687cb9db9c19",
       "examSlug": "ai102",
       "domain": "KnowledgeMining",
       "topic": "KnowledgeStore",
@@ -1902,24 +1902,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Create Azure Cognitive Search indexer with enrichment skillset, knowledge store projections, and change detection"
+          "label": "Implement Azure Data Factory with Cognitive Services activities and Azure Synapse staging"
         },
         {
           "key": "B",
-          "label": "Implement Azure Data Factory with Cognitive Services activities and Azure Synapse staging"
+          "label": "Create Azure Cognitive Search indexer with enrichment skillset, knowledge store projections, and change detection"
         },
         {
           "key": "C",
           "label": "Use Azure Logic Apps with document processing connectors and Cosmos DB for outputs"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Create Azure Cognitive Search indexer with enrichment skillset, knowledge store projections, and change detection",
-      "rationaleHtml": "Cognitive Search indexers orchestrate: document cracking (read PDFs), skillset execution (OCR → NER → key phrases → translation), knowledge store projections (export enriched data to tables/objects for analytics), incremental indexing (high water mark change detection). Data Factory (B) requires custom orchestration. Logic Apps (C) don't scale to 500k documents nightly.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/search/knowledge-store-concept-intro\">Knowledge store</a>",
+      "rationaleHtml": "Cognitive Search indexers orchestrate: document cracking (read PDFs), skillset execution (OCR → NER → key phrases → translation), knowledge store projections (export enriched data to tables/objects for analytics), incremental indexing (high water mark change detection). Data Factory (A) requires custom orchestration. Logic Apps (C) don't scale to 500k documents nightly.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/search/knowledge-store-concept-intro\">Knowledge store</a>",
       "extraHtml": "Enrichment pipeline: PDF → Document cracking (extract text/images) → OCR skill (images to text) → Merge skill (combine) → Language detection → Entity Recognition (people, orgs, locations) → Key phrase extraction → Translation (if non-English) → Output to index + knowledge store. Knowledge store: Projects enriched data to Azure Storage (tables for analytics, objects for downstream processing). Projections types: Object (JSON blobs), Table (flattened rows), File (normalized images). Change detection: High water mark (LastModified timestamp) or integrated change tracking. Skillset caching: Reuses intermediary enrichments when documents change partially (saves time/cost). Built-in skills: 15+ cognitive skills; add custom skills for domain logic."
     },
     {
-      "id": "ai102-4b1a826312c2",
+      "id": "ai102-97b7b2716074",
       "examSlug": "ai102",
       "domain": "GenerativeAI",
       "topic": "RAGImplementation",
@@ -1932,24 +1932,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Implement RAG pattern: Azure AI Search with semantic ranking for retrieval, Azure OpenAI for generation, Application Insights for tracking"
+          "label": "Use the Azure OpenAI Assistants API with the file search tool over uploaded Wiki pages, relying on its built-in chunking, ranking, and citation annotations"
         },
         {
           "key": "B",
-          "label": "Use Azure OpenAI Assistants API with file search capability"
+          "label": "Deploy LangChain with Azure Cosmos DB vector search and Azure OpenAI"
         },
         {
           "key": "C",
-          "label": "Deploy LangChain with Azure Cosmos DB vector search and Azure OpenAI"
+          "label": "Implement RAG pattern: Azure AI Search with semantic ranking for retrieval, Azure OpenAI for generation, Application Insights for tracking"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Implement RAG pattern: Azure AI Search with semantic ranking for retrieval, Azure OpenAI for generation, Application Insights for tracking",
-      "rationaleHtml": "RAG architecture: User query → Azure AI Search semantic search retrieves top 5 relevant docs with scores → Send query + document context to GPT-4 → GPT generates answer with citations → Log retrieval scores to Application Insights. Assistants API (B) lacks control over retrieval ranking and citation format. LangChain (C) requires custom implementation vs. native Azure integration.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/search/retrieval-augmented-generation-overview\">RAG overview</a>",
+      "rationaleHtml": "RAG architecture: User query → Azure AI Search semantic search retrieves top 5 relevant docs with scores → Send query + document context to GPT-4 → GPT generates answer with citations → Log retrieval scores to Application Insights. Assistants API (A) lacks control over retrieval ranking and citation format. LangChain (B) requires custom implementation vs. native Azure integration.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/search/retrieval-augmented-generation-overview\">RAG overview</a>",
       "extraHtml": "RAG implementation steps: (1) Indexing: Wiki pages → Chunk documents (500-1000 tokens) → Generate embeddings (Azure OpenAI text-embedding-3-large) → Index in Azure AI Search with vector + semantic config, (2) Retrieval: Query → Hybrid search (vector + semantic ranking) → Top K results with scores, (3) Generation: System prompt + query + retrieved context → GPT-4 → Answer, (4) Citation: Parse response to identify source references → Link to Wiki URLs. Tracking: Log {query, retrieval_scores, answer_quality_feedback} → Analyze low-scoring retrievals → Tune chunking/embeddings. Prompt engineering: \"Answer based on provided context. Cite sources as [1], [2]...\". Context window: GPT-4-32k supports ~24k words of context."
     },
     {
-      "id": "ai102-8f61cad0625f",
+      "id": "ai102-8060fadede26",
       "examSlug": "ai102",
       "domain": "GenerativeAI",
       "topic": "Evaluation",
@@ -1962,20 +1962,20 @@
       "options": [
         {
           "key": "A",
-          "label": "Deploy Azure Prompt Flow with evaluation flows using GPT-4 as evaluator and Azure Monitor alerts"
+          "label": "Implement custom Azure Functions on a daily timer that call the OpenAI API and apply regex-based quality checks"
         },
         {
           "key": "B",
-          "label": "Implement custom Azure Functions calling OpenAI API with regex-based quality checks"
+          "label": "Use Azure Machine Learning with traditional NLP metrics (BLEU, ROUGE, F1)"
         },
         {
           "key": "C",
-          "label": "Use Azure Machine Learning with traditional NLP metrics (BLEU, ROUGE, F1)"
+          "label": "Deploy Azure Prompt Flow with evaluation flows using GPT-4 as evaluator and Azure Monitor alerts"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Deploy Azure Prompt Flow with evaluation flows using GPT-4 as evaluator and Azure Monitor alerts",
-      "rationaleHtml": "Azure Prompt Flow provides: evaluation flows that use GPT-4 to score responses on custom criteria (relevance, groundedness, coherence, fluency), batch evaluation on test sets, integration with Azure Monitor for alerting on metric thresholds. Custom functions (B) with regex can't evaluate semantic quality. Traditional metrics (C) measure n-gram overlap, not semantic correctness or factual grounding.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-studio/how-to/flow-evaluate-prompt-flow\">Evaluate prompt flows</a>",
+      "rationaleHtml": "Azure Prompt Flow provides: evaluation flows that use GPT-4 to score responses on custom criteria (relevance, groundedness, coherence, fluency), batch evaluation on test sets, integration with Azure Monitor for alerting on metric thresholds. Custom functions (A) with regex can't evaluate semantic quality. Traditional metrics (B) measure n-gram overlap, not semantic correctness or factual grounding.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-studio/how-to/flow-evaluate-prompt-flow\">Evaluate prompt flows</a>",
       "extraHtml": "Prompt Flow evaluation: (1) Define evaluation criteria with GPT-4 prompts (\"Rate answer relevance 0-1\"), (2) Create evaluation flow: Input (query, answer, context) → GPT-4 evaluator → Scores, (3) Run batch evaluation on test set (500 queries), (4) Aggregate metrics: avg relevance, groundedness, coherence, fluency, (5) Configure Monitor alerts (relevance <0.8 → send notification). Evaluation metrics: Relevance (answer addresses query?), Groundedness (claims supported by context?), Coherence (logical flow?), Fluency (grammatically correct?). GPT-4 as judge: Provide rubric in system prompt, use structured output for scores. Alternative: Azure ML Responsible AI dashboard for model evaluation (fairness, error analysis). Track over time: Detect quality degradation → investigate prompt changes, model updates, data drift."
     },
     {
@@ -2009,7 +2009,7 @@
       "extraHtml": "Content filtering layers: (1) Input filters: Block harmful user prompts before sending to model, (2) Output filters: Block harmful model generations before returning to user, (3) Prompt shields: Detect jailbreaks (\"Ignore previous instructions\"), prompt injections (malicious instructions in user content). Severity levels: 0-1 safe, 2-3 low, 4-5 medium, 6-7 high. Configuration: Set thresholds per category (block violence >=4, sexual >=2). Annotated content filters: Custom adjustments for domain-specific needs (medical content may allow anatomical terms). Logging: Diagnostic settings → Log Analytics workspace → Query blocked content types, frequency, user patterns. Compliance: Audit trail meets SOC 2, GDPR requirements. Handling blocks: Return user-friendly message (\"I can't assist with that\"), log details internally."
     },
     {
-      "id": "ai102-4ffced904a40",
+      "id": "ai102-a7d4e3c66121",
       "examSlug": "ai102",
       "domain": "Agentic",
       "topic": "ConversationalAgents",
@@ -2022,24 +2022,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Build agent in Azure AI Foundry with function tools, Cosmos DB conversation state, handoff orchestration"
+          "label": "Implement Azure Bot Framework with LUIS and conversation state middleware"
         },
         {
           "key": "B",
-          "label": "Implement Azure Bot Framework with LUIS and conversation state middleware"
+          "label": "Build agent in Azure AI Foundry with function tools, Cosmos DB conversation state, handoff orchestration"
         },
         {
           "key": "C",
           "label": "Deploy Azure OpenAI Assistants API with threads and file capabilities"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Build agent in Azure AI Foundry with function tools, Cosmos DB conversation state, handoff orchestration",
-      "rationaleHtml": "Azure AI Foundry (formerly Azure AI Studio) agents provide: built-in function/tool integration (declaratively define API tools), conversation memory with Cosmos DB persistence, handoff patterns (escalation to human agents), and autogen-based orchestration. Bot Framework (B) requires custom LLM integration and tool orchestration. OpenAI Assistants (C) lack enterprise features (handoff orchestration, custom state backends).<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-studio/concepts/agents\">AI Foundry agents</a>",
+      "rationaleHtml": "Azure AI Foundry (formerly Azure AI Studio) agents provide: built-in function/tool integration (declaratively define API tools), conversation memory with Cosmos DB persistence, handoff patterns (escalation to human agents), and autogen-based orchestration. Bot Framework (A) requires custom LLM integration and tool orchestration. OpenAI Assistants (C) lack enterprise features (handoff orchestration, custom state backends).<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-studio/concepts/agents\">AI Foundry agents</a>",
       "extraHtml": "Agent architecture: (1) Tools: Define 5 functions as tools (get_inventory, check_pricing, create_order, track_shipping, lookup_customer), (2) State: Store {conversation_id, user_id, preferences, history} in Cosmos DB, (3) Conversation flow: User message → Retrieve state → Agent plans action → Call tools if needed → Generate response → Save state, (4) Confidence monitoring: Evaluate response confidence → If <0.7 → Trigger handoff, (5) Handoff: Transfer context to human agent (Escalation topic). Tool validation: Authenticate API calls with managed identity, validate inputs against schema. Session persistence: Cosmos DB provides: low latency state access (<10ms), automatic indexing by conversation_id, global distribution for multi-region deployments. Preference retrieval: Load user preferences on session start → Configure language, tone, notification settings."
     },
     {
-      "id": "ai102-c9b114383777",
+      "id": "ai102-88c0b06df195",
       "examSlug": "ai102",
       "domain": "Agentic",
       "topic": "SQLAgent",
@@ -2052,24 +2052,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Implement Azure OpenAI function calling with SQL generation tool, parameterized queries, validation step, and Application Insights logging"
+          "label": "Use Azure Synapse Analytics serverless SQL pools with stored procedures that map predefined report keywords to query templates and log each executed statement"
         },
         {
           "key": "B",
-          "label": "Use Azure Synapse SQL with query generation stored procedures"
+          "label": "Implement Azure OpenAI function calling with SQL generation tool, parameterized queries, validation step, and Application Insights logging"
         },
         {
           "key": "C",
           "label": "Deploy NLP-to-SQL custom model in Azure Machine Learning"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Implement Azure OpenAI function calling with SQL generation tool, parameterized queries, validation step, and Application Insights logging",
-      "rationaleHtml": "Architecture: User NL query → GPT-4 with schema context generates SQL → Validation function checks syntax/permissions → Execute parameterized query (prevents injection) → Validate result reasonableness → GPT-4 explains results in NL. Synapse (B) is data warehouse, not NL query interface. Custom ML model (C) requires training data and lacks GPT-4's reasoning for result explanation.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-services/openai/how-to/function-calling\">Function calling</a>",
+      "rationaleHtml": "Architecture: User NL query → GPT-4 with schema context generates SQL → Validation function checks syntax/permissions → Execute parameterized query (prevents injection) → Validate result reasonableness → GPT-4 explains results in NL. Synapse (A) is data warehouse, not NL query interface. Custom ML model (C) requires training data and lacks GPT-4's reasoning for result explanation.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-services/openai/how-to/function-calling\">Function calling</a>",
       "extraHtml": "Text-to-SQL agent flow: (1) Schema injection: Provide database schema (tables, columns, relationships) in system prompt, (2) SQL generation: User query → GPT-4 generates SQL, (3) Validation: Check SQL for: SELECT only (no UPDATE/DELETE), valid table/column names, reasonable filters (date range not 100 years), (4) Parameterization: Use @param placeholders (prevent injection), (5) Execution: Run with read-only connection, timeout 30s, (6) Result explanation: SQL + results → GPT-4 → NL summary. Ambiguity handling: If query unclear (\"last quarter\" → need year?), agent asks clarifying question. Safety: Database user has db_datareader role only, query timeout prevents runaway queries. Logging: Application Insights records {query, generated_sql, execution_time, result_count, user_feedback}."
     },
     {
-      "id": "ai102-f17437897ba4",
+      "id": "ai102-55489dd3c77a",
       "examSlug": "ai102",
       "domain": "ComputerVision",
       "topic": "ReceiptProcessing",
@@ -2082,24 +2082,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Use Azure Form Recognizer prebuilt receipt model with multi-language support"
-        },
-        {
-          "key": "B",
           "label": "Train Azure AI Custom Vision classification model with OCR post-processing"
         },
         {
+          "key": "B",
+          "label": "Use Azure Form Recognizer prebuilt receipt model with multi-language support"
+        },
+        {
           "key": "C",
-          "label": "Implement Azure Vision OCR with custom parsing logic and regex templates"
+          "label": "Implement Azure Vision OCR with custom parsing logic and regex templates for each receipt field"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Use Azure Form Recognizer prebuilt receipt model with multi-language support",
-      "rationaleHtml": "Form Recognizer prebuilt receipt model is trained on global receipts, extracts standard fields (MerchantName, TransactionDate, Total, Tax, Tip, Items with Description/Quantity/TotalPrice), handles 50+ languages/currencies automatically, robust to photo quality issues. Custom Vision (B) is for classification, not field extraction. OCR + regex (C) is brittle across receipt layout variations and language differences.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/applied-ai-services/form-recognizer/concept-receipt\">Prebuilt receipt model</a>",
+      "rationaleHtml": "Form Recognizer prebuilt receipt model is trained on global receipts, extracts standard fields (MerchantName, TransactionDate, Total, Tax, Tip, Items with Description/Quantity/TotalPrice), handles 50+ languages/currencies automatically, robust to photo quality issues. Custom Vision (A) is for classification, not field extraction. OCR + regex (C) is brittle across receipt layout variations and language differences.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/applied-ai-services/form-recognizer/concept-receipt\">Prebuilt receipt model</a>",
       "extraHtml": "Receipt model fields: MerchantName, MerchantAddress, MerchantPhoneNumber, TransactionDate, TransactionTime, Total, Subtotal, Tax, Tip, Items (array with ItemName, Quantity, Price, TotalPrice). Multi-language: Automatically detects language and extracts text (English, Spanish, French, German, Japanese, Chinese, etc.). Currency handling: Recognizes currency symbols/codes (USD, EUR, JPY), extracts numeric amounts. Confidence scores: Each field has score 0-1 (validate total if score <0.9). Workflow: Mobile app uploads image → Form Recognizer API → JSON response with fields → Validate amounts (subtotal+tax+tip ≈ total) → Submit to expense system. Quality improvements: Preprocess images (rotation correction, contrast enhancement) before submission for optimal results. Alternatives: Use Read model for simple text extraction; use Layout model when tables needed without field semantics."
     },
     {
-      "id": "ai102-de794a1f786a",
+      "id": "ai102-302867e38fbe",
       "examSlug": "ai102",
       "domain": "ComputerVision",
       "topic": "FaceVerification",
@@ -2112,24 +2112,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Azure Face service verification API with liveness detection and face comparison"
-        },
-        {
-          "key": "B",
           "label": "Azure Custom Vision with face classification model"
         },
         {
+          "key": "B",
+          "label": "Azure Form Recognizer ID document model with face photo extraction from the government ID"
+        },
+        {
           "key": "C",
-          "label": "Azure Form Recognizer ID document model with face extraction"
+          "label": "Azure Face service verification API with liveness detection and face comparison"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Azure Face service verification API with liveness detection and face comparison",
-      "rationaleHtml": "Azure Face provides: 1:1 face verification (compare two faces, return confidence score), liveness detection (user performs gestures to prove physical presence, blocks replay attacks), sub-2s latency, no face storage after verification (detect → compare → discard). Custom Vision (B) is for object classification, not face verification. Form Recognizer ID (C) extracts ID data but doesn't perform liveness or face matching.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-services/computer-vision/overview-identity\">Face verification</a>",
+      "rationaleHtml": "Azure Face provides: 1:1 face verification (compare two faces, return confidence score), liveness detection (user performs gestures to prove physical presence, blocks replay attacks), sub-2s latency, no face storage after verification (detect → compare → discard). Custom Vision (A) is for object classification, not face verification. Form Recognizer ID (B) extracts ID data but doesn't perform liveness or face matching.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-services/computer-vision/overview-identity\">Face verification</a>",
       "extraHtml": "Face verification flow: (1) ID document capture: Extract face from ID using Form Recognizer ID model, (2) Liveness: User performs head turn/smile → Liveness API analyzes video → Returns liveness confidence, (3) Face comparison: Live face + ID face → Verification API → confidence score + isIdentical boolean, (4) Decision: If liveness valid AND confidence >0.7 → approve; else → reject. Liveness detection: Challenges user with random gestures (prevents static photo attacks), analyzes video frames for 3D depth and motion consistency. Privacy: Face Detection returns facial landmarks (no persistent ID), Verification uses faces immediately without storage. Confidence threshold: 0.7+ for high security scenarios (financial), 0.5+ for low-risk. Limited Access: Face API requires approval from Microsoft, used for identity verification only (not surveillance)."
     },
     {
-      "id": "ai102-ccecf79b2a35",
+      "id": "ai102-63639fedf75f",
       "examSlug": "ai102",
       "domain": "ComputerVision",
       "topic": "DefectDetection",
@@ -2146,7 +2146,7 @@
         },
         {
           "key": "B",
-          "label": "Use Azure Computer Vision image analysis with custom tags"
+          "label": "Use Azure Computer Vision image analysis with object detection and tagging on each camera frame, mapping returned general-purpose tags to the 12 defect types"
         },
         {
           "key": "C",
@@ -2159,7 +2159,7 @@
       "extraHtml": "Defect detection pipeline: (1) Data collection: Label 50-100 images per defect class with bounding boxes in Custom Vision portal, (2) Training: Automatic model optimization with advanced training option (better accuracy), (3) Evaluation: Review precision/recall per class, confusion matrix, (4) Deployment: Publish as prediction API, (5) Inference: Assembly line image → Prediction API → Defect bounding boxes + class + confidence, (6) Decision: If any defect confidence >0.92 → Reject product. Retraining: New defect types → Label examples → Retrain model → A/B test new model version → Publish if improved. Active learning: Flag low-confidence predictions (0.5-0.7) for manual review and retraining. Export: Deploy to edge (ONNX/TensorFlow Lite) for offline factory floor inference with IoT Edge. Monitoring: Track defect rates by type → identify recurring issues → improve manufacturing process."
     },
     {
-      "id": "ai102-e695aca62281",
+      "id": "ai102-53913da8779e",
       "examSlug": "ai102",
       "domain": "ComputerVision",
       "topic": "VideoIndexing",
@@ -2176,7 +2176,7 @@
         },
         {
           "key": "B",
-          "label": "Azure Media Services with Azure Vision for frame analysis and Azure Speech for audio"
+          "label": "Azure Media Services with Azure Vision for sampled frame analysis and Azure Speech for audio transcription"
         },
         {
           "key": "C",
@@ -2189,7 +2189,7 @@
       "extraHtml": "Video Indexer insights: (1) Visual: Scene/shot detection, keyframes, visual content tags (\"outdoor\", \"car\", \"beach\"), OCR (text in frames), faces (detection + recognition), brands/logos, (2) Audio: Transcription (speaker diarization, multi-language), audio effects (applause, laughter), sentiment per segment, (3) Content: Topics/keywords extraction, content moderation flags. Custom models: Face model (upload photos of recurring people → recognize in videos), Brand model (company-specific brands). Workflow: Upload video → Processing (async, ~video duration) → GET insights → Parse JSON → Index metadata in Azure Cognitive Search. Timeline: All insights have timestamps {start, end} for seeking to exact moments. Use cases: Media asset management (searchable archive), content moderation (detect violating scenes), audience analytics (sentiment trends), accessibility (transcriptions/captions)."
     },
     {
-      "id": "ai102-2b4249744fd3",
+      "id": "ai102-c22002efcba6",
       "examSlug": "ai102",
       "domain": "ResponsibleAI",
       "topic": "TextModeration",
@@ -2202,24 +2202,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Azure Content Safety text moderation with severity levels, custom categories, and reason codes"
+          "label": "Azure AI Language sentiment analysis with negative sentiment filtering"
         },
         {
           "key": "B",
-          "label": "Azure AI Language sentiment analysis with negative sentiment filtering"
+          "label": "Azure Content Safety text moderation with severity levels, custom categories, and reason codes"
         },
         {
           "key": "C",
           "label": "Azure Text Analytics for profanity detection with custom regex filters"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Azure Content Safety text moderation with severity levels, custom categories, and reason codes",
-      "rationaleHtml": "Azure Content Safety provides: text moderation across harm categories (hate, sexual, violence, self-harm), severity scores 0-7, custom categories for platform-specific content (e.g. spam, bullying), reason codes explaining blocks. Sentiment analysis (B) measures positive/negative/neutral, not toxicity types. Text Analytics profanity (C) only detects profanity, not harassment/threats/hate speech.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-services/content-safety/concepts/harm-categories\">Content Safety harm categories</a>",
+      "rationaleHtml": "Azure Content Safety provides: text moderation across harm categories (hate, sexual, violence, self-harm), severity scores 0-7, custom categories for platform-specific content (e.g. spam, bullying), reason codes explaining blocks. Sentiment analysis (A) measures positive/negative/neutral, not toxicity types. Text Analytics profanity (C) only detects profanity, not harassment/threats/hate speech.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-services/content-safety/concepts/harm-categories\">Content Safety harm categories</a>",
       "extraHtml": "Content moderation workflow: User submits message → Content Safety API → Returns {category: Violence, severity: 6, reason: \"Threat detected\"} → If severity >=4 → Block message and respond \"Your message contains threatening language\" → Log incident. Harm categories: (1) Hate: Discrimination based on identity (race, religion, gender, sexual orientation), (2) Sexual: Sexually explicit content, harassment, (3) Violence: Graphic violence, threats, (4) Self-harm: Suicide, self-injury content. Severity: 0-1 safe, 2-3 low (mild profanity), 4-5 medium (insults), 6-7 high (severe threats, hate speech). Custom categories: Train on platform-specific examples (e.g., \"doxxing\", \"brigading\"). Blocklists: Supplement with term lists (slurs, banned phrases). User feedback: Provide reason (\"Message contains hate speech\") with appeal option. Latency: <100ms per message, scales to 100k+ QPS."
     },
     {
-      "id": "ai102-8ba4d1d86c2f",
+      "id": "ai102-0f4146afdfd7",
       "examSlug": "ai102",
       "domain": "GenerativeAI",
       "topic": "PromptManagement",
@@ -2232,24 +2232,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Azure App Configuration with feature flags, versioning, managed identity access control, and push refresh"
-        },
-        {
-          "key": "B",
           "label": "Store prompts in Azure Blob Storage with versioning enabled"
         },
         {
+          "key": "B",
+          "label": "Azure App Configuration with feature flags, versioning, managed identity access control, and push refresh"
+        },
+        {
           "key": "C",
-          "label": "Use Azure DevOps Repos with CI/CD pipeline for prompt deployment"
+          "label": "Use Azure DevOps Repos with branch policies and pull request reviews for prompt files, deploying changes to the application through a CI/CD pipeline"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Azure App Configuration with feature flags, versioning, managed identity access control, and push refresh",
-      "rationaleHtml": "App Configuration provides: key-value storage with labels (version control), feature flags (A/B testing prompt variants), push refresh (hot-reload via Event Grid), managed identity RBAC (control who edits prompts), audit via Activity Log. Blob Storage (B) requires custom versioning/access logic and no hot-reload. DevOps Repos (C) require redeployment for prompt changes (no hot-reload).<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/azure-app-configuration/overview\">Azure App Configuration</a>",
+      "rationaleHtml": "App Configuration provides: key-value storage with labels (version control), feature flags (A/B testing prompt variants), push refresh (hot-reload via Event Grid), managed identity RBAC (control who edits prompts), audit via Activity Log. Blob Storage (A) requires custom versioning/access logic and no hot-reload. DevOps Repos (C) require redeployment for prompt changes (no hot-reload).<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/azure-app-configuration/overview\">Azure App Configuration</a>",
       "extraHtml": "Prompt management architecture: (1) Storage: Prompts as key-value pairs with labels (v1, v2, production, staging), (2) Parameterization: Template with {user_name}, {product_name} placeholders → replaced at runtime, (3) A/B testing: Feature flags route 50% to prompt_v1, 50% to prompt_v2 → track performance metrics, (4) Access control: Assign \"App Configuration Data Owner\" role to prompt engineers (edit), \"Data Reader\" to applications (read-only), (5) Hot-reload: App Configuration sends Event Grid notification on change → application refreshes prompts without restart. Audit trail: Azure Activity Log records prompt modifications {timestamp, user, old_value, new_value}. Versioning strategy: Label by date (2024-03-24), environment (prod, staging), or model (gpt4, gpt35). Best practices: Store system prompts, few-shot examples, constraints (\"max 500 words\"), temperature settings. Avoid: Storing API keys (use Key Vault instead)."
     },
     {
-      "id": "ai102-b4c974f2abfb",
+      "id": "ai102-a769c6c3d693",
       "examSlug": "ai102",
       "domain": "GenerativeAI",
       "topic": "Citations",
@@ -2262,24 +2262,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Implement RAG with Azure AI Search, configure Azure OpenAI on your data citation feature, validate with groundedness evaluation"
+          "label": "Use Azure OpenAI chat completions that instruct the model to append source URLs to each claim, then extract those citations from the response text with custom parsing"
         },
         {
           "key": "B",
-          "label": "Use Azure OpenAI with custom citation parsing from model responses"
+          "label": "Deploy LangChain document retrievers with citation metadata"
         },
         {
           "key": "C",
-          "label": "Deploy LangChain document retrievers with citation metadata"
+          "label": "Implement RAG with Azure AI Search, configure Azure OpenAI on your data citation feature, validate with groundedness evaluation"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Implement RAG with Azure AI Search, configure Azure OpenAI on your data citation feature, validate with groundedness evaluation",
-      "rationaleHtml": "Azure OpenAI on your data: Automatically generates citations by tracking which retrieved chunks support each claim, returns citation metadata (source document, chunk ID, URL), formats inline citations. Groundedness evaluation scores whether claims are supported by sources. Custom parsing (B) is unreliable as model may hallucinate citations. LangChain (C) requires custom citation tracking logic.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-services/openai/concepts/use-your-data\">Azure OpenAI on your data</a>",
+      "rationaleHtml": "Azure OpenAI on your data: Automatically generates citations by tracking which retrieved chunks support each claim, returns citation metadata (source document, chunk ID, URL), formats inline citations. Groundedness evaluation scores whether claims are supported by sources. Custom parsing (A) is unreliable as model may hallucinate citations. LangChain (B) requires custom citation tracking logic.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-services/openai/concepts/use-your-data\">Azure OpenAI on your data</a>",
       "extraHtml": "Citation implementation: (1) Indexing: Documents chunked → metadata includes {source_url, section, chunk_id} → indexed in Azure AI Search, (2) Retrieval: Query → search returns top K chunks with metadata, (3) Generation: System prompt instructs model to cite sources using [doc1], [doc2] format → Sends chunks + metadata to GPT-4, (4) Response parsing: Extract citation markers → map to source URLs → return citations array. Inline citations: \"Azure AI provides 100+ services [1]. It includes vision, language, and speech capabilities[1][2].\" with citations = [{id: 1, url: \"https://...\", title: \"...\"}]. Confidence signals: Multiple citations for same claim = high confidence, single citation = verify. Groundedness evaluation: GPT-4 evaluator prompt: \"Is this claim supported by the provided context?\" → score 0-1 → validate >90% claims have score >0.9. Validation: Sample responses → human review citation accuracy → retrain embeddings or adjust chunking if precision <90%."
     },
     {
-      "id": "ai102-bf4ca25b2a4f",
+      "id": "ai102-ae7e7f45a487",
       "examSlug": "ai102",
       "domain": "GenerativeAI",
       "topic": "ContentGeneration",
@@ -2292,24 +2292,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Azure OpenAI GPT-4 with temperature=0.8, max_tokens=200, presence_penalty=0.6, multiple completions, human-in-loop approval flow"
+          "label": "Azure Text Analytics key phrase extraction on product specs, filling marketing, technical, and casual sentence templates with the extracted phrases for review"
         },
         {
           "key": "B",
-          "label": "Azure Text Analytics key phrase extraction with template filling"
+          "label": "Azure Translator with style variation options"
         },
         {
           "key": "C",
-          "label": "Azure Translator with style variation options"
+          "label": "Azure OpenAI GPT-4 with temperature=0.8, max_tokens=200, presence_penalty=0.6, multiple completions, human-in-loop approval flow"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Azure OpenAI GPT-4 with temperature=0.8, max_tokens=200, presence_penalty=0.6, multiple completions, human-in-loop approval flow",
-      "rationaleHtml": "GPT-4 with creativity settings: temperature=0.8 generates varied creative outputs, presence_penalty=0.6 discourages repetition, n=3 parameter generates 3 variations in single API call, max_tokens controls length. Key phrase extraction (B) doesn't generate creative text. Translator (C) translates, doesn't generate varied marketing copy.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-services/openai/how-to/completions\">Completion parameters</a>",
+      "rationaleHtml": "GPT-4 with creativity settings: temperature=0.8 generates varied creative outputs, presence_penalty=0.6 discourages repetition, n=3 parameter generates 3 variations in single API call, max_tokens controls length. Key phrase extraction (A) doesn't generate creative text. Translator (B) translates, doesn't generate varied marketing copy.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-services/openai/how-to/completions\">Completion parameters</a>",
       "extraHtml": "Creative generation parameters: (1) Temperature: 0.0 = deterministic, 1.0 = creative; use 0.7-0.9 for marketing copy, (2) Top_p: Nucleus sampling (0.95 for diversity), (3) Presence_penalty: 0-2, penalizes repeated tokens (0.6 reduces repetition), (4) Frequency_penalty: 0-2, penalizes common tokens (0.3 encourages unique phrasing), (5) N: Generate multiple completions per request. Prompt engineering: \"Generate {tone} product description for {product_name}. Specs: {specs}. Length: 100-150 words. Tone: {marketing|technical|casual}.\" Workflow: For each SKU → Generate 3 variations → Store in database → Human reviews via approval UI → Publish approved version. Factual accuracy: Include product specs in prompt, use temperature 0.0 for specs extraction, 0.8 for creative prose. Token budget: 150 words ≈ 200 tokens (set max_tokens=200, stop sequence \"\\n\\n\" for clean endings). Batch processing: Use batch API for 5,000 SKUs to reduce cost 50%."
     },
     {
-      "id": "ai102-268ca883bb5c",
+      "id": "ai102-3a692e7a4f60",
       "examSlug": "ai102",
       "domain": "KnowledgeMining",
       "topic": "Performance",
@@ -2322,24 +2322,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Increase search service replicas for query performance, enable parallel indexing, optimize index schema by reducing analyzers"
+          "label": "Upgrade the search service from S1 to S3 and add partitions to spread the 10 million documents across more storage and indexing capacity"
         },
         {
           "key": "B",
-          "label": "Upgrade to higher search tier with more partitions"
+          "label": "Increase search service replicas for query performance, enable parallel indexing, optimize index schema by reducing analyzers"
         },
         {
           "key": "C",
           "label": "Implement caching layer with Azure Redis Cache"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Increase search service replicas for query performance, enable parallel indexing, optimize index schema by reducing analyzers",
-      "rationaleHtml": "Performance optimization: Replicas scale query throughput (add replicas for 200 QPS), partitions scale storage/indexing throughput. Parallel indexing (batch size, degree of parallelism) speeds full rebuild. Reduce analyzers on non-essential fields speeds indexing. Upgrading tier (B) increases cost unnecessarily if optimization resolves issues. Redis caching (C) adds complexity and doesn't address core search performance.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/search/search-performance-tips\">Search performance optimization</a>",
+      "rationaleHtml": "Performance optimization: Replicas scale query throughput (add replicas for 200 QPS), partitions scale storage/indexing throughput. Parallel indexing (batch size, degree of parallelism) speeds full rebuild. Reduce analyzers on non-essential fields speeds indexing. Upgrading tier (A) increases cost unnecessarily if optimization resolves issues. Redis caching (C) adds complexity and doesn't address core search performance.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/search/search-performance-tips\">Search performance optimization</a>",
       "extraHtml": "Search performance tuning: (1) Replicas: Scale query load (each replica handles reads), recommended 3+ for HA, 10+ for high QPS, (2) Partitions: Scale index size and indexing throughput (each partition stores data subset), (3) Indexing: Batch documents (up to 1000 per request), parallel indexing (concurrent batches), disable scoring/suggestions during initial load, (4) Schema optimization: Reduce analyzers (language analyzers are slow), make fields \"retrievable\" only if needed in results, use \"filterable\" instead of \"searchable\" for exact-match fields, (5) Vector optimization: Use smaller dimensions (1536 vs 3072), HNSW algorithm (faster than exhaustive). Cost optimization: Standard S1 (15GB, $250/mo) → S2 (60GB, $1000/mo); add replicas before upgrading tier. Query latency: <100ms for simple queries, <1s for complex (facets, semantic ranking, vector search). Monitoring: Track query QPS, indexing doc/sec, storage utilization."
     },
     {
-      "id": "ai102-8783bef476ce",
+      "id": "ai102-178e5a0d80fb",
       "examSlug": "ai102",
       "domain": "PlanManage",
       "topic": "SecurityCompliance",
@@ -2352,24 +2352,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Deploy Azure OpenAI in EU region with private endpoints, managed identity authentication, diagnostic logging to Log Analytics with data export controls, data processing opt-out"
+          "label": "Use Azure OpenAI with shared API keys stored in Azure Key Vault and rotated monthly by an Azure Automation runbook, called over the public endpoint from an App Service app in West Europe"
         },
         {
           "key": "B",
-          "label": "Use Azure OpenAI with shared keys stored in Azure Key Vault"
+          "label": "Deploy Azure OpenAI in EU region with private endpoints, managed identity authentication, diagnostic logging to Log Analytics with data export controls, data processing opt-out"
         },
         {
           "key": "C",
           "label": "Deploy Azure Kubernetes Service with self-hosted OpenAI models"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Deploy Azure OpenAI in EU region with private endpoints, managed identity authentication, diagnostic logging to Log Analytics with data export controls, data processing opt-out",
-      "rationaleHtml": "Security & compliance: Azure OpenAI in EU ensures data residency, private endpoints restrict network access, managed identities eliminate key management, diagnostic logs capture requests (opt-out PII fields), data processing opt-out prevents using data for model training. Key Vault keys (B) still require rotation and network exposure. Self-hosted (C) adds infrastructure complexity and cost without compliance benefits.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-services/openai/how-to/managed-identity\">Managed identity</a>",
+      "rationaleHtml": "Security & compliance: Azure OpenAI in EU ensures data residency, private endpoints restrict network access, managed identities eliminate key management, diagnostic logs capture requests (opt-out PII fields), data processing opt-out prevents using data for model training. Key Vault keys (A) still require rotation and network exposure. Self-hosted (C) adds infrastructure complexity and cost without compliance benefits.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-services/openai/how-to/managed-identity\">Managed identity</a>",
       "extraHtml": "Security implementation: (1) Network: Create private endpoint → Links Azure OpenAI to VNet → Blocks public access → Approve connection, (2) Authentication: Enable managed identity on app (Functions, App Service) → Assign \"Cognitive Services OpenAI User\" role → SDK uses automatic token auth (no keys), (3) Data residency: Select region (Europe, US, Asia) → Data processed/stored in that region only, (4) Logging: Enable diagnostic settings → Send to Log Analytics → Exclude \"prompt\" and \"completion\" fields to redact PII (log metadata: timestamp, user, model, token count, latency), (5) Data processing: Azure OpenAI settings → Opt out of \"Use data for model improvement\" → Customer data not used for training. Key rotation: Not needed with managed identity (Azure AD handles automatically). Compliance certifications: SOC 2, ISO 27001, HIPAA BAA, GDPR. Private endpoint cost: ~$7/mo per endpoint. Alternative: Service endpoints (less secure than private endpoints) restrict to Azure VNets."
     },
     {
-      "id": "ai102-f188533142e9",
+      "id": "ai102-aecf0869d888",
       "examSlug": "ai102",
       "domain": "PlanManage",
       "topic": "CapacityPlanning",
@@ -2382,24 +2382,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Deploy Standard deployment with rate limits, monitor token usage, implement retry logic with exponential backoff, use Azure Front Door for multi-region failover"
+          "label": "Purchase Provisioned Throughput Units (PTU) with a monthly reservation sized for the 2x business-hours peak, giving predictable latency and dedicated model capacity in one region"
         },
         {
           "key": "B",
-          "label": "Purchase Provisioned Throughput Units (PTU) with reserved capacity"
+          "label": "Deploy Standard deployment with rate limits, monitor token usage, implement retry logic with exponential backoff, use Azure Front Door for multi-region failover"
         },
         {
           "key": "C",
           "label": "Deploy multiple Standard deployments with manual load balancing"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Deploy Standard deployment with rate limits, monitor token usage, implement retry logic with exponential backoff, use Azure Front Door for multi-region failover",
-      "rationaleHtml": "Capacity planning: 10k users × 50 calls/day × 500 tokens = 250M tokens/month. Standard deployment: Pay-per-token ($0.002/1k tokens = $500/mo), auto-scales to demand, no upfront commitment. PTU (B) requires minimum 50k TPM reserved capacity ($36k/mo) not justified for variable load. Multi-region failover via Front Door provides 99.9% SLA. Manual load balancing (C) adds operational complexity.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-services/openai/how-to/deployment-types\">Deployment types</a>",
+      "rationaleHtml": "Capacity planning: 10k users × 50 calls/day × 500 tokens = 250M tokens/month. Standard deployment: Pay-per-token ($0.002/1k tokens = $500/mo), auto-scales to demand, no upfront commitment. PTU (A) requires minimum 50k TPM reserved capacity ($36k/mo) not justified for variable load. Multi-region failover via Front Door provides 99.9% SLA. Manual load balancing (C) adds operational complexity.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-services/openai/how-to/deployment-types\">Deployment types</a>",
       "extraHtml": "Capacity planning: (1) Calculate TPM: 10k users × 50 calls/day ÷ 1440 min = ~347 calls/min × 500 tokens = 173k TPM average; 2x spike = 346k TPM peak, (2) Deployment choice: Standard for variable workloads (<400k sustained TPM), PTU for predictable high volume (>400k sustained), (3) Rate limits: Standard tier default 240k TPM (sufficient for average, may throttle on spikes), (4) Retry strategy: Implement exponential backoff for 429 errors (rate limit exceeded), (5) Multi-region: Deploy to 2 regions (primary + failover) → Front Door health probes → auto-failover on primary failure → 99.9% SLA. Cost optimization: Standard pay-per-token vs PTU upfront commitment; Standard wins when daily variance >3x. Monitoring: Track P95 latency, throttle rate (429 responses), token consumption trends. Scaling: Standard auto-scales; if consistent throttling, consider PTU or request quota increase."
     },
     {
-      "id": "ai102-765794ae64ba",
+      "id": "ai102-56bead162d75",
       "examSlug": "ai102",
       "domain": "Deployment",
       "topic": "DataResidency",
@@ -2416,20 +2416,20 @@
         },
         {
           "key": "B",
-          "label": "Azure Front Door with custom routing rules and regional Azure OpenAI instances"
+          "label": "Azure Application Gateway with geo-filtering and single global Azure OpenAI instance"
         },
         {
           "key": "C",
-          "label": "Azure Application Gateway with geo-filtering and single global Azure OpenAI instance"
+          "label": "Azure Front Door with custom routing rules and regional Azure OpenAI instances"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "C",
       "correctLabel": "Azure Front Door with custom routing rules and regional Azure OpenAI instances",
       "rationaleHtml": "Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/openai/how-to/deployment-types\">Azure OpenAI deployment types</a>",
       "extraHtml": "Front Door provides geo-routing, WAF, and automatic failover between regional endpoints while respecting data residency. Traffic Manager lacks WAF and application-layer routing. Application Gateway with a single global instance violates data residency requirements. Regional deployments are essential for GDPR compliance."
     },
     {
-      "id": "ai102-66104d5d7ca3",
+      "id": "ai102-a27557120e63",
       "examSlug": "ai102",
       "domain": "Optimization",
       "topic": "Caching",
@@ -2442,24 +2442,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Implement semantic caching with embeddings-based similarity matching"
+          "label": "Store exact query matches in Azure Cache for Redis with 24-hour TTL"
         },
         {
           "key": "B",
-          "label": "Store exact query matches in Azure Cache for Redis with 24-hour TTL"
+          "label": "Implement semantic caching with embeddings-based similarity matching"
         },
         {
           "key": "C",
           "label": "Use Azure OpenAI fine-tuning to reduce response length"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "A",
       "correctLabel": "Store exact query matches in Azure Cache for Redis with 24-hour TTL",
       "rationaleHtml": "Reference: <a href=\"https://learn.microsoft.com/en-us/azure/architecture/ai-ml/openai/architecture/log-monitor-azure-openai\">Monitor Azure OpenAI</a>",
       "extraHtml": "For 60% identical requests, exact match caching (Redis) is simpler and more reliable than semantic similarity. Fine-tuning doesn't reduce token consumption for identical inputs. Semantic caching adds complexity and embedding costs; reserve it for near-duplicate queries. Exact caching provides 100% cache hit rate for duplicates."
     },
     {
-      "id": "ai102-95cd674728ad",
+      "id": "ai102-a42b50c88567",
       "examSlug": "ai102",
       "domain": "Deployment",
       "topic": "Versioning",
@@ -2472,18 +2472,18 @@
       "options": [
         {
           "key": "A",
-          "label": "Deploy multiple model versions to separate Language resource endpoints with traffic splitting via API Management"
+          "label": "Use Azure Machine Learning endpoints with blue-green deployment and model monitoring"
         },
         {
           "key": "B",
-          "label": "Use Azure Machine Learning endpoints with blue-green deployment and model monitoring"
+          "label": "Deploy multiple model versions to separate Language resource endpoints with traffic splitting via API Management"
         },
         {
           "key": "C",
           "label": "Deploy model versions as separate CLU projects and route requests based on client headers"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Deploy multiple model versions to separate Language resource endpoints with traffic splitting via API Management",
       "rationaleHtml": "Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/language-service/custom-named-entity-recognition/how-to/deploy-model\">Deploy custom NER models</a>",
       "extraHtml": "Language service doesn't natively support blue-green deployment; APIM provides traffic splitting for A/B testing. Azure ML endpoints are for custom ML models, not Language service. CLU projects are for conversational understanding, not custom NER. APIM enables gradual rollout with performance monitoring and instant rollback."
@@ -2519,7 +2519,7 @@
       "extraHtml": "Batch API is designed for long-form audio processing with diarization, supports massive concurrency, and uses webhook callbacks for completion. Real-time API has session limits unsuitable for 10-hour files. Containers add operational complexity without batch processing benefits. Batch API provides built-in storage, queueing, and progress tracking."
     },
     {
-      "id": "ai102-2de7e0da97c9",
+      "id": "ai102-1995d3daf8b2",
       "examSlug": "ai102",
       "domain": "Security",
       "topic": "PromptShields",
@@ -2536,20 +2536,20 @@
         },
         {
           "key": "B",
-          "label": "Azure AI Content Safety prompt shields with user/document attack detection"
+          "label": "Application Insights with custom KQL queries and alert rules"
         },
         {
           "key": "C",
-          "label": "Application Insights with custom KQL queries and alert rules"
+          "label": "Azure AI Content Safety prompt shields with user/document attack detection"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "C",
       "correctLabel": "Azure AI Content Safety prompt shields with user/document attack detection",
       "rationaleHtml": "Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/content-safety/concepts/jailbreak-detection\">Jailbreak detection</a>",
       "extraHtml": "Prompt shields specifically detect prompt injection, jailbreak, and indirect attacks in user inputs and documents. Content filters handle output safety (hate, violence), not input attacks. Application Insights provides telemetry, not pre-request blocking. Prompt shields analyze input patterns before LLM processing to prevent attacks."
     },
     {
-      "id": "ai102-e371f4bab660",
+      "id": "ai102-385ddd1fd680",
       "examSlug": "ai102",
       "domain": "Vision",
       "topic": "VectorSearch",
@@ -2570,7 +2570,7 @@
         },
         {
           "key": "C",
-          "label": "Azure OpenAI GPT-4V with image understanding and text-based product matching"
+          "label": "Azure OpenAI GPT-4V describing each uploaded photo, then text-based matching against product descriptions"
         }
       ],
       "correctOption": "A",
@@ -2579,7 +2579,7 @@
       "extraHtml": "Florence embeddings from Image Analysis 4.0 provide state-of-the-art visual similarity vectors optimized for retrieval. AI Search vector index enables sub-500ms queries at scale. Custom Vision is for classification/detection, not similarity search. GPT-4V is expensive per-query and slower than specialized embedding models for this use case."
     },
     {
-      "id": "ai102-38bbcebc299f",
+      "id": "ai102-858a8c6a4f3f",
       "examSlug": "ai102",
       "domain": "KnowledgeMining",
       "topic": "Projections",
@@ -2592,18 +2592,18 @@
       "options": [
         {
           "key": "A",
-          "label": "Built-in OCR skill + Entity Recognition skill + Custom skill for domain entities + Knowledge store table projection"
+          "label": "Built-in OCR skill + built-in Entity Recognition skill + Custom Web API skill for domain entities + Knowledge store table projection"
         },
         {
           "key": "B",
-          "label": "Document Intelligence prebuilt read model + Custom Document Intelligence model + Shaper skill + Knowledge store object projection"
+          "label": "Form Recognizer skill + Entity Linking skill + Knowledge store file projection"
         },
         {
           "key": "C",
-          "label": "Form Recognizer skill + Entity Linking skill + Knowledge store file projection"
+          "label": "Document Intelligence prebuilt read model + Custom Document Intelligence model + Shaper skill + Knowledge store object projection"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "C",
       "correctLabel": "Document Intelligence prebuilt read model + Custom Document Intelligence model + Shaper skill + Knowledge store object projection",
       "rationaleHtml": "Reference: <a href=\"https://learn.microsoft.com/en-us/azure/search/knowledge-store-projection-overview\">Knowledge store projections</a>",
       "extraHtml": "Document Intelligence (Form Recognizer) excels at extracting tables and key-value pairs. Custom models handle domain entities. Shaper skill normalizes output for knowledge store. Object projection maps to table storage. Built-in OCR lacks table/KV extraction. Entity Linking finds Wikipedia entities, not custom domain entities. File projection stores blobs, not tabular data."
@@ -2639,7 +2639,7 @@
       "extraHtml": "GPT-4 function calling enables the model to intelligently select and execute functions based on natural language, maintain conversation context, and handle parallel calls (e.g., check inventory while booking). CLU extracts intent/entities but doesn't orchestrate multi-step API workflows. Bot Framework requires explicit dialog management; GPT-4 handles orchestration naturally."
     },
     {
-      "id": "ai102-477fcc7d03d1",
+      "id": "ai102-417636a5de57",
       "examSlug": "ai102",
       "domain": "Vision",
       "topic": "EdgeDeployment",
@@ -2652,24 +2652,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Deploy Custom Vision model to Azure IoT Edge devices with local inference and event-driven alerts"
+          "label": "Stream video to Azure Spatial Analysis for person detection with custom zones"
         },
         {
           "key": "B",
-          "label": "Stream video to Azure Spatial Analysis for person detection with custom zones"
+          "label": "Deploy Custom Vision model to Azure IoT Edge devices with local inference and event-driven alerts"
         },
         {
           "key": "C",
           "label": "Use Video Indexer with custom models and webhook notifications"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Deploy Custom Vision model to Azure IoT Edge devices with local inference and event-driven alerts",
       "rationaleHtml": "Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/custom-vision-service/export-your-model\">Export Custom Vision models</a>",
       "extraHtml": "Edge deployment eliminates continuous video streaming costs (50 cameras = high egress), enables real-time processing, and maintains operation during connectivity loss. Spatial Analysis requires cloud connectivity and is designed for retail analytics, not custom safety violations. Video Indexer is for batch video understanding, not real-time stream analysis."
     },
     {
-      "id": "ai102-ba4e47b787e6",
+      "id": "ai102-83848354a1bf",
       "examSlug": "ai102",
       "domain": "Search",
       "topic": "RankingTuning",
@@ -2682,24 +2682,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Azure AI Search with semantic ranking, scoring profiles, and custom scoring functions"
+          "label": "Azure AI Search hybrid search with vector similarity and BM25, using Azure ML for personalization models"
         },
         {
           "key": "B",
-          "label": "Azure AI Search hybrid search with vector similarity and BM25, using Azure ML for personalization models"
+          "label": "Azure AI Search with semantic ranking and scoring profiles that apply freshness and magnitude functions to document fields"
         },
         {
           "key": "C",
           "label": "Cosmos DB vector search with pre-computed user embeddings and cosine similarity"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "A",
       "correctLabel": "Azure AI Search hybrid search with vector similarity and BM25, using Azure ML for personalization models",
       "rationaleHtml": "Reference: <a href=\"https://learn.microsoft.com/en-us/azure/search/hybrid-search-ranking\">Hybrid search ranking</a>",
       "extraHtml": "Hybrid search combines keyword (BM25) and vector similarity. Azure ML models personalization based on user behavior, feeding scores into AI Search. Semantic ranking improves relevance but doesn't incorporate user signals or enable A/B testing of custom models. Cosmos DB lacks AI Search's ranking tuning, filtering, and faceting capabilities."
     },
     {
-      "id": "ai102-be7109da2f52",
+      "id": "ai102-3d1f3e05ea5a",
       "examSlug": "ai102",
       "domain": "Speech",
       "topic": "PII",
@@ -2720,7 +2720,7 @@
         },
         {
           "key": "C",
-          "label": "Batch transcription with pronunciation lexicon + Azure AI Search entity recognition + blob lifecycle policies"
+          "label": "Batch transcription with a phonetic pronunciation lexicon + Azure AI Search entity recognition skill + blob lifecycle policies"
         }
       ],
       "correctOption": "A",
@@ -2729,7 +2729,7 @@
       "extraHtml": "Custom speech model adapts to medical terminology. Conversation transcription provides multi-speaker diarization (up to 8 speakers). Text Analytics PII detection identifies and redacts healthcare-specific identifiers per HIPAA. OpenAI isn't optimized for streaming transcription. Regex can't reliably detect all PII variants. AI Search is for indexing, not PII redaction."
     },
     {
-      "id": "ai102-8def832b66d4",
+      "id": "ai102-77af46190d60",
       "examSlug": "ai102",
       "domain": "Translation",
       "topic": "BatchProcessing",
@@ -2742,18 +2742,18 @@
       "options": [
         {
           "key": "A",
-          "label": "Document Translation batch API with custom glossaries, format preservation, and operation status polling"
+          "label": "Translator Text API with manual document chunking, a custom dictionary for legal terms, and Azure Cosmos DB for quality tracking"
         },
         {
           "key": "B",
-          "label": "Translator Text API with document chunking, custom dictionary, and cosmos DB for tracking"
+          "label": "Document Translation batch API with custom glossaries, format preservation, and operation status polling"
         },
         {
           "key": "C",
           "label": "Azure OpenAI GPT-4 with prompt-based translation and page-by-page processing"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Document Translation batch API with custom glossaries, format preservation, and operation status polling",
       "rationaleHtml": "Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/translator/document-translation/overview\">Document Translation</a>",
       "extraHtml": "Document Translation is purpose-built for large-scale document translation with native format preservation (DOCX, PDF), custom glossaries, and batch processing. Text API requires manual chunking and format handling. GPT-4 is expensive for 500,000 pages (10K × 50), lacks glossary enforcement, and isn't optimized for production translation workloads."
@@ -2789,7 +2789,7 @@
       "extraHtml": "Front Door provides automatic health-based failover (<10s detection), origin groups for regional endpoints, and built-in DDoS protection. Cosmos DB multi-region writes ensure conversation history consistency across regions. Traffic Manager has slower health probe intervals (30s+). Client-side retry doesn't handle regional outages gracefully. Front Door + Cosmos DB provides infrastructure-level HA."
     },
     {
-      "id": "ai102-ea158b3d4ac0",
+      "id": "ai102-a256c219707e",
       "examSlug": "ai102",
       "domain": "ResponsibleAI",
       "topic": "Explainability",
@@ -2802,24 +2802,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Use Attention Rollout or Grad-CAM with Custom Vision to generate saliency maps"
-        },
-        {
-          "key": "B",
           "label": "Fine-tune GPT-4V with medical images and generate text explanations of predictions"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "Train a Custom Vision model and use the model explainability API for feature importance"
+        },
+        {
+          "key": "C",
+          "label": "Use Attention Rollout or Grad-CAM with Custom Vision to generate saliency maps"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Use Attention Rollout or Grad-CAM with Custom Vision to generate saliency maps",
       "rationaleHtml": "Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/custom-vision-service/concepts/model-explainability\">Custom Vision explainability</a>",
       "extraHtml": "Saliency maps (Grad-CAM, attention rollout) provide visual explanations by highlighting image regions influencing predictions, meeting regulatory transparency requirements. GPT-4V generates text explanations but lacks pixel-level attribution. Custom Vision doesn't have a native \"explainability API\"; saliency visualization requires integration with explainability libraries. Visual attribution is essential for medical imaging trust."
     },
     {
-      "id": "ai102-57249daab589",
+      "id": "ai102-3ec62325804e",
       "examSlug": "ai102",
       "domain": "GenerativeAI",
       "topic": "Grounding",
@@ -2832,24 +2832,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Azure OpenAI with grounding on Azure AI Search index (PDFs + SQL), function calling for pricing API, and citation retrieval"
+          "label": "Conversational Language Understanding with custom question answering over a product knowledge base and Logic Apps for pricing API orchestration"
         },
         {
           "key": "B",
-          "label": "Conversational Language Understanding with question answering over knowledge base and Logic Apps for API orchestration"
+          "label": "Azure OpenAI with grounding on Azure AI Search index (PDFs + SQL), function calling for pricing API, and citation retrieval"
         },
         {
           "key": "C",
           "label": "Azure OpenAI fine-tuned model with product data embedded in training set and prompt engineering"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Azure OpenAI with grounding on Azure AI Search index (PDFs + SQL), function calling for pricing API, and citation retrieval",
       "rationaleHtml": "Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/openai/concepts/use-your-data\">Azure OpenAI on your data</a>",
       "extraHtml": "Azure OpenAI on your data grounds responses in indexed content (PDFs, SQL via AI Search), provides automatic citations with page numbers, and reduces hallucination. Function calling integrates real-time APIs. CLU question answering lacks LLM reasoning and multi-source grounding. Fine-tuning embeds static knowledge but can't reference live inventory or provide citations."
     },
     {
-      "id": "ai102-555fb899a923",
+      "id": "ai102-3f4d658199ca",
       "examSlug": "ai102",
       "domain": "Speech",
       "topic": "LanguageDetection",
@@ -2862,24 +2862,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Speech-to-text with automatic language detection, continuous recognition, and multi-language support"
-        },
-        {
-          "key": "B",
           "label": "Azure OpenAI Whisper API with language parameter and streaming transcription"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "Translator Speech API with speech recognition and language identification"
+        },
+        {
+          "key": "C",
+          "label": "Speech-to-text with automatic language detection, continuous recognition, and multi-language support"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Speech-to-text with automatic language detection, continuous recognition, and multi-language support",
       "rationaleHtml": "Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/speech-service/language-identification\">Language identification</a>",
       "extraHtml": "Speech service provides automatic language detection within 3-5 seconds, supports 40+ languages in continuous recognition mode with streaming results optimized for real-time scenarios. Whisper API is optimized for audio files, not real-time streaming. Translator Speech API was deprecated; Translator is text-only. Speech SDK's continuous recognition mode minimizes latency."
     },
     {
-      "id": "ai102-b3abae4b59f5",
+      "id": "ai102-fbd6d90ccba2",
       "examSlug": "ai102",
       "domain": "NLP",
       "topic": "CustomClassification",
@@ -2900,7 +2900,7 @@
         },
         {
           "key": "C",
-          "label": "Azure OpenAI GPT-4 with few-shot prompting and prompt versioning in App Configuration"
+          "label": "Azure OpenAI GPT-4 with few-shot prompting covering all 50 categories and prompt versioning in Azure App Configuration"
         }
       ],
       "correctOption": "A",
@@ -2999,7 +2999,7 @@
       "extraHtml": "LLM-as-judge with GPT-4 enables scalable evaluation of conversation quality across multiple dimensions (relevance, coherence, groundedness) that correlate well with human judgment. Batch processing handles 100K conversations cost-effectively. Sentiment analysis alone doesn't measure relevance or task completion. Application Insights provides telemetry, not quality assessment. GPT-4 evaluation is the emerging standard for LLM application quality."
     },
     {
-      "id": "ai102-16628de49bad",
+      "id": "ai102-4b40c2e33af2",
       "examSlug": "ai102",
       "domain": "Search",
       "topic": "Indexers",
@@ -3012,18 +3012,18 @@
       "options": [
         {
           "key": "A",
-          "label": "Configure indexers with change detection policies, deletion detection, incremental processing, and index aliases for zero-downtime rebuilds"
-        },
-        {
-          "key": "B",
           "label": "Schedule full indexer runs every 15 minutes with parallel execution and duplicate detection"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "Use Event Grid triggers for real-time indexing with custom change tracking and versioned indexes"
+        },
+        {
+          "key": "C",
+          "label": "Configure indexers with change detection policies, deletion detection, incremental processing, and index aliases for zero-downtime rebuilds"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Configure indexers with change detection policies, deletion detection, incremental processing, and index aliases for zero-downtime rebuilds",
       "rationaleHtml": "Reference: <a href=\"https://learn.microsoft.com/en-us/azure/search/search-howto-index-changed-deleted-blobs\">Index changed and deleted blobs</a>",
       "extraHtml": "Indexers support built-in change detection (watermark columns, LastModified), deletion detection (soft delete, native change tracking), and incremental runs for efficiency. Index aliases enable swapping to rebuilt indexes with zero downtime. Full runs every 15 min are inefficient and costly. Event Grid requires custom infrastructure; indexers provide turnkey incremental indexing with HA support."
@@ -3059,7 +3059,7 @@
       "extraHtml": "Language abstractive summarization generates natural language summaries with controllable length (sentence count) and query focus (\"risk clauses\"). It's optimized for document processing latency (<30s for long docs). GPT-4 can work but token limits for 50-page contracts require chunking and orchestration. Extractive summarization selects existing sentences; it doesn't generate new text and may miss nuanced risk implications."
     },
     {
-      "id": "ai102-28ceb9343ac2",
+      "id": "ai102-c03c2574fd37",
       "examSlug": "ai102",
       "domain": "Vision",
       "topic": "EdgeInference",
@@ -3072,24 +3072,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Deploy Custom Vision ONNX models to NVIDIA Jetson devices with Azure IoT Edge, edge ML module for inference, and offline buffering with periodic sync"
-        },
-        {
-          "key": "B",
           "label": "Stream images to Azure Computer Vision API with Azure Functions processing and Azure Blob retry logic"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "Train Azure Machine Learning models deployed to Kubernetes at the edge with Azure Arc-enabled ML"
+        },
+        {
+          "key": "C",
+          "label": "Deploy Custom Vision ONNX models to NVIDIA Jetson devices with Azure IoT Edge, edge ML module for inference, and offline buffering with periodic sync"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Deploy Custom Vision ONNX models to NVIDIA Jetson devices with Azure IoT Edge, edge ML module for inference, and offline buffering with periodic sync",
       "rationaleHtml": "Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/custom-vision-service/export-your-model\">Export Custom Vision models</a>",
       "extraHtml": "IoT Edge enables edge inference with offline operation (disconnected manufacturing scenarios), hardware acceleration (Jetson GPU), and automatic cloud sync when connected. ONNX export enables deployment to edge devices. Cloud APIs require constant connectivity (100 imgs/sec = high bandwidth/cost). Azure Arc-enabled ML adds complexity; IoT Edge provides turnkey edge AI deployment with OTA model updates."
     },
     {
-      "id": "ai102-47a10c9051fa",
+      "id": "ai102-b9f34576a794",
       "examSlug": "ai102",
       "domain": "Search",
       "topic": "HybridSearch",
@@ -3102,18 +3102,18 @@
       "options": [
         {
           "key": "A",
-          "label": "Azure AI Search with hybrid search (BM25 + vectors), geo-spatial filtering, and performance tier optimization (partitions, replicas)"
+          "label": "Cosmos DB with full-text search, vector search, and geo-spatial queries using composite indexes"
         },
         {
           "key": "B",
-          "label": "Cosmos DB with full-text search, vector search, and geo-spatial queries using composite indexes"
+          "label": "Azure AI Search with hybrid search (BM25 + vectors), geo-spatial filtering, and performance tier optimization (partitions, replicas)"
         },
         {
           "key": "C",
           "label": "Azure OpenAI embeddings with Azure SQL Database vector extension and PostGIS for geo-queries"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Azure AI Search with hybrid search (BM25 + vectors), geo-spatial filtering, and performance tier optimization (partitions, replicas)",
       "rationaleHtml": "Reference: <a href=\"https://learn.microsoft.com/en-us/azure/search/search-filters\">Filters in Azure AI Search</a>",
       "extraHtml": "AI Search integrates hybrid search (keyword + vector), built-in geo-spatial filtering (geo.distance), and scales to 10M+ documents with partitions/replicas maintaining sub-100ms latency. Cosmos DB vector search (preview) lacks mature full-text ranking. Azure SQL vector extension doesn't provide AI Search's relevance tuning, facets, or distributed query optimization. AI Search is purpose-built for this multi-modal search scenario."

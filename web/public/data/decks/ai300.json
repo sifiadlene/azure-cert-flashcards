@@ -3,9 +3,9 @@
     "slug": "ai300",
     "code": "AI-300",
     "title": "AI-300",
-    "sourceFile": "ai300_flashcards_2026-08-29.csv",
-    "deckVersion": "2026-08-29",
-    "updatedOn": "2026-08-29",
+    "sourceFile": "ai300_flashcards_2026-12-29.csv",
+    "deckVersion": "2026-12-29",
+    "updatedOn": "2026-12-29",
     "questionCount": 106,
     "domains": [
       "GenAIOpsInfrastructure",
@@ -96,7 +96,7 @@
   },
   "questions": [
     {
-      "id": "ai300-cad15a7586ff",
+      "id": "ai300-9dbb88ea1f93",
       "examSlug": "ai300",
       "domain": "MLOpsInfrastructure",
       "topic": "Workspaces",
@@ -109,24 +109,24 @@
       "options": [
         {
           "key": "A",
-          "label": "An Azure Machine Learning workspace"
-        },
-        {
-          "key": "B",
           "label": "A Microsoft Foundry project resource"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "An Azure AI Search service"
+        },
+        {
+          "key": "C",
+          "label": "An Azure Machine Learning workspace"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "An Azure Machine Learning workspace",
       "rationaleHtml": "A Machine Learning workspace is the top-level resource for coordinating Azure Machine Learning jobs, assets, compute, and security.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/machine-learning/concept-workspace\">Azure Machine Learning workspace</a>",
       "extraHtml": "A workspace governs the ML lifecycle. A Foundry project organizes generative AI development, while AI Search indexes and retrieves content rather than managing ML training operations."
     },
     {
-      "id": "ai300-d3ed17f7760b",
+      "id": "ai300-27332a4543ac",
       "examSlug": "ai300",
       "domain": "MLOpsInfrastructure",
       "topic": "Datastores",
@@ -139,24 +139,24 @@
       "options": [
         {
           "key": "A",
-          "label": "A versioned data asset"
+          "label": "An Azure Machine Learning datastore"
         },
         {
           "key": "B",
-          "label": "An Azure Machine Learning datastore"
+          "label": "A versioned data asset"
         },
         {
           "key": "C",
           "label": "An Azure Machine Learning environment"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "A",
       "correctLabel": "An Azure Machine Learning datastore",
       "rationaleHtml": "A datastore securely stores connection information that lets jobs access an external storage service.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/machine-learning/how-to-datastore\">Create and manage datastores</a>",
       "extraHtml": "A datastore represents the storage connection; a data asset identifies particular data within storage. An environment defines runtime dependencies and cannot provide storage connectivity."
     },
     {
-      "id": "ai300-8cba79a0077a",
+      "id": "ai300-7d751451bc45",
       "examSlug": "ai300",
       "domain": "MLOpsInfrastructure",
       "topic": "ComputeTargets",
@@ -169,24 +169,24 @@
       "options": [
         {
           "key": "A",
-          "label": "A permanently running compute instance"
+          "label": "A managed compute cluster with minimum nodes set to zero"
         },
         {
           "key": "B",
-          "label": "An attached Azure Kubernetes cluster"
+          "label": "A permanently running compute instance"
         },
         {
           "key": "C",
-          "label": "A managed compute cluster with minimum nodes set to zero"
+          "label": "An attached Azure Kubernetes cluster"
         }
       ],
-      "correctOption": "C",
+      "correctOption": "A",
       "correctLabel": "A managed compute cluster with minimum nodes set to zero",
       "rationaleHtml": "A managed compute cluster can autoscale across nodes and deallocate all nodes when idle.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/machine-learning/how-to-create-attach-compute-cluster\">Create a compute cluster</a>",
       "extraHtml": "Compute instances suit interactive development and remain single-node. Attached Kubernetes is appropriate when the organization needs cluster control, but adds operational overhead for an elastic training requirement."
     },
     {
-      "id": "ai300-ed7d844c8431",
+      "id": "ai300-4fc4ae6b3f99",
       "examSlug": "ai300",
       "domain": "MLOpsInfrastructure",
       "topic": "ComputeTargets",
@@ -199,24 +199,24 @@
       "options": [
         {
           "key": "A",
-          "label": "An Azure Machine Learning compute instance"
+          "label": "An autoscaling Azure Machine Learning compute cluster"
         },
         {
           "key": "B",
-          "label": "An Azure Machine Learning compute cluster"
+          "label": "An Azure Machine Learning batch endpoint"
         },
         {
           "key": "C",
-          "label": "An Azure Machine Learning batch endpoint"
+          "label": "An Azure Machine Learning compute instance"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "An Azure Machine Learning compute instance",
       "rationaleHtml": "A compute instance is a managed development environment intended for interactive work by an individual user.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/machine-learning/concept-compute-instance\">Compute instance</a>",
       "extraHtml": "A compute cluster is optimized for scalable job execution, while a batch endpoint performs asynchronous inference. Use instances for authoring and clusters for repeatable production runs."
     },
     {
-      "id": "ai300-33b95dd5dcb9",
+      "id": "ai300-1126dcc58608",
       "examSlug": "ai300",
       "domain": "MLOpsInfrastructure",
       "topic": "IdentityAccess",
@@ -229,18 +229,18 @@
       "options": [
         {
           "key": "A",
-          "label": "A shared access signature embedded in the component YAML"
+          "label": "The workspace managed identity with an appropriate data-plane role"
         },
         {
           "key": "B",
-          "label": "The workspace managed identity with an appropriate data-plane role"
+          "label": "A shared access signature embedded in the component YAML"
         },
         {
           "key": "C",
           "label": "The storage account key saved as a GitHub repository secret"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "A",
       "correctLabel": "The workspace managed identity with an appropriate data-plane role",
       "rationaleHtml": "Managed identity plus Azure RBAC enables credential-free access and narrowly scoped authorization.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/machine-learning/how-to-identity-based-service-authentication\">Authentication with managed identities</a>",
       "extraHtml": "SAS tokens and account keys are secrets that require rotation and can be overprivileged. Managed identity removes secret distribution while RBAC controls the exact storage scope and actions."
@@ -276,7 +276,7 @@
       "extraHtml": "Data assets describe inputs and preserve lineage without necessarily duplicating data. Environments package dependencies; models package inference artifacts rather than source training folders."
     },
     {
-      "id": "ai300-253b2126ee6d",
+      "id": "ai300-a0b8ebae8c8b",
       "examSlug": "ai300",
       "domain": "MLOpsInfrastructure",
       "topic": "Environments",
@@ -293,20 +293,20 @@
         },
         {
           "key": "B",
-          "label": "An Azure Machine Learning environment"
+          "label": "A workspace diagnostic setting"
         },
         {
           "key": "C",
-          "label": "A workspace diagnostic setting"
+          "label": "An Azure Machine Learning environment"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "C",
       "correctLabel": "An Azure Machine Learning environment",
       "rationaleHtml": "An environment versions the Docker image and Python dependencies used to execute jobs consistently.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/machine-learning/how-to-manage-environments-v2\">Manage environments</a>",
       "extraHtml": "Compute schedules control availability and diagnostic settings route logs. Environments address runtime reproducibility and should be pinned to explicit versions in production jobs."
     },
     {
-      "id": "ai300-3a68df0e8d4e",
+      "id": "ai300-335713552cb5",
       "examSlug": "ai300",
       "domain": "MLOpsInfrastructure",
       "topic": "Components",
@@ -319,24 +319,24 @@
       "options": [
         {
           "key": "A",
-          "label": "A reusable command component"
-        },
-        {
-          "key": "B",
           "label": "A standalone online deployment"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "A storage lifecycle policy"
+        },
+        {
+          "key": "C",
+          "label": "A reusable command component"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "A reusable command component",
       "rationaleHtml": "A component packages executable logic with its interface and environment for reuse in pipelines.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/machine-learning/concept-component\">Azure Machine Learning components</a>",
       "extraHtml": "Components are modular pipeline building blocks that support versioning and lineage. Online deployments serve requests, and lifecycle policies manage stored objects rather than ML workflow logic."
     },
     {
-      "id": "ai300-8e3005ff2048",
+      "id": "ai300-ae56795eb463",
       "examSlug": "ai300",
       "domain": "MLOpsInfrastructure",
       "topic": "Registries",
@@ -349,18 +349,18 @@
       "options": [
         {
           "key": "A",
-          "label": "A shared Azure Machine Learning registry"
-        },
-        {
-          "key": "B",
           "label": "A shared Log Analytics workspace"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "A shared Azure Container Registry repository only"
+        },
+        {
+          "key": "C",
+          "label": "A shared Azure Machine Learning registry"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "A shared Azure Machine Learning registry",
       "rationaleHtml": "A registry shares versioned Machine Learning assets across workspaces and organizational boundaries.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/machine-learning/how-to-manage-registries\">Manage Azure Machine Learning registries</a>",
       "extraHtml": "A container registry shares images but not complete ML asset metadata, lineage, models, and components. Log Analytics centralizes telemetry rather than reusable ML assets."
@@ -396,7 +396,7 @@
       "extraHtml": "OIDC reduces secret rotation and leakage risk. Storage keys do not authenticate Azure Resource Manager operations, and user tokens are unsuitable for unattended automation."
     },
     {
-      "id": "ai300-15096ab0f790",
+      "id": "ai300-6c7fd9e304c1",
       "examSlug": "ai300",
       "domain": "MLOpsInfrastructure",
       "topic": "InfrastructureAsCode",
@@ -413,14 +413,14 @@
         },
         {
           "key": "B",
-          "label": "An Azure CLI script containing interactive prompts"
+          "label": "Version-controlled Bicep modules with parameter files"
         },
         {
           "key": "C",
-          "label": "Version-controlled Bicep modules with parameter files"
+          "label": "An Azure CLI script that relies on interactive operator prompts"
         }
       ],
-      "correctOption": "C",
+      "correctOption": "B",
       "correctLabel": "Version-controlled Bicep modules with parameter files",
       "rationaleHtml": "Bicep provides declarative Azure infrastructure definitions that can be reviewed, parameterized, and repeatedly deployed.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/overview\">Bicep overview</a>",
       "extraHtml": "Portal steps are difficult to audit and reproduce. CLI can be automated, but interactive imperative scripts provide weaker desired-state semantics than parameterized Bicep modules."
@@ -456,7 +456,7 @@
       "extraHtml": "ML pipeline schedules orchestrate model workflows, not repository governance. Manual notebooks weaken auditability; protected branches plus event-driven workflows separate validation from deployment."
     },
     {
-      "id": "ai300-cda78fdb4e37",
+      "id": "ai300-8c6fe82491d5",
       "examSlug": "ai300",
       "domain": "MLOpsInfrastructure",
       "topic": "NetworkSecurity",
@@ -469,24 +469,24 @@
       "options": [
         {
           "key": "A",
-          "label": "A private endpoint with private DNS integration"
-        },
-        {
-          "key": "B",
           "label": "A public endpoint protected only by resource locks"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "A service health alert scoped to the workspace"
+        },
+        {
+          "key": "C",
+          "label": "A private endpoint with private DNS integration"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "A private endpoint with private DNS integration",
       "rationaleHtml": "Private Link exposes the workspace through a private IP, while private DNS resolves workspace endpoints inside the virtual network.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/machine-learning/how-to-configure-private-link\">Configure a private endpoint</a>",
       "extraHtml": "Resource locks prevent deletion or modification but do not filter network traffic. Health alerts report platform issues and provide no network isolation."
     },
     {
-      "id": "ai300-a0ff2041e3d0",
+      "id": "ai300-57a9b6fdada4",
       "examSlug": "ai300",
       "domain": "MLOpsInfrastructure",
       "topic": "SourceControl",
@@ -499,24 +499,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Source and declarative definitions, excluding data and generated artifacts"
-        },
-        {
-          "key": "B",
           "label": "Every training dataset and model binary in normal Git objects"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "Only notebook outputs, excluding scripts and configuration files"
+        },
+        {
+          "key": "C",
+          "label": "Source and declarative definitions, excluding data and generated artifacts"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Source and declarative definitions, excluding data and generated artifacts",
       "rationaleHtml": "Git should track code and configuration; durable data and large model artifacts belong in managed data and model stores.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/machine-learning/concept-train-model-git-integration\">Git integration for Azure Machine Learning</a>",
       "extraHtml": "Committing large data bloats repository history and risks data exposure. Notebook outputs are generated state; the reproducible inputs—code and definitions—are the important reviewable assets."
     },
     {
-      "id": "ai300-a28d8afe2202",
+      "id": "ai300-a50dc6dedaa3",
       "examSlug": "ai300",
       "domain": "MLOpsInfrastructure",
       "topic": "Datastores",
@@ -529,24 +529,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Account-key authentication shared by every user"
+          "label": "Account-key authentication shared by every user in the workspace"
         },
         {
           "key": "B",
-          "label": "Identity-based authentication with user credentials"
+          "label": "Anonymous public-container authentication"
         },
         {
           "key": "C",
-          "label": "Anonymous public-container authentication"
+          "label": "Identity-based authentication with user credentials"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "C",
       "correctLabel": "Identity-based authentication with user credentials",
       "rationaleHtml": "Identity-based access can pass through the signed-in user's identity so storage RBAC determines individual authorization.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/machine-learning/how-to-administrate-data-authentication\">Data authentication administration</a>",
       "extraHtml": "A shared key erases per-user accountability and grants common privileges. Anonymous access cannot enforce identity-specific permissions and is inappropriate for protected training data."
     },
     {
-      "id": "ai300-cb2e77ddde81",
+      "id": "ai300-cbc768c39d80",
       "examSlug": "ai300",
       "domain": "MLOpsInfrastructure",
       "topic": "ComputeTargets",
@@ -559,24 +559,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Delete and redeploy the cluster after every job"
+          "label": "Set minimum nodes to zero and configure an idle timeout"
         },
         {
           "key": "B",
-          "label": "Keep one node running continuously for readiness"
+          "label": "Delete and redeploy the cluster after every job"
         },
         {
           "key": "C",
-          "label": "Set minimum nodes to zero and configure an idle timeout"
+          "label": "Keep one node running continuously for readiness"
         }
       ],
-      "correctOption": "C",
+      "correctOption": "A",
       "correctLabel": "Set minimum nodes to zero and configure an idle timeout",
       "rationaleHtml": "Autoscaling to zero releases compute cost after the configured idle period while preserving the cluster definition.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/machine-learning/how-to-create-attach-compute-cluster\">Configure compute cluster autoscaling</a>",
       "extraHtml": "Deleting infrastructure adds provisioning overhead and operational churn. A permanent node reduces startup latency but violates the cost-minimization requirement during long idle periods."
     },
     {
-      "id": "ai300-7ecdde847cd5",
+      "id": "ai300-fdd54b8341a9",
       "examSlug": "ai300",
       "domain": "MLOpsInfrastructure",
       "topic": "Environments",
@@ -589,24 +589,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Reference the environment by name and explicit version"
+          "label": "Resolve the newest available environment version at each run"
         },
         {
           "key": "B",
-          "label": "Resolve the newest environment version at each run"
+          "label": "Rebuild dependencies from unpinned package names"
         },
         {
           "key": "C",
-          "label": "Rebuild dependencies from unpinned package names"
+          "label": "Reference the environment by name and explicit version"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Reference the environment by name and explicit version",
       "rationaleHtml": "Pinning the environment asset version gives each job a stable and auditable runtime definition.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/machine-learning/how-to-manage-environments-v2\">Manage environment versions</a>",
       "extraHtml": "Using latest introduces silent runtime changes. Unpinned package resolution is even less deterministic because upstream packages can change without an Azure ML asset update."
     },
     {
-      "id": "ai300-9a0a49bc8778",
+      "id": "ai300-8c9350459895",
       "examSlug": "ai300",
       "domain": "MLOpsInfrastructure",
       "topic": "Components",
@@ -619,24 +619,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Convert the step into a versioned component"
+          "label": "Convert the step into an online endpoint"
         },
         {
           "key": "B",
-          "label": "Convert the step into an online endpoint"
+          "label": "Convert the step into a versioned component"
         },
         {
           "key": "C",
           "label": "Convert the step into a datastore credential"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Convert the step into a versioned component",
       "rationaleHtml": "A versioned component exposes a stable contract and can be reused without duplicating implementation details.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/machine-learning/concept-component\">Machine Learning component concepts</a>",
       "extraHtml": "Endpoints host inference and datastores provide storage connections. Neither supplies the composable interface, lineage, and runtime encapsulation needed for pipeline reuse."
     },
     {
-      "id": "ai300-42223aca407e",
+      "id": "ai300-89e8a7299c72",
       "examSlug": "ai300",
       "domain": "MLOpsInfrastructure",
       "topic": "Registries",
@@ -653,7 +653,7 @@
         },
         {
           "key": "B",
-          "label": "A model file attached to a GitHub release"
+          "label": "A model file attached to each team's GitHub release"
         },
         {
           "key": "C",
@@ -666,7 +666,7 @@
       "extraHtml": "GitHub releases lack Azure ML deployment metadata and governance. A job output is scoped operational state until it is registered and is not a governed cross-workspace contract."
     },
     {
-      "id": "ai300-4c458fbb1de3",
+      "id": "ai300-2fa3c4f12cbf",
       "examSlug": "ai300",
       "domain": "MLLifecycle",
       "topic": "MLflow",
@@ -683,7 +683,7 @@
         },
         {
           "key": "B",
-          "label": "Azure Policy compliance scan results"
+          "label": "Azure Policy compliance scan results for the workspace"
         },
         {
           "key": "C",
@@ -696,7 +696,7 @@
       "extraHtml": "Policy evaluates resource compliance, and storage lifecycle rules move or delete blobs. Neither provides experiment semantics or comparison of model-training runs."
     },
     {
-      "id": "ai300-90272cf1cc93",
+      "id": "ai300-8b059d60d398",
       "examSlug": "ai300",
       "domain": "MLLifecycle",
       "topic": "MLflow",
@@ -709,24 +709,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Model serving with a batch endpoint"
+          "label": "MLflow autologging for the framework"
         },
         {
           "key": "B",
-          "label": "MLflow autologging for the framework"
+          "label": "Model serving with a batch endpoint"
         },
         {
           "key": "C",
           "label": "Data drift monitoring on the input asset"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "A",
       "correctLabel": "MLflow autologging for the framework",
       "rationaleHtml": "MLflow autologging automatically records framework-specific training information and artifacts.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/machine-learning/how-to-log-view-metrics\">Log and view metrics with MLflow</a>",
       "extraHtml": "Serving and drift monitoring happen after or outside training. Autologging reduces instrumentation effort, though explicit logging remains useful for custom business metrics."
     },
     {
-      "id": "ai300-50eaa3b67ff7",
+      "id": "ai300-dfae4f118ba9",
       "examSlug": "ai300",
       "domain": "MLLifecycle",
       "topic": "AutomatedML",
@@ -739,18 +739,18 @@
       "options": [
         {
           "key": "A",
-          "label": "Automated machine learning classification"
+          "label": "A manual hyperparameter sweep over one script parameter"
         },
         {
           "key": "B",
-          "label": "A manual sweep over one script parameter"
+          "label": "A responsible AI dashboard for one model"
         },
         {
           "key": "C",
-          "label": "A responsible AI dashboard for one model"
+          "label": "Automated machine learning classification"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Automated machine learning classification",
       "rationaleHtml": "Automated ML explores supported algorithms and featurization choices while honoring experiment constraints.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/machine-learning/concept-automated-ml\">Automated machine learning</a>",
       "extraHtml": "A sweep tunes parameters defined by the author but does not broadly select algorithms and preprocessing. A responsible AI dashboard analyzes an existing model rather than searching candidates."
@@ -786,7 +786,7 @@
       "extraHtml": "Endpoints are production inference interfaces and do not provide an exploratory authoring loop. Once exploration stabilizes, move logic into scripts and components for reproducibility."
     },
     {
-      "id": "ai300-2c165f20ce10",
+      "id": "ai300-eccf3f09adfa",
       "examSlug": "ai300",
       "domain": "MLLifecycle",
       "topic": "HyperparameterTuning",
@@ -799,24 +799,24 @@
       "options": [
         {
           "key": "A",
-          "label": "A hyperparameter sweep job"
-        },
-        {
-          "key": "B",
           "label": "A model monitor definition"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "A managed feature store materialization job"
+        },
+        {
+          "key": "C",
+          "label": "A hyperparameter sweep job"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "A hyperparameter sweep job",
       "rationaleHtml": "A sweep job samples a defined parameter space and optimizes child runs against a primary metric.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/machine-learning/how-to-tune-hyperparameters\">Tune hyperparameters</a>",
       "extraHtml": "Model monitoring evaluates production behavior, while feature materialization computes feature values. Neither launches comparative training trials against an optimization metric."
     },
     {
-      "id": "ai300-4c4305496524",
+      "id": "ai300-7677608c3c5f",
       "examSlug": "ai300",
       "domain": "MLLifecycle",
       "topic": "HyperparameterTuning",
@@ -833,20 +833,20 @@
         },
         {
           "key": "B",
-          "label": "Configure an early termination policy"
+          "label": "Disable the primary optimization metric"
         },
         {
           "key": "C",
-          "label": "Disable the primary optimization metric"
+          "label": "Configure an early termination policy"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "C",
       "correctLabel": "Configure an early termination policy",
       "rationaleHtml": "An early termination policy stops poorly performing child runs according to intermediate metric results.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/machine-learning/how-to-tune-hyperparameters\">Early termination of sweep runs</a>",
       "extraHtml": "More nodes increase concurrency but not efficiency per trial. The primary metric is required to compare runs; early termination conserves budget without eliminating optimization guidance."
     },
     {
-      "id": "ai300-31054304086e",
+      "id": "ai300-deeb65401514",
       "examSlug": "ai300",
       "domain": "MLLifecycle",
       "topic": "TrainingJobs",
@@ -859,24 +859,24 @@
       "options": [
         {
           "key": "A",
-          "label": "A command job"
-        },
-        {
-          "key": "B",
           "label": "An interactive notebook session"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "An online inference request"
+        },
+        {
+          "key": "C",
+          "label": "A command job"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "A command job",
       "rationaleHtml": "A command job runs a specified command on managed compute with explicit data and environment dependencies.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/machine-learning/how-to-train-model\">Train models with jobs</a>",
       "extraHtml": "Notebooks are suited to exploration and can hide state. Online requests invoke deployed inference; they do not provide repeatable training execution and output lineage."
     },
     {
-      "id": "ai300-15d9f2d9c55c",
+      "id": "ai300-4f022c6462f6",
       "examSlug": "ai300",
       "domain": "MLLifecycle",
       "topic": "DistributedTraining",
@@ -889,24 +889,24 @@
       "options": [
         {
           "key": "A",
-          "label": "A parallel distribution strategy such as PyTorch or MPI"
+          "label": "A larger batch endpoint retry count"
         },
         {
           "key": "B",
-          "label": "A larger batch endpoint retry count"
+          "label": "A parallel distribution strategy such as PyTorch or MPI"
         },
         {
           "key": "C",
           "label": "A semantic ranker configuration for the dataset"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "A parallel distribution strategy such as PyTorch or MPI",
       "rationaleHtml": "Azure ML distribution settings launch and coordinate processes across GPUs and nodes for supported frameworks.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/machine-learning/concept-distributed-training\">Distributed training</a>",
       "extraHtml": "Endpoint retries concern inference reliability, and semantic ranking concerns search relevance. Distributed training also requires code and framework behavior compatible with multi-process execution."
     },
     {
-      "id": "ai300-950d600bf2de",
+      "id": "ai300-a9a9a5b9ae3c",
       "examSlug": "ai300",
       "domain": "MLLifecycle",
       "topic": "TrainingPipelines",
@@ -923,20 +923,20 @@
         },
         {
           "key": "B",
-          "label": "An Azure Machine Learning pipeline job"
+          "label": "A single long-running online deployment"
         },
         {
           "key": "C",
-          "label": "A single long-running online deployment"
+          "label": "An Azure Machine Learning pipeline job"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "C",
       "correctLabel": "An Azure Machine Learning pipeline job",
       "rationaleHtml": "A pipeline composes components into a directed workflow with dependencies, inputs, outputs, and lineage.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/machine-learning/concept-ml-pipelines\">Machine Learning pipelines</a>",
       "extraHtml": "Manual portal actions are not repeatable, and online deployments serve predictions rather than orchestrating training stages. Components keep pipeline steps independently reusable."
     },
     {
-      "id": "ai300-da9e608794f2",
+      "id": "ai300-22dd9ebbf168",
       "examSlug": "ai300",
       "domain": "MLLifecycle",
       "topic": "TrainingPipelines",
@@ -953,7 +953,7 @@
         },
         {
           "key": "B",
-          "label": "Online endpoint traffic mirroring"
+          "label": "Online endpoint traffic mirroring for the scoring step"
         },
         {
           "key": "C",
@@ -966,7 +966,7 @@
       "extraHtml": "Traffic mirroring validates deployments, and soft delete protects resources. Neither avoids repeated deterministic pipeline computation; disable reuse only for genuinely nondeterministic steps."
     },
     {
-      "id": "ai300-a71c3fbed316",
+      "id": "ai300-e93183342704",
       "examSlug": "ai300",
       "domain": "MLLifecycle",
       "topic": "ModelComparison",
@@ -979,18 +979,18 @@
       "options": [
         {
           "key": "A",
-          "label": "Experiment run comparison using logged MLflow metrics"
-        },
-        {
-          "key": "B",
           "label": "Storage account metrics grouped by container"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "Endpoint access logs grouped by status code"
+        },
+        {
+          "key": "C",
+          "label": "Experiment run comparison using logged MLflow metrics"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Experiment run comparison using logged MLflow metrics",
       "rationaleHtml": "Logged runs can be queried and compared by metrics and parameters to identify candidate models.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/machine-learning/how-to-track-experiments-mlflow\">Track experiments with MLflow</a>",
       "extraHtml": "Storage and endpoint telemetry describe infrastructure and serving behavior, not validation quality across training candidates. Consistent metric names are essential for reliable comparisons."
@@ -1026,7 +1026,7 @@
       "extraHtml": "Autoscale and DNS settings govern infrastructure, not feature semantics. Coupling the retrieval specification to the model reduces training-serving skew and improves deployment reproducibility."
     },
     {
-      "id": "ai300-19d43efe1140",
+      "id": "ai300-4a6e9542cced",
       "examSlug": "ai300",
       "domain": "MLLifecycle",
       "topic": "ModelRegistration",
@@ -1039,24 +1039,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Register the MLflow model in Azure Machine Learning"
+          "label": "Leave the artifact only in the temporary job run output folder"
         },
         {
           "key": "B",
-          "label": "Leave the artifact only in the temporary run output"
+          "label": "Register the MLflow model in Azure Machine Learning"
         },
         {
           "key": "C",
           "label": "Copy the pickle file into the source repository"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Register the MLflow model in Azure Machine Learning",
       "rationaleHtml": "Registration creates a named and versioned model asset from the MLflow artifact.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/machine-learning/how-to-manage-models-mlflow\">Manage MLflow models</a>",
       "extraHtml": "Run outputs provide lineage but are not the promoted deployment contract. Git is unsuitable for large binaries and lacks Azure ML model lifecycle metadata."
     },
     {
-      "id": "ai300-344624823ef7",
+      "id": "ai300-bde2bac9f2fe",
       "examSlug": "ai300",
       "domain": "MLLifecycle",
       "topic": "ModelVersioning",
@@ -1073,20 +1073,20 @@
         },
         {
           "key": "B",
-          "label": "Create a new version under the same model name"
+          "label": "Rename the workspace before every retraining run"
         },
         {
           "key": "C",
-          "label": "Rename the workspace before every retraining run"
+          "label": "Create a new version under the same model name"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "C",
       "correctLabel": "Create a new version under the same model name",
       "rationaleHtml": "Model versions preserve immutable candidates under a stable logical name for comparison and controlled promotion.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/machine-learning/how-to-manage-models\">Register and manage model versions</a>",
       "extraHtml": "In-place mutation destroys provenance and rollback safety. Workspace renaming does not version an artifact and disrupts dependent automation."
     },
     {
-      "id": "ai300-e04760041cea",
+      "id": "ai300-caf01b8fdf1d",
       "examSlug": "ai300",
       "domain": "MLLifecycle",
       "topic": "ResponsibleAI",
@@ -1099,24 +1099,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Responsible AI dashboard analysis"
+          "label": "Compute cluster node health diagnostics"
         },
         {
           "key": "B",
-          "label": "Compute cluster node diagnostics"
+          "label": "Responsible AI dashboard analysis"
         },
         {
           "key": "C",
           "label": "Azure Resource Graph inventory"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Responsible AI dashboard analysis",
       "rationaleHtml": "The Responsible AI dashboard combines model explanations, error analysis, and fairness-oriented cohort assessment.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/machine-learning/concept-responsible-ai-dashboard\">Responsible AI dashboard</a>",
       "extraHtml": "Compute diagnostics investigate infrastructure, while Resource Graph inventories Azure resources. Responsible evaluation complements—not replaces—domain review and governance decisions."
     },
     {
-      "id": "ai300-a101e13aecca",
+      "id": "ai300-8eafcfab6b98",
       "examSlug": "ai300",
       "domain": "MLLifecycle",
       "topic": "ModelLifecycle",
@@ -1129,24 +1129,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Delete every run and artifact permanently"
+          "label": "Archive the registered model asset"
         },
         {
           "key": "B",
-          "label": "Archive the registered model asset"
+          "label": "Delete every run and artifact permanently"
         },
         {
           "key": "C",
           "label": "Move the workspace to another subscription"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "A",
       "correctLabel": "Archive the registered model asset",
       "rationaleHtml": "Archiving removes an asset from active use while preserving its metadata and history for governance.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/machine-learning/how-to-manage-models\">Manage the model lifecycle</a>",
       "extraHtml": "Permanent deletion conflicts with retention and audit requirements. Subscription movement changes resource ownership but does not express lifecycle status for the model."
     },
     {
-      "id": "ai300-c4d5ec5b57f8",
+      "id": "ai300-c389e20e420d",
       "examSlug": "ai300",
       "domain": "MLLifecycle",
       "topic": "OnlineEndpoints",
@@ -1159,24 +1159,24 @@
       "options": [
         {
           "key": "A",
-          "label": "A managed online endpoint"
+          "label": "A recurring batch endpoint job"
         },
         {
           "key": "B",
-          "label": "A recurring batch endpoint job"
+          "label": "A managed online endpoint"
         },
         {
           "key": "C",
           "label": "A training pipeline schedule"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "A managed online endpoint",
       "rationaleHtml": "Online endpoints provide synchronous request-response inference for low-latency applications.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/machine-learning/concept-endpoints-online\">Online endpoints</a>",
       "extraHtml": "Batch endpoints process large asynchronous datasets and do not serve interactive calls. Pipeline schedules orchestrate workflows rather than expose inference APIs."
     },
     {
-      "id": "ai300-0bdccbfa3f84",
+      "id": "ai300-b2050c5c8d78",
       "examSlug": "ai300",
       "domain": "MLLifecycle",
       "topic": "BatchEndpoints",
@@ -1189,24 +1189,24 @@
       "options": [
         {
           "key": "A",
-          "label": "A managed online endpoint with one request per row"
+          "label": "An Azure Machine Learning batch endpoint"
         },
         {
           "key": "B",
-          "label": "An Azure Machine Learning batch endpoint"
+          "label": "A managed online endpoint with one request per row"
         },
         {
           "key": "C",
           "label": "A compute instance running an open notebook"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "A",
       "correctLabel": "An Azure Machine Learning batch endpoint",
       "rationaleHtml": "Batch endpoints provide asynchronous, scalable inference over large datasets and persist outputs.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/machine-learning/concept-endpoints-batch\">Batch endpoints</a>",
       "extraHtml": "Online endpoints add per-request overhead for an offline workload. An interactive notebook lacks production scheduling, isolation, retry, and scalable parallel execution."
     },
     {
-      "id": "ai300-c96bb3db5157",
+      "id": "ai300-20da285119d1",
       "examSlug": "ai300",
       "domain": "MLLifecycle",
       "topic": "ManagedInference",
@@ -1219,24 +1219,24 @@
       "options": [
         {
           "key": "A",
-          "label": "A managed online endpoint"
+          "label": "A self-managed Kubernetes web service"
         },
         {
           "key": "B",
-          "label": "A self-managed Kubernetes web service"
+          "label": "A managed online endpoint"
         },
         {
           "key": "C",
           "label": "A virtual machine with a custom API daemon"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "A managed online endpoint",
       "rationaleHtml": "Managed online endpoints handle serving infrastructure while exposing deployment, instance, traffic, and scaling controls.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/machine-learning/concept-endpoints-online\">Managed online endpoints</a>",
       "extraHtml": "Kubernetes and VMs offer more infrastructure control but require cluster or host operations. Choose them only when requirements justify that additional responsibility."
     },
     {
-      "id": "ai300-262b05382eab",
+      "id": "ai300-6d774c31148d",
       "examSlug": "ai300",
       "domain": "MLLifecycle",
       "topic": "EndpointTroubleshooting",
@@ -1253,7 +1253,7 @@
         },
         {
           "key": "B",
-          "label": "The model card description in the registry"
+          "label": "The model card description stored in the model registry"
         },
         {
           "key": "C",
@@ -1266,7 +1266,7 @@
       "extraHtml": "Model descriptions and Git governance do not show runtime exceptions. Also validate locally and invoke the endpoint with representative payloads before shifting production traffic."
     },
     {
-      "id": "ai300-bcd32f5fa5e3",
+      "id": "ai300-77c6b50ceb81",
       "examSlug": "ai300",
       "domain": "MLLifecycle",
       "topic": "ProgressiveRollout",
@@ -1283,7 +1283,7 @@
         },
         {
           "key": "B",
-          "label": "Two unrelated workspaces with separate DNS names"
+          "label": "Two unrelated workspaces with separate custom DNS names"
         },
         {
           "key": "C",
@@ -1296,7 +1296,7 @@
       "extraHtml": "Separate endpoints complicate client routing and measurement. Batch worker count controls parallel offline processing, not request allocation between model versions."
     },
     {
-      "id": "ai300-ff1bdd73c66c",
+      "id": "ai300-342d5cdf9afd",
       "examSlug": "ai300",
       "domain": "MLLifecycle",
       "topic": "ProgressiveRollout",
@@ -1313,7 +1313,7 @@
         },
         {
           "key": "B",
-          "label": "Fifty-percent weighted production traffic"
+          "label": "Fifty-percent weighted production traffic to the candidate"
         },
         {
           "key": "C",
@@ -1386,7 +1386,7 @@
       "extraHtml": "Infrastructure naming and source activity do not measure statistical changes in model inputs. Drift signals risk; it does not by itself prove that predictive quality declined."
     },
     {
-      "id": "ai300-2bba370a4a1c",
+      "id": "ai300-69d840269c05",
       "examSlug": "ai300",
       "domain": "MLLifecycle",
       "topic": "ModelMonitoring",
@@ -1399,24 +1399,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Prediction performance metrics computed against ground truth"
+          "label": "Average CPU utilization of inference replicas"
         },
         {
           "key": "B",
-          "label": "Average CPU utilization of inference replicas"
+          "label": "Prediction performance metrics computed against ground truth"
         },
         {
           "key": "C",
           "label": "Number of registered environment versions"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Prediction performance metrics computed against ground truth",
       "rationaleHtml": "Comparing predictions with ground truth enables direct monitoring of quality metrics such as accuracy, precision, recall, or AUC.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/machine-learning/concept-model-monitoring\">Monitor model performance</a>",
       "extraHtml": "CPU utilization indicates infrastructure load, not correctness. Asset counts are governance metadata; neither can establish predictive degradation."
     },
     {
-      "id": "ai300-93f45008c6a2",
+      "id": "ai300-1adcbb9b58a9",
       "examSlug": "ai300",
       "domain": "MLLifecycle",
       "topic": "ModelMonitoring",
@@ -1429,24 +1429,24 @@
       "options": [
         {
           "key": "A",
-          "label": "A scheduled model monitoring job"
+          "label": "An always-open notebook kernel on a compute instance"
         },
         {
           "key": "B",
-          "label": "An always-open notebook kernel"
+          "label": "A scheduled model monitoring job"
         },
         {
           "key": "C",
           "label": "A repository issue template"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "A scheduled model monitoring job",
       "rationaleHtml": "A scheduled monitor repeatedly computes configured signals over production data and baseline windows.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/machine-learning/how-to-monitor-model-performance\">Configure model monitoring</a>",
       "extraHtml": "Notebook kernels are interactive and fragile for operations, while issue templates only standardize human reports. Monitoring schedules should align with data arrival and business response time."
     },
     {
-      "id": "ai300-cf38bbe9a83e",
+      "id": "ai300-2024b93c4a73",
       "examSlug": "ai300",
       "domain": "MLLifecycle",
       "topic": "RetrainingTriggers",
@@ -1459,24 +1459,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Trigger an alert and an automated retraining workflow from the threshold breach"
+          "label": "Retrain continuously after every individual prediction"
         },
         {
           "key": "B",
-          "label": "Retrain continuously after every individual prediction"
+          "label": "Trigger an alert and an automated retraining workflow from the threshold breach"
         },
         {
           "key": "C",
           "label": "Wait for an annual manual review regardless of the metric"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Trigger an alert and an automated retraining workflow from the threshold breach",
       "rationaleHtml": "Threshold-driven automation links monitored degradation to timely notification and controlled retraining.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/machine-learning/concept-model-monitoring\">Production model monitoring</a>",
       "extraHtml": "Per-prediction retraining is wasteful and unstable, while annual review ignores the required response. Promotion should still require evaluation gates rather than automatically replacing production."
     },
     {
-      "id": "ai300-3a26864dced6",
+      "id": "ai300-bcafb3cf3ab5",
       "examSlug": "ai300",
       "domain": "MLLifecycle",
       "topic": "BatchEndpoints",
@@ -1489,24 +1489,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Increase batch parallelism and instance count"
-        },
-        {
-          "key": "B",
           "label": "Convert the workload into one synchronous request"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "Disable partitioning of the input dataset"
+        },
+        {
+          "key": "C",
+          "label": "Increase batch parallelism and instance count"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Increase batch parallelism and instance count",
       "rationaleHtml": "Batch deployments can divide input into mini-batches and process them concurrently across compute instances.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/machine-learning/how-to-use-batch-model-deployments\">Use batch model deployments</a>",
       "extraHtml": "One synchronous request sacrifices batch scalability and risks timeout. Disabling partitioning prevents parallel work distribution and worsens the bottleneck."
     },
     {
-      "id": "ai300-59f8ee8ed6e5",
+      "id": "ai300-32ea3ce883d0",
       "examSlug": "ai300",
       "domain": "MLLifecycle",
       "topic": "EndpointSecurity",
@@ -1519,18 +1519,18 @@
       "options": [
         {
           "key": "A",
-          "label": "Microsoft Entra token authentication"
+          "label": "Anonymous public access"
         },
         {
           "key": "B",
-          "label": "Anonymous public access"
+          "label": "Microsoft Entra token authentication"
         },
         {
           "key": "C",
           "label": "A shared endpoint key in source control"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Microsoft Entra token authentication",
       "rationaleHtml": "Microsoft Entra authentication supports identity-based access and avoids distributing static endpoint keys.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/machine-learning/how-to-authenticate-online-endpoint\">Authenticate clients for online endpoints</a>",
       "extraHtml": "Anonymous access cannot enforce caller identity, and committed keys are easily leaked and shared. Pair identity authentication with least-privilege role assignments."
@@ -1596,7 +1596,7 @@
       "extraHtml": "Descriptions document state but do not enforce it, and developer startup scripts are not centralized release controls. Keep evaluation evidence immutable and tied to the registered model version."
     },
     {
-      "id": "ai300-d0e8a2a64010",
+      "id": "ai300-1f594fb3997d",
       "examSlug": "ai300",
       "domain": "MLLifecycle",
       "topic": "TrainingPipelines",
@@ -1609,24 +1609,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Parameterize pipeline inputs and environment-specific bindings"
+          "label": "Hard-code production storage paths in every component"
         },
         {
           "key": "B",
-          "label": "Hard-code production storage paths in every component"
+          "label": "Parameterize pipeline inputs and environment-specific bindings"
         },
         {
           "key": "C",
           "label": "Duplicate the entire pipeline for each dataset version"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Parameterize pipeline inputs and environment-specific bindings",
       "rationaleHtml": "Explicit pipeline inputs separate reusable workflow logic from environment-specific data references.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/machine-learning/how-to-create-component-pipeline-python\">Create component pipelines</a>",
       "extraHtml": "Hard-coding reduces portability and may expose production paths. Duplication causes configuration drift; parameterization preserves one governed workflow definition."
     },
     {
-      "id": "ai300-005bbe4c5271",
+      "id": "ai300-6cf5200a31c4",
       "examSlug": "ai300",
       "domain": "MLLifecycle",
       "topic": "ResponsibleAI",
@@ -1639,19 +1639,19 @@
       "options": [
         {
           "key": "A",
-          "label": "A responsible AI acceptance criterion for cohort performance"
+          "label": "A shorter idle timeout on the shared training compute cluster"
         },
         {
           "key": "B",
-          "label": "A lower compute-cluster idle timeout"
+          "label": "A responsible AI cohort-performance acceptance criterion"
         },
         {
           "key": "C",
           "label": "A newer Docker base image tag"
         }
       ],
-      "correctOption": "A",
-      "correctLabel": "A responsible AI acceptance criterion for cohort performance",
+      "correctOption": "B",
+      "correctLabel": "A responsible AI cohort-performance acceptance criterion",
       "rationaleHtml": "Promotion criteria should include disaggregated performance and fairness risks, not only aggregate quality.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/machine-learning/concept-responsible-ai-dashboard\">Responsible AI assessment</a>",
       "extraHtml": "Compute cost and image freshness matter operationally but do not resolve harmful cohort disparity. Human governance should define acceptable tradeoffs and escalation paths."
     },
@@ -1686,7 +1686,7 @@
       "extraHtml": "A datastore abstracts storage connectivity, while an action group routes alerts. Neither provides the application development and governance boundary required here."
     },
     {
-      "id": "ai300-db4ddd6a26aa",
+      "id": "ai300-678cb3e36896",
       "examSlug": "ai300",
       "domain": "GenAIOpsInfrastructure",
       "topic": "ManagedIdentity",
@@ -1699,24 +1699,24 @@
       "options": [
         {
           "key": "A",
-          "label": "A managed identity assigned an appropriate Search data role"
-        },
-        {
-          "key": "B",
           "label": "An admin key embedded in the system prompt"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "A query key committed to the application repository"
+        },
+        {
+          "key": "C",
+          "label": "A managed identity assigned an appropriate Search data role"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "A managed identity assigned an appropriate Search data role",
       "rationaleHtml": "Managed identity and Azure RBAC provide credential-free, least-privilege access to the search service.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-foundry/how-to/managed-identity\">Use managed identities in Foundry</a>",
       "extraHtml": "Admin keys grant broad privileges and prompts can leak. Query keys are less privileged but remain static secrets requiring distribution and rotation."
     },
     {
-      "id": "ai300-04036645bb2e",
+      "id": "ai300-7e6de082ec78",
       "examSlug": "ai300",
       "domain": "GenAIOpsInfrastructure",
       "topic": "RBAC",
@@ -1729,24 +1729,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Assign the narrow project-level development role needed"
-        },
-        {
-          "key": "B",
           "label": "Assign Owner at the subscription scope"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "Share the project administrator's access token"
+        },
+        {
+          "key": "C",
+          "label": "Assign the narrow project-level development role needed"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Assign the narrow project-level development role needed",
       "rationaleHtml": "Azure RBAC should grant only required actions at the smallest practical scope.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-foundry/concepts/rbac-azure-ai-foundry\">Role-based access control in Foundry</a>",
       "extraHtml": "Subscription Owner can modify access across unrelated resources, and token sharing destroys identity and audit boundaries. Separate resource administration from application development duties."
     },
     {
-      "id": "ai300-3e738f33295f",
+      "id": "ai300-42aa3114f9b1",
       "examSlug": "ai300",
       "domain": "GenAIOpsInfrastructure",
       "topic": "NetworkSecurity",
@@ -1763,7 +1763,7 @@
         },
         {
           "key": "B",
-          "label": "Public endpoints protected only by randomized names"
+          "label": "Public endpoints protected only by randomized, hard-to-guess names"
         },
         {
           "key": "C",
@@ -1776,7 +1776,7 @@
       "extraHtml": "Obscure names are not a security boundary, and resource locks prevent changes rather than network access. Validate every dependency because private networking must cover the complete data path."
     },
     {
-      "id": "ai300-8f277d2c81d8",
+      "id": "ai300-e552de2bd77a",
       "examSlug": "ai300",
       "domain": "GenAIOpsInfrastructure",
       "topic": "InfrastructureAsCode",
@@ -1789,24 +1789,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Parameterized Bicep templates invoked by automation"
-        },
-        {
-          "key": "B",
           "label": "Repeated manual portal configuration in each environment"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "Exported screenshots stored with the application source"
+        },
+        {
+          "key": "C",
+          "label": "Parameterized Bicep templates invoked by automation"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Parameterized Bicep templates invoked by automation",
       "rationaleHtml": "Parameterized IaC keeps topology consistent while allowing controlled environment-specific values.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-foundry/how-to/create-resource-template\">Create Foundry resources with templates</a>",
       "extraHtml": "Manual recreation encourages drift, and screenshots are documentation rather than executable desired state. Validate changes with what-if before deployment."
     },
     {
-      "id": "ai300-281845198a8e",
+      "id": "ai300-eb261e21f2a5",
       "examSlug": "ai300",
       "domain": "GenAIOpsInfrastructure",
       "topic": "ModelDeployment",
@@ -1819,24 +1819,24 @@
       "options": [
         {
           "key": "A",
-          "label": "A serverless API deployment"
-        },
-        {
-          "key": "B",
           "label": "A self-hosted Kubernetes deployment"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "A local compute instance deployment"
+        },
+        {
+          "key": "C",
+          "label": "A serverless API deployment"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "A serverless API deployment",
       "rationaleHtml": "Serverless API deployments expose supported catalog models as managed endpoints without customer-managed serving infrastructure.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-foundry/how-to/deploy-models-serverless\">Deploy models as serverless APIs</a>",
       "extraHtml": "Kubernetes is appropriate for custom infrastructure control but adds operations. A compute instance is an interactive development machine, not a production serving service."
     },
     {
-      "id": "ai300-8bbda7738739",
+      "id": "ai300-d47baeb8bc28",
       "examSlug": "ai300",
       "domain": "GenAIOpsInfrastructure",
       "topic": "ManagedCompute",
@@ -1849,18 +1849,18 @@
       "options": [
         {
           "key": "A",
-          "label": "Managed compute deployment in Foundry"
+          "label": "A prompt asset with no model deployment"
         },
         {
           "key": "B",
-          "label": "A prompt asset with no model deployment"
+          "label": "Managed compute deployment in Foundry"
         },
         {
           "key": "C",
           "label": "A Log Analytics saved query"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Managed compute deployment in Foundry",
       "rationaleHtml": "Managed compute supports model serving with selected compute and deployment configuration when serverless APIs do not meet requirements.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-foundry/how-to/deploy-models-managed\">Deploy models to managed compute</a>",
       "extraHtml": "Prompts orchestrate model behavior but do not host model weights. Saved queries analyze telemetry and cannot execute inference."
@@ -1926,7 +1926,7 @@
       "extraHtml": "Latest-style resolution trades control for convenience. Use a staged deployment and evaluation suite before deliberately promoting a newer model version."
     },
     {
-      "id": "ai300-7e749cd6d843",
+      "id": "ai300-e8efd1ec2917",
       "examSlug": "ai300",
       "domain": "GenAIOpsInfrastructure",
       "topic": "ProductionDeployment",
@@ -1939,24 +1939,24 @@
       "options": [
         {
           "key": "A",
-          "label": "A canary rollout with measured promotion gates"
-        },
-        {
-          "key": "B",
           "label": "Immediate replacement of the only production deployment"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "Manual prompt edits directly in the production portal"
+        },
+        {
+          "key": "C",
+          "label": "A canary rollout with measured promotion gates"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "A canary rollout with measured promotion gates",
       "rationaleHtml": "A canary strategy limits exposure, compares production signals, and retains a known-good rollback target.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/well-architected/operational-excellence/safe-deployments\">Safe deployment practices</a>",
       "extraHtml": "Immediate replacement increases blast radius. Unversioned portal edits bypass review and make attribution or rollback difficult."
     },
     {
-      "id": "ai300-5f9cba33b149",
+      "id": "ai300-b4260db70445",
       "examSlug": "ai300",
       "domain": "GenAIOpsInfrastructure",
       "topic": "ProvisionedThroughput",
@@ -1969,18 +1969,18 @@
       "options": [
         {
           "key": "A",
-          "label": "Provisioned throughput units"
-        },
-        {
-          "key": "B",
           "label": "A larger Log Analytics retention period"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "A higher Azure AI Search replica count only"
+        },
+        {
+          "key": "C",
+          "label": "Provisioned throughput units"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Provisioned throughput units",
       "rationaleHtml": "Provisioned throughput reserves model-processing capacity for predictable high-volume workloads.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/openai/concepts/provisioned-throughput\">Provisioned throughput</a>",
       "extraHtml": "Telemetry retention does not affect inference capacity, and search replicas improve retrieval throughput rather than language-model token processing."
@@ -2016,7 +2016,7 @@
       "extraHtml": "Provisioned throughput targets predictable sustained demand, while dedicated VMs add management and idle cost. Validate regional availability and quota before choosing a type."
     },
     {
-      "id": "ai300-f60865408b9b",
+      "id": "ai300-dc65aa1a2855",
       "examSlug": "ai300",
       "domain": "GenAIOpsInfrastructure",
       "topic": "CapacityPlanning",
@@ -2029,24 +2029,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Model quota and capacity availability for the region"
-        },
-        {
-          "key": "B",
           "label": "The Git repository's default branch name"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "The prompt's groundedness evaluation score"
+        },
+        {
+          "key": "C",
+          "label": "Model quota and capacity availability for the region"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Model quota and capacity availability for the region",
       "rationaleHtml": "Model deployments depend on subscription quota and available capacity for the chosen model, version, type, and region.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/openai/how-to/quota\">Azure OpenAI quota and limits</a>",
       "extraHtml": "Branch naming and prompt quality cannot resolve resource allocation failure. Capacity planning should precede production-region selection and IaC rollout."
     },
     {
-      "id": "ai300-47bcf5eb9f9d",
+      "id": "ai300-55d7b2043603",
       "examSlug": "ai300",
       "domain": "GenAIOpsInfrastructure",
       "topic": "PromptVersioning",
@@ -2059,24 +2059,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Store the prompt as a version-controlled source artifact"
+          "label": "Edit only the live deployment directly, with no saved change history"
         },
         {
           "key": "B",
-          "label": "Edit only the live deployment with no saved history"
+          "label": "Store the prompt as a version-controlled source artifact"
         },
         {
           "key": "C",
           "label": "Save the prompt in a developer's terminal history"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Store the prompt as a version-controlled source artifact",
       "rationaleHtml": "Git-based prompt management provides history, review, branching, and linkage to tests and releases.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-foundry/how-to/flow-develop\">Develop and manage generative AI flows</a>",
       "extraHtml": "Direct production edits and shell history lack governed review and reproducibility. Treat prompts, model settings, tools, and evaluation data as coordinated release inputs."
     },
     {
-      "id": "ai300-2a9f66361d89",
+      "id": "ai300-770412824d94",
       "examSlug": "ai300",
       "domain": "GenAIOpsInfrastructure",
       "topic": "PromptVariants",
@@ -2089,24 +2089,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Evaluate both variants on the same representative dataset and metrics"
+          "label": "Compare only the character count of each prompt"
         },
         {
           "key": "B",
-          "label": "Compare only the character count of each prompt"
+          "label": "Evaluate both variants on the same representative dataset and metrics"
         },
         {
           "key": "C",
           "label": "Deploy the newer prompt to all users without a baseline"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Evaluate both variants on the same representative dataset and metrics",
       "rationaleHtml": "Controlled evaluation isolates prompt variation while holding test examples and scoring criteria constant.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-foundry/how-to/develop/evaluate-sdk\">Evaluate generative AI applications</a>",
       "extraHtml": "Prompt length is a cost signal, not a quality verdict. Full deployment without baseline evidence increases risk and prevents a controlled comparison."
     },
     {
-      "id": "ai300-a996b2b30a7b",
+      "id": "ai300-9564c14ad727",
       "examSlug": "ai300",
       "domain": "GenAIOpsInfrastructure",
       "topic": "SourceControl",
@@ -2119,24 +2119,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Branch, review, and tag prompt files in Git"
-        },
-        {
-          "key": "B",
           "label": "Share one mutable prompt in a team chat message"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "Put the latest prompt only in an endpoint description"
+        },
+        {
+          "key": "C",
+          "label": "Branch, review, and tag prompt files in Git"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Branch, review, and tag prompt files in Git",
       "rationaleHtml": "Git workflows preserve immutable history and enable collaborative review and release tagging.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/devops/develop/git/what-is-version-control\">What is version control</a>",
       "extraHtml": "Chat and descriptions are mutable communication surfaces, not source-control systems. Release tags should identify prompt, configuration, and model versions together."
     },
     {
-      "id": "ai300-1dc0e421deea",
+      "id": "ai300-984b449fd16b",
       "examSlug": "ai300",
       "domain": "GenAIOpsInfrastructure",
       "topic": "AgentIdentity",
@@ -2149,24 +2149,24 @@
       "options": [
         {
           "key": "A",
-          "label": "The project's managed identity with scoped RBAC"
-        },
-        {
-          "key": "B",
           "label": "A developer's personal access token"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "A subscription key pasted into agent instructions"
+        },
+        {
+          "key": "C",
+          "label": "The project's managed identity with scoped RBAC"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "The project's managed identity with scoped RBAC",
       "rationaleHtml": "A managed workload identity supplies short-lived tokens and auditable authorization without embedded secrets.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-foundry/how-to/managed-identity\">Managed identity for Foundry projects</a>",
       "extraHtml": "Personal tokens couple production to a person, and prompts are unsafe secret stores. Scope each tool's permissions independently where practical."
     },
     {
-      "id": "ai300-745df5232dd8",
+      "id": "ai300-b1d97d69f58b",
       "examSlug": "ai300",
       "domain": "GenAIOpsInfrastructure",
       "topic": "Connections",
@@ -2179,24 +2179,24 @@
       "options": [
         {
           "key": "A",
-          "label": "A configured project connection"
-        },
-        {
-          "key": "B",
           "label": "A model evaluation dataset"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "A prompt variant label"
+        },
+        {
+          "key": "C",
+          "label": "A configured project connection"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "A configured project connection",
       "rationaleHtml": "Project connections define how Foundry applications access dependent Azure and external resources.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-foundry/how-to/connections-add\">Add connections to a Foundry project</a>",
       "extraHtml": "Evaluation datasets measure behavior, and variant labels distinguish prompt alternatives. Neither establishes resource connectivity or authentication."
     },
     {
-      "id": "ai300-1f93275dc46d",
+      "id": "ai300-9464ce346eca",
       "examSlug": "ai300",
       "domain": "GenAIOpsInfrastructure",
       "topic": "RBAC",
@@ -2209,24 +2209,24 @@
       "options": [
         {
           "key": "A",
-          "label": "A custom or built-in RBAC role excluding role-assignment actions"
-        },
-        {
-          "key": "B",
           "label": "Subscription Owner assigned to the automation identity"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "Shared use of a Global Administrator account"
+        },
+        {
+          "key": "C",
+          "label": "A custom or built-in RBAC role excluding role-assignment actions"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "A custom or built-in RBAC role excluding role-assignment actions",
       "rationaleHtml": "Least-privilege RBAC can permit resource deployment while withholding Microsoft.Authorization role-assignment permissions.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/role-based-access-control/overview\">Azure role-based access control</a>",
       "extraHtml": "Owner includes access delegation, and shared administrative accounts defeat separation of duties. Scope the role to the resource group or project where possible."
     },
     {
-      "id": "ai300-3ce57b114ddb",
+      "id": "ai300-9dde357d1aab",
       "examSlug": "ai300",
       "domain": "GenAIOpsInfrastructure",
       "topic": "InfrastructureAsCode",
@@ -2243,7 +2243,7 @@
         },
         {
           "key": "B",
-          "label": "A production model inference benchmark only"
+          "label": "A production model inference latency benchmark only"
         },
         {
           "key": "C",
@@ -2286,7 +2286,7 @@
       "extraHtml": "Hard-coded versions and changing URLs tightly couple clients to releases. Preserve version details in deployment metadata and observability for auditability."
     },
     {
-      "id": "ai300-8c7530f725e2",
+      "id": "ai300-7162ce14f0f2",
       "examSlug": "ai300",
       "domain": "GenAIOpsInfrastructure",
       "topic": "SafetyConfiguration",
@@ -2299,18 +2299,18 @@
       "options": [
         {
           "key": "A",
-          "label": "A configured content filter policy"
+          "label": "A higher embedding vector dimension"
         },
         {
           "key": "B",
-          "label": "A higher embedding vector dimension"
+          "label": "A configured content filter policy"
         },
         {
           "key": "C",
           "label": "A compute cluster idle shutdown rule"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "A configured content filter policy",
       "rationaleHtml": "Content filtering can be configured and applied to model deployments to enforce supported harm-category thresholds.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/openai/how-to/content-filters\">Configure content filters</a>",
       "extraHtml": "Embedding dimensions affect retrieval representation, and compute shutdown affects cost. Filtering is one defense layer and does not replace application safeguards or evaluation."
@@ -2376,7 +2376,7 @@
       "extraHtml": "Portal operations are manual, and undocumented notebook calls obscure idempotency and failure handling. Module outputs should pass resource identifiers rather than duplicate naming logic."
     },
     {
-      "id": "ai300-ad1ccf64eb23",
+      "id": "ai300-9b34e7236607",
       "examSlug": "ai300",
       "domain": "GenAIOpsInfrastructure",
       "topic": "ModelSelection",
@@ -2389,18 +2389,18 @@
       "options": [
         {
           "key": "A",
-          "label": "Evaluate candidate models on representative multilingual examples"
+          "label": "Assume English benchmark leadership guarantees equal quality in every language"
         },
         {
           "key": "B",
-          "label": "Assume benchmark leadership guarantees equal language quality"
+          "label": "Translate all outputs after deployment without testing inputs"
         },
         {
           "key": "C",
-          "label": "Translate all outputs after deployment without testing inputs"
+          "label": "Evaluate candidate models on representative multilingual examples"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Evaluate candidate models on representative multilingual examples",
       "rationaleHtml": "Workload-specific evaluation must represent languages, tasks, and distributions expected in production.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-foundry/how-to/develop/evaluate-sdk\">Evaluate models and applications</a>",
       "extraHtml": "Aggregate benchmarks can hide language-specific weaknesses. Post-translation adds another model and does not validate understanding of multilingual inputs."
@@ -2436,7 +2436,7 @@
       "extraHtml": "A mutable document loses history, while a model family omits prompt and configuration changes. Complete linkage enables rollback and root-cause analysis."
     },
     {
-      "id": "ai300-6172e18da455",
+      "id": "ai300-182766839f97",
       "examSlug": "ai300",
       "domain": "GenAIQuality",
       "topic": "EvaluationData",
@@ -2449,18 +2449,18 @@
       "options": [
         {
           "key": "A",
-          "label": "A representative versioned test dataset"
-        },
-        {
-          "key": "B",
           "label": "A larger production compute instance"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "A private DNS zone for evaluation results"
+        },
+        {
+          "key": "C",
+          "label": "A representative versioned test dataset"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "A representative versioned test dataset",
       "rationaleHtml": "A curated test dataset supplies stable inputs and context for repeatable application and model evaluation.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-foundry/how-to/develop/evaluate-sdk\">Prepare data for evaluation</a>",
       "extraHtml": "Compute size affects execution speed and DNS controls name resolution. Neither defines what quality and risk cases are tested."
@@ -2496,7 +2496,7 @@
       "extraHtml": "Throughput and filtering affect serving and safety, not evaluator schema compatibility. Incorrect mapping can produce invalid or misleading scores."
     },
     {
-      "id": "ai300-f5948a5f3cc7",
+      "id": "ai300-931943373088",
       "examSlug": "ai300",
       "domain": "GenAIQuality",
       "topic": "Groundedness",
@@ -2509,18 +2509,18 @@
       "options": [
         {
           "key": "A",
-          "label": "Groundedness"
-        },
-        {
-          "key": "B",
           "label": "Fluency"
         },
         {
+          "key": "B",
+          "label": "Groundedness"
+        },
+        {
           "key": "C",
-          "label": "Throughput"
+          "label": "Token throughput"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Groundedness",
       "rationaleHtml": "Groundedness measures whether response claims are supported by the supplied context.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-foundry/concepts/evaluation-metrics-built-in\">Built-in evaluation metrics</a>",
       "extraHtml": "Fluency measures linguistic quality and can be high for fabricated claims. Throughput measures operational capacity, not factual support from retrieved evidence."
@@ -2586,7 +2586,7 @@
       "extraHtml": "Fluency focuses on language form and readability; latency measures speed. A response can be fluent and fast while logically inconsistent."
     },
     {
-      "id": "ai300-dc213e47d272",
+      "id": "ai300-e166cd73380a",
       "examSlug": "ai300",
       "domain": "GenAIQuality",
       "topic": "Fluency",
@@ -2599,24 +2599,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Fluency"
-        },
-        {
-          "key": "B",
           "label": "Coherence"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "Groundedness"
+        },
+        {
+          "key": "C",
+          "label": "Fluency"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Fluency",
       "rationaleHtml": "Fluency measures grammatical correctness, readability, and natural language quality.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-foundry/concepts/evaluation-metrics-built-in\">Fluency evaluation</a>",
       "extraHtml": "Coherence evaluates logical structure, while groundedness checks support from context. These quality dimensions should be evaluated separately to avoid masking tradeoffs."
     },
     {
-      "id": "ai300-06aade3efab3",
+      "id": "ai300-c312569e986a",
       "examSlug": "ai300",
       "domain": "GenAIQuality",
       "topic": "SafetyEvaluation",
@@ -2629,18 +2629,18 @@
       "options": [
         {
           "key": "A",
-          "label": "Risk and safety evaluation"
+          "label": "Retrieval latency benchmark only"
         },
         {
           "key": "B",
-          "label": "Retrieval latency benchmark only"
+          "label": "Risk and safety evaluation"
         },
         {
           "key": "C",
           "label": "Embedding dimensionality analysis"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Risk and safety evaluation",
       "rationaleHtml": "Risk and safety evaluators assess supported harmful-content categories and severities in generated interactions.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-foundry/concepts/evaluation-metrics-built-in\">Risk and safety evaluators</a>",
       "extraHtml": "Latency and vector dimensions do not measure harmful output. Combine pre-release red-team-style cases, platform controls, and post-release monitoring."
@@ -2676,7 +2676,7 @@
       "extraHtml": "A larger model may still violate formatting, and search thresholds affect retrieval candidates. Explicit domain metrics make release criteria measurable."
     },
     {
-      "id": "ai300-7cdaf318c2f3",
+      "id": "ai300-16cd434b3538",
       "examSlug": "ai300",
       "domain": "GenAIQuality",
       "topic": "AutomatedEvaluation",
@@ -2689,24 +2689,24 @@
       "options": [
         {
           "key": "A",
-          "label": "An automated CI workflow"
-        },
-        {
-          "key": "B",
           "label": "An annual manual production review"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "An interactive notebook with no saved results"
+        },
+        {
+          "key": "C",
+          "label": "An automated CI workflow"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "An automated CI workflow",
       "rationaleHtml": "CI evaluation provides consistent regression checks before prompt changes merge or deploy.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-foundry/how-to/continuous-evaluation-generative-ai\">Continuous evaluation for generative AI</a>",
       "extraHtml": "Annual review is too late, and unsaved notebook runs are not enforceable or auditable. Version the dataset and evaluator configuration with the release inputs."
     },
     {
-      "id": "ai300-1822c32b0b25",
+      "id": "ai300-2be70a4cc859",
       "examSlug": "ai300",
       "domain": "GenAIQuality",
       "topic": "ContinuousMonitoring",
@@ -2719,24 +2719,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Continuous monitoring in Foundry"
+          "label": "A one-time local unit test run"
         },
         {
           "key": "B",
-          "label": "A one-time local unit test run"
+          "label": "Continuous monitoring in Foundry"
         },
         {
           "key": "C",
           "label": "A resource-group naming convention"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Continuous monitoring in Foundry",
       "rationaleHtml": "Continuous monitoring evaluates operational traces and quality signals after deployment to detect changes in real usage.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-foundry/how-to/monitor-applications\">Monitor generative AI applications</a>",
       "extraHtml": "Unit tests remain useful but cannot observe distribution shifts in live traffic. Naming conventions aid organization, not behavioral detection."
     },
     {
-      "id": "ai300-5c4c96c82dff",
+      "id": "ai300-af90b037f225",
       "examSlug": "ai300",
       "domain": "GenAIQuality",
       "topic": "PerformanceMonitoring",
@@ -2749,24 +2749,24 @@
       "options": [
         {
           "key": "A",
-          "label": "End-to-end response latency"
+          "label": "Total tokens consumed per billing month"
         },
         {
           "key": "B",
-          "label": "Tokens per billing month"
+          "label": "End-to-end response latency"
         },
         {
           "key": "C",
           "label": "Groundedness score"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "End-to-end response latency",
       "rationaleHtml": "End-to-end latency captures user-perceived request duration across retrieval, orchestration, model inference, and post-processing.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-foundry/how-to/monitor-applications\">Monitor application performance</a>",
       "extraHtml": "Monthly tokens quantify usage and groundedness measures context support. Trace spans are then needed to identify which stage dominates latency."
     },
     {
-      "id": "ai300-292f37aa670c",
+      "id": "ai300-b16aab5ec07a",
       "examSlug": "ai300",
       "domain": "GenAIQuality",
       "topic": "PerformanceMonitoring",
@@ -2779,24 +2779,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Throughput"
+          "label": "Coherence"
         },
         {
           "key": "B",
-          "label": "Coherence"
+          "label": "Throughput"
         },
         {
           "key": "C",
           "label": "Citation precision"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Throughput",
       "rationaleHtml": "Throughput measures the amount of work completed per unit time and exposes capacity constraints under load.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/openai/how-to/latency\">Latency and throughput</a>",
       "extraHtml": "Coherence and citation precision are quality measures. Diagnose throughput alongside rate limits, concurrency, token sizes, and deployment capacity."
     },
     {
-      "id": "ai300-9ccf937eb366",
+      "id": "ai300-7512952b8190",
       "examSlug": "ai300",
       "domain": "GenAIQuality",
       "topic": "CostMonitoring",
@@ -2809,24 +2809,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Input and output token consumption by operation"
-        },
-        {
-          "key": "B",
           "label": "Number of Git branches in the prompt repository"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "Count of private DNS records in the virtual network"
+        },
+        {
+          "key": "C",
+          "label": "Input and output token consumption by operation"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Input and output token consumption by operation",
       "rationaleHtml": "Token telemetry reveals whether larger prompts, retrieved context, or responses increased model usage per request.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-foundry/how-to/monitor-applications\">Monitor cost and token usage</a>",
       "extraHtml": "Source branches and DNS records do not drive model token billing. Correlate tokens with model deployment, route, customer, and prompt version to locate regressions."
     },
     {
-      "id": "ai300-3e07a1dfdd25",
+      "id": "ai300-3f7d6bc062e1",
       "examSlug": "ai300",
       "domain": "GenAIQuality",
       "topic": "Tracing",
@@ -2839,24 +2839,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Distributed tracing with correlated spans and detailed logs"
+          "label": "Only aggregate monthly token totals"
         },
         {
           "key": "B",
-          "label": "Only aggregate monthly token totals"
+          "label": "Distributed tracing with correlated spans and detailed logs"
         },
         {
           "key": "C",
           "label": "Only Azure Resource Manager activity logs"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Distributed tracing with correlated spans and detailed logs",
       "rationaleHtml": "Traces show the sequence and timing of application, model, retrieval, and tool operations for a request.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-foundry/how-to/develop/trace-application\">Trace generative AI applications</a>",
       "extraHtml": "Aggregate totals lack request detail, while activity logs record management-plane changes rather than agent execution. Redact sensitive prompt and tool data according to policy."
     },
     {
-      "id": "ai300-fa3090ff832a",
+      "id": "ai300-ef2a7dd611b1",
       "examSlug": "ai300",
       "domain": "GenAIQuality",
       "topic": "PerformanceMonitoring",
@@ -2869,24 +2869,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Tail latency percentiles such as p95 and p99"
-        },
-        {
-          "key": "B",
           "label": "Only the arithmetic mean latency"
         },
         {
+          "key": "B",
+          "label": "Only the total number of active model deployments"
+        },
+        {
           "key": "C",
-          "label": "Only the total number of model deployments"
+          "label": "Tail latency percentiles such as p95 and p99"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Tail latency percentiles such as p95 and p99",
       "rationaleHtml": "High percentiles reveal slow outliers hidden by an acceptable average and better represent poor user experiences.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/well-architected/performance-efficiency/performance-test\">Performance testing guidance</a>",
       "extraHtml": "The mean can conceal a long tail, and deployment counts say nothing about request duration. Segment percentiles by model, route, region, and prompt version."
     },
     {
-      "id": "ai300-e3b6816ae430",
+      "id": "ai300-5c1b6668265c",
       "examSlug": "ai300",
       "domain": "GenAIOptimization",
       "topic": "RetrievalTuning",
@@ -2899,24 +2899,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Raise the similarity threshold using evaluation evidence"
+          "label": "Increase response temperature for more variety"
         },
         {
           "key": "B",
-          "label": "Increase response temperature for more variety"
+          "label": "Raise the similarity threshold using evaluation evidence"
         },
         {
           "key": "C",
           "label": "Increase model output-token allowance"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Raise the similarity threshold using evaluation evidence",
       "rationaleHtml": "A higher similarity cutoff can exclude low-relevance retrieval results when score separation supports that choice.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/search/vector-search-how-to-query\">Vector query configuration</a>",
       "extraHtml": "Temperature and output limits affect generation, not which passages are retrieved. Tune thresholds against recall and relevance because an excessive cutoff can omit needed evidence."
     },
     {
-      "id": "ai300-a1b112033622",
+      "id": "ai300-e2d284490a99",
       "examSlug": "ai300",
       "domain": "GenAIOptimization",
       "topic": "Chunking",
@@ -2929,24 +2929,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Split documents into semantically meaningful chunks with controlled overlap"
-        },
-        {
-          "key": "B",
           "label": "Concatenate all documents into one index record"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "Remove document metadata before indexing"
+        },
+        {
+          "key": "C",
+          "label": "Split documents into semantically meaningful chunks with controlled overlap"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "C",
       "correctLabel": "Split documents into semantically meaningful chunks with controlled overlap",
       "rationaleHtml": "Chunking creates focused retrieval units while overlap can preserve concepts crossing boundaries.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/search/vector-search-how-to-chunk-documents\">Chunk documents for vector search</a>",
       "extraHtml": "A single record reduces granularity, and removing metadata discards useful filtering and citation context. Evaluate chunk size rather than assuming smaller is always better."
     },
     {
-      "id": "ai300-c9255f350cad",
+      "id": "ai300-4bc59c5a6e67",
       "examSlug": "ai300",
       "domain": "GenAIOptimization",
       "topic": "RetrievalStrategies",
@@ -2959,24 +2959,24 @@
       "options": [
         {
           "key": "A",
-          "label": "The number of top results returned"
+          "label": "The model's maximum output tokens only"
         },
         {
           "key": "B",
-          "label": "The model's maximum output tokens only"
+          "label": "The number of top results returned"
         },
         {
           "key": "C",
           "label": "The deployment's content filter severity only"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "The number of top results returned",
       "rationaleHtml": "Increasing top-k can improve retrieval recall for questions requiring evidence from multiple chunks.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/search/vector-search-how-to-query\">Configure vector query results</a>",
       "extraHtml": "Generation limits and content filters do not add retrieved evidence. Larger top-k can add noise and cost, so tune it with end-to-end relevance evaluation."
     },
     {
-      "id": "ai300-9026cfafc51f",
+      "id": "ai300-769c30732841",
       "examSlug": "ai300",
       "domain": "GenAIOptimization",
       "topic": "EmbeddingModels",
@@ -2989,24 +2989,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Evaluate multilingual or domain-suitable embedding models on labeled query-document pairs"
+          "label": "Select an embedding model solely by its vector dimension"
         },
         {
           "key": "B",
-          "label": "Select an embedding model solely by its vector dimension"
+          "label": "Evaluate multilingual or domain-suitable embedding models on labeled query-document pairs"
         },
         {
           "key": "C",
           "label": "Increase the chat model temperature during retrieval"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Evaluate multilingual or domain-suitable embedding models on labeled query-document pairs",
       "rationaleHtml": "Embedding selection should be based on retrieval quality for representative languages and domain semantics.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-foundry/concepts/foundry-models-overview\">Select models in Foundry</a>",
       "extraHtml": "Dimension affects storage and compatibility but does not prove relevance. Chat temperature applies during generation and cannot repair the embedding space."
     },
     {
-      "id": "ai300-70eb518fc9d1",
+      "id": "ai300-3037ebc60a35",
       "examSlug": "ai300",
       "domain": "GenAIOptimization",
       "topic": "EmbeddingModels",
@@ -3019,18 +3019,18 @@
       "options": [
         {
           "key": "A",
-          "label": "Re-embed indexed content and validate queries in a compatible index"
+          "label": "Keep old document vectors and change only query embeddings"
         },
         {
           "key": "B",
-          "label": "Keep old document vectors and change only query embeddings"
+          "label": "Re-embed indexed content and validate queries in a compatible index"
         },
         {
           "key": "C",
           "label": "Change the chat model without touching the search index"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Re-embed indexed content and validate queries in a compatible index",
       "rationaleHtml": "Queries and documents must be encoded into the same compatible embedding space for meaningful vector similarity.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/search/vector-search-how-to-create-index\">Create a vector index</a>",
       "extraHtml": "Mixing old document vectors with new query embeddings yields invalid similarity comparisons. Use a parallel index for safe evaluation and rollback."
@@ -3066,7 +3066,7 @@
       "extraHtml": "Vector-only retrieval can miss exact identifiers, while keyword-only retrieval can miss paraphrases. Hybrid retrieval is especially useful when both behaviors matter."
     },
     {
-      "id": "ai300-efb812a62bd3",
+      "id": "ai300-137dafc9418c",
       "examSlug": "ai300",
       "domain": "GenAIOptimization",
       "topic": "HybridSearch",
@@ -3079,18 +3079,18 @@
       "options": [
         {
           "key": "A",
-          "label": "Semantic ranker"
+          "label": "Storage lifecycle management"
         },
         {
           "key": "B",
-          "label": "Storage lifecycle management"
+          "label": "Semantic ranker"
         },
         {
           "key": "C",
           "label": "Compute instance autostop"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Semantic ranker",
       "rationaleHtml": "Semantic ranker applies language understanding to rerank an initial search result set for semantic relevance.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/search/semantic-search-overview\">Semantic ranking in Azure AI Search</a>",
       "extraHtml": "Storage lifecycle and compute schedules control cost, not search ordering. Semantic ranking complements retrieval and does not replace a well-designed index or filters."
@@ -3186,7 +3186,7 @@
       "extraHtml": "Search capacity and DNS do not teach model behavior. Fine-tuning should follow prompt and RAG baselines because it adds data, evaluation, cost, and lifecycle obligations."
     },
     {
-      "id": "ai300-6ff9587ffb00",
+      "id": "ai300-60fb64f4fbd5",
       "examSlug": "ai300",
       "domain": "GenAIOptimization",
       "topic": "SyntheticData",
@@ -3199,24 +3199,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Validate synthetic data for correctness, diversity, and leakage before training"
+          "label": "Accept every generated example without review"
         },
         {
           "key": "B",
-          "label": "Accept every generated example without review"
+          "label": "Validate synthetic data for correctness, diversity, and leakage before training"
         },
         {
           "key": "C",
           "label": "Replace the real validation set with synthetic training data"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Validate synthetic data for correctness, diversity, and leakage before training",
       "rationaleHtml": "Synthetic data can expand coverage but requires quality controls to avoid amplifying errors, bias, duplication, or contamination.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-foundry/concepts/concept-synthetic-data\">Synthetic data generation</a>",
       "extraHtml": "Unreviewed examples can teach false patterns. Keep an independent representative validation set so evaluation does not merely reward synthetic artifacts."
     },
     {
-      "id": "ai300-99bf866b2f8f",
+      "id": "ai300-e31c0988f4f3",
       "examSlug": "ai300",
       "domain": "GenAIOptimization",
       "topic": "FineTuningEvaluation",
@@ -3229,24 +3229,24 @@
       "options": [
         {
           "key": "A",
-          "label": "A multi-metric gate covering quality, safety, latency, and cost"
+          "label": "Task accuracy alone regardless of regressions"
         },
         {
           "key": "B",
-          "label": "Task accuracy alone regardless of regressions"
+          "label": "A multi-metric gate covering quality, safety, latency, and cost"
         },
         {
           "key": "C",
           "label": "The number of completed training epochs alone"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "A multi-metric gate covering quality, safety, latency, and cost",
       "rationaleHtml": "Production readiness is a constrained optimization problem; improvement in one metric cannot excuse failed operational or safety requirements.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/openai/how-to/fine-tuning-deploy\">Deploy and evaluate fine-tuned models</a>",
       "extraHtml": "Accuracy and epoch count are insufficient decision criteria. Define thresholds before training and compare against the base-model baseline on identical tests."
     },
     {
-      "id": "ai300-ce882cb3adf2",
+      "id": "ai300-c45d3b76e398",
       "examSlug": "ai300",
       "domain": "GenAIOptimization",
       "topic": "FineTuningLifecycle",
@@ -3259,18 +3259,18 @@
       "options": [
         {
           "key": "A",
-          "label": "Register and deploy it as a separate version, then shift traffic gradually"
+          "label": "Overwrite the only production model artifact in place"
         },
         {
           "key": "B",
-          "label": "Overwrite the only production model artifact in place"
+          "label": "Register and deploy it as a separate version, then shift traffic gradually"
         },
         {
           "key": "C",
           "label": "Delete the prior deployment before testing the new model"
         }
       ],
-      "correctOption": "A",
+      "correctOption": "B",
       "correctLabel": "Register and deploy it as a separate version, then shift traffic gradually",
       "rationaleHtml": "Separate immutable versions support controlled promotion, comparison, traceability, and rapid rollback.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/openai/how-to/fine-tuning-deploy\">Deploy a fine-tuned model</a>",
       "extraHtml": "In-place overwrite and early deletion remove the known-good rollback target. Keep training data, hyperparameters, base model, evaluations, and deployment metadata linked to each version."

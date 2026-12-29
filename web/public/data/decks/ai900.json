@@ -3,9 +3,9 @@
     "slug": "ai900",
     "code": "AI-900",
     "title": "Microsoft Azure AI Fundamentals",
-    "sourceFile": "ai900_flashcards_2026-03-24.csv",
-    "deckVersion": "2026-03-24",
-    "updatedOn": "2026-03-24",
+    "sourceFile": "ai900_flashcards_2026-12-29.csv",
+    "deckVersion": "2026-12-29",
+    "updatedOn": "2026-12-29",
     "questionCount": 100,
     "domains": [
       "AIWorkloads",
@@ -71,7 +71,7 @@
   },
   "questions": [
     {
-      "id": "ai900-1d9cf21c09d9",
+      "id": "ai900-ec2841b81f61",
       "examSlug": "ai900",
       "domain": "AIWorkloads",
       "topic": "ResponsibleAI",
@@ -96,12 +96,12 @@
         }
       ],
       "correctOption": "A",
-      "correctLabel": "Fairness. Fairness focuses on preventing disproportionate impact across similarly situated groups and reducing discriminatory outcomes.",
-      "rationaleHtml": "Reference: <a href=\"https://learn.microsoft.com/en-us/azure/machine-learning/concept-responsible-ai\">Responsible AI principles</a>",
+      "correctLabel": "Fairness",
+      "rationaleHtml": "Fairness focuses on preventing disproportionate impact across similarly situated groups and reducing discriminatory outcomes.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/machine-learning/concept-responsible-ai\">Responsible AI principles</a>",
       "extraHtml": "Transparency explains decisions, while accountability defines who owns remediation. Fairness is the principle directly tied to parity checks and bias mitigation in outcomes."
     },
     {
-      "id": "ai900-243f255e539f",
+      "id": "ai900-78811cf9dac6",
       "examSlug": "ai900",
       "domain": "AIWorkloads",
       "topic": "ResponsibleAI",
@@ -122,16 +122,16 @@
         },
         {
           "key": "C",
-          "label": "Raise temperature"
+          "label": "Raise the temperature for more varied replies"
         }
       ],
       "correctOption": "B",
-      "correctLabel": "Add content filtering and moderation. Safety filters are designed to detect and block harmful output categories before delivery.",
-      "rationaleHtml": "Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/openai/concepts/content-filter\">Azure OpenAI content filtering</a>",
+      "correctLabel": "Add content filtering and moderation",
+      "rationaleHtml": "Safety filters are designed to detect and block harmful output categories before delivery.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/openai/concepts/content-filter\">Azure OpenAI content filtering</a>",
       "extraHtml": "Max tokens changes length, and temperature changes randomness. Neither is a safety policy control. Filters enforce policy boundaries."
     },
     {
-      "id": "ai900-6a2142a71f39",
+      "id": "ai900-23bc5ac7d259",
       "examSlug": "ai900",
       "domain": "AIWorkloads",
       "topic": "ResponsibleAI",
@@ -144,24 +144,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Inclusiveness"
+          "label": "Reliability and safety principle"
         },
         {
           "key": "B",
-          "label": "Reliability and safety"
+          "label": "Inclusiveness principle"
         },
         {
           "key": "C",
-          "label": "Transparency"
+          "label": "Transparency principle"
         }
       ],
-      "correctOption": "B",
-      "correctLabel": "Reliability and safety. This principle covers robust performance, graceful failure handling, and avoidance of unsafe behavior in edge cases.",
-      "rationaleHtml": "Reference: <a href=\"https://learn.microsoft.com/en-us/azure/machine-learning/concept-responsible-ai\">Responsible AI principles</a>",
+      "correctOption": "A",
+      "correctLabel": "Reliability and safety principle",
+      "rationaleHtml": "This principle covers robust performance, graceful failure handling, and avoidance of unsafe behavior in edge cases.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/machine-learning/concept-responsible-ai\">Responsible AI principles</a>",
       "extraHtml": "Inclusiveness is about accessible design across user abilities. Transparency is about explainability. Reliability/safety targets dependable behavior under stress."
     },
     {
-      "id": "ai900-4e958be68b92",
+      "id": "ai900-c3562bb3300a",
       "examSlug": "ai900",
       "domain": "AIWorkloads",
       "topic": "ResponsibleAI",
@@ -186,12 +186,12 @@
         }
       ],
       "correctOption": "A",
-      "correctLabel": "Privacy and security. It requires strong data protection, access controls, and secure handling of sensitive information.",
-      "rationaleHtml": "Reference: <a href=\"https://learn.microsoft.com/en-us/azure/machine-learning/concept-responsible-ai\">Responsible AI principles</a>",
+      "correctLabel": "Privacy and security",
+      "rationaleHtml": "It requires strong data protection, access controls, and secure handling of sensitive information.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/machine-learning/concept-responsible-ai\">Responsible AI principles</a>",
       "extraHtml": "Accountability assigns ownership; fairness addresses bias. The requirement is confidentiality and secure access governance."
     },
     {
-      "id": "ai900-b5a2b06f3600",
+      "id": "ai900-06331a4113d0",
       "examSlug": "ai900",
       "domain": "AIWorkloads",
       "topic": "ResponsibleAI",
@@ -204,24 +204,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Inclusiveness"
-        },
-        {
-          "key": "B",
           "label": "Transparency"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "Reliability and safety"
+        },
+        {
+          "key": "C",
+          "label": "Inclusiveness"
         }
       ],
-      "correctOption": "A",
-      "correctLabel": "Inclusiveness. It emphasizes designing AI systems usable by people with diverse needs and abilities.",
-      "rationaleHtml": "Reference: <a href=\"https://learn.microsoft.com/en-us/azure/machine-learning/concept-responsible-ai\">Responsible AI principles</a>",
+      "correctOption": "C",
+      "correctLabel": "Inclusiveness",
+      "rationaleHtml": "It emphasizes designing AI systems usable by people with diverse needs and abilities.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/machine-learning/concept-responsible-ai\">Responsible AI principles</a>",
       "extraHtml": "Reliability is operational stability; transparency is disclosure. Inclusive design ensures broader accessibility and equitable usability."
     },
     {
-      "id": "ai900-abf824bfd593",
+      "id": "ai900-4974ea26d163",
       "examSlug": "ai900",
       "domain": "AIWorkloads",
       "topic": "ResponsibleAI",
@@ -246,12 +246,12 @@
         }
       ],
       "correctOption": "A",
-      "correctLabel": "Transparency. It requires clear communication about AI usage, behavior, and limitations.",
-      "rationaleHtml": "Reference: <a href=\"https://learn.microsoft.com/en-us/azure/machine-learning/concept-responsible-ai\">Responsible AI principles</a>",
+      "correctLabel": "Transparency",
+      "rationaleHtml": "It requires clear communication about AI usage, behavior, and limitations.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/machine-learning/concept-responsible-ai\">Responsible AI principles</a>",
       "extraHtml": "Accountability defines ownership after harm; privacy secures data. Disclosure and explainability are transparency objectives."
     },
     {
-      "id": "ai900-b1ffbb10f28a",
+      "id": "ai900-3e0a0803b708",
       "examSlug": "ai900",
       "domain": "AIWorkloads",
       "topic": "ResponsibleAI",
@@ -264,24 +264,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Accountability"
+          "label": "Fairness"
         },
         {
           "key": "B",
-          "label": "Fairness"
+          "label": "Accountability"
         },
         {
           "key": "C",
           "label": "Inclusiveness"
         }
       ],
-      "correctOption": "A",
-      "correctLabel": "Accountability. It establishes human responsibility for AI decisions, oversight, and remediation actions.",
-      "rationaleHtml": "Reference: <a href=\"https://learn.microsoft.com/en-us/azure/machine-learning/concept-responsible-ai\">Responsible AI principles</a>",
+      "correctOption": "B",
+      "correctLabel": "Accountability",
+      "rationaleHtml": "It establishes human responsibility for AI decisions, oversight, and remediation actions.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/machine-learning/concept-responsible-ai\">Responsible AI principles</a>",
       "extraHtml": "Fairness and inclusiveness guide outcomes and design, but accountability ensures there is an owner for decisions and corrective action."
     },
     {
-      "id": "ai900-71d4b4de7600",
+      "id": "ai900-da7b46f6e857",
       "examSlug": "ai900",
       "domain": "AIWorkloads",
       "topic": "WorkloadMapping",
@@ -294,24 +294,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Vision for image tasks, OCR for text in images, NLP for text understanding"
+          "label": "NLP for image tagging, Speech for OCR, Vision for sentiment"
         },
         {
           "key": "B",
-          "label": "NLP for image tagging, Speech for OCR, Vision for sentiment"
+          "label": "Vision for image tasks, OCR for text in images, NLP for text understanding"
         },
         {
           "key": "C",
           "label": "Speech for object detection, NLP for facial detection, Vision for translation"
         }
       ],
-      "correctOption": "A",
-      "correctLabel": "Vision for image tasks, OCR for text in images, NLP for text understanding. This matches common AI workload boundaries.",
-      "rationaleHtml": "Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/what-are-ai-services\">Azure AI services overview</a>",
-      "extraHtml": "Option B and C mix service categories incorrectly. Correct architectural mapping reduces design errors and cost."
+      "correctOption": "B",
+      "correctLabel": "Vision for image tasks, OCR for text in images, NLP for text understanding",
+      "rationaleHtml": "This matches common AI workload boundaries.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/what-are-ai-services\">Azure AI services overview</a>",
+      "extraHtml": "Option A and C mix service categories incorrectly. Correct architectural mapping reduces design errors and cost."
     },
     {
-      "id": "ai900-4a9fe540971b",
+      "id": "ai900-5a52e1584f9a",
       "examSlug": "ai900",
       "domain": "AIWorkloads",
       "topic": "DocumentProcessing",
@@ -324,24 +324,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Document Intelligence + Azure AI Language/Azure OpenAI"
+          "label": "Face API for signatures + Translator for plain-language output"
         },
         {
           "key": "B",
-          "label": "Face API + Translator"
+          "label": "Document Intelligence + Azure AI Language/Azure OpenAI"
         },
         {
           "key": "C",
           "label": "Speech SDK + Anomaly Detector"
         }
       ],
-      "correctOption": "A",
-      "correctLabel": "Document Intelligence + Azure AI Language/Azure OpenAI. Document extraction and language summarization are separate but complementary workloads.",
-      "rationaleHtml": "Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/overview\">Document Intelligence overview</a>",
+      "correctOption": "B",
+      "correctLabel": "Document Intelligence + Azure AI Language/Azure OpenAI",
+      "rationaleHtml": "Document extraction and language summarization are separate but complementary workloads.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/overview\">Document Intelligence overview</a>",
       "extraHtml": "Face and Translator do not parse contract structure. Speech/Anomaly Detector are unrelated to contract extraction and summarization."
     },
     {
-      "id": "ai900-4bf2e6d304b6",
+      "id": "ai900-81b2e7c7ae7c",
       "examSlug": "ai900",
       "domain": "AIWorkloads",
       "topic": "MLWorkloads",
@@ -354,24 +354,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Supervised machine learning classification"
+          "label": "Unsupervised clustering of past tickets"
         },
         {
           "key": "B",
-          "label": "Unsupervised clustering"
+          "label": "Supervised classification"
         },
         {
           "key": "C",
           "label": "Object detection"
         }
       ],
-      "correctOption": "A",
-      "correctLabel": "Supervised machine learning classification. Labeled historical outcomes imply supervised category prediction.",
-      "rationaleHtml": "Reference: <a href=\"https://learn.microsoft.com/en-us/azure/machine-learning/concept-automated-ml#classification\">Classification in Azure ML</a>",
+      "correctOption": "B",
+      "correctLabel": "Supervised classification",
+      "rationaleHtml": "Labeled historical outcomes imply supervised category prediction.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/machine-learning/concept-automated-ml#classification\">Classification in Azure ML</a>",
       "extraHtml": "Clustering lacks predefined labels. Object detection is computer vision for spatial localization, not ticket routing."
     },
     {
-      "id": "ai900-2fd897891106",
+      "id": "ai900-14f77dd0c1c2",
       "examSlug": "ai900",
       "domain": "AIWorkloads",
       "topic": "SpeechAndNLP",
@@ -396,12 +396,12 @@
         }
       ],
       "correctOption": "A",
-      "correctLabel": "Speech-to-text then NLP sentiment analysis. Audio must first be transcribed, then text can be analyzed for sentiment.",
-      "rationaleHtml": "Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/speech-service/speech-to-text\">Speech-to-text</a>",
+      "correctLabel": "Speech-to-text then NLP sentiment analysis",
+      "rationaleHtml": "Audio must first be transcribed, then text can be analyzed for sentiment.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/speech-service/speech-to-text\">Speech-to-text</a>",
       "extraHtml": "OCR is for text in images, not audio. CLU handles intent/entity extraction, not minute-by-minute sentiment pipelines."
     },
     {
-      "id": "ai900-1af280066866",
+      "id": "ai900-92cfcaeb6946",
       "examSlug": "ai900",
       "domain": "AIWorkloads",
       "topic": "GenerativeWorkloads",
@@ -414,24 +414,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Retrieval-augmented generation workload"
-        },
-        {
-          "key": "B",
           "label": "Pure classification workload"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "Clustering workload"
+        },
+        {
+          "key": "C",
+          "label": "Retrieval-augmented generation workload"
         }
       ],
-      "correctOption": "A",
-      "correctLabel": "Retrieval-augmented generation workload. It combines generation with retrieval from trusted documents to produce grounded responses.",
-      "rationaleHtml": "Reference: <a href=\"https://learn.microsoft.com/en-us/azure/search/retrieval-augmented-generation-overview\">RAG overview</a>",
+      "correctOption": "C",
+      "correctLabel": "Retrieval-augmented generation workload",
+      "rationaleHtml": "It combines generation with retrieval from trusted documents to produce grounded responses.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/search/retrieval-augmented-generation-overview\">RAG overview</a>",
       "extraHtml": "Classification and clustering do not generate contextual narratives with source-grounded evidence."
     },
     {
-      "id": "ai900-bd5692fa15d6",
+      "id": "ai900-c4c1884f86e2",
       "examSlug": "ai900",
       "domain": "MachineLearning",
       "topic": "Techniques",
@@ -444,24 +444,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Unsupervised clustering/anomaly-style pattern discovery"
+          "label": "Multiclass classification of fraud categories"
         },
         {
           "key": "B",
-          "label": "Multiclass classification"
+          "label": "Unsupervised clustering or anomaly detection"
         },
         {
           "key": "C",
           "label": "Regression"
         }
       ],
-      "correctOption": "A",
-      "correctLabel": "Unsupervised clustering/anomaly-style pattern discovery. Unlabeled data calls for pattern discovery approaches first.",
-      "rationaleHtml": "Reference: <a href=\"https://learn.microsoft.com/en-us/azure/machine-learning/concept-automated-ml#clustering\">Clustering in Azure ML</a>",
+      "correctOption": "B",
+      "correctLabel": "Unsupervised clustering or anomaly detection",
+      "rationaleHtml": "Unlabeled data calls for pattern discovery approaches first.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/machine-learning/concept-automated-ml#clustering\">Clustering in Azure ML</a>",
       "extraHtml": "Classification needs labeled fraud outcomes. Regression predicts continuous values, not latent pattern groups."
     },
     {
-      "id": "ai900-5f39a2a14412",
+      "id": "ai900-46f22624179b",
       "examSlug": "ai900",
       "domain": "MachineLearning",
       "topic": "Forecasting",
@@ -474,24 +474,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Time-series forecasting (regression family)"
+          "label": "Binary classification of demand as high or low"
         },
         {
           "key": "B",
-          "label": "Binary classification"
+          "label": "Time-series forecasting (regression family)"
         },
         {
           "key": "C",
           "label": "Clustering"
         }
       ],
-      "correctOption": "A",
-      "correctLabel": "Time-series forecasting (regression family). The target is a future continuous numeric value indexed by time.",
-      "rationaleHtml": "Reference: <a href=\"https://learn.microsoft.com/en-us/azure/machine-learning/concept-automated-ml#time-series-forecasting\">Forecasting in AutoML</a>",
+      "correctOption": "B",
+      "correctLabel": "Time-series forecasting (regression family)",
+      "rationaleHtml": "The target is a future continuous numeric value indexed by time.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/machine-learning/concept-automated-ml#time-series-forecasting\">Forecasting in AutoML</a>",
       "extraHtml": "Binary classification predicts labels; clustering groups records. Forecasting handles temporal sequence and numeric outputs."
     },
     {
-      "id": "ai900-9154628c5a63",
+      "id": "ai900-fb9a93be3346",
       "examSlug": "ai900",
       "domain": "MachineLearning",
       "topic": "Metrics",
@@ -504,24 +504,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Precision"
-        },
-        {
-          "key": "B",
           "label": "Recall"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "MAE"
+        },
+        {
+          "key": "C",
+          "label": "Precision"
         }
       ],
-      "correctOption": "A",
-      "correctLabel": "Precision. Precision improves when fewer predicted fraud cases are actually legitimate, reducing false positives.",
-      "rationaleHtml": "Reference: <a href=\"https://learn.microsoft.com/en-us/azure/machine-learning/how-to-understand-automated-ml-metrics\">Classification metrics</a>",
+      "correctOption": "C",
+      "correctLabel": "Precision",
+      "rationaleHtml": "Precision improves when fewer predicted fraud cases are actually legitimate, reducing false positives.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/machine-learning/how-to-understand-automated-ml-metrics\">Classification metrics</a>",
       "extraHtml": "Recall targets finding more actual fraud (fewer false negatives). MAE is a regression metric, not classification quality for this scenario."
     },
     {
-      "id": "ai900-76a81bbd9ba9",
+      "id": "ai900-c16e1beb029c",
       "examSlug": "ai900",
       "domain": "MachineLearning",
       "topic": "Metrics",
@@ -534,24 +534,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Recall"
+          "label": "Precision"
         },
         {
           "key": "B",
-          "label": "Precision"
+          "label": "Recall"
         },
         {
           "key": "C",
           "label": "R-squared"
         }
       ],
-      "correctOption": "A",
-      "correctLabel": "Recall. Recall maximizes detection of actual positive cases, minimizing false negatives.",
-      "rationaleHtml": "Reference: <a href=\"https://learn.microsoft.com/en-us/azure/machine-learning/how-to-understand-automated-ml-metrics\">Classification metrics</a>",
+      "correctOption": "B",
+      "correctLabel": "Recall",
+      "rationaleHtml": "Recall maximizes detection of actual positive cases, minimizing false negatives.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/machine-learning/how-to-understand-automated-ml-metrics\">Classification metrics</a>",
       "extraHtml": "Precision reduces false positives but can still miss positives. R-squared applies to regression, not binary screening."
     },
     {
-      "id": "ai900-fd93e390d261",
+      "id": "ai900-ce3040e15312",
       "examSlug": "ai900",
       "domain": "MachineLearning",
       "topic": "ModelGeneralization",
@@ -564,24 +564,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Overfitting"
-        },
-        {
-          "key": "B",
           "label": "Underfitting"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "Data encryption failure"
+        },
+        {
+          "key": "C",
+          "label": "Overfitting"
         }
       ],
-      "correctOption": "A",
-      "correctLabel": "Overfitting. The model memorizes training patterns/noise and fails to generalize to unseen data.",
-      "rationaleHtml": "Reference: <a href=\"https://learn.microsoft.com/en-us/azure/machine-learning/concept-train-machine-learning-model#overfitting-and-underfitting\">Overfitting and underfitting</a>",
+      "correctOption": "C",
+      "correctLabel": "Overfitting",
+      "rationaleHtml": "The model memorizes training patterns/noise and fails to generalize to unseen data.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/machine-learning/concept-train-machine-learning-model#overfitting-and-underfitting\">Overfitting and underfitting</a>",
       "extraHtml": "Underfitting performs poorly on both train and validation sets. Encryption is unrelated to model generalization behavior."
     },
     {
-      "id": "ai900-b2c53a7cbd27",
+      "id": "ai900-f219f85194b7",
       "examSlug": "ai900",
       "domain": "MachineLearning",
       "topic": "CoreConcepts",
@@ -606,12 +606,12 @@
         }
       ],
       "correctOption": "A",
-      "correctLabel": "Hyperparameter/model selection before final test. Validation guides model choices while preserving test data for final evaluation.",
-      "rationaleHtml": "Reference: <a href=\"https://learn.microsoft.com/en-us/azure/machine-learning/concept-train-machine-learning-model\">Train ML models</a>",
+      "correctLabel": "Hyperparameter/model selection before final test",
+      "rationaleHtml": "Validation guides model choices while preserving test data for final evaluation.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/machine-learning/concept-train-machine-learning-model\">Train ML models</a>",
       "extraHtml": "The final test set should remain untouched during tuning. Archive storage is not the purpose of dataset splits."
     },
     {
-      "id": "ai900-9bb2dbbff368",
+      "id": "ai900-54889aa4d8d4",
       "examSlug": "ai900",
       "domain": "MachineLearning",
       "topic": "FeaturesLabels",
@@ -636,12 +636,12 @@
         }
       ],
       "correctOption": "A",
-      "correctLabel": "Income and loan term are features; approved/denied is label. Features are inputs, labels are outcomes to predict.",
-      "rationaleHtml": "Reference: <a href=\"https://learn.microsoft.com/en-us/azure/machine-learning/concept-data-labeling\">Data labeling concepts</a>",
+      "correctLabel": "Income and loan term are features; approved/denied is label",
+      "rationaleHtml": "Features are inputs, labels are outcomes to predict.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/machine-learning/concept-data-labeling\">Data labeling concepts</a>",
       "extraHtml": "Swapping label/feature breaks supervised learning setup and invalidates model training objectives."
     },
     {
-      "id": "ai900-e7ef7f65e8a3",
+      "id": "ai900-4b43b9599b74",
       "examSlug": "ai900",
       "domain": "MachineLearning",
       "topic": "AzureML",
@@ -654,24 +654,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Automated ML in Azure Machine Learning"
-        },
-        {
-          "key": "B",
           "label": "Azure AI Face"
         },
         {
+          "key": "B",
+          "label": "Azure AI Translator with Custom Translator"
+        },
+        {
           "key": "C",
-          "label": "Azure AI Translator"
+          "label": "Automated ML in Azure Machine Learning"
         }
       ],
-      "correctOption": "A",
-      "correctLabel": "Automated ML in Azure Machine Learning. AutoML orchestrates model/featurization/hyperparameter search for supported tasks.",
-      "rationaleHtml": "Reference: <a href=\"https://learn.microsoft.com/en-us/azure/machine-learning/concept-automated-ml\">AutoML overview</a>",
+      "correctOption": "C",
+      "correctLabel": "Automated ML in Azure Machine Learning",
+      "rationaleHtml": "AutoML orchestrates model/featurization/hyperparameter search for supported tasks.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/machine-learning/concept-automated-ml\">AutoML overview</a>",
       "extraHtml": "Face and Translator are prebuilt domain APIs, not general tabular model search frameworks."
     },
     {
-      "id": "ai900-9ed958c805e0",
+      "id": "ai900-75f148ac00a9",
       "examSlug": "ai900",
       "domain": "MachineLearning",
       "topic": "AzureML",
@@ -696,12 +696,12 @@
         }
       ],
       "correctOption": "A",
-      "correctLabel": "Compute cluster. It supports queued jobs and autoscaling for cost-efficient training workloads.",
-      "rationaleHtml": "Reference: <a href=\"https://learn.microsoft.com/en-us/azure/machine-learning/how-to-create-attach-compute-cluster\">Create compute cluster</a>",
+      "correctLabel": "Compute cluster",
+      "rationaleHtml": "It supports queued jobs and autoscaling for cost-efficient training workloads.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/machine-learning/how-to-create-attach-compute-cluster\">Create compute cluster</a>",
       "extraHtml": "Compute instances are personal dev machines, not elastic multi-job clusters. Local-only lacks managed scaling and orchestration."
     },
     {
-      "id": "ai900-76250160d3cb",
+      "id": "ai900-a6dea5c801b9",
       "examSlug": "ai900",
       "domain": "MachineLearning",
       "topic": "Deployment",
@@ -714,24 +714,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Azure ML managed online endpoints"
-        },
-        {
-          "key": "B",
           "label": "Azure Blob lifecycle policies"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "Azure AI Vision Analyze Image"
+        },
+        {
+          "key": "C",
+          "label": "Azure ML managed online endpoints"
         }
       ],
-      "correctOption": "A",
-      "correctLabel": "Azure ML managed online endpoints. They provide API hosting, scaling, auth, and canary/A-B routing for model versions.",
-      "rationaleHtml": "Reference: <a href=\"https://learn.microsoft.com/en-us/azure/machine-learning/concept-endpoints\">Azure ML endpoints</a>",
+      "correctOption": "C",
+      "correctLabel": "Azure ML managed online endpoints",
+      "rationaleHtml": "They provide API hosting, scaling, auth, and canary/A-B routing for model versions.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/machine-learning/concept-endpoints\">Azure ML endpoints</a>",
       "extraHtml": "Blob lifecycle policies manage storage tiers. Vision Analyze Image is a prebuilt inference API, not custom model deployment orchestration."
     },
     {
-      "id": "ai900-1917f67483fd",
+      "id": "ai900-b58f72db9133",
       "examSlug": "ai900",
       "domain": "MachineLearning",
       "topic": "Techniques",
@@ -744,24 +744,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Move from regression to classification"
-        },
-        {
-          "key": "B",
           "label": "Move from classification to clustering"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "Move from clustering to regression"
+        },
+        {
+          "key": "C",
+          "label": "Move from regression to classification"
         }
       ],
-      "correctOption": "A",
-      "correctLabel": "Move from regression to classification. The output changed from numeric continuous to discrete categories.",
-      "rationaleHtml": "Reference: <a href=\"https://learn.microsoft.com/en-us/azure/machine-learning/concept-automated-ml\">ML task types</a>",
+      "correctOption": "C",
+      "correctLabel": "Move from regression to classification",
+      "rationaleHtml": "The output changed from numeric continuous to discrete categories.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/machine-learning/concept-automated-ml\">ML task types</a>",
       "extraHtml": "Clustering is unlabeled grouping and does not directly map to predefined risk bands unless labels are defined."
     },
     {
-      "id": "ai900-9aa7b7af9c55",
+      "id": "ai900-2b01b6b77be5",
       "examSlug": "ai900",
       "domain": "MachineLearning",
       "topic": "MLOps",
@@ -774,24 +774,24 @@
       "options": [
         {
           "key": "A",
-          "label": "A/B testing (champion/challenger)"
+          "label": "Feature scaling of model input values"
         },
         {
           "key": "B",
-          "label": "Feature scaling"
+          "label": "A/B testing (champion/challenger)"
         },
         {
           "key": "C",
           "label": "Data labeling"
         }
       ],
-      "correctOption": "A",
-      "correctLabel": "A/B testing (champion/challenger). Controlled traffic splitting validates new versions with lower rollout risk.",
-      "rationaleHtml": "Reference: <a href=\"https://learn.microsoft.com/en-us/azure/machine-learning/how-to-deploy-online-endpoints\">Online endpoint deployment</a>",
+      "correctOption": "B",
+      "correctLabel": "A/B testing (champion/challenger)",
+      "rationaleHtml": "Controlled traffic splitting validates new versions with lower rollout risk.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/machine-learning/how-to-deploy-online-endpoints\">Online endpoint deployment</a>",
       "extraHtml": "Feature scaling and labeling happen before deployment; they do not provide runtime comparative performance evidence."
     },
     {
-      "id": "ai900-ef1c7fe40ffa",
+      "id": "ai900-bea2331fea8f",
       "examSlug": "ai900",
       "domain": "MachineLearning",
       "topic": "DataQuality",
@@ -816,12 +816,12 @@
         }
       ],
       "correctOption": "A",
-      "correctLabel": "Data quality heavily drives model quality. Poor labels introduce noise and degrade learnable signal.",
-      "rationaleHtml": "Reference: <a href=\"https://learn.microsoft.com/en-us/azure/machine-learning/concept-data\">Data in Azure ML</a>",
+      "correctLabel": "Data quality heavily drives model quality",
+      "rationaleHtml": "Poor labels introduce noise and degrade learnable signal.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/machine-learning/concept-data\">Data in Azure ML</a>",
       "extraHtml": "Compute can speed training but cannot fix fundamentally wrong supervision. Interface visuals have no training relevance."
     },
     {
-      "id": "ai900-6328053a5a78",
+      "id": "ai900-0da13079b55e",
       "examSlug": "ai900",
       "domain": "MachineLearning",
       "topic": "AzureML",
@@ -834,24 +834,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Larger compute mainly affects training speed/capacity, not guaranteed accuracy"
+          "label": "Larger compute always increases accuracy because bigger GPUs find better patterns"
         },
         {
           "key": "B",
-          "label": "Larger compute always increases accuracy"
+          "label": "Larger compute mainly affects training speed/capacity, not guaranteed accuracy"
         },
         {
           "key": "C",
           "label": "Compute choice is irrelevant to training time"
         }
       ],
-      "correctOption": "A",
-      "correctLabel": "Larger compute mainly affects training speed/capacity, not guaranteed accuracy. Accuracy depends on data, objective, and model design.",
-      "rationaleHtml": "Reference: <a href=\"https://learn.microsoft.com/en-us/azure/machine-learning/how-to-create-attach-compute-cluster\">Azure ML compute concepts</a>",
-      "extraHtml": "B is a common misconception. C is false because hardware and parallelism strongly influence runtime."
+      "correctOption": "B",
+      "correctLabel": "Larger compute mainly affects training speed/capacity, not guaranteed accuracy",
+      "rationaleHtml": "Accuracy depends on data, objective, and model design.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/machine-learning/how-to-create-attach-compute-cluster\">Azure ML compute concepts</a>",
+      "extraHtml": "Option A is a common misconception. Option C is false because hardware and parallelism strongly influence runtime."
     },
     {
-      "id": "ai900-a2caabaf2bf6",
+      "id": "ai900-cd6497e589ec",
       "examSlug": "ai900",
       "domain": "MachineLearning",
       "topic": "ResponsibleML",
@@ -864,24 +864,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Model explainability tools in Azure ML/Responsible AI dashboard"
-        },
-        {
-          "key": "B",
           "label": "OCR Read API"
         },
         {
+          "key": "B",
+          "label": "Azure AI Face verification of the applicant's ID photo"
+        },
+        {
           "key": "C",
-          "label": "Face verification"
+          "label": "Responsible AI dashboard explainability in Azure ML"
         }
       ],
-      "correctOption": "A",
-      "correctLabel": "Model explainability tools in Azure ML/Responsible AI dashboard. These tools help interpret feature contributions and model behavior.",
-      "rationaleHtml": "Reference: <a href=\"https://learn.microsoft.com/en-us/azure/machine-learning/concept-responsible-ai-dashboard\">Responsible AI dashboard</a>",
+      "correctOption": "C",
+      "correctLabel": "Responsible AI dashboard explainability in Azure ML",
+      "rationaleHtml": "These tools help interpret feature contributions and model behavior.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/machine-learning/concept-responsible-ai-dashboard\">Responsible AI dashboard</a>",
       "extraHtml": "OCR and Face APIs are task-specific cognitive services and do not explain tabular model decision features."
     },
     {
-      "id": "ai900-face8350767d",
+      "id": "ai900-8d1c20ebf0de",
       "examSlug": "ai900",
       "domain": "ComputerVision",
       "topic": "Classification",
@@ -894,24 +894,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Image classification"
-        },
-        {
-          "key": "B",
           "label": "Object detection"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "OCR"
+        },
+        {
+          "key": "C",
+          "label": "Image classification"
         }
       ],
-      "correctOption": "A",
-      "correctLabel": "Image classification. It predicts a class for the entire image rather than locating many items.",
-      "rationaleHtml": "Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/computer-vision/overview-image-analysis\">Azure AI Vision image analysis</a>",
+      "correctOption": "C",
+      "correctLabel": "Image classification",
+      "rationaleHtml": "It predicts a class for the entire image rather than locating many items.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/computer-vision/overview-image-analysis\">Azure AI Vision image analysis</a>",
       "extraHtml": "Object detection returns bounding boxes for multiple objects. OCR extracts text, not scene categories."
     },
     {
-      "id": "ai900-de1292b78d7b",
+      "id": "ai900-24eef36cf102",
       "examSlug": "ai900",
       "domain": "ComputerVision",
       "topic": "ObjectDetection",
@@ -924,24 +924,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Object detection"
-        },
-        {
-          "key": "B",
           "label": "Image classification"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "Sentiment analysis"
+        },
+        {
+          "key": "C",
+          "label": "Object detection"
         }
       ],
-      "correctOption": "A",
-      "correctLabel": "Object detection. It identifies object classes and spatial locations via bounding boxes.",
-      "rationaleHtml": "Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/computer-vision/concept-object-detection\">Object detection</a>",
+      "correctOption": "C",
+      "correctLabel": "Object detection",
+      "rationaleHtml": "It identifies object classes and spatial locations via bounding boxes.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/computer-vision/concept-object-detection\">Object detection</a>",
       "extraHtml": "Classification cannot provide positions. Sentiment is NLP for text emotions, unrelated to image localization."
     },
     {
-      "id": "ai900-69f786be8797",
+      "id": "ai900-0ba6ee9bdd17",
       "examSlug": "ai900",
       "domain": "ComputerVision",
       "topic": "OCR",
@@ -954,24 +954,24 @@
       "options": [
         {
           "key": "A",
-          "label": "OCR/Read"
-        },
-        {
-          "key": "B",
           "label": "Face detection"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "Speech synthesis"
+        },
+        {
+          "key": "C",
+          "label": "OCR/Read"
         }
       ],
-      "correctOption": "A",
-      "correctLabel": "OCR/Read. OCR extracts machine-readable text from image or document pixels.",
-      "rationaleHtml": "Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/computer-vision/overview-ocr\">OCR in Azure AI Vision</a>",
+      "correctOption": "C",
+      "correctLabel": "OCR/Read",
+      "rationaleHtml": "OCR extracts machine-readable text from image or document pixels.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/computer-vision/overview-ocr\">OCR in Azure AI Vision</a>",
       "extraHtml": "Face detection identifies facial regions, not invoice text fields. Speech synthesis converts text to audio."
     },
     {
-      "id": "ai900-3f62cfaa3d09",
+      "id": "ai900-ce7159868f4a",
       "examSlug": "ai900",
       "domain": "ComputerVision",
       "topic": "Face",
@@ -984,24 +984,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Azure AI Face"
+          "label": "Azure AI Translator"
         },
         {
           "key": "B",
-          "label": "Azure AI Translator"
+          "label": "Azure AI Face"
         },
         {
           "key": "C",
           "label": "Azure AI Search"
         }
       ],
-      "correctOption": "A",
-      "correctLabel": "Azure AI Face. It specializes in face detection and face-related analysis capabilities.",
-      "rationaleHtml": "Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/computer-vision/overview-identity\">Face detection and analysis</a>",
+      "correctOption": "B",
+      "correctLabel": "Azure AI Face",
+      "rationaleHtml": "It specializes in face detection and face-related analysis capabilities.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/computer-vision/overview-identity\">Face detection and analysis</a>",
       "extraHtml": "Translator handles language conversion, and AI Search indexes content. Neither provides specialized facial analysis."
     },
     {
-      "id": "ai900-843a6addf465",
+      "id": "ai900-dd58f54ec64d",
       "examSlug": "ai900",
       "domain": "ComputerVision",
       "topic": "AzureVision",
@@ -1014,24 +1014,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Azure AI Vision"
-        },
-        {
-          "key": "B",
           "label": "Azure ML AutoML tabular"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "Azure AI Speech"
+        },
+        {
+          "key": "C",
+          "label": "Azure AI Vision"
         }
       ],
-      "correctOption": "A",
-      "correctLabel": "Azure AI Vision. It offers prebuilt image analysis capabilities for common vision tasks.",
-      "rationaleHtml": "Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/computer-vision/overview\">Azure AI Vision overview</a>",
+      "correctOption": "C",
+      "correctLabel": "Azure AI Vision",
+      "rationaleHtml": "It offers prebuilt image analysis capabilities for common vision tasks.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/computer-vision/overview\">Azure AI Vision overview</a>",
       "extraHtml": "AutoML tabular is not a drop-in image API. Speech services process audio, not image semantics."
     },
     {
-      "id": "ai900-ac0e6bbb2dec",
+      "id": "ai900-9093c4797c5f",
       "examSlug": "ai900",
       "domain": "ComputerVision",
       "topic": "CustomVision",
@@ -1044,24 +1044,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Azure Custom Vision"
-        },
-        {
-          "key": "B",
           "label": "Azure AI Translator"
         },
         {
+          "key": "B",
+          "label": "Azure AI Speech Studio"
+        },
+        {
           "key": "C",
-          "label": "Azure AI Speech"
+          "label": "Azure Custom Vision"
         }
       ],
-      "correctOption": "A",
-      "correctLabel": "Azure Custom Vision. It supports custom image classification and object detection with labeled examples.",
-      "rationaleHtml": "Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/custom-vision-service/overview\">Custom Vision overview</a>",
+      "correctOption": "C",
+      "correctLabel": "Azure Custom Vision",
+      "rationaleHtml": "It supports custom image classification and object detection with labeled examples.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/custom-vision-service/overview\">Custom Vision overview</a>",
       "extraHtml": "Translator and Speech do not train custom image detectors. Custom Vision is purpose-built for this scenario."
     },
     {
-      "id": "ai900-e88ebcb705c2",
+      "id": "ai900-23332c70a212",
       "examSlug": "ai900",
       "domain": "ComputerVision",
       "topic": "DocumentProcessing",
@@ -1082,16 +1082,16 @@
         },
         {
           "key": "C",
-          "label": "Azure AI Language key phrases"
+          "label": "Azure AI Language key phrase extraction"
         }
       ],
       "correctOption": "A",
-      "correctLabel": "Azure AI Document Intelligence. It combines OCR with layout/field extraction for structured document understanding.",
-      "rationaleHtml": "Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/overview\">Document Intelligence overview</a>",
+      "correctLabel": "Azure AI Document Intelligence",
+      "rationaleHtml": "It combines OCR with layout/field extraction for structured document understanding.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/overview\">Document Intelligence overview</a>",
       "extraHtml": "Face and key phrase extraction do not provide robust form table/key-value parsing from scanned documents."
     },
     {
-      "id": "ai900-367e6470c943",
+      "id": "ai900-4e6a408ee427",
       "examSlug": "ai900",
       "domain": "ComputerVision",
       "topic": "OCR",
@@ -1116,12 +1116,12 @@
         }
       ],
       "correctOption": "A",
-      "correctLabel": "OCR then translation. Text must be extracted first before language translation can occur.",
-      "rationaleHtml": "Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/translator/translator-overview\">Translator overview</a>",
+      "correctLabel": "OCR then translation",
+      "rationaleHtml": "Text must be extracted first before language translation can occur.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/translator/translator-overview\">Translator overview</a>",
       "extraHtml": "Object and face detection do not provide textual content. Speech recognition is for audio, not printed signs."
     },
     {
-      "id": "ai900-63abab15d2ed",
+      "id": "ai900-2fa0ca40ab60",
       "examSlug": "ai900",
       "domain": "ComputerVision",
       "topic": "Video",
@@ -1146,12 +1146,12 @@
         }
       ],
       "correctOption": "A",
-      "correctLabel": "Azure AI Video Indexer. It provides rich timeline insights like transcription, scenes, and searchable metadata.",
-      "rationaleHtml": "Reference: <a href=\"https://learn.microsoft.com/en-us/azure/azure-video-indexer/video-indexer-overview\">Video Indexer overview</a>",
+      "correctLabel": "Azure AI Video Indexer",
+      "rationaleHtml": "It provides rich timeline insights like transcription, scenes, and searchable metadata.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/azure-video-indexer/video-indexer-overview\">Video Indexer overview</a>",
       "extraHtml": "Face-only analysis misses broader audiovisual indexing. SQL stores structured data but does not generate video AI insights."
     },
     {
-      "id": "ai900-46458fc2c588",
+      "id": "ai900-19bd6e79eff3",
       "examSlug": "ai900",
       "domain": "ComputerVision",
       "topic": "ObjectDetection",
@@ -1176,12 +1176,12 @@
         }
       ],
       "correctOption": "A",
-      "correctLabel": "Class labels plus bounding boxes. This is the defining output format of object detection.",
-      "rationaleHtml": "Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/computer-vision/concept-object-detection\">Object detection concepts</a>",
+      "correctLabel": "Class labels plus bounding boxes",
+      "rationaleHtml": "This is the defining output format of object detection.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/computer-vision/concept-object-detection\">Object detection concepts</a>",
       "extraHtml": "Single-label classification cannot support per-object lane counts. Sentiment applies to text, not traffic objects."
     },
     {
-      "id": "ai900-aefa38993ec4",
+      "id": "ai900-2fd90e18dac3",
       "examSlug": "ai900",
       "domain": "ComputerVision",
       "topic": "DocumentProcessing",
@@ -1194,24 +1194,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Confidence scores indicate extraction certainty and should drive human review thresholds"
+          "label": "Confidence scores are unrelated to OCR quality, so low values can be safely ignored"
         },
         {
           "key": "B",
-          "label": "Confidence scores are unrelated to OCR quality"
+          "label": "Low confidence means translation failed"
         },
         {
           "key": "C",
-          "label": "Low confidence means translation failed"
+          "label": "Confidence reflects extraction certainty and should set human review thresholds"
         }
       ],
-      "correctOption": "A",
-      "correctLabel": "Confidence scores indicate extraction certainty and should drive human review thresholds. This supports safer human-in-the-loop handling.",
-      "rationaleHtml": "Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/concept/accuracy-confidence\">Confidence and accuracy concepts</a>",
+      "correctOption": "C",
+      "correctLabel": "Confidence reflects extraction certainty and should set human review thresholds",
+      "rationaleHtml": "This supports safer human-in-the-loop handling.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/concept/accuracy-confidence\">Confidence and accuracy concepts</a>",
       "extraHtml": "Ignoring confidence raises error risk. Translation failure is separate from OCR uncertainty on handwriting."
     },
     {
-      "id": "ai900-da81ad209126",
+      "id": "ai900-a56ddd9cb3e4",
       "examSlug": "ai900",
       "domain": "ComputerVision",
       "topic": "CustomVision",
@@ -1224,24 +1224,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Train/deploy exportable custom vision model for edge inference"
-        },
-        {
-          "key": "B",
           "label": "Use only remote speech service"
         },
         {
+          "key": "B",
+          "label": "Export a trained custom vision model for edge inference"
+        },
+        {
           "key": "C",
-          "label": "Use SQL queries for image inference"
+          "label": "Run SQL queries against a local image table for inference"
         }
       ],
-      "correctOption": "A",
-      "correctLabel": "Train/deploy exportable custom vision model for edge inference. Custom models can be exported to supported formats for local use.",
-      "rationaleHtml": "Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/custom-vision-service/export-your-model\">Export Custom Vision model</a>",
+      "correctOption": "B",
+      "correctLabel": "Export a trained custom vision model for edge inference",
+      "rationaleHtml": "Custom models can be exported to supported formats for local use.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/custom-vision-service/export-your-model\">Export Custom Vision model</a>",
       "extraHtml": "Speech and SQL do not provide local image inference. Edge deployment is key for offline and low-latency requirements."
     },
     {
-      "id": "ai900-a03057e3d052",
+      "id": "ai900-522b9f5e05e4",
       "examSlug": "ai900",
       "domain": "ComputerVision",
       "topic": "Face",
@@ -1254,24 +1254,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Face detection coordinates"
+          "label": "Key phrase extraction"
         },
         {
           "key": "B",
-          "label": "Key phrase extraction"
+          "label": "Face detection coordinates"
         },
         {
           "key": "C",
           "label": "Text-to-speech"
         }
       ],
-      "correctOption": "A",
-      "correctLabel": "Face detection coordinates. Bounding regions allow deterministic redaction/blurring workflows.",
-      "rationaleHtml": "Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/computer-vision/overview-identity\">Face detection overview</a>",
+      "correctOption": "B",
+      "correctLabel": "Face detection coordinates",
+      "rationaleHtml": "Bounding regions allow deterministic redaction/blurring workflows.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/computer-vision/overview-identity\">Face detection overview</a>",
       "extraHtml": "NLP and speech features do not return pixel coordinates for redaction in images."
     },
     {
-      "id": "ai900-5a0e64ebc46e",
+      "id": "ai900-35cf33dcbb25",
       "examSlug": "ai900",
       "domain": "ComputerVision",
       "topic": "AzureVision",
@@ -1284,24 +1284,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Azure AI Vision image captioning/analysis"
+          "label": "Azure AI Speech translation"
         },
         {
           "key": "B",
-          "label": "Azure AI Speech translation"
+          "label": "Azure AI Vision image captioning/analysis"
         },
         {
           "key": "C",
           "label": "Azure Event Hubs"
         }
       ],
-      "correctOption": "A",
-      "correctLabel": "Azure AI Vision image captioning/analysis. It can generate descriptions and tags from visual content.",
-      "rationaleHtml": "Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/computer-vision/overview-image-analysis\">Image analysis features</a>",
+      "correctOption": "B",
+      "correctLabel": "Azure AI Vision image captioning/analysis",
+      "rationaleHtml": "It can generate descriptions and tags from visual content.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/computer-vision/overview-image-analysis\">Image analysis features</a>",
       "extraHtml": "Speech translation handles audio. Event Hubs ingests streams but does not generate image captions."
     },
     {
-      "id": "ai900-7e0d250612a2",
+      "id": "ai900-ca599db900e7",
       "examSlug": "ai900",
       "domain": "NLP",
       "topic": "LanguageDetection",
@@ -1326,12 +1326,12 @@
         }
       ],
       "correctOption": "A",
-      "correctLabel": "Language detection. Detecting language enables selection of the appropriate downstream model/process.",
-      "rationaleHtml": "Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/language-service/language-detection/overview\">Language detection overview</a>",
+      "correctLabel": "Language detection",
+      "rationaleHtml": "Detecting language enables selection of the appropriate downstream model/process.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/language-service/language-detection/overview\">Language detection overview</a>",
       "extraHtml": "Sentiment can run later; object detection is a vision task and unrelated to text-language routing."
     },
     {
-      "id": "ai900-b163f57c869c",
+      "id": "ai900-39e10f4a2c08",
       "examSlug": "ai900",
       "domain": "NLP",
       "topic": "IntentEntity",
@@ -1344,24 +1344,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Conversational Language Understanding (CLU)"
-        },
-        {
-          "key": "B",
           "label": "OCR Read API"
         },
         {
+          "key": "B",
+          "label": "Conversational Language Understanding (CLU)"
+        },
+        {
           "key": "C",
-          "label": "Image classification"
+          "label": "Image classification of attached screenshots"
         }
       ],
-      "correctOption": "A",
-      "correctLabel": "Conversational Language Understanding (CLU). CLU is designed for intent recognition and entity extraction in conversational text.",
-      "rationaleHtml": "Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/language-service/conversational-language-understanding/overview\">CLU overview</a>",
+      "correctOption": "B",
+      "correctLabel": "Conversational Language Understanding (CLU)",
+      "rationaleHtml": "CLU is designed for intent recognition and entity extraction in conversational text.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/language-service/conversational-language-understanding/overview\">CLU overview</a>",
       "extraHtml": "OCR/image classification are vision tasks. CLU is the NLP choice for intent/entity-driven conversational apps."
     },
     {
-      "id": "ai900-63650ac9f0f8",
+      "id": "ai900-8f5b650e7d58",
       "examSlug": "ai900",
       "domain": "NLP",
       "topic": "EntityRecognition",
@@ -1378,7 +1378,7 @@
         },
         {
           "key": "B",
-          "label": "Summarization only"
+          "label": "Extractive summarization of each contract"
         },
         {
           "key": "C",
@@ -1386,12 +1386,12 @@
         }
       ],
       "correctOption": "A",
-      "correctLabel": "Named Entity Recognition (NER). NER extracts and categorizes entities from text spans.",
-      "rationaleHtml": "Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/language-service/named-entity-recognition/overview\">NER overview</a>",
+      "correctLabel": "Named Entity Recognition (NER)",
+      "rationaleHtml": "NER extracts and categorizes entities from text spans.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/language-service/named-entity-recognition/overview\">NER overview</a>",
       "extraHtml": "Summarization condenses text but does not necessarily classify entities. Speech synthesis converts text to audio."
     },
     {
-      "id": "ai900-f6869c62bcc8",
+      "id": "ai900-aef26d677758",
       "examSlug": "ai900",
       "domain": "NLP",
       "topic": "KeyPhrases",
@@ -1416,12 +1416,12 @@
         }
       ],
       "correctOption": "A",
-      "correctLabel": "Key phrase extraction. It identifies salient terms/phrases representing document themes.",
-      "rationaleHtml": "Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/language-service/key-phrase-extraction/overview\">Key phrase extraction overview</a>",
+      "correctLabel": "Key phrase extraction",
+      "rationaleHtml": "It identifies salient terms/phrases representing document themes.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/language-service/key-phrase-extraction/overview\">Key phrase extraction overview</a>",
       "extraHtml": "Translation changes language; face detection is unrelated. Key phrase extraction is lightweight topic surfacing."
     },
     {
-      "id": "ai900-1656a59b8d92",
+      "id": "ai900-6507f651a6b9",
       "examSlug": "ai900",
       "domain": "NLP",
       "topic": "Sentiment",
@@ -1438,7 +1438,7 @@
         },
         {
           "key": "B",
-          "label": "Language detection only"
+          "label": "Language detection for each review sentence"
         },
         {
           "key": "C",
@@ -1446,12 +1446,12 @@
         }
       ],
       "correctOption": "A",
-      "correctLabel": "Sentiment analysis with opinion mining. It provides polarity and confidence at document/sentence granularity.",
-      "rationaleHtml": "Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/language-service/sentiment-opinion-mining/overview\">Sentiment analysis overview</a>",
+      "correctLabel": "Sentiment analysis with opinion mining",
+      "rationaleHtml": "It provides polarity and confidence at document/sentence granularity.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/language-service/sentiment-opinion-mining/overview\">Sentiment analysis overview</a>",
       "extraHtml": "Language detection does not measure sentiment. OCR is for images/documents, not sentiment of textual meaning."
     },
     {
-      "id": "ai900-3ef991ea980d",
+      "id": "ai900-aabbb5c97dd0",
       "examSlug": "ai900",
       "domain": "NLP",
       "topic": "Translation",
@@ -1464,24 +1464,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Azure AI Translator (text/document translation)"
-        },
-        {
-          "key": "B",
           "label": "Azure AI Face"
         },
         {
+          "key": "B",
+          "label": "Azure AI Search with multilingual document indexing"
+        },
+        {
           "key": "C",
-          "label": "Azure AI Search"
+          "label": "Azure AI Translator (text/document translation)"
         }
       ],
-      "correctOption": "A",
-      "correctLabel": "Azure AI Translator (text/document translation). It supports multilingual text translation and document translation scenarios.",
-      "rationaleHtml": "Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/translator/translator-overview\">Translator overview</a>",
+      "correctOption": "C",
+      "correctLabel": "Azure AI Translator (text/document translation)",
+      "rationaleHtml": "It supports multilingual text translation and document translation scenarios.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/translator/translator-overview\">Translator overview</a>",
       "extraHtml": "Face and Search are not translation engines. Translator is purpose-built for linguistic conversion."
     },
     {
-      "id": "ai900-6132b027c4e6",
+      "id": "ai900-77c58427e076",
       "examSlug": "ai900",
       "domain": "NLP",
       "topic": "Speech",
@@ -1494,24 +1494,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Speech-to-text and text-to-speech"
+          "label": "OCR and key phrases"
         },
         {
           "key": "B",
-          "label": "OCR and key phrases"
+          "label": "Speech-to-text and text-to-speech"
         },
         {
           "key": "C",
           "label": "Object detection and CLU"
         }
       ],
-      "correctOption": "A",
-      "correctLabel": "Speech-to-text and text-to-speech. This combines audio transcription with synthesized playback.",
-      "rationaleHtml": "Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/speech-service/overview\">Azure AI Speech overview</a>",
+      "correctOption": "B",
+      "correctLabel": "Speech-to-text and text-to-speech",
+      "rationaleHtml": "This combines audio transcription with synthesized playback.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/speech-service/overview\">Azure AI Speech overview</a>",
       "extraHtml": "OCR/key phrases operate on text or images, not end-to-end speech audio interaction."
     },
     {
-      "id": "ai900-9429fca4b2bd",
+      "id": "ai900-e874921a60aa",
       "examSlug": "ai900",
       "domain": "NLP",
       "topic": "AzureLanguage",
@@ -1524,24 +1524,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Azure AI Language (CLU)"
+          "label": "Azure AI Vision"
         },
         {
           "key": "B",
-          "label": "Azure AI Vision"
+          "label": "Azure AI Language (CLU)"
         },
         {
           "key": "C",
           "label": "Azure Content Safety only"
         }
       ],
-      "correctOption": "A",
-      "correctLabel": "Azure AI Language (CLU). It returns intents/entities with confidence for routing and fallback logic.",
-      "rationaleHtml": "Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/language-service/conversational-language-understanding/overview\">CLU overview</a>",
+      "correctOption": "B",
+      "correctLabel": "Azure AI Language (CLU)",
+      "rationaleHtml": "It returns intents/entities with confidence for routing and fallback logic.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/language-service/conversational-language-understanding/overview\">CLU overview</a>",
       "extraHtml": "Vision is irrelevant to text intents. Content Safety screens harm, not domain intent classification."
     },
     {
-      "id": "ai900-6e2c7cb36805",
+      "id": "ai900-fce026b06e7c",
       "examSlug": "ai900",
       "domain": "NLP",
       "topic": "Speech",
@@ -1566,12 +1566,12 @@
         }
       ],
       "correctOption": "A",
-      "correctLabel": "Custom Speech. It adapts recognition with domain/audio data for improved specialized transcription accuracy.",
-      "rationaleHtml": "Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/speech-service/custom-speech-overview\">Custom Speech overview</a>",
+      "correctLabel": "Custom Speech",
+      "rationaleHtml": "It adapts recognition with domain/audio data for improved specialized transcription accuracy.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/speech-service/custom-speech-overview\">Custom Speech overview</a>",
       "extraHtml": "Dictionary lookup alone does not adapt acoustic/language models comprehensively. Face is unrelated to speech recognition."
     },
     {
-      "id": "ai900-25ad7731b667",
+      "id": "ai900-78a78a33cf68",
       "examSlug": "ai900",
       "domain": "NLP",
       "topic": "Architecture",
@@ -1584,24 +1584,24 @@
       "options": [
         {
           "key": "A",
-          "label": "It improves intent accuracy by applying language-appropriate models"
-        },
-        {
-          "key": "B",
           "label": "It eliminates the need for any training examples"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "It converts NLP into computer vision"
+        },
+        {
+          "key": "C",
+          "label": "It improves intent accuracy by applying language-appropriate models"
         }
       ],
-      "correctOption": "A",
-      "correctLabel": "It improves intent accuracy by applying language-appropriate models. Locale-specific models typically perform better than one-size-fits-all routing.",
-      "rationaleHtml": "Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/language-service/overview\">Azure AI Language overview</a>",
+      "correctOption": "C",
+      "correctLabel": "It improves intent accuracy by applying language-appropriate models",
+      "rationaleHtml": "Locale-specific models typically perform better than one-size-fits-all routing.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/language-service/overview\">Azure AI Language overview</a>",
       "extraHtml": "You still need training data. The pattern stays within NLP and does not convert modalities."
     },
     {
-      "id": "ai900-2c4847bc38d9",
+      "id": "ai900-f50644575cdb",
       "examSlug": "ai900",
       "domain": "NLP",
       "topic": "EntityRecognition",
@@ -1614,24 +1614,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Entity extraction (including PII-focused analysis where applicable)"
-        },
-        {
-          "key": "B",
           "label": "Speech synthesis"
         },
         {
+          "key": "B",
+          "label": "Object detection on scanned images of the documents"
+        },
+        {
           "key": "C",
-          "label": "Object detection"
+          "label": "Entity extraction, including PII detection"
         }
       ],
-      "correctOption": "A",
-      "correctLabel": "Entity extraction (including PII-focused analysis where applicable). It identifies sensitive text spans for masking/governance workflows.",
-      "rationaleHtml": "Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/language-service/personally-identifiable-information/overview\">PII detection overview</a>",
+      "correctOption": "C",
+      "correctLabel": "Entity extraction, including PII detection",
+      "rationaleHtml": "It identifies sensitive text spans for masking/governance workflows.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/language-service/personally-identifiable-information/overview\">PII detection overview</a>",
       "extraHtml": "Speech synthesis and object detection cannot locate sensitive entities in text documents."
     },
     {
-      "id": "ai900-b336f46554a9",
+      "id": "ai900-88079ce42d17",
       "examSlug": "ai900",
       "domain": "NLP",
       "topic": "Summarization",
@@ -1644,24 +1644,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Language service summarization / generative summarization patterns"
-        },
-        {
-          "key": "B",
           "label": "Face detection"
         },
         {
+          "key": "B",
+          "label": "OCR-only pipeline that extracts the policy text"
+        },
+        {
           "key": "C",
-          "label": "OCR-only pipeline"
+          "label": "Language service or generative summarization"
         }
       ],
-      "correctOption": "A",
-      "correctLabel": "Language service summarization / generative summarization patterns. Summarization condenses long text into concise output.",
-      "rationaleHtml": "Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/language-service/summarization/overview\">Text summarization overview</a>",
+      "correctOption": "C",
+      "correctLabel": "Language service or generative summarization",
+      "rationaleHtml": "Summarization condenses long text into concise output.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/language-service/summarization/overview\">Text summarization overview</a>",
       "extraHtml": "Face detection is visual. OCR only extracts text and does not produce semantic summaries."
     },
     {
-      "id": "ai900-9d4722c67ffb",
+      "id": "ai900-a9f5851494b7",
       "examSlug": "ai900",
       "domain": "NLP",
       "topic": "Sentiment",
@@ -1678,7 +1678,7 @@
         },
         {
           "key": "B",
-          "label": "Language detection"
+          "label": "Language detection on each review sentence"
         },
         {
           "key": "C",
@@ -1686,12 +1686,12 @@
         }
       ],
       "correctOption": "A",
-      "correctLabel": "Opinion mining with sentiment analysis. It links sentiment to targets/aspects inside text.",
-      "rationaleHtml": "Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/language-service/sentiment-opinion-mining/overview\">Sentiment and opinion mining</a>",
+      "correctLabel": "Opinion mining with sentiment analysis",
+      "rationaleHtml": "It links sentiment to targets/aspects inside text.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/language-service/sentiment-opinion-mining/overview\">Sentiment and opinion mining</a>",
       "extraHtml": "Language detection and translation do not identify per-aspect sentiment within a single review."
     },
     {
-      "id": "ai900-ff2addef64d5",
+      "id": "ai900-a08edd9f449c",
       "examSlug": "ai900",
       "domain": "NLP",
       "topic": "Speech",
@@ -1704,11 +1704,11 @@
       "options": [
         {
           "key": "A",
-          "label": "Azure AI Speech transcription with diarization and formatting"
+          "label": "Speech transcription with diarization and formatting"
         },
         {
           "key": "B",
-          "label": "Key phrase extraction only"
+          "label": "Key phrase extraction on the recorded meeting transcripts"
         },
         {
           "key": "C",
@@ -1716,12 +1716,12 @@
         }
       ],
       "correctOption": "A",
-      "correctLabel": "Azure AI Speech transcription with diarization and formatting. It supports speaker-aware transcript generation.",
-      "rationaleHtml": "Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/speech-service/speech-to-text\">Speech-to-text capabilities</a>",
+      "correctLabel": "Speech transcription with diarization and formatting",
+      "rationaleHtml": "It supports speaker-aware transcript generation.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/speech-service/speech-to-text\">Speech-to-text capabilities</a>",
       "extraHtml": "Key phrase extraction works after transcription, and OCR layout is for documents/images, not spoken meetings."
     },
     {
-      "id": "ai900-15abae6ab4a9",
+      "id": "ai900-521c9f15538f",
       "examSlug": "ai900",
       "domain": "GenerativeAI",
       "topic": "Concepts",
@@ -1746,12 +1746,12 @@
         }
       ],
       "correctOption": "A",
-      "correctLabel": "Generative model. Generative models produce novel content by modeling data distributions and context.",
-      "rationaleHtml": "Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/openai/concepts/models\">Azure OpenAI models</a>",
+      "correctLabel": "Generative model",
+      "rationaleHtml": "Generative models produce novel content by modeling data distributions and context.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/openai/concepts/models\">Azure OpenAI models</a>",
       "extraHtml": "Discriminative models are optimized for prediction/classification; clustering groups data and does not generate fluent code/text."
     },
     {
-      "id": "ai900-8aefe30c9506",
+      "id": "ai900-c0c0f483b885",
       "examSlug": "ai900",
       "domain": "GenerativeAI",
       "topic": "Transformers",
@@ -1764,24 +1764,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Self-attention captures long-range token relationships efficiently"
-        },
-        {
-          "key": "B",
           "label": "They only process one token per request"
         },
         {
+          "key": "B",
+          "label": "They ignore the context window and process every token in isolation"
+        },
+        {
           "key": "C",
-          "label": "They ignore context windows"
+          "label": "Self-attention captures long-range token relationships efficiently"
         }
       ],
-      "correctOption": "A",
-      "correctLabel": "Self-attention captures long-range token relationships efficiently. This is a core advantage of transformer architectures.",
-      "rationaleHtml": "Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/openai/concepts/models\">LLM model concepts</a>",
+      "correctOption": "C",
+      "correctLabel": "Self-attention captures long-range token relationships efficiently",
+      "rationaleHtml": "This is a core advantage of transformer architectures.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/openai/concepts/models\">LLM model concepts</a>",
       "extraHtml": "Transformers do not ignore context; they are built for contextual dependency modeling at scale."
     },
     {
-      "id": "ai900-6e418f47daf0",
+      "id": "ai900-88279a746f7f",
       "examSlug": "ai900",
       "domain": "GenerativeAI",
       "topic": "RAG",
@@ -1794,24 +1794,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Retrieval Augmented Generation (RAG)"
-        },
-        {
-          "key": "B",
           "label": "Increase temperature to 1.2"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "Remove system prompts"
+        },
+        {
+          "key": "C",
+          "label": "Retrieval Augmented Generation (RAG)"
         }
       ],
-      "correctOption": "A",
-      "correctLabel": "Retrieval Augmented Generation (RAG). RAG grounds generation in retrieved enterprise documents and enables citation workflows.",
-      "rationaleHtml": "Reference: <a href=\"https://learn.microsoft.com/en-us/azure/search/retrieval-augmented-generation-overview\">RAG overview</a>",
+      "correctOption": "C",
+      "correctLabel": "Retrieval Augmented Generation (RAG)",
+      "rationaleHtml": "RAG grounds generation in retrieved enterprise documents and enables citation workflows.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/search/retrieval-augmented-generation-overview\">RAG overview</a>",
       "extraHtml": "Higher temperature increases variability, often worsening factual consistency. Removing system guidance weakens governance."
     },
     {
-      "id": "ai900-c333132f03c2",
+      "id": "ai900-3a4f4bb748d0",
       "examSlug": "ai900",
       "domain": "GenerativeAI",
       "topic": "AzureOpenAI",
@@ -1836,12 +1836,12 @@
         }
       ],
       "correctOption": "A",
-      "correctLabel": "Azure OpenAI Service. It provides Azure-integrated security, governance, and enterprise deployment controls around OpenAI models.",
-      "rationaleHtml": "Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/openai/overview\">Azure OpenAI overview</a>",
+      "correctLabel": "Azure OpenAI Service",
+      "rationaleHtml": "It provides Azure-integrated security, governance, and enterprise deployment controls around OpenAI models.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/openai/overview\">Azure OpenAI overview</a>",
       "extraHtml": "Functions and Monitor are supporting services, not managed access to GPT-class foundation models."
     },
     {
-      "id": "ai900-dca5b84c9c36",
+      "id": "ai900-98010398c8bf",
       "examSlug": "ai900",
       "domain": "GenerativeAI",
       "topic": "ModelCatalog",
@@ -1854,24 +1854,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Azure AI Foundry model catalog"
+          "label": "Azure DNS zones"
         },
         {
           "key": "B",
-          "label": "Azure DNS zones"
+          "label": "Azure AI Foundry model catalog"
         },
         {
           "key": "C",
           "label": "Azure Blob lifecycle"
         }
       ],
-      "correctOption": "A",
-      "correctLabel": "Azure AI Foundry model catalog. It centralizes discoverability/evaluation/deployment options for foundation models.",
-      "rationaleHtml": "Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-studio/how-to/model-catalog-overview\">Model catalog overview</a>",
+      "correctOption": "B",
+      "correctLabel": "Azure AI Foundry model catalog",
+      "rationaleHtml": "It centralizes discoverability/evaluation/deployment options for foundation models.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-studio/how-to/model-catalog-overview\">Model catalog overview</a>",
       "extraHtml": "DNS and lifecycle policies manage networking/storage, not model marketplace and evaluation workflows."
     },
     {
-      "id": "ai900-767c90249557",
+      "id": "ai900-0a8486b5b43e",
       "examSlug": "ai900",
       "domain": "GenerativeAI",
       "topic": "Foundry",
@@ -1884,24 +1884,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Prompt flow"
-        },
-        {
-          "key": "B",
           "label": "Azure Bastion"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "Azure Backup"
+        },
+        {
+          "key": "C",
+          "label": "Prompt flow"
         }
       ],
-      "correctOption": "A",
-      "correctLabel": "Prompt flow. It supports multi-step LLM workflows with testing and observability for AI app development.",
-      "rationaleHtml": "Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-studio/how-to/prompt-flow\">Prompt flow overview</a>",
+      "correctOption": "C",
+      "correctLabel": "Prompt flow",
+      "rationaleHtml": "It supports multi-step LLM workflows with testing and observability for AI app development.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-studio/how-to/prompt-flow\">Prompt flow overview</a>",
       "extraHtml": "Bastion/Backup are infrastructure services, not LLM workflow orchestration tooling."
     },
     {
-      "id": "ai900-b66af41df0b1",
+      "id": "ai900-dc88e41e93e9",
       "examSlug": "ai900",
       "domain": "GenerativeAI",
       "topic": "PromptEngineering",
@@ -1914,24 +1914,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Temperature controls randomness/creativity tradeoff"
-        },
-        {
-          "key": "B",
           "label": "Temperature controls endpoint authentication"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "Temperature controls vector index size"
+        },
+        {
+          "key": "C",
+          "label": "Temperature controls randomness/creativity tradeoff"
         }
       ],
-      "correctOption": "A",
-      "correctLabel": "Temperature controls randomness/creativity tradeoff. Higher values sample more diverse token choices.",
-      "rationaleHtml": "Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/openai/how-to/completions\">Model parameters</a>",
+      "correctOption": "C",
+      "correctLabel": "Temperature controls randomness/creativity tradeoff",
+      "rationaleHtml": "Higher values sample more diverse token choices.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/openai/how-to/completions\">Model parameters</a>",
       "extraHtml": "Authentication and index sizing are unrelated to token sampling behavior during generation."
     },
     {
-      "id": "ai900-1446cb1a2d0c",
+      "id": "ai900-6b2acdb4fb02",
       "examSlug": "ai900",
       "domain": "GenerativeAI",
       "topic": "Security",
@@ -1948,7 +1948,7 @@
         },
         {
           "key": "B",
-          "label": "Increase max_tokens"
+          "label": "Increase max_tokens so refusals can fully explain the security policy"
         },
         {
           "key": "C",
@@ -1956,12 +1956,12 @@
         }
       ],
       "correctOption": "A",
-      "correctLabel": "Keep secrets server-side and apply strict tool/function allowlists. Security boundaries must be enforced outside model text generation.",
-      "rationaleHtml": "Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/openai/concepts/advanced-prompt-engineering\">Prompt security guidance</a>",
+      "correctLabel": "Keep secrets server-side and apply strict tool/function allowlists",
+      "rationaleHtml": "Security boundaries must be enforced outside model text generation.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/openai/concepts/advanced-prompt-engineering\">Prompt security guidance</a>",
       "extraHtml": "Token limits and UI styling do not enforce secret-protection controls against malicious prompts."
     },
     {
-      "id": "ai900-22c777593019",
+      "id": "ai900-fc1c7894c9d5",
       "examSlug": "ai900",
       "domain": "GenerativeAI",
       "topic": "PromptEngineering",
@@ -1974,24 +1974,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Prompt engineering with explicit format constraints and examples"
+          "label": "Use the highest temperature so the model explores more output formats"
         },
         {
           "key": "B",
-          "label": "Always set highest temperature"
+          "label": "Prompt engineering with explicit format constraints and examples"
         },
         {
           "key": "C",
           "label": "Disable system messages"
         }
       ],
-      "correctOption": "A",
-      "correctLabel": "Prompt engineering with explicit format constraints and examples. Clear output contracts significantly improve structure adherence.",
-      "rationaleHtml": "Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/openai/concepts/prompt-engineering\">Prompt engineering concepts</a>",
+      "correctOption": "B",
+      "correctLabel": "Prompt engineering with explicit format constraints and examples",
+      "rationaleHtml": "Clear output contracts significantly improve structure adherence.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/openai/concepts/prompt-engineering\">Prompt engineering concepts</a>",
       "extraHtml": "High temperature increases variation. Removing system instructions weakens consistency and policy alignment."
     },
     {
-      "id": "ai900-10dc38a50588",
+      "id": "ai900-086a878bd910",
       "examSlug": "ai900",
       "domain": "GenerativeAI",
       "topic": "RAG",
@@ -2004,24 +2004,24 @@
       "options": [
         {
           "key": "A",
-          "label": "RAG over fresh indexed content"
+          "label": "Increase the response token limit"
         },
         {
           "key": "B",
-          "label": "Increase response token limit"
+          "label": "RAG over fresh indexed content"
         },
         {
           "key": "C",
           "label": "Use OCR only"
         }
       ],
-      "correctOption": "A",
-      "correctLabel": "RAG over fresh indexed content. Retrieval from current documents injects up-to-date facts at inference time.",
-      "rationaleHtml": "Reference: <a href=\"https://learn.microsoft.com/en-us/azure/search/retrieval-augmented-generation-overview\">RAG architecture</a>",
+      "correctOption": "B",
+      "correctLabel": "RAG over fresh indexed content",
+      "rationaleHtml": "Retrieval from current documents injects up-to-date facts at inference time.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/search/retrieval-augmented-generation-overview\">RAG architecture</a>",
       "extraHtml": "Token limits affect length, not freshness. OCR extracts text but does not add retrieval and grounding logic by itself."
     },
     {
-      "id": "ai900-10426c2ed73b",
+      "id": "ai900-d55a1bdc4112",
       "examSlug": "ai900",
       "domain": "GenerativeAI",
       "topic": "Governance",
@@ -2034,24 +2034,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Evaluate in controlled environment and deploy via staged rollout"
+          "label": "Replace production prompt immediately for all users"
         },
         {
           "key": "B",
-          "label": "Replace production prompt immediately for all users"
+          "label": "Evaluate in controlled environment and deploy via staged rollout"
         },
         {
           "key": "C",
           "label": "Remove safety filters temporarily"
         }
       ],
-      "correctOption": "A",
-      "correctLabel": "Evaluate in controlled environment and deploy via staged rollout. This minimizes risk and supports measurable quality gates.",
-      "rationaleHtml": "Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-studio/concepts/evaluation-approach-gen-ai\">Generative AI evaluation approach</a>",
+      "correctOption": "B",
+      "correctLabel": "Evaluate in controlled environment and deploy via staged rollout",
+      "rationaleHtml": "This minimizes risk and supports measurable quality gates.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-studio/concepts/evaluation-approach-gen-ai\">Generative AI evaluation approach</a>",
       "extraHtml": "Immediate full rollout raises blast radius. Disabling filters undermines responsible AI requirements."
     },
     {
-      "id": "ai900-5b0c902ee885",
+      "id": "ai900-f1d1b0249843",
       "examSlug": "ai900",
       "domain": "GenerativeAI",
       "topic": "Embeddings",
@@ -2064,24 +2064,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Text embedding model"
-        },
-        {
-          "key": "B",
           "label": "Image captioning model only"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "Speech synthesis model"
+        },
+        {
+          "key": "C",
+          "label": "Text embedding model"
         }
       ],
-      "correctOption": "A",
-      "correctLabel": "Text embedding model. Embeddings map text into vectors for similarity search and retrieval pipelines.",
-      "rationaleHtml": "Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/openai/concepts/models#embeddings\">Embeddings models</a>",
+      "correctOption": "C",
+      "correctLabel": "Text embedding model",
+      "rationaleHtml": "Embeddings map text into vectors for similarity search and retrieval pipelines.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/openai/concepts/models#embeddings\">Embeddings models</a>",
       "extraHtml": "Captioning/synthesis do not generate semantic vector representations for vector search indexing."
     },
     {
-      "id": "ai900-35f3df7459ab",
+      "id": "ai900-37debc779d88",
       "examSlug": "ai900",
       "domain": "GenerativeAI",
       "topic": "ResponsibleAI",
@@ -2102,16 +2102,16 @@
         },
         {
           "key": "C",
-          "label": "CDN caching"
+          "label": "CDN caching rules for previously approved responses"
         }
       ],
       "correctOption": "A",
-      "correctLabel": "Content filters and configured severity thresholds. These controls govern harmful prompt/output detection policies.",
-      "rationaleHtml": "Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/openai/concepts/content-filter\">Content filter concepts</a>",
+      "correctLabel": "Content filters and configured severity thresholds",
+      "rationaleHtml": "These controls govern harmful prompt/output detection policies.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/openai/concepts/content-filter\">Content filter concepts</a>",
       "extraHtml": "Compute and CDN settings do not classify harmful content categories in model interactions."
     },
     {
-      "id": "ai900-deba725ccc07",
+      "id": "ai900-644da890d47d",
       "examSlug": "ai900",
       "domain": "GenerativeAI",
       "topic": "Strategy",
@@ -2136,12 +2136,12 @@
         }
       ],
       "correctOption": "A",
-      "correctLabel": "No; prompt engineering plus RAG often works without fine-tuning. Many use cases can be delivered by grounding and orchestration first.",
-      "rationaleHtml": "Reference: <a href=\"https://learn.microsoft.com/en-us/azure/architecture/ai-ml/guide/rag/rag-solution-design-and-evaluation-guide\">RAG solution design</a>",
-      "extraHtml": "B overstates requirements and cost. C is incorrect because governance remains mandatory regardless of tuning strategy."
+      "correctLabel": "No; prompt engineering plus RAG often works without fine-tuning",
+      "rationaleHtml": "Many use cases can be delivered by grounding and orchestration first.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/architecture/ai-ml/guide/rag/rag-solution-design-and-evaluation-guide\">RAG solution design</a>",
+      "extraHtml": "Option B overstates requirements and cost. Option C is incorrect because governance remains mandatory regardless of tuning strategy."
     },
     {
-      "id": "ai900-1bafe3c62bed",
+      "id": "ai900-7ebb643579c5",
       "examSlug": "ai900",
       "domain": "GenerativeAI",
       "topic": "Reliability",
@@ -2154,24 +2154,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Confidence/grounding checks with fallback routing"
+          "label": "Disable conversation history"
         },
         {
           "key": "B",
-          "label": "Disable conversation history"
+          "label": "Confidence/grounding checks with fallback routing"
         },
         {
           "key": "C",
           "label": "Always answer with maximum creativity"
         }
       ],
-      "correctOption": "A",
-      "correctLabel": "Confidence/grounding checks with fallback routing. Human-in-the-loop reduces risk when confidence is low or context is weak.",
-      "rationaleHtml": "Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/openai/concepts/advanced-prompt-engineering\">Prompt and reliability guidance</a>",
+      "correctOption": "B",
+      "correctLabel": "Confidence/grounding checks with fallback routing",
+      "rationaleHtml": "Human-in-the-loop reduces risk when confidence is low or context is weak.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/openai/concepts/advanced-prompt-engineering\">Prompt and reliability guidance</a>",
       "extraHtml": "Disabling history can reduce context. High creativity can increase hallucination risk in support scenarios."
     },
     {
-      "id": "ai900-9cf9705ab813",
+      "id": "ai900-11f5ec946e73",
       "examSlug": "ai900",
       "domain": "GenerativeAI",
       "topic": "Integration",
@@ -2184,24 +2184,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Tool/function calling with constrained schemas"
+          "label": "OCR layout extraction of the company API documentation"
         },
         {
           "key": "B",
-          "label": "OCR layout extraction"
+          "label": "Tool/function calling with constrained schemas"
         },
         {
           "key": "C",
           "label": "Speech diarization"
         }
       ],
-      "correctOption": "A",
-      "correctLabel": "Tool/function calling with constrained schemas. It lets the model select predefined operations while systems execute safely.",
-      "rationaleHtml": "Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/openai/how-to/function-calling\">Function calling</a>",
+      "correctOption": "B",
+      "correctLabel": "Tool/function calling with constrained schemas",
+      "rationaleHtml": "It lets the model select predefined operations while systems execute safely.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/openai/how-to/function-calling\">Function calling</a>",
       "extraHtml": "OCR and diarization are unrelated modalities and do not provide transactional API orchestration."
     },
     {
-      "id": "ai900-fac1563e9799",
+      "id": "ai900-4561c58d65c2",
       "examSlug": "ai900",
       "domain": "GenerativeAI",
       "topic": "PromptEngineering",
@@ -2214,24 +2214,24 @@
       "options": [
         {
           "key": "A",
-          "label": "The concise but explicit structured prompt"
+          "label": "The longest prompt, regardless of its clarity"
         },
         {
           "key": "B",
-          "label": "The longest prompt regardless of clarity"
+          "label": "A prompt with no task instructions"
         },
         {
           "key": "C",
-          "label": "A prompt with no task instructions"
+          "label": "The concise but explicit structured prompt"
         }
       ],
-      "correctOption": "A",
-      "correctLabel": "The concise but explicit structured prompt. Clarity, constraints, and examples matter more than raw length.",
-      "rationaleHtml": "Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/openai/concepts/prompt-engineering\">Prompt engineering best practices</a>",
+      "correctOption": "C",
+      "correctLabel": "The concise but explicit structured prompt",
+      "rationaleHtml": "Clarity, constraints, and examples matter more than raw length.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/openai/concepts/prompt-engineering\">Prompt engineering best practices</a>",
       "extraHtml": "Long prompts can add noise and token cost. Missing instructions increases ambiguity and unstable outputs."
     },
     {
-      "id": "ai900-81cc9f814cc9",
+      "id": "ai900-492f174551a1",
       "examSlug": "ai900",
       "domain": "GenerativeAI",
       "topic": "ResponsibleAI",
@@ -2244,24 +2244,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Protected material detection and policy controls"
-        },
-        {
-          "key": "B",
           "label": "Increase top_p only"
         },
         {
+          "key": "B",
+          "label": "Run OCR on user prompts to find copyrighted passages"
+        },
+        {
           "key": "C",
-          "label": "Use OCR on prompts"
+          "label": "Protected material detection and policy controls"
         }
       ],
-      "correctOption": "A",
-      "correctLabel": "Protected material detection and policy controls. These controls help identify and govern risky copyrighted output patterns.",
-      "rationaleHtml": "Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/openai/concepts/content-filter-protected-material\">Protected material detection</a>",
+      "correctOption": "C",
+      "correctLabel": "Protected material detection and policy controls",
+      "rationaleHtml": "These controls help identify and govern risky copyrighted output patterns.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/openai/concepts/content-filter-protected-material\">Protected material detection</a>",
       "extraHtml": "Sampling parameters do not enforce copyright checks. OCR is not a copyright-output safeguard by itself."
     },
     {
-      "id": "ai900-20920b87ada8",
+      "id": "ai900-f77f0c61aeff",
       "examSlug": "ai900",
       "domain": "GenerativeAI",
       "topic": "Evaluation",
@@ -2274,24 +2274,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Structured model benchmarking/evaluation across candidate models"
+          "label": "Choose the largest model by default for the best quality"
         },
         {
           "key": "B",
-          "label": "Choose the largest model by default"
+          "label": "Structured evaluation/benchmarking of candidate models"
         },
         {
           "key": "C",
           "label": "Ignore latency and cost metrics"
         }
       ],
-      "correctOption": "A",
-      "correctLabel": "Structured model benchmarking/evaluation across candidate models. Tradeoff-based evaluation prevents overpaying for unnecessary model capacity.",
-      "rationaleHtml": "Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-studio/how-to/evaluate-generative-ai-app\">Evaluate generative AI apps</a>",
+      "correctOption": "B",
+      "correctLabel": "Structured evaluation/benchmarking of candidate models",
+      "rationaleHtml": "Tradeoff-based evaluation prevents overpaying for unnecessary model capacity.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-studio/how-to/evaluate-generative-ai-app\">Evaluate generative AI apps</a>",
       "extraHtml": "Largest models can be expensive and slower. Ignoring non-quality metrics leads to impractical production architectures."
     },
     {
-      "id": "ai900-6b13479540a7",
+      "id": "ai900-3b4ba868aa82",
       "examSlug": "ai900",
       "domain": "GenerativeAI",
       "topic": "Embeddings",
@@ -2304,24 +2304,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Use embeddings/search when retrieval over external knowledge is required"
+          "label": "Use direct chat only for all enterprise knowledge scenarios"
         },
         {
           "key": "B",
-          "label": "Use direct chat only for all enterprise knowledge scenarios"
+          "label": "Use embeddings/search when retrieval over external knowledge is required"
         },
         {
           "key": "C",
           "label": "Use embeddings only for image generation"
         }
       ],
-      "correctOption": "A",
-      "correctLabel": "Use embeddings/search when retrieval over external knowledge is required. Vector retrieval is central to grounding external corpora.",
-      "rationaleHtml": "Reference: <a href=\"https://learn.microsoft.com/en-us/azure/search/vector-search-overview\">Vector search overview</a>",
+      "correctOption": "B",
+      "correctLabel": "Use embeddings/search when retrieval over external knowledge is required",
+      "rationaleHtml": "Vector retrieval is central to grounding external corpora.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/search/vector-search-overview\">Vector search overview</a>",
       "extraHtml": "Direct chat without retrieval often hallucinates or misses proprietary context. Embeddings are not limited to image generation."
     },
     {
-      "id": "ai900-76376d4de3fb",
+      "id": "ai900-72da0b176402",
       "examSlug": "ai900",
       "domain": "GenerativeAI",
       "topic": "Conversation",
@@ -2334,24 +2334,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Keep rolling conversation history with summarization/windowing"
+          "label": "Send only the latest user message with each request to save tokens"
         },
         {
           "key": "B",
-          "label": "Send only last user turn every time"
+          "label": "Keep rolling conversation history with summarization/windowing"
         },
         {
           "key": "C",
           "label": "Retrain the model per conversation"
         }
       ],
-      "correctOption": "A",
-      "correctLabel": "Keep rolling conversation history with summarization/windowing. This balances context retention with context-window constraints.",
-      "rationaleHtml": "Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/openai/how-to/chatgpt\">Chat completions guidance</a>",
+      "correctOption": "B",
+      "correctLabel": "Keep rolling conversation history with summarization/windowing",
+      "rationaleHtml": "This balances context retention with context-window constraints.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/openai/how-to/chatgpt\">Chat completions guidance</a>",
       "extraHtml": "Single-turn requests lose continuity. Retraining per user session is infeasible and unnecessary."
     },
     {
-      "id": "ai900-5df003635bc7",
+      "id": "ai900-4e1a345390c0",
       "examSlug": "ai900",
       "domain": "GenerativeAI",
       "topic": "Security",
@@ -2364,24 +2364,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Defense-in-depth with system instructions, input filtering, and tool restrictions"
+          "label": "Increase temperature so that varied answers make jailbreak prompts unreliable"
         },
         {
           "key": "B",
-          "label": "Increase temperature to make answers varied"
+          "label": "Disable logging"
         },
         {
           "key": "C",
-          "label": "Disable logging"
+          "label": "Defense-in-depth: system instructions, input filtering, tool restrictions"
         }
       ],
-      "correctOption": "A",
-      "correctLabel": "Defense-in-depth with system instructions, input filtering, and tool restrictions. Multi-layer controls are required against prompt attacks.",
-      "rationaleHtml": "Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/openai/concepts/content-filter-prompt-shields\">Prompt shields and protections</a>",
+      "correctOption": "C",
+      "correctLabel": "Defense-in-depth: system instructions, input filtering, tool restrictions",
+      "rationaleHtml": "Multi-layer controls are required against prompt attacks.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/openai/concepts/content-filter-prompt-shields\">Prompt shields and protections</a>",
       "extraHtml": "Temperature is not a jailbreak defense. Disabling logs reduces forensic visibility and governance quality."
     },
     {
-      "id": "ai900-f152a3df45da",
+      "id": "ai900-9399c259290d",
       "examSlug": "ai900",
       "domain": "GenerativeAI",
       "topic": "AzureOpenAI",
@@ -2406,12 +2406,12 @@
         }
       ],
       "correctOption": "A",
-      "correctLabel": "Azure OpenAI image generation models. They support prompt-based image creation under Azure controls.",
-      "rationaleHtml": "Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/openai/overview\">Azure OpenAI overview</a>",
+      "correctLabel": "Azure OpenAI image generation models",
+      "rationaleHtml": "They support prompt-based image creation under Azure controls.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/openai/overview\">Azure OpenAI overview</a>",
       "extraHtml": "SQL and speech synthesis do not generate images from prompts."
     },
     {
-      "id": "ai900-116d8c62e3ea",
+      "id": "ai900-30ffd4c3efa0",
       "examSlug": "ai900",
       "domain": "GenerativeAI",
       "topic": "Foundry",
@@ -2424,24 +2424,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Prompt flow with evaluation steps"
+          "label": "Azure Backup vault"
         },
         {
           "key": "B",
-          "label": "Azure Backup vault"
+          "label": "Prompt flow with evaluation steps"
         },
         {
           "key": "C",
           "label": "Azure Front Door rules only"
         }
       ],
-      "correctOption": "A",
-      "correctLabel": "Prompt flow with evaluation steps. It supports modular LLM pipelines and repeatable test/evaluation runs.",
-      "rationaleHtml": "Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-studio/how-to/prompt-flow\">Prompt flow</a>",
+      "correctOption": "B",
+      "correctLabel": "Prompt flow with evaluation steps",
+      "rationaleHtml": "It supports modular LLM pipelines and repeatable test/evaluation runs.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-studio/how-to/prompt-flow\">Prompt flow</a>",
       "extraHtml": "Backup and Front Door are infrastructure services, not AI workflow orchestration and scoring frameworks."
     },
     {
-      "id": "ai900-6b1ae43cb994",
+      "id": "ai900-10852d2d4d0d",
       "examSlug": "ai900",
       "domain": "GenerativeAI",
       "topic": "RAG",
@@ -2454,24 +2454,24 @@
       "options": [
         {
           "key": "A",
-          "label": "RAG with source-passage return and citation formatting"
+          "label": "Pure free-form generation with no retrieval"
         },
         {
           "key": "B",
-          "label": "Pure free-form generation with no retrieval"
+          "label": "RAG with source-passage return and citation formatting"
         },
         {
           "key": "C",
           "label": "OCR-only pipeline"
         }
       ],
-      "correctOption": "A",
-      "correctLabel": "RAG with source-passage return and citation formatting. Retrieval provenance enables traceability and auditability.",
-      "rationaleHtml": "Reference: <a href=\"https://learn.microsoft.com/en-us/azure/search/retrieval-augmented-generation-overview\">RAG with Azure AI Search</a>",
+      "correctOption": "B",
+      "correctLabel": "RAG with source-passage return and citation formatting",
+      "rationaleHtml": "Retrieval provenance enables traceability and auditability.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/search/retrieval-augmented-generation-overview\">RAG with Azure AI Search</a>",
       "extraHtml": "Free-form generation lacks provenance guarantees. OCR alone does not perform semantic retrieval and citation linking."
     },
     {
-      "id": "ai900-82b55766c581",
+      "id": "ai900-56f5ee89267e",
       "examSlug": "ai900",
       "domain": "GenerativeAI",
       "topic": "Foundry",
@@ -2484,24 +2484,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Foundry is an app-development environment; Azure OpenAI is model API service access"
+          "label": "Foundry is only a data storage service; Azure OpenAI is only a networking service"
         },
         {
           "key": "B",
-          "label": "Foundry is only storage; OpenAI is only networking"
+          "label": "They are identical products"
         },
         {
           "key": "C",
-          "label": "They are identical products"
+          "label": "Foundry is an app-development environment; Azure OpenAI gives model API access"
         }
       ],
-      "correctOption": "A",
-      "correctLabel": "Foundry is an app-development environment; Azure OpenAI is model API service access. They are complementary, not identical.",
-      "rationaleHtml": "Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-studio/what-is-ai-studio\">What is Azure AI Foundry</a>",
+      "correctOption": "C",
+      "correctLabel": "Foundry is an app-development environment; Azure OpenAI gives model API access",
+      "rationaleHtml": "They are complementary, not identical.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-studio/what-is-ai-studio\">What is Azure AI Foundry</a>",
       "extraHtml": "Foundry spans broader lifecycle tooling. Azure OpenAI specifically exposes OpenAI models within Azure controls."
     },
     {
-      "id": "ai900-8970c3cbb663",
+      "id": "ai900-5cf0ccae5dfa",
       "examSlug": "ai900",
       "domain": "GenerativeAI",
       "topic": "ResponsibleAI",
@@ -2526,12 +2526,12 @@
         }
       ],
       "correctOption": "A",
-      "correctLabel": "Pre-inference input moderation pipeline. Screening prompts before inference helps prevent disallowed request handling.",
-      "rationaleHtml": "Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/openai/concepts/content-filter\">Content filter architecture</a>",
+      "correctLabel": "Pre-inference input moderation pipeline",
+      "rationaleHtml": "Screening prompts before inference helps prevent disallowed request handling.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/openai/concepts/content-filter\">Content filter architecture</a>",
       "extraHtml": "Context window size does not enforce policy. Removing role messages weakens guardrails."
     },
     {
-      "id": "ai900-9848355cf455",
+      "id": "ai900-cc1d6b0a2b01",
       "examSlug": "ai900",
       "domain": "GenerativeAI",
       "topic": "Parameters",
@@ -2544,24 +2544,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Frequency penalty"
-        },
-        {
-          "key": "B",
           "label": "VM disk size"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "OCR confidence threshold"
+        },
+        {
+          "key": "C",
+          "label": "Frequency penalty"
         }
       ],
-      "correctOption": "A",
-      "correctLabel": "Frequency penalty. It can discourage repeated tokens/phrases during generation.",
-      "rationaleHtml": "Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/openai/how-to/completions\">Generation parameters</a>",
+      "correctOption": "C",
+      "correctLabel": "Frequency penalty",
+      "rationaleHtml": "It can discourage repeated tokens/phrases during generation.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/openai/how-to/completions\">Generation parameters</a>",
       "extraHtml": "Disk size and OCR confidence are unrelated to token-level repetition behavior in text generation."
     },
     {
-      "id": "ai900-7ff9341f5c8b",
+      "id": "ai900-0183098a30b1",
       "examSlug": "ai900",
       "domain": "AIWorkloads",
       "topic": "WorkloadMapping",
@@ -2582,16 +2582,16 @@
         },
         {
           "key": "C",
-          "label": "Speech for image tagging and OCR"
+          "label": "Speech for image tagging, OCR for text keywords, NLP for call audio"
         }
       ],
       "correctOption": "A",
-      "correctLabel": "NLP for text keywords, vision for images, speech-to-text for calls. Each task maps to its native AI modality.",
-      "rationaleHtml": "Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/what-are-ai-services\">Azure AI services overview</a>",
+      "correctLabel": "NLP for text keywords, vision for images, speech-to-text for calls",
+      "rationaleHtml": "Each task maps to its native AI modality.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/what-are-ai-services\">Azure AI services overview</a>",
       "extraHtml": "Using one modality for all tasks is a common design mistake. Correct workload mapping improves accuracy and cost efficiency."
     },
     {
-      "id": "ai900-bae7a0bbcdfc",
+      "id": "ai900-2fdc5219f8cc",
       "examSlug": "ai900",
       "domain": "AIWorkloads",
       "topic": "ResponsibleAI",
@@ -2604,24 +2604,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Privacy and security"
+          "label": "Inclusiveness"
         },
         {
           "key": "B",
-          "label": "Inclusiveness"
+          "label": "Privacy and security"
         },
         {
           "key": "C",
           "label": "Transparency"
         }
       ],
-      "correctOption": "A",
-      "correctLabel": "Privacy and security. It focuses on protecting sensitive data and controlling access throughout the AI lifecycle.",
-      "rationaleHtml": "Reference: <a href=\"https://learn.microsoft.com/en-us/azure/machine-learning/concept-responsible-ai\">Responsible AI principles</a>",
+      "correctOption": "B",
+      "correctLabel": "Privacy and security",
+      "rationaleHtml": "It focuses on protecting sensitive data and controlling access throughout the AI lifecycle.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/machine-learning/concept-responsible-ai\">Responsible AI principles</a>",
       "extraHtml": "Transparency explains behavior, and inclusiveness improves accessibility. Data protection controls map to privacy and security."
     },
     {
-      "id": "ai900-51cf88d3d01c",
+      "id": "ai900-1408d91b6a2d",
       "examSlug": "ai900",
       "domain": "AIWorkloads",
       "topic": "ResponsibleAI",
@@ -2646,12 +2646,12 @@
         }
       ],
       "correctOption": "A",
-      "correctLabel": "Accountability. It defines ownership for model governance, operational decisions, and corrective actions.",
-      "rationaleHtml": "Reference: <a href=\"https://learn.microsoft.com/en-us/azure/machine-learning/concept-responsible-ai\">Responsible AI principles</a>",
+      "correctLabel": "Accountability",
+      "rationaleHtml": "It defines ownership for model governance, operational decisions, and corrective actions.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/machine-learning/concept-responsible-ai\">Responsible AI principles</a>",
       "extraHtml": "Fairness governs outcomes across groups, and reliability covers stable behavior. Governance ownership is accountability."
     },
     {
-      "id": "ai900-ddc6afcb2b81",
+      "id": "ai900-d68df2919160",
       "examSlug": "ai900",
       "domain": "AIWorkloads",
       "topic": "ResponsibleAI",
@@ -2676,12 +2676,12 @@
         }
       ],
       "correctOption": "A",
-      "correctLabel": "Inclusiveness. It emphasizes designing AI systems that are usable by people with a wide range of abilities and contexts.",
-      "rationaleHtml": "Reference: <a href=\"https://learn.microsoft.com/en-us/azure/machine-learning/concept-responsible-ai\">Responsible AI principles</a>",
+      "correctLabel": "Inclusiveness",
+      "rationaleHtml": "It emphasizes designing AI systems that are usable by people with a wide range of abilities and contexts.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/machine-learning/concept-responsible-ai\">Responsible AI principles</a>",
       "extraHtml": "Privacy/security protects data, while accountability addresses governance ownership. Inclusiveness is about broad accessibility by design."
     },
     {
-      "id": "ai900-6e360b8c475f",
+      "id": "ai900-d5197e80270b",
       "examSlug": "ai900",
       "domain": "AIWorkloads",
       "topic": "KnowledgeMining",
@@ -2694,24 +2694,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Document extraction pipeline plus Azure AI Search indexing"
-        },
-        {
-          "key": "B",
           "label": "Face detection plus OCR only"
         },
         {
+          "key": "B",
+          "label": "Document extraction pipeline plus Azure AI Search indexing"
+        },
+        {
           "key": "C",
-          "label": "Speech translation plus clustering"
+          "label": "Speech translation plus clustering of the extracted contract text"
         }
       ],
-      "correctOption": "A",
-      "correctLabel": "Document extraction pipeline plus Azure AI Search indexing. This combines document understanding with retrieval for knowledge mining.",
-      "rationaleHtml": "Reference: <a href=\"https://learn.microsoft.com/en-us/azure/search/search-what-is-azure-search\">Azure AI Search overview</a>",
+      "correctOption": "B",
+      "correctLabel": "Document extraction pipeline plus Azure AI Search indexing",
+      "rationaleHtml": "This combines document understanding with retrieval for knowledge mining.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/search/search-what-is-azure-search\">Azure AI Search overview</a>",
       "extraHtml": "Face and speech services do not provide contract-centric retrieval architecture. Search indexing is required for semantic discovery workflows."
     },
     {
-      "id": "ai900-5c02d53c6952",
+      "id": "ai900-eb5e2e1abbf5",
       "examSlug": "ai900",
       "domain": "AIWorkloads",
       "topic": "ResponsibleAI",
@@ -2724,24 +2724,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Transparency"
+          "label": "Fairness"
         },
         {
           "key": "B",
-          "label": "Fairness"
+          "label": "Transparency"
         },
         {
           "key": "C",
           "label": "Inclusiveness"
         }
       ],
-      "correctOption": "A",
-      "correctLabel": "Transparency. It requires communicating AI use and making system behavior understandable to stakeholders.",
-      "rationaleHtml": "Reference: <a href=\"https://learn.microsoft.com/en-us/azure/machine-learning/concept-responsible-ai\">Responsible AI principles</a>",
+      "correctOption": "B",
+      "correctLabel": "Transparency",
+      "rationaleHtml": "It requires communicating AI use and making system behavior understandable to stakeholders.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/machine-learning/concept-responsible-ai\">Responsible AI principles</a>",
       "extraHtml": "Fairness addresses equitable outcomes and inclusiveness addresses usability. Disclosure and explainability are transparency goals."
     },
     {
-      "id": "ai900-9516ad0969a6",
+      "id": "ai900-b68f74a04675",
       "examSlug": "ai900",
       "domain": "MachineLearning",
       "topic": "CoreConcepts",
@@ -2754,24 +2754,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Data leakage between splits"
-        },
-        {
-          "key": "B",
           "label": "Underfitting"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "Class imbalance only"
+        },
+        {
+          "key": "C",
+          "label": "Data leakage between splits"
         }
       ],
-      "correctOption": "A",
-      "correctLabel": "Data leakage between splits. Overlap between training and validation data can inflate apparent performance and hide generalization risk.",
-      "rationaleHtml": "Reference: <a href=\"https://learn.microsoft.com/en-us/azure/machine-learning/concept-train-machine-learning-model\">Training and validation concepts</a>",
+      "correctOption": "C",
+      "correctLabel": "Data leakage between splits",
+      "rationaleHtml": "Overlap between training and validation data can inflate apparent performance and hide generalization risk.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/machine-learning/concept-train-machine-learning-model\">Training and validation concepts</a>",
       "extraHtml": "Underfitting lowers both train and validation performance. Class imbalance can affect metrics, but split leakage directly explains suspicious validation gains."
     },
     {
-      "id": "ai900-da975f457caf",
+      "id": "ai900-c940f30d7ca5",
       "examSlug": "ai900",
       "domain": "MachineLearning",
       "topic": "Metrics",
@@ -2784,24 +2784,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Recall increases while precision decreases"
+          "label": "Precision and recall both always increase"
         },
         {
           "key": "B",
-          "label": "Precision and recall both always increase"
+          "label": "Recall increases while precision decreases"
         },
         {
           "key": "C",
           "label": "Recall decreases while precision increases"
         }
       ],
-      "correctOption": "A",
-      "correctLabel": "Recall increases while precision decreases. Lower thresholds classify more cases as positive, catching more true positives and more false positives.",
-      "rationaleHtml": "Reference: <a href=\"https://learn.microsoft.com/en-us/azure/machine-learning/how-to-understand-automated-ml-metrics\">Classification metrics</a>",
+      "correctOption": "B",
+      "correctLabel": "Recall increases while precision decreases",
+      "rationaleHtml": "Lower thresholds classify more cases as positive, catching more true positives and more false positives.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/machine-learning/how-to-understand-automated-ml-metrics\">Classification metrics</a>",
       "extraHtml": "Precision-recall tradeoff is common in imbalanced risk models. You tune threshold based on business cost of false positives vs false negatives."
     },
     {
-      "id": "ai900-c20447818395",
+      "id": "ai900-d9a2363e9c02",
       "examSlug": "ai900",
       "domain": "MachineLearning",
       "topic": "DeepLearning",
@@ -2814,24 +2814,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Convolutional neural networks (CNNs)"
-        },
-        {
-          "key": "B",
           "label": "ARIMA models"
         },
         {
+          "key": "B",
+          "label": "K-means clustering of raw image pixels"
+        },
+        {
           "key": "C",
-          "label": "K-means clustering"
+          "label": "Convolutional neural networks (CNNs)"
         }
       ],
-      "correctOption": "A",
-      "correctLabel": "Convolutional neural networks (CNNs). CNNs are designed to learn spatial hierarchies and local patterns in images.",
-      "rationaleHtml": "Reference: <a href=\"https://learn.microsoft.com/en-us/azure/machine-learning/concept-deep-learning-vs-machine-learning\">Deep learning concepts</a>",
+      "correctOption": "C",
+      "correctLabel": "Convolutional neural networks (CNNs)",
+      "rationaleHtml": "CNNs are designed to learn spatial hierarchies and local patterns in images.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/machine-learning/concept-deep-learning-vs-machine-learning\">Deep learning concepts</a>",
       "extraHtml": "ARIMA is forecasting-oriented and K-means is unsupervised clustering. CNNs are the canonical baseline for many vision workloads."
     },
     {
-      "id": "ai900-ee1b6a966fd6",
+      "id": "ai900-2df1f6e878c8",
       "examSlug": "ai900",
       "domain": "ComputerVision",
       "topic": "Face",
@@ -2856,12 +2856,12 @@
         }
       ],
       "correctOption": "A",
-      "correctLabel": "Azure AI Face. It provides specialized face analysis and matching capabilities for face comparison scenarios.",
-      "rationaleHtml": "Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/computer-vision/overview-identity\">Face capabilities overview</a>",
+      "correctLabel": "Azure AI Face",
+      "rationaleHtml": "It provides specialized face analysis and matching capabilities for face comparison scenarios.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/computer-vision/overview-identity\">Face capabilities overview</a>",
       "extraHtml": "Translator and Search are not facial biometric services. Face-focused APIs are designed for this use case."
     },
     {
-      "id": "ai900-7a7e0485bb94",
+      "id": "ai900-eae80398b1c0",
       "examSlug": "ai900",
       "domain": "ComputerVision",
       "topic": "DocumentProcessing",
@@ -2886,12 +2886,12 @@
         }
       ],
       "correctOption": "A",
-      "correctLabel": "Azure AI Document Intelligence. It extracts structured fields and tabular data from business documents.",
-      "rationaleHtml": "Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/overview\">Document Intelligence overview</a>",
+      "correctLabel": "Azure AI Document Intelligence",
+      "rationaleHtml": "It extracts structured fields and tabular data from business documents.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/overview\">Document Intelligence overview</a>",
       "extraHtml": "Read-only OCR provides text but not robust structured extraction. Speech services do not parse document layouts."
     },
     {
-      "id": "ai900-25e05c97451f",
+      "id": "ai900-12b9dbc0c753",
       "examSlug": "ai900",
       "domain": "ComputerVision",
       "topic": "Architecture",
@@ -2912,16 +2912,16 @@
         },
         {
           "key": "C",
-          "label": "Sentiment analysis only"
+          "label": "Sentiment analysis of social posts about road congestion"
         }
       ],
       "correctOption": "A",
-      "correctLabel": "Combine image classification with object detection. Classification handles scene-level state, while detection provides object-level counts and locations.",
-      "rationaleHtml": "Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/computer-vision/overview\">Computer vision workloads</a>",
+      "correctLabel": "Combine image classification with object detection",
+      "rationaleHtml": "Classification handles scene-level state, while detection provides object-level counts and locations.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/computer-vision/overview\">Computer vision workloads</a>",
       "extraHtml": "OCR and sentiment do not localize vehicles in images. Multi-task vision pipelines are common in traffic analytics."
     },
     {
-      "id": "ai900-b495f9fa3aed",
+      "id": "ai900-3dc7d20485c0",
       "examSlug": "ai900",
       "domain": "ComputerVision",
       "topic": "CustomVision",
@@ -2946,12 +2946,12 @@
         }
       ],
       "correctOption": "A",
-      "correctLabel": "Insufficient representative labeled data for custom vision. Model generalization depends on data quality, quantity, and diversity.",
-      "rationaleHtml": "Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/custom-vision-service/overview\">Custom Vision overview</a>",
+      "correctLabel": "Insufficient representative labeled data for custom vision",
+      "rationaleHtml": "Model generalization depends on data quality, quantity, and diversity.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/custom-vision-service/overview\">Custom Vision overview</a>",
       "extraHtml": "Supervised classification requires labels, and lighting variation matters significantly for robust visual performance."
     },
     {
-      "id": "ai900-afb204dc537c",
+      "id": "ai900-8350135f6597",
       "examSlug": "ai900",
       "domain": "NLP",
       "topic": "IntentEntity",
@@ -2964,24 +2964,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Conversational Language Understanding (intent recognition)"
+          "label": "Key phrase extraction to tag each request by its main topic"
         },
         {
           "key": "B",
-          "label": "Key phrase extraction only"
+          "label": "OCR"
         },
         {
           "key": "C",
-          "label": "OCR"
+          "label": "Conversational Language Understanding (intent recognition)"
         }
       ],
-      "correctOption": "A",
-      "correctLabel": "Conversational Language Understanding (intent recognition). Intent models are designed for goal-based routing in conversational systems.",
-      "rationaleHtml": "Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/language-service/conversational-language-understanding/overview\">CLU overview</a>",
+      "correctOption": "C",
+      "correctLabel": "Conversational Language Understanding (intent recognition)",
+      "rationaleHtml": "Intent models are designed for goal-based routing in conversational systems.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/language-service/conversational-language-understanding/overview\">CLU overview</a>",
       "extraHtml": "Key phrases identify topics but do not reliably infer actionable intent. OCR is not a conversational NLP router."
     },
     {
-      "id": "ai900-1d92302d50fe",
+      "id": "ai900-4b8837c88a81",
       "examSlug": "ai900",
       "domain": "NLP",
       "topic": "Speech",
@@ -2994,24 +2994,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Speech translation"
-        },
-        {
-          "key": "B",
           "label": "Sentiment analysis"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "Face detection"
+        },
+        {
+          "key": "C",
+          "label": "Speech translation"
         }
       ],
-      "correctOption": "A",
-      "correctLabel": "Speech translation. It combines speech recognition and translation for spoken multilingual interactions.",
-      "rationaleHtml": "Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/speech-service/speech-translation\">Speech translation overview</a>",
+      "correctOption": "C",
+      "correctLabel": "Speech translation",
+      "rationaleHtml": "It combines speech recognition and translation for spoken multilingual interactions.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/speech-service/speech-translation\">Speech translation overview</a>",
       "extraHtml": "Sentiment analysis does not perform bilingual speech conversion. Face detection is unrelated to audio translation."
     },
     {
-      "id": "ai900-812e40d961b0",
+      "id": "ai900-543c72cf6b9b",
       "examSlug": "ai900",
       "domain": "NLP",
       "topic": "Sentiment",
@@ -3024,24 +3024,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Sentence-level sentiment analysis"
-        },
-        {
-          "key": "B",
           "label": "Language detection only"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "Key phrase extraction only"
+        },
+        {
+          "key": "C",
+          "label": "Sentence-level sentiment analysis"
         }
       ],
-      "correctOption": "A",
-      "correctLabel": "Sentence-level sentiment analysis. It reveals polarity at finer granularity than document-level scoring.",
-      "rationaleHtml": "Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/language-service/sentiment-opinion-mining/overview\">Sentiment and opinion mining</a>",
+      "correctOption": "C",
+      "correctLabel": "Sentence-level sentiment analysis",
+      "rationaleHtml": "It reveals polarity at finer granularity than document-level scoring.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/language-service/sentiment-opinion-mining/overview\">Sentiment and opinion mining</a>",
       "extraHtml": "Language detection identifies language, and key phrases identify themes. Neither alone gives sentence-by-sentence sentiment polarity."
     },
     {
-      "id": "ai900-69281a85e759",
+      "id": "ai900-91de86362169",
       "examSlug": "ai900",
       "domain": "NLP",
       "topic": "EntityRecognition",
@@ -3054,20 +3054,20 @@
       "options": [
         {
           "key": "A",
-          "label": "Named Entity Recognition and PII detection"
+          "label": "OCR layout extraction from transcript files"
         },
         {
           "key": "B",
-          "label": "OCR layout extraction"
+          "label": "Named Entity Recognition and PII detection"
         },
         {
           "key": "C",
           "label": "Text-to-speech"
         }
       ],
-      "correctOption": "A",
-      "correctLabel": "Named Entity Recognition and PII detection. These identify sensitive entities in text for masking and governance workflows.",
-      "rationaleHtml": "Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/language-service/personally-identifiable-information/overview\">PII detection overview</a>",
+      "correctOption": "B",
+      "correctLabel": "Named Entity Recognition and PII detection",
+      "rationaleHtml": "These identify sensitive entities in text for masking and governance workflows.<br><br>Reference: <a href=\"https://learn.microsoft.com/en-us/azure/ai-services/language-service/personally-identifiable-information/overview\">PII detection overview</a>",
       "extraHtml": "OCR is for document/image text extraction, while text-to-speech generates audio. Entity/PII analysis is the appropriate text-governance control."
     }
   ]

@@ -3,9 +3,9 @@
     "slug": "ab100",
     "code": "AB-100",
     "title": "AB-100",
-    "sourceFile": "ab100_flashcards_2026-04-02.csv",
-    "deckVersion": "2026-04-02",
-    "updatedOn": "2026-04-02",
+    "sourceFile": "ab100_flashcards_2026-12-29.csv",
+    "deckVersion": "2026-12-29",
+    "updatedOn": "2026-12-29",
     "questionCount": 77,
     "domains": [
       "Deploy",
@@ -93,7 +93,7 @@
   },
   "questions": [
     {
-      "id": "ab100-e1e9009f62db",
+      "id": "ab100-83fec88d775e",
       "examSlug": "ab100",
       "domain": "Planning",
       "topic": "AgentStrategy",
@@ -106,7 +106,7 @@
       "options": [
         {
           "key": "A",
-          "label": "Single autonomous agent handling all three tasks"
+          "label": "Single autonomous agent with one generative model handling all three workloads"
         },
         {
           "key": "B",
@@ -114,7 +114,7 @@
         },
         {
           "key": "C",
-          "label": "Prompt and response agent with manual task switching"
+          "label": "Prompt and response agent where users manually switch between task topics"
         }
       ],
       "correctOption": "B",
@@ -123,7 +123,7 @@
       "extraHtml": "Multi-agent orchestration enables specialized agents (document extraction, computer vision, analytics) to collaborate on complex workflows with domain-specific optimization. Single agents lack specialization for varied data types. Prompt/response agents require manual orchestration unsuitable for automation.<br><br>Reference: <a href=\"https://learn.microsoft.com/microsoft-copilot-studio/fundamentals-agents\">Multi-agent orchestration</a>"
     },
     {
-      "id": "ab100-5e949d69a872",
+      "id": "ab100-e7724759e98b",
       "examSlug": "ab100",
       "domain": "Planning",
       "topic": "DataPreparation",
@@ -136,24 +136,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Use raw data directly with agent data cleaning"
-        },
-        {
-          "key": "B",
           "label": "Implement ETL pipeline cleaning, validating, and standardizing before grounding"
         },
         {
+          "key": "B",
+          "label": "Ground the agent on the raw data and let generative answers reconcile inconsistencies at runtime"
+        },
+        {
           "key": "C",
-          "label": "Manual review of all 50TB records"
+          "label": "Assign data stewards to manually review and correct all 50TB of records"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "A",
       "correctLabel": "Implement ETL pipeline cleaning, validating, and standardizing before grounding",
       "rationaleHtml": "",
       "extraHtml": "ETL pipelines systematically clean, validate, standardize, and enrich data ensuring high-quality agent grounding with accurate, consistent responses. Raw data causes agent hallucinations and errors. Manual review of 50TB doesn't scale.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/architecture/data-guide/big-data/data-preparation\">Data preparation for AI</a>"
     },
     {
-      "id": "ab100-a4d240db958c",
+      "id": "ab100-d3a48b5e0f30",
       "examSlug": "ab100",
       "domain": "Planning",
       "topic": "ROIAnalysis",
@@ -166,24 +166,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Qualitative benefit descriptions without metrics"
-        },
-        {
-          "key": "B",
           "label": "ROI analysis comparing total cost of ownership with measurable business outcomes"
         },
         {
+          "key": "B",
+          "label": "Qualitative benefit narratives from pilot users presented without financial metrics"
+        },
+        {
           "key": "C",
-          "label": "Competitive analysis of AI adoption"
+          "label": "Competitive benchmarking of AI adoption rates among peer retail organizations"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "A",
       "correctLabel": "ROI analysis comparing total cost of ownership with measurable business outcomes",
       "rationaleHtml": "",
       "extraHtml": "ROI analysis quantifies costs (licensing, development, infrastructure) against measurable benefits (time savings, error reduction, revenue increase) providing financial justification. Qualitative descriptions lack quantification. Competitive analysis doesn't demonstrate organizational ROI.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/cloud-adoption-framework/strategy/business-outcomes/\">Business outcomes framework</a>"
     },
     {
-      "id": "ab100-ee3bac5ce2de",
+      "id": "ab100-e501a6f6049f",
       "examSlug": "ab100",
       "domain": "Planning",
       "topic": "BuildVsBuy",
@@ -196,7 +196,7 @@
       "options": [
         {
           "key": "A",
-          "label": "Cost only without considering capabilities"
+          "label": "Upfront licensing cost comparison alone, without weighing capability fit or maintenance"
         },
         {
           "key": "B",
@@ -204,7 +204,7 @@
         },
         {
           "key": "C",
-          "label": "Always build custom for maximum control"
+          "label": "Default to building custom agents in every case to retain maximum control over behavior"
         }
       ],
       "correctOption": "B",
@@ -213,7 +213,7 @@
       "extraHtml": "Build-vs-buy analysis considers customization requirements balanced with development/maintenance costs and time-to-market. Prebuilt agents accelerate deployment for standard scenarios; custom agents justify complex unique requirements. Cost-only or always-build approaches miss critical trade-offs.<br><br>Reference: <a href=\"https://learn.microsoft.com/dynamics365/customer-service/copilot-overview\">Dynamics 365 Copilot agents</a>"
     },
     {
-      "id": "ab100-7044ea1548dd",
+      "id": "ab100-61f9b8dc5f2c",
       "examSlug": "ab100",
       "domain": "Planning",
       "topic": "CloudAdoptionFramework",
@@ -226,24 +226,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Random AI experimentation without framework"
+          "label": "Unstructured AI experimentation by individual teams without a guiding framework"
         },
         {
           "key": "B",
-          "label": "AI adoption process with business outcomes, governance, and organizational alignment"
+          "label": "Technology-first selection of AI models and platforms before defining business strategy"
         },
         {
           "key": "C",
-          "label": "Technology-first approach ignoring business strategy"
+          "label": "AI adoption process with business outcomes, governance, and organizational alignment"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "C",
       "correctLabel": "AI adoption process with business outcomes, governance, and organizational alignment",
       "rationaleHtml": "",
       "extraHtml": "Cloud Adoption Framework AI adoption process aligns AI strategy with business outcomes, establishes governance, defines organizational readiness, and integrates AI systematically. Random experimentation wastes resources. Technology-first approaches lack business value alignment.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/cloud-adoption-framework/innovate/ai/ai-adoption-framework\">AI Cloud Adoption Framework</a>"
     },
     {
-      "id": "ab100-7b4029dc6f1e",
+      "id": "ab100-cf957c154503",
       "examSlug": "ab100",
       "domain": "Planning",
       "topic": "ModelRouter",
@@ -256,24 +256,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Use most expensive model for all tasks"
+          "label": "Deploy the most capable premium model for every task to guarantee consistent quality"
         },
         {
           "key": "B",
-          "label": "Implement model router directing requests to optimal models by task complexity"
+          "label": "Deploy the lowest-cost small model for every task regardless of output quality"
         },
         {
           "key": "C",
-          "label": "Use cheapest model for all tasks regardless of quality"
+          "label": "Implement model router directing requests to optimal models by task complexity"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "C",
       "correctLabel": "Implement model router directing requests to optimal models by task complexity",
       "rationaleHtml": "",
       "extraHtml": "Model routers intelligently route requests to appropriate models based on complexity and cost, using smaller models for simple tasks and advanced models for complex scenarios, optimizing cost-performance trade-off. Single-model approaches miss optimization opportunities.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-services/openai/how-to/model-router\">Model routing strategies</a>"
     },
     {
-      "id": "ab100-a767fa1a88aa",
+      "id": "ab100-81c3833f5b5d",
       "examSlug": "ab100",
       "domain": "Planning",
       "topic": "DataIntegration",
@@ -286,24 +286,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Manual data copying between systems"
+          "label": "Manually exporting SAP and SharePoint data into Dataverse tables"
         },
         {
           "key": "B",
-          "label": "Virtual data integration with connectors and real-time access"
+          "label": "Separate agents, each grounded on only one of the source systems"
         },
         {
           "key": "C",
-          "label": "Isolated agents per data source"
+          "label": "Virtual data integration with connectors and real-time access"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "C",
       "correctLabel": "Virtual data integration with connectors and real-time access",
       "rationaleHtml": "",
       "extraHtml": "Virtual data integration using connectors enables agents to access multiple systems in real-time without data duplication, ensuring current data and reducing synchronization overhead. Data copying creates inconsistency and lag. Isolated agents fragment user experience.<br><br>Reference: <a href=\"https://learn.microsoft.com/power-platform/admin/wp-onpremises-gateway\">Data integration patterns</a>"
     },
     {
-      "id": "ab100-26aa518ef6c7",
+      "id": "ab100-d260853d013e",
       "examSlug": "ab100",
       "domain": "Planning",
       "topic": "PromptLibrary",
@@ -316,24 +316,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Shared Word document with prompts"
-        },
-        {
-          "key": "B",
           "label": "Centralized prompt repository with version control, categorization, and governance"
         },
         {
+          "key": "B",
+          "label": "Shared OneNote notebook where any team member can paste and edit prompts"
+        },
+        {
           "key": "C",
-          "label": "Individual team prompt storage without sharing"
+          "label": "Each team storing its own prompts in private Copilot notebooks without cross-team sharing"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "A",
       "correctLabel": "Centralized prompt repository with version control, categorization, and governance",
       "rationaleHtml": "",
       "extraHtml": "Centralized prompt repositories enable versioning, access control, categorization by use case, and enterprise-wide sharing ensuring consistency and quality. Document-based approaches lack governance. Isolated storage prevents reuse and creates inconsistency.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-studio/how-to/prompt-flow\">Prompt management best practices</a>"
     },
     {
-      "id": "ab100-5c6310a40f0c",
+      "id": "ab100-bf9981a917a0",
       "examSlug": "ab100",
       "domain": "Planning",
       "topic": "SmallLanguageModels",
@@ -346,24 +346,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Generic large language models without customization"
+          "label": "Large general-purpose models prompted with a domain glossary"
         },
         {
           "key": "B",
-          "label": "Customized small language models fine-tuned on domain data"
+          "label": "Rule-based keyword systems with curated financial term dictionaries"
         },
         {
           "key": "C",
-          "label": "Rule-based systems without AI"
+          "label": "Customized small language models fine-tuned on domain data"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "C",
       "correctLabel": "Customized small language models fine-tuned on domain data",
       "rationaleHtml": "",
       "extraHtml": "Small language models (SLMs) fine-tuned on domain-specific data provide industry terminology understanding with lower latency and cost compared to large models. Generic models lack domain precision. Rule-based systems can't handle natural language variability.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-studio/how-to/fine-tune\">Fine-tuning language models</a>"
     },
     {
-      "id": "ab100-345a4bc0a924",
+      "id": "ab100-960534ec8b44",
       "examSlug": "ab100",
       "domain": "Planning",
       "topic": "AICoE",
@@ -376,24 +376,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Technical team only without business representation"
+          "label": "Technical team of data scientists, architects, and engineers without business or legal representation"
         },
         {
           "key": "B",
-          "label": "Cross-functional team covering strategy, ethics, security, compliance, and business value"
+          "label": "Single executive sponsor making all AI approval decisions"
         },
         {
           "key": "C",
-          "label": "Single person making all AI decisions"
+          "label": "Cross-functional team covering strategy, ethics, security, compliance, and business value"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "C",
       "correctLabel": "Cross-functional team covering strategy, ethics, security, compliance, and business value",
       "rationaleHtml": "",
       "extraHtml": "AI Centers of Excellence require cross-functional representation ensuring technical excellence, ethical AI practices, security compliance, and business value alignment. Technical-only teams miss business context. Single-person governance lacks diverse perspectives and scalability.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/cloud-adoption-framework/organize/cloud-center-of-excellence\">Center of Excellence organization</a>"
     },
     {
-      "id": "ab100-44e00203a8ee",
+      "id": "ab100-76d4deac74f7",
       "examSlug": "ab100",
       "domain": "Planning",
       "topic": "DataResidency",
@@ -406,24 +406,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Cloud services without region restrictions"
+          "label": "Globally distributed cloud storage with geo-replication across all available regions"
         },
         {
           "key": "B",
-          "label": "Region-specific data storage with access controls preventing cross-region transfer"
+          "label": "Patient data cached on clinicians' mobile devices for offline agent access"
         },
         {
           "key": "C",
-          "label": "Mobile device data storage"
+          "label": "Region-specific data storage with access controls preventing cross-region transfer"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "C",
       "correctLabel": "Region-specific data storage with access controls preventing cross-region transfer",
       "rationaleHtml": "",
       "extraHtml": "Region-specific data residency with enforced access controls ensures compliance by preventing data movement across geographic boundaries while enabling agent grounding. Unrestricted cloud storage violates compliance. Mobile storage lacks enterprise controls.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/compliance/offerings/\">Data residency compliance</a>"
     },
     {
-      "id": "ab100-01353ac5b328",
+      "id": "ab100-2209a42d1606",
       "examSlug": "ab100",
       "domain": "Planning",
       "topic": "MultiDynamics365",
@@ -436,24 +436,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Separate disconnected agents per app"
-        },
-        {
-          "key": "B",
           "label": "Multi-agent solution with shared knowledge base and cross-app orchestration"
         },
         {
+          "key": "B",
+          "label": "Separate Copilot Studio agents per app, each with its own isolated knowledge"
+        },
+        {
           "key": "C",
-          "label": "Manual data transfer between agent conversations"
+          "label": "Users copying context between agent conversations in each app manually"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "A",
       "correctLabel": "Multi-agent solution with shared knowledge base and cross-app orchestration",
       "rationaleHtml": "",
       "extraHtml": "Multi-agent architecture with shared knowledge bases and orchestration enables context sharing across Dynamics 365 apps, providing unified customer view. Disconnected agents create silos. Manual transfer doesn't scale and loses automation benefits.<br><br>Reference: <a href=\"https://learn.microsoft.com/dynamics365/copilot-overview\">Copilot across Dynamics 365</a>"
     },
     {
-      "id": "ab100-a262c226fd04",
+      "id": "ab100-704e3efc86b2",
       "examSlug": "ab100",
       "domain": "Planning",
       "topic": "PromptEngineering",
@@ -466,24 +466,24 @@
       "options": [
         {
           "key": "A",
-          "label": "English-only prompts without localization"
-        },
-        {
-          "key": "B",
           "label": "Culture-aware prompt engineering with localization, idiom avoidance, and context clarity"
         },
         {
+          "key": "B",
+          "label": "Single English-language prompt set used for all markets without localization"
+        },
+        {
           "key": "C",
-          "label": "Machine-translated prompts without validation"
+          "label": "Machine-translated prompts deployed to every regional market without native-speaker validation"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "A",
       "correctLabel": "Culture-aware prompt engineering with localization, idiom avoidance, and context clarity",
       "rationaleHtml": "",
       "extraHtml": "Culture-aware prompts consider language nuances, avoid idioms, provide cultural context, and undergo native speaker validation ensuring consistent agent behavior globally. English-only excludes markets. Machine translation without validation introduces errors and cultural mismatches.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-services/openai/concepts/prompt-engineering\">Global prompt engineering</a>"
     },
     {
-      "id": "ab100-35e830053fd8",
+      "id": "ab100-f10bf8a0aa8c",
       "examSlug": "ab100",
       "domain": "Planning",
       "topic": "AIHumanCollaboration",
@@ -496,24 +496,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Automating all tasks without human involvement"
+          "label": "Fully autonomous agents that execute every task and final decision end to end without any human involvement"
         },
         {
           "key": "B",
-          "label": "Agents providing insights, recommendations, and automating routine work while humans make final decisions"
+          "label": "Agents that make recommendations without explaining their reasoning or data sources to employees"
         },
         {
           "key": "C",
-          "label": "Agents working without transparency"
+          "label": "Agents providing insights, recommendations, and automating routine work while humans make final decisions"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "C",
       "correctLabel": "Agents providing insights, recommendations, and automating routine work while humans make final decisions",
       "rationaleHtml": "",
       "extraHtml": "Augmentation approach positions agents as decision support tools handling data analysis and routine tasks while humans apply judgment and accountability. Full automation misses human expertise value. Non-transparent agents prevent effective collaboration.<br><br>Reference: <a href=\"https://www.microsoft.com/ai/responsible-ai\">Responsible AI principles</a>"
     },
     {
-      "id": "ab100-0a62d754f55f",
+      "id": "ab100-383f97b15655",
       "examSlug": "ab100",
       "domain": "Planning",
       "topic": "DataAccessibility",
@@ -526,24 +526,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Proprietary data formats with no external access"
-        },
-        {
-          "key": "B",
           "label": "Open standards, APIs, and semantic data layers enabling external AI consumption"
         },
         {
+          "key": "B",
+          "label": "Proprietary data formats stored in internal databases with no external API access"
+        },
+        {
           "key": "C",
-          "label": "Unstructured data dumps without metadata"
+          "label": "Unstructured file dumps in a data lake without metadata or schema documentation"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "A",
       "correctLabel": "Open standards, APIs, and semantic data layers enabling external AI consumption",
       "rationaleHtml": "",
       "extraHtml": "Open standards (JSON, OData), well-documented APIs, and semantic layers enable external AI systems to discover and consume data, fostering ecosystem integration. Proprietary formats create lock-in. Unstructured data lacks discoverability and context.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/architecture/data-guide/big-data/data-lakes\">Data lake architecture</a>"
     },
     {
-      "id": "ab100-11672547f1ec",
+      "id": "ab100-f1860046d7d1",
       "examSlug": "ab100",
       "domain": "Planning",
       "topic": "CopilotStudioVsExtension",
@@ -556,24 +556,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Microsoft 365 Copilot extension only"
-        },
-        {
-          "key": "B",
           "label": "Copilot Studio with custom agents, connectors, and workflow orchestration"
         },
         {
+          "key": "B",
+          "label": "Microsoft 365 Copilot declarative agent that runs only inside the Copilot chat experience"
+        },
+        {
           "key": "C",
-          "label": "Generic chatbot without Microsoft integration"
+          "label": "Third-party generic chatbot framework without Microsoft connector integration"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "A",
       "correctLabel": "Copilot Studio with custom agents, connectors, and workflow orchestration",
       "rationaleHtml": "",
       "extraHtml": "Copilot Studio provides full agent development platform with custom topics, API connectors, workflow orchestration, and standalone deployment. M365 Copilot extensions enhance Microsoft 365 but lack standalone capabilities. Generic chatbots miss Microsoft ecosystem integration.<br><br>Reference: <a href=\"https://learn.microsoft.com/microsoft-copilot-studio/fundamentals-what-is-copilot-studio\">Copilot Studio capabilities</a>"
     },
     {
-      "id": "ab100-17bab621e331",
+      "id": "ab100-bf161ec30755",
       "examSlug": "ab100",
       "domain": "Planning",
       "topic": "TransferLearning",
@@ -586,24 +586,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Training from scratch with limited data"
+          "label": "Training a new small language model from scratch on the limited vertical data"
         },
         {
           "key": "B",
-          "label": "Transfer learning from pre-trained models with domain-specific fine-tuning"
+          "label": "Using an unrelated pre-trained model from another industry without customization"
         },
         {
           "key": "C",
-          "label": "Using unrelated model without customization"
+          "label": "Transfer learning from pre-trained models with domain-specific fine-tuning"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "C",
       "correctLabel": "Transfer learning from pre-trained models with domain-specific fine-tuning",
       "rationaleHtml": "",
       "extraHtml": "Transfer learning leverages pre-trained model knowledge while fine-tuning on domain data, achieving good results with limited data. Training from scratch requires massive datasets. Unrelated models lack domain understanding.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-studio/concepts/fine-tuning-overview\">Transfer learning and fine-tuning</a>"
     },
     {
-      "id": "ab100-0dd9809b3723",
+      "id": "ab100-e7926ac628a7",
       "examSlug": "ab100",
       "domain": "Planning",
       "topic": "ScalableDeployment",
@@ -616,7 +616,7 @@
       "options": [
         {
           "key": "A",
-          "label": "Single monolithic agent for all stores"
+          "label": "Single monolithic agent with identical logic, data, and rules deployed to all 200 stores"
         },
         {
           "key": "B",
@@ -624,7 +624,7 @@
         },
         {
           "key": "C",
-          "label": "Completely custom agents per store"
+          "label": "Fully custom agents built and maintained separately for each of the 200 stores"
         }
       ],
       "correctOption": "B",
@@ -633,7 +633,7 @@
       "extraHtml": "Configurable platform provides standard core agent capabilities while enabling store-specific customizations through configuration, data, and rules, balancing consistency with flexibility. Monolithic agents can't adapt. Fully custom agents multiply maintenance costs.<br><br>Reference: <a href=\"https://learn.microsoft.com/power-platform/guidance/adoption/environment-strategy\">Environment strategy patterns</a>"
     },
     {
-      "id": "ab100-09af4ed4ecce",
+      "id": "ab100-091931e18d1d",
       "examSlug": "ab100",
       "domain": "Planning",
       "topic": "MultiSourceGrounding",
@@ -646,24 +646,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Single data source only"
-        },
-        {
-          "key": "B",
           "label": "Multi-source knowledge base with source attribution and hybrid search"
         },
         {
+          "key": "B",
+          "label": "Single knowledge source indexing only the SharePoint document library"
+        },
+        {
           "key": "C",
-          "label": "Agent without grounding"
+          "label": "Agent relying on the model's general knowledge without any grounding data"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "A",
       "correctLabel": "Multi-source knowledge base with source attribution and hybrid search",
       "rationaleHtml": "",
       "extraHtml": "Multi-source knowledge bases with hybrid search (vector and keyword) enable agents to ground responses across structured and unstructured data while maintaining source attribution. Single-source limits capabilities. Ungrounded agents hallucinate.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-search/retrieval-augmented-generation-overview\">Multi-source RAG</a>"
     },
     {
-      "id": "ab100-a7a810a45cc3",
+      "id": "ab100-4e5cd5189f91",
       "examSlug": "ab100",
       "domain": "Planning",
       "topic": "ModelIsolation",
@@ -676,24 +676,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Shared model trained on all client data"
+          "label": "Single shared model fine-tuned on the pooled data of all clients"
         },
         {
           "key": "B",
-          "label": "Client-specific model instances with isolated training data and governance"
+          "label": "Public cloud foundation models fine-tuned on client data without data isolation controls"
         },
         {
           "key": "C",
-          "label": "Public cloud models without controls"
+          "label": "Client-specific model instances with isolated training data and governance"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "C",
       "correctLabel": "Client-specific model instances with isolated training data and governance",
       "rationaleHtml": "",
       "extraHtml": "Client-specific model instances with strict data isolation, access controls, and audit trails ensure regulatory compliance preventing cross-client data leakage. Shared models risk data mixing. Uncontrolled public models violate compliance.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-services/openai/concepts/use-your-data\">Data isolation patterns</a>"
     },
     {
-      "id": "ab100-bb4f77675e77",
+      "id": "ab100-bd19da19acc8",
       "examSlug": "ab100",
       "domain": "Planning",
       "topic": "PrebuiltVsCustom",
@@ -706,7 +706,7 @@
       "options": [
         {
           "key": "A",
-          "label": "Cost as only factor"
+          "label": "Licensing cost of the prebuilt agent as the only decision factor"
         },
         {
           "key": "B",
@@ -714,7 +714,7 @@
         },
         {
           "key": "C",
-          "label": "Always use prebuilt regardless of requirements"
+          "label": "Default to the prebuilt Sales qualification agent regardless of scoring requirements"
         }
       ],
       "correctOption": "B",
@@ -723,7 +723,7 @@
       "extraHtml": "Evaluate prebuilt agent standard process coverage, required customization complexity, deployment timeline, and long-term costs. Simple processes favor prebuilt with faster time-to-value; complex unique processes justify custom development. Single-factor decisions miss critical trade-offs.<br><br>Reference: <a href=\"https://learn.microsoft.com/dynamics365/sales/copilot-overview\">Dynamics 365 Sales Copilot</a>"
     },
     {
-      "id": "ab100-91c59ee6bc6c",
+      "id": "ab100-66f570c90363",
       "examSlug": "ab100",
       "domain": "Planning",
       "topic": "FoundryTools",
@@ -736,24 +736,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Single data source analysis without integration"
-        },
-        {
-          "key": "B",
           "label": "Azure AI Foundry with multi-source data orchestration and ML models"
         },
         {
+          "key": "B",
+          "label": "Copilot Studio agent grounded only on ERP data without IoT or weather feeds"
+        },
+        {
           "key": "C",
-          "label": "Manual Excel spreadsheet analysis"
+          "label": "Manual analysis of exported sensor and ERP data in Excel spreadsheets"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "A",
       "correctLabel": "Azure AI Foundry with multi-source data orchestration and ML models",
       "rationaleHtml": "",
       "extraHtml": "Azure AI Foundry enables building ML models consuming multiple data sources with data orchestration, feature engineering, and model deployment for production-grade analytics. Single-source analysis misses insights. Manual analysis doesn't scale or automate.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-studio/what-is-ai-studio\">Azure AI Foundry capabilities</a>"
     },
     {
-      "id": "ab100-1a7e3aea3e1a",
+      "id": "ab100-a62a23f26615",
       "examSlug": "ab100",
       "domain": "Design",
       "topic": "NLU",
@@ -766,24 +766,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Exact keyword matching only"
-        },
-        {
-          "key": "B",
           "label": "Conversational language understanding with entity extraction and intent confidence scoring"
         },
         {
+          "key": "B",
+          "label": "Exact keyword matching on topic trigger phrases without entity extraction"
+        },
+        {
           "key": "C",
-          "label": "Random response generation"
+          "label": "Unconstrained generative replies produced without identifying the user's intent"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "A",
       "correctLabel": "Conversational language understanding with entity extraction and intent confidence scoring",
       "rationaleHtml": "",
       "extraHtml": "Conversational language understanding (CLU) handles natural language variability, extracts entities, scores intent confidence, and enables clarifying questions for ambiguous input. Keyword matching can't handle variations. Random responses don't understand intent.<br><br>Reference: <a href=\"https://learn.microsoft.com/microsoft-copilot-studio/advanced-entities\">Advanced language understanding</a>"
     },
     {
-      "id": "ab100-2062fa693e66",
+      "id": "ab100-88bb21765a07",
       "examSlug": "ab100",
       "domain": "Design",
       "topic": "HybridNLU",
@@ -796,7 +796,7 @@
       "options": [
         {
           "key": "A",
-          "label": "Only FAQ matching without flexibility"
+          "label": "Authored topics with trigger phrases only, with generative orchestration turned off"
         },
         {
           "key": "B",
@@ -804,7 +804,7 @@
         },
         {
           "key": "C",
-          "label": "Generative AI for everything without structure"
+          "label": "Generative orchestration for every query without any authored topics"
         }
       ],
       "correctOption": "B",
@@ -813,7 +813,7 @@
       "extraHtml": "Hybrid design uses topics for predictable structured queries providing accuracy and control, while generative AI orchestration handles open-ended complex scenarios requiring reasoning. FAQ-only limits capability. Generative-only lacks structure for standard queries.<br><br>Reference: <a href=\"https://learn.microsoft.com/microsoft-copilot-studio/nlu-boost-conversations\">Hybrid NLU approach</a>"
     },
     {
-      "id": "ab100-85d7aef1b007",
+      "id": "ab100-824296f1598f",
       "examSlug": "ab100",
       "domain": "Design",
       "topic": "CopilotCustomization",
@@ -826,24 +826,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Separate standalone agent disconnected from Copilot"
+          "label": "Separate standalone Copilot Studio agent launched in a window outside the Sales Copilot pane"
         },
         {
           "key": "B",
-          "label": "Copilot extensibility using business terms, custom skills, and contextual actions"
+          "label": "Replace the built-in Sales Copilot entirely with a custom-built assistant"
         },
         {
           "key": "C",
-          "label": "Replace Copilot entirely with custom solution"
+          "label": "Copilot extensibility using business terms, custom skills, and contextual actions"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "C",
       "correctLabel": "Copilot extensibility using business terms, custom skills, and contextual actions",
       "rationaleHtml": "",
       "extraHtml": "Copilot extensibility enables adding industry-specific business terms, custom skills, and contextual actions within native Copilot interface maintaining consistent user experience. Standalone agents fragment experience. Complete replacement loses ongoing platform evolution.<br><br>Reference: <a href=\"https://learn.microsoft.com/dynamics365/sales/copilot-customize-data\">Customizing Dynamics 365 Copilot</a>"
     },
     {
-      "id": "ab100-20ae912470f6",
+      "id": "ab100-7e09438bafcb",
       "examSlug": "ab100",
       "domain": "Design",
       "topic": "OmnichannelAgents",
@@ -856,24 +856,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Different agent implementations per channel"
-        },
-        {
-          "key": "B",
           "label": "Unified agent logic with channel-specific adapters for Dynamics 365 Contact Center"
         },
         {
+          "key": "B",
+          "label": "Separate agent implementations built and maintained independently for each individual channel"
+        },
+        {
           "key": "C",
-          "label": "Manual routing between channel-specific agents"
+          "label": "Supervisors manually routing conversations between channel-specific agents"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "A",
       "correctLabel": "Unified agent logic with channel-specific adapters for Dynamics 365 Contact Center",
       "rationaleHtml": "",
       "extraHtml": "Unified agent architecture with channel adapters ensures consistent logic and knowledge while adapting presentation to channel capabilities (voice, text, rich media). Per-channel agents create inconsistency. Manual routing doesn't scale.<br><br>Reference: <a href=\"https://learn.microsoft.com/dynamics365/contact-center/implement-contact-center\">Dynamics 365 Contact Center</a>"
     },
     {
-      "id": "ab100-1cc3a34521ee",
+      "id": "ab100-39a6ec229ff7",
       "examSlug": "ab100",
       "domain": "Design",
       "topic": "TaskAgents",
@@ -886,7 +886,7 @@
       "options": [
         {
           "key": "A",
-          "label": "Simple prompt-response agent"
+          "label": "Prompt-and-response agent that answers each step as a standalone question"
         },
         {
           "key": "B",
@@ -894,7 +894,7 @@
         },
         {
           "key": "C",
-          "label": "Autonomous agent without human oversight"
+          "label": "Autonomous agent executing all updates directly without approval gates or human oversight"
         }
       ],
       "correctOption": "B",
@@ -903,7 +903,7 @@
       "extraHtml": "Task agents orchestrate multi-step processes with error handling, approval gates, compensation logic, and transaction management ensuring reliable workflow execution. Prompt-response agents lack orchestration. Fully autonomous agents without oversight risk incorrect actions.<br><br>Reference: <a href=\"https://learn.microsoft.com/microsoft-copilot-studio/fundamentals-agents\">Task agents</a>"
     },
     {
-      "id": "ab100-c6ab5b84b0ec",
+      "id": "ab100-095634093a91",
       "examSlug": "ab100",
       "domain": "Design",
       "topic": "AutonomousAgents",
@@ -916,7 +916,7 @@
       "options": [
         {
           "key": "A",
-          "label": "Purely reactive agent requiring approval for each action"
+          "label": "Reactive agent that waits for user approval before every scheduling or CRM action"
         },
         {
           "key": "B",
@@ -924,7 +924,7 @@
         },
         {
           "key": "C",
-          "label": "Rule-based automation without AI"
+          "label": "Rule-based Power Automate flows triggered by fixed lead criteria without AI"
         }
       ],
       "correctOption": "B",
@@ -933,7 +933,7 @@
       "extraHtml": "Autonomous agents use reasoning to plan and execute multi-step goals independently while respecting guardrails and escalating edge cases. Purely reactive agents don't proactively pursue goals. Approval-per-action eliminates autonomy benefits. Rule-based lacks adaptability.<br><br>Reference: <a href=\"https://learn.microsoft.com/microsoft-copilot-studio/autonomous-agents\">Autonomous agents</a>"
     },
     {
-      "id": "ab100-359f1c0710e2",
+      "id": "ab100-7263e9f81a74",
       "examSlug": "ab100",
       "domain": "Design",
       "topic": "EmbeddedAgents",
@@ -946,24 +946,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Standalone agent opened in separate window"
+          "label": "Standalone Copilot Studio agent opened in a separate browser window"
         },
         {
           "key": "B",
-          "label": "Code-first generative pages with agent feed control integrated in Power Apps"
+          "label": "Agent suggestions sent to users by email after records are saved"
         },
         {
           "key": "C",
-          "label": "Email-based agent interaction"
+          "label": "Code-first generative pages with agent feed control integrated in Power Apps"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "C",
       "correctLabel": "Code-first generative pages with agent feed control integrated in Power Apps",
       "rationaleHtml": "",
       "extraHtml": "Code-first generative pages enable embedding agent feeds directly in Power Apps with custom UI providing contextual agent assistance within application workflow. Standalone agents disrupt user flow. Email-based interaction lacks real-time integration.<br><br>Reference: <a href=\"https://learn.microsoft.com/power-apps/maker/canvas-apps/add-copilot\">Embed Copilot in Power Apps</a>"
     },
     {
-      "id": "ab100-f7627de447e1",
+      "id": "ab100-4b23d2f19fbf",
       "examSlug": "ab100",
       "domain": "Design",
       "topic": "KnowledgeGrounding",
@@ -976,7 +976,7 @@
       "options": [
         {
           "key": "A",
-          "label": "Agent without knowledge sources making up answers"
+          "label": "Agent relying on the model's general knowledge with no knowledge sources configured"
         },
         {
           "key": "B",
@@ -984,7 +984,7 @@
         },
         {
           "key": "C",
-          "label": "Hard-coded responses for every possible question"
+          "label": "Hard-coded topic responses authored for every anticipated help desk question"
         }
       ],
       "correctOption": "B",
@@ -993,7 +993,7 @@
       "extraHtml": "Knowledge sources with SharePoint connectors enable agents to search and cite authoritative documents during response generation, reducing hallucinations. Ungrounded agents fabricate answers. Hard-coded responses don't scale and can't handle language variations.<br><br>Reference: <a href=\"https://learn.microsoft.com/microsoft-copilot-studio/knowledge-store-overview\">Knowledge sources in Copilot Studio</a>"
     },
     {
-      "id": "ab100-5c7be476774c",
+      "id": "ab100-319e8a2fd38c",
       "examSlug": "ab100",
       "domain": "Design",
       "topic": "DataProcessing",
@@ -1006,24 +1006,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Agents processing raw unstructured data directly"
+          "label": "Agents consuming raw unstructured text directly and extracting entities at query time"
         },
         {
           "key": "B",
-          "label": "Data processing pipeline with ETL, feature engineering, and structured output"
+          "label": "Analysts manually cleansing and tagging text in spreadsheets before each load"
         },
         {
           "key": "C",
-          "label": "Manual data preparation without automation"
+          "label": "Data processing pipeline with ETL, feature engineering, and structured output"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "C",
       "correctLabel": "Data processing pipeline with ETL, feature engineering, and structured output",
       "rationaleHtml": "",
       "extraHtml": "Data processing pipelines systematically clean, transform, extract features, and structure data optimizing agent performance and accuracy. Raw unstructured data degrades agent quality. Manual processing doesn't scale.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/architecture/data-guide/scenarios/data-preprocessing\">Data preprocessing architecture</a>"
     },
     {
-      "id": "ab100-99533f4fd6ac",
+      "id": "ab100-d48dc2a1cbbe",
       "examSlug": "ab100",
       "domain": "Design",
       "topic": "FallbackTopics",
@@ -1036,24 +1036,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Single NLU approach for all queries"
+          "label": "Single classic NLU model with trigger phrases applied to all queries"
         },
         {
           "key": "B",
-          "label": "Fallback topics with generative AI orchestration for unstructured queries"
+          "label": "Default system topics only, with no custom topics and generative answers turned off"
         },
         {
           "key": "C",
-          "label": "No NLU configuration"
+          "label": "Fallback topics with generative AI orchestration for unstructured queries"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "C",
       "correctLabel": "Fallback topics with generative AI orchestration for unstructured queries",
       "rationaleHtml": "",
       "extraHtml": "Fallback topics enable escalation from structured topic matching to generative AI for queries not matching predefined topics, handling both structured and open-ended scenarios. Single approach doesn't optimize per scenario. No NLU can't understand user intent.<br><br>Reference: <a href=\"https://learn.microsoft.com/microsoft-copilot-studio/authoring-system-fallback-topic\">Fallback topic design</a>"
     },
     {
-      "id": "ab100-a616a8401c74",
+      "id": "ab100-9b438364322d",
       "examSlug": "ab100",
       "domain": "Design",
       "topic": "WellArchitected",
@@ -1066,24 +1066,24 @@
       "options": [
         {
           "key": "A",
-          "label": "None, framework doesn't apply to AI"
+          "label": "None, because the Well-Architected pillars exclude AI-specific workloads"
         },
         {
           "key": "B",
-          "label": "Performance efficiency with AI latency, throughput, and compute optimization"
+          "label": "Cost optimization alone, minimizing AI capacity spend above every other pillar"
         },
         {
           "key": "C",
-          "label": "Only cost optimization matters"
+          "label": "Performance efficiency with AI latency, throughput, and compute optimization"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "C",
       "correctLabel": "Performance efficiency with AI latency, throughput, and compute optimization",
       "rationaleHtml": "",
       "extraHtml": "AI workloads require special performance considerations including inference latency, token limits, batching strategies, compute SKU selection, and caching to meet user experience requirements. All framework pillars apply. Cost-only focus ignores critical performance and reliability needs.<br><br>Reference: <a href=\"https://learn.microsoft.com/power-platform/well-architected/\">Power Platform Well-Architected Framework</a>"
     },
     {
-      "id": "ab100-335c668f883c",
+      "id": "ab100-7fa5caaf48f7",
       "examSlug": "ab100",
       "domain": "Design",
       "topic": "Connectors",
@@ -1096,24 +1096,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Manual data entry by users"
-        },
-        {
-          "key": "B",
           "label": "Connectors and custom actions for Dataverse, HTTP requests, and data parsing"
         },
         {
+          "key": "B",
+          "label": "Users manually entering credit scores and competitor data into the conversation"
+        },
+        {
           "key": "C",
-          "label": "Agents can't integrate external systems"
+          "label": "Dataverse knowledge source only, with no external API or web access"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "A",
       "correctLabel": "Connectors and custom actions for Dataverse, HTTP requests, and data parsing",
       "rationaleHtml": "",
       "extraHtml": "Connectors enable agents to invoke APIs, query databases, and integrate external systems, while custom actions provide reusable integration logic. Manual entry defeats automation purpose. Isolated agents can't access necessary data.<br><br>Reference: <a href=\"https://learn.microsoft.com/microsoft-copilot-studio/advanced-connectors\">Copilot Studio connectors</a>"
     },
     {
-      "id": "ab100-2eaf2d7854cd",
+      "id": "ab100-d6209cbc14ab",
       "examSlug": "ab100",
       "domain": "Design",
       "topic": "CustomModelIntegration",
@@ -1126,24 +1126,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Only general-purpose models without specialization"
-        },
-        {
-          "key": "B",
           "label": "Hybrid architecture with custom models for prediction and LLMs for conversation orchestration"
         },
         {
+          "key": "B",
+          "label": "General-purpose language models only, prompted to produce the domain predictions"
+        },
+        {
           "key": "C",
-          "label": "Custom models only without conversational capability"
+          "label": "Custom Foundry prediction models only, exposed through fixed input forms without any conversation"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "A",
       "correctLabel": "Hybrid architecture with custom models for prediction and LLMs for conversation orchestration",
       "rationaleHtml": "",
       "extraHtml": "Hybrid architecture leverages custom models for specialized predictions while using LLMs for natural language understanding and conversation flow, optimizing accuracy and user experience. General-purpose-only lacks domain precision. Custom-only lacks natural interaction.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-studio/how-to/deploy-models-custom\">Custom model integration</a>"
     },
     {
-      "id": "ab100-942b4967ced4",
+      "id": "ab100-1574108c5662",
       "examSlug": "ab100",
       "domain": "Design",
       "topic": "M365CopilotExtension",
@@ -1156,24 +1156,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Completely separate application"
+          "label": "Separate standalone patient portal application outside Microsoft 365"
         },
         {
           "key": "B",
-          "label": "Microsoft 365 Copilot agents with message extensions and connectors"
+          "label": "Power Automate email workflows triggered without Copilot involvement"
         },
         {
           "key": "C",
-          "label": "Email-based workflow without Copilot"
+          "label": "Microsoft 365 Copilot agents with message extensions and connectors"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "C",
       "correctLabel": "Microsoft 365 Copilot agents with message extensions and connectors",
       "rationaleHtml": "",
       "extraHtml": "Microsoft 365 Copilot agents extend Copilot with custom capabilities, skills, and connectors appearing natively in Copilot interface. Separate apps fragment experience. Email workflows lack real-time AI assistance.<br><br>Reference: <a href=\"https://learn.microsoft.com/microsoft-365-copilot/extensibility/\">M365 Copilot extensibility</a>"
     },
     {
-      "id": "ab100-0f40623ea99b",
+      "id": "ab100-cf02561808f3",
       "examSlug": "ab100",
       "domain": "Design",
       "topic": "MCP",
@@ -1186,24 +1186,24 @@
       "options": [
         {
           "key": "A",
-          "label": "No context sharing between agents"
-        },
-        {
-          "key": "B",
           "label": "MCP context management with shared conversation history and state"
         },
         {
+          "key": "B",
+          "label": "Each agent keeping its own isolated session state with no shared context"
+        },
+        {
           "key": "C",
-          "label": "Manual context transfer by users"
+          "label": "Users re-entering prior conversation details manually at each agent handoff"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "A",
       "correctLabel": "MCP context management with shared conversation history and state",
       "rationaleHtml": "",
       "extraHtml": "Model Context Protocol enables context sharing between agents maintaining conversation continuity, user preferences, and state across agent handoffs. No sharing creates disjointed experience. Manual transfer doesn't scale.<br><br>Reference: <a href=\"https://modelcontextprotocol.io/\">Model Context Protocol</a>"
     },
     {
-      "id": "ab100-3c3ffe0739b7",
+      "id": "ab100-03b970e523a6",
       "examSlug": "ab100",
       "domain": "Design",
       "topic": "VoiceMode",
@@ -1216,24 +1216,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Text-only agent without voice"
-        },
-        {
-          "key": "B",
           "label": "Voice mode with speech recognition, synthesis, and conversational AI"
         },
         {
+          "key": "B",
+          "label": "Text-only chat agent published to the web channel without voice"
+        },
+        {
           "key": "C",
-          "label": "Pre-recorded message playback"
+          "label": "IVR menu playing pre-recorded audio messages based on callers' keypad selections"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "A",
       "correctLabel": "Voice mode with speech recognition, synthesis, and conversational AI",
       "rationaleHtml": "",
       "extraHtml": "Voice mode integrates speech-to-text, conversational AI processing, and text-to-speech for natural voice interactions with low latency. Text-only excludes voice channels. Pre-recorded messages don't provide dynamic conversations.<br><br>Reference: <a href=\"https://learn.microsoft.com/microsoft-copilot-studio/voice-build\">Voice-enabled agents</a>"
     },
     {
-      "id": "ab100-733166e2e85d",
+      "id": "ab100-aa94206ec4bf",
       "examSlug": "ab100",
       "domain": "Design",
       "topic": "ComputerUse",
@@ -1246,7 +1246,7 @@
       "options": [
         {
           "key": "A",
-          "label": "Agents can't interact with web applications"
+          "label": "Custom connector calling the legacy application's REST API"
         },
         {
           "key": "B",
@@ -1254,7 +1254,7 @@
         },
         {
           "key": "C",
-          "label": "Manual user data entry from web apps"
+          "label": "Users manually copying data from the web apps into chat"
         }
       ],
       "correctOption": "B",
@@ -1263,7 +1263,7 @@
       "extraHtml": "Computer Use enables agents to interact with applications through UI automation including clicking, typing, and screen reading, enabling legacy system integration without APIs. Inability to interact limits automation. Manual entry defeats automation purpose.<br><br>Reference: <a href=\"https://learn.microsoft.com/microsoft-copilot-studio/computer-use\">Computer Use automation</a>"
     },
     {
-      "id": "ab100-7bb243702fdd",
+      "id": "ab100-904aa3ad5b29",
       "examSlug": "ab100",
       "domain": "Design",
       "topic": "AgentReasoning",
@@ -1276,7 +1276,7 @@
       "options": [
         {
           "key": "A",
-          "label": "Simple rule-based responses"
+          "label": "Rule-based topic branching with fixed conditions for each scenario"
         },
         {
           "key": "B",
@@ -1284,7 +1284,7 @@
         },
         {
           "key": "C",
-          "label": "Random selection without logic"
+          "label": "Single-turn generative answers returned without any intermediate analysis steps"
         }
       ],
       "correctOption": "B",
@@ -1293,7 +1293,7 @@
       "extraHtml": "Reasoning mode enables agents to work through complex problems step-by-step, considering constraints, evaluating alternatives, and explaining rationale. Rule-based systems lack adaptability. Random selection doesn't apply logic.<br><br>Reference: <a href=\"https://learn.microsoft.com/microsoft-copilot-studio/agent-reasoning\">Agent reasoning capabilities</a>"
     },
     {
-      "id": "ab100-c09c10db8a1e",
+      "id": "ab100-859cca4934ef",
       "examSlug": "ab100",
       "domain": "Design",
       "topic": "CrossPlatform",
@@ -1306,7 +1306,7 @@
       "options": [
         {
           "key": "A",
-          "label": "Separate disconnected agents per platform"
+          "label": "Separate disconnected agents for Teams, SharePoint, and Dataverse with distinct sign-ins"
         },
         {
           "key": "B",
@@ -1314,7 +1314,7 @@
         },
         {
           "key": "C",
-          "label": "Manual data transfer between platforms"
+          "label": "Scheduled manual exports of Teams and SharePoint content into Dataverse"
         }
       ],
       "correctOption": "B",
@@ -1323,7 +1323,7 @@
       "extraHtml": "Unified architecture with Microsoft Graph and connectors enables agents to access M365 and Power Platform resources through shared identity providing seamless cross-platform integration. Disconnected agents create silos. Manual transfer doesn't scale or automate.<br><br>Reference: <a href=\"https://learn.microsoft.com/graph/overview\">Microsoft Graph integration</a>"
     },
     {
-      "id": "ab100-8ffcf9b925df",
+      "id": "ab100-0a627475a34d",
       "examSlug": "ab100",
       "domain": "Design",
       "topic": "FinanceAIOrchestration",
@@ -1336,24 +1336,24 @@
       "options": [
         {
           "key": "A",
-          "label": "No orchestration with independent features"
-        },
-        {
-          "key": "B",
           "label": "Configured AI feature orchestration with business logic integration"
         },
         {
+          "key": "B",
+          "label": "Each AI feature enabled independently with no coordination between them"
+        },
+        {
           "key": "C",
-          "label": "Random AI feature activation"
+          "label": "AI features toggled on ad hoc in each module without business alignment"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "A",
       "correctLabel": "Configured AI feature orchestration with business logic integration",
       "rationaleHtml": "",
       "extraHtml": "AI feature orchestration configures multiple AI capabilities (predictions, recommendations, insights) to work cohesively with business process integration providing comprehensive intelligent application. Independent features lack coordination. Random activation lacks business value alignment.<br><br>Reference: <a href=\"https://learn.microsoft.com/dynamics365/finance/get-started/copilot-finance\">Dynamics 365 Finance AI features</a>"
     },
     {
-      "id": "ab100-bb97f5154db1",
+      "id": "ab100-a5240cd8cffb",
       "examSlug": "ab100",
       "domain": "Design",
       "topic": "CopilotForService",
@@ -1366,7 +1366,7 @@
       "options": [
         {
           "key": "A",
-          "label": "Default Copilot without customization"
+          "label": "Default Copilot for Service settings with no custom knowledge sources or routing rules configured"
         },
         {
           "key": "B",
@@ -1374,7 +1374,7 @@
         },
         {
           "key": "C",
-          "label": "Copilot disabled for service scenarios"
+          "label": "Copilot turned off for agents, with routing handled by standalone queue rules"
         }
       ],
       "correctOption": "B",
@@ -1383,7 +1383,7 @@
       "extraHtml": "Orchestrated configuration aligns Copilot for Service with organizational knowledge, process routing, and case management systems providing contextually relevant service assistance. Default config lacks organizational context. Disabling eliminates AI benefits.<br><br>Reference: <a href=\"https://learn.microsoft.com/microsoft-365-copilot/microsoft-365-copilot-service\">M365 Copilot for Service</a>"
     },
     {
-      "id": "ab100-1b462148420c",
+      "id": "ab100-34e22769a0fc",
       "examSlug": "ab100",
       "domain": "Deploy",
       "topic": "Monitoring",
@@ -1396,24 +1396,24 @@
       "options": [
         {
           "key": "A",
-          "label": "No monitoring or quality assessment"
-        },
-        {
-          "key": "B",
           "label": "Agent performance monitoring with response quality metrics, user satisfaction, and conversation analysis"
         },
         {
+          "key": "B",
+          "label": "Infrastructure uptime and latency dashboards only, with no assessment of response quality"
+        },
+        {
           "key": "C",
-          "label": "Random spot-checking of conversations"
+          "label": "Random spot-checking of a handful of conversations each month by a single reviewer"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "A",
       "correctLabel": "Agent performance monitoring with response quality metrics, user satisfaction, and conversation analysis",
       "rationaleHtml": "",
       "extraHtml": "Comprehensive monitoring tracking response relevance, user satisfaction, resolution rates, and conversation patterns identifies quality issues enabling targeted improvements. No monitoring prevents improvement. Random checks miss systemic issues.<br><br>Reference: <a href=\"https://learn.microsoft.com/microsoft-copilot-studio/analytics-overview\">Agent analytics and monitoring</a>"
     },
     {
-      "id": "ab100-4ca17d812c47",
+      "id": "ab100-cee35554fb1e",
       "examSlug": "ab100",
       "domain": "Deploy",
       "topic": "FeedbackAnalysis",
@@ -1426,24 +1426,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Ignore user feedback"
-        },
-        {
-          "key": "B",
           "label": "Analyze feedback to identify terminology gaps, update training data, refine prompts, and re-evaluate"
         },
         {
+          "key": "B",
+          "label": "Log the feedback for reference but keep the agent's configuration unchanged until the next major release"
+        },
+        {
           "key": "C",
-          "label": "Random agent changes without analysis"
+          "label": "Make ad hoc changes to topics and prompts without analyzing the feedback patterns"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "A",
       "correctLabel": "Analyze feedback to identify terminology gaps, update training data, refine prompts, and re-evaluate",
       "rationaleHtml": "",
       "extraHtml": "Structured feedback analysis identifies patterns informing targeted improvements including knowledge base updates, prompt refinement, and terminology training ensuring continuous agent improvement. Ignoring feedback prevents optimization. Random changes risk regression.<br><br>Reference: <a href=\"https://learn.microsoft.com/microsoft-copilot-studio/analytics-topic-analysis\">Feedback-driven improvement</a>"
     },
     {
-      "id": "ab100-09e4b4686cf0",
+      "id": "ab100-627365c54bf2",
       "examSlug": "ab100",
       "domain": "Deploy",
       "topic": "ModelMonitoring",
@@ -1456,24 +1456,24 @@
       "options": [
         {
           "key": "A",
-          "label": "No model monitoring after deployment"
-        },
-        {
-          "key": "B",
           "label": "Continuous monitoring of model accuracy, data distribution, and retraining triggers"
         },
         {
+          "key": "B",
+          "label": "Infrastructure health monitoring only, with no tracking of model accuracy after deployment"
+        },
+        {
           "key": "C",
-          "label": "One-time accuracy check at deployment"
+          "label": "One-time accuracy validation against the test set at deployment"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "A",
       "correctLabel": "Continuous monitoring of model accuracy, data distribution, and retraining triggers",
       "rationaleHtml": "",
       "extraHtml": "Continuous monitoring tracks prediction accuracy, input data distribution changes, and business metric alignment triggering retraining when drift detected. No monitoring allows degradation. One-time checks miss time-based drift.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/machine-learning/how-to-monitor-models\">Model monitoring and drift detection</a>"
     },
     {
-      "id": "ab100-3e380436ca28",
+      "id": "ab100-7ff70f0c1208",
       "examSlug": "ab100",
       "domain": "Deploy",
       "topic": "TelemetryAnalysis",
@@ -1486,24 +1486,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Ignore abandonment as unavoidable"
+          "label": "Treat abandonment as unavoidable and focus only on completed conversations"
         },
         {
           "key": "B",
-          "label": "Telemetry analysis of abandonment points, user intent mismatches, and latency issues"
+          "label": "Survey a few users and assume the rest abandon for the same reasons"
         },
         {
           "key": "C",
-          "label": "Assume random user behavior"
+          "label": "Telemetry analysis of abandonment points, user intent mismatches, and latency issues"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "C",
       "correctLabel": "Telemetry analysis of abandonment points, user intent mismatches, and latency issues",
       "rationaleHtml": "",
       "extraHtml": "Telemetry analysis revealing abandonment patterns (specific topics, latency spikes, misunderstood intents) enables targeted fixes addressing user pain points. Ignoring prevents improvement. Assumption-based approaches miss actual causes.<br><br>Reference: <a href=\"https://learn.microsoft.com/microsoft-copilot-studio/analytics-sessions\">Session abandonment analysis</a>"
     },
     {
-      "id": "ab100-ba9eddc47d3f",
+      "id": "ab100-ffc8f2367914",
       "examSlug": "ab100",
       "domain": "Deploy",
       "topic": "PerformanceMetrics",
@@ -1516,24 +1516,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Focus only on speed ignoring quality"
-        },
-        {
-          "key": "B",
           "label": "Balanced metrics tracking resolution rate, handling time, customer satisfaction, and accuracy"
         },
         {
+          "key": "B",
+          "label": "Average handling time reduction as the sole metric, regardless of resolution quality"
+        },
+        {
           "key": "C",
-          "label": "No performance metrics needed"
+          "label": "No additional metrics, since 85% first-contact resolution already meets targets"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "A",
       "correctLabel": "Balanced metrics tracking resolution rate, handling time, customer satisfaction, and accuracy",
       "rationaleHtml": "",
       "extraHtml": "Balanced metrics identify optimization opportunities maintaining quality while improving efficiency through agent flow optimization, knowledge gaps, and unnecessary steps. Speed-only focus degrades quality. No metrics prevent optimization.<br><br>Reference: <a href=\"https://learn.microsoft.com/microsoft-copilot-studio/analytics-billed-sessions\">Performance metrics</a>"
     },
     {
-      "id": "ab100-0ddfedd9f357",
+      "id": "ab100-9978e0acec10",
       "examSlug": "ab100",
       "domain": "Deploy",
       "topic": "ModelValidation",
@@ -1546,24 +1546,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Deploy without testing"
+          "label": "Deploy directly to production and rely on user-reported issues to catch problems"
         },
         {
           "key": "B",
-          "label": "Comprehensive validation including accuracy, robustness, fairness, interpretability, and edge case testing"
+          "label": "Validation based solely on overall accuracy measured against a held-out test set"
         },
         {
           "key": "C",
-          "label": "Single accuracy metric only"
+          "label": "Comprehensive validation including accuracy, robustness, fairness, interpretability, and edge case testing"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "C",
       "correctLabel": "Comprehensive validation including accuracy, robustness, fairness, interpretability, and edge case testing",
       "rationaleHtml": "",
       "extraHtml": "Comprehensive validation tests model accuracy across scenarios, robustness to input variations, fairness across demographics, result interpretability, and edge case handling ensuring production readiness. No testing risks failures. Accuracy-only misses critical aspects.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/machine-learning/concept-model-catalog-validation\">Model validation framework</a>"
     },
     {
-      "id": "ab100-a220f8df0c48",
+      "id": "ab100-bfed8ffcf0d5",
       "examSlug": "ab100",
       "domain": "Deploy",
       "topic": "PromptValidation",
@@ -1576,7 +1576,7 @@
       "options": [
         {
           "key": "A",
-          "label": "No prompt validation before use"
+          "label": "Publish prompts to the library without validation and fix them after complaints"
         },
         {
           "key": "B",
@@ -1584,7 +1584,7 @@
         },
         {
           "key": "C",
-          "label": "One user testing prompts informally"
+          "label": "Informal testing of each prompt by its author with a single sample input"
         }
       ],
       "correctOption": "B",
@@ -1593,7 +1593,7 @@
       "extraHtml": "Systematic prompt testing evaluating outputs across input variations, edge case handling, bias detection, and best practice adherence ensures prompt quality and consistency. No validation allows poor prompts. Single-user testing lacks coverage.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-services/openai/concepts/prompt-engineering\">Prompt validation</a>"
     },
     {
-      "id": "ab100-99df8705eef1",
+      "id": "ab100-b36cdbee7a37",
       "examSlug": "ab100",
       "domain": "Deploy",
       "topic": "EndToEndTesting",
@@ -1606,7 +1606,7 @@
       "options": [
         {
           "key": "A",
-          "label": "Test each app independently without integration testing"
+          "label": "Test each Dynamics 365 app independently with unit tests and no cross-app integration testing"
         },
         {
           "key": "B",
@@ -1623,7 +1623,7 @@
       "extraHtml": "End-to-end testing validates complete business scenarios across applications ensuring data consistency, proper handoffs, and seamless user experience. Independent testing misses integration issues. Production-first testing risks user impact.<br><br>Reference: <a href=\"https://learn.microsoft.com/dynamics365/guidance/implementation-guide/testing-strategy\">Dynamics 365 testing strategy</a>"
     },
     {
-      "id": "ab100-edb90916a5f3",
+      "id": "ab100-995f381850bb",
       "examSlug": "ab100",
       "domain": "Deploy",
       "topic": "CopilotTesting",
@@ -1636,7 +1636,7 @@
       "options": [
         {
           "key": "A",
-          "label": "Continue manual test case creation"
+          "label": "Continue manual test case authoring and add more testers to the team"
         },
         {
           "key": "B",
@@ -1644,7 +1644,7 @@
         },
         {
           "key": "C",
-          "label": "No test cases to save time"
+          "label": "Skip formal test cases and rely on exploratory testing just before release"
         }
       ],
       "correctOption": "B",
@@ -1653,7 +1653,7 @@
       "extraHtml": "Copilot-assisted test generation creates comprehensive test cases from requirements specification, suggesting edge cases and validation criteria, improving coverage and speed. Manual-only limits coverage. No testing risks quality issues.<br><br>Reference: <a href=\"https://learn.microsoft.com/microsoft-copilot-studio/testing-best-practices\">Agent testing best practices</a>"
     },
     {
-      "id": "ab100-77b53424f7b9",
+      "id": "ab100-afa28fd753f3",
       "examSlug": "ab100",
       "domain": "Deploy",
       "topic": "CopilotALM",
@@ -1666,24 +1666,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Manual versioning without source control"
-        },
-        {
-          "key": "B",
           "label": "Source control integration with solution packaging for agents, actions, connectors, and dependencies"
         },
         {
+          "key": "B",
+          "label": "Manual versioning by exporting agent backups with date-stamped file names"
+        },
+        {
           "key": "C",
-          "label": "Production-only editing without versioning"
+          "label": "Editing agents directly in the production environment without versioning"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "A",
       "correctLabel": "Source control integration with solution packaging for agents, actions, connectors, and dependencies",
       "rationaleHtml": "",
       "extraHtml": "Solution-based ALM packages all agent components (topics, actions, connectors, data sources) for version-controlled deployment across environments with dependency management. Manual versioning lacks consistency. Production-only editing prevents proper change management.<br><br>Reference: <a href=\"https://learn.microsoft.com/microsoft-copilot-studio/manage-source-control\">Copilot Studio ALM</a>"
     },
     {
-      "id": "ab100-93c4c6a66b11",
+      "id": "ab100-b173fdbf77b8",
       "examSlug": "ab100",
       "domain": "Deploy",
       "topic": "ModelALM",
@@ -1696,7 +1696,7 @@
       "options": [
         {
           "key": "A",
-          "label": "Manual model file storage without tracking"
+          "label": "Model files stored manually in a shared file share without version tracking"
         },
         {
           "key": "B",
@@ -1704,7 +1704,7 @@
         },
         {
           "key": "C",
-          "label": "Email attachments of model files"
+          "label": "Model files shared with the deployment team as email attachments"
         }
       ],
       "correctOption": "B",
@@ -1713,7 +1713,7 @@
       "extraHtml": "MLOps practices provide comprehensive model lifecycle management including versioned training data, model registry, experiment comparison, automated deployment, and monitoring. Manual storage lacks traceability. Email-based approaches don't support automation or governance.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/machine-learning/concept-model-management-and-deployment\">MLOps and model management</a>"
     },
     {
-      "id": "ab100-2fd937e9b9d7",
+      "id": "ab100-1dc4b89b1742",
       "examSlug": "ab100",
       "domain": "Deploy",
       "topic": "DataModelALM",
@@ -1726,24 +1726,24 @@
       "options": [
         {
           "key": "A",
-          "label": "No tracking of data or models"
+          "label": "Tracking only the latest deployed model, without data or configuration history"
         },
         {
           "key": "B",
-          "label": "Integrated ALM with data lineage, model versioning, training metadata, and experiment tracking"
+          "label": "Manually maintained spreadsheet recording data versions and training settings"
         },
         {
           "key": "C",
-          "label": "Spreadsheet tracking manually maintained"
+          "label": "Integrated ALM with data lineage, model versioning, training metadata, and experiment tracking"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "C",
       "correctLabel": "Integrated ALM with data lineage, model versioning, training metadata, and experiment tracking",
       "rationaleHtml": "",
       "extraHtml": "Integrated ALM platform tracks data provenance, model lineage, hyperparameters, training metrics, and deployment history providing full lifecycle visibility. No tracking prevents reproducibility. Manual spreadsheets lack automation and auditability.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/machine-learning/concept-mlops\">ML lifecycle management</a>"
     },
     {
-      "id": "ab100-32704c421b6e",
+      "id": "ab100-a1a7524de8a7",
       "examSlug": "ab100",
       "domain": "Deploy",
       "topic": "Dynamics365ALM",
@@ -1756,24 +1756,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Manual configuration in each environment"
+          "label": "Manually reconfiguring the AI features, models, and workflows separately in each environment"
         },
         {
           "key": "B",
-          "label": "Solution-based deployment including AI configuration, models, and workflows"
+          "label": "Configuring and testing AI features directly in production only"
         },
         {
           "key": "C",
-          "label": "Production-only AI configuration"
+          "label": "Solution-based deployment including AI configuration, models, and workflows"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "C",
       "correctLabel": "Solution-based deployment including AI configuration, models, and workflows",
       "rationaleHtml": "",
       "extraHtml": "Dynamics 365 solutions package AI configurations, custom models, and integrated workflows enabling consistent deployment across environments with change tracking. Manual config creates environment drift. Production-only prevents proper testing.<br><br>Reference: <a href=\"https://learn.microsoft.com/power-platform/alm/overview-alm\">Power Platform ALM</a>"
     },
     {
-      "id": "ab100-bd50cdb0835f",
+      "id": "ab100-2c571bf0f02e",
       "examSlug": "ab100",
       "domain": "Deploy",
       "topic": "ResponsibleAI",
@@ -1786,24 +1786,24 @@
       "options": [
         {
           "key": "A",
-          "label": "No responsible AI review"
-        },
-        {
-          "key": "B",
           "label": "Structured review assessing fairness metrics, bias detection, transparency, privacy controls, and safety testing"
         },
         {
+          "key": "B",
+          "label": "Standard security code review only, without a dedicated responsible AI assessment"
+        },
+        {
           "key": "C",
-          "label": "Single developer judgment without framework"
+          "label": "Single developer's judgment of compliance without a defined review framework"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "A",
       "correctLabel": "Structured review assessing fairness metrics, bias detection, transparency, privacy controls, and safety testing",
       "rationaleHtml": "",
       "extraHtml": "Structured responsible AI review systematically evaluates solutions against Microsoft's responsible AI principles with fairness testing, bias detection, privacy validation, safety measures, and transparency documentation. No review risks harm. Individual judgment lacks rigor and consistency.<br><br>Reference: <a href=\"https://www.microsoft.com/ai/responsible-ai\">Microsoft Responsible AI</a>"
     },
     {
-      "id": "ab100-903b42775a9b",
+      "id": "ab100-4ec4ca8c127c",
       "examSlug": "ab100",
       "domain": "Deploy",
       "topic": "AgentSecurity",
@@ -1816,7 +1816,7 @@
       "options": [
         {
           "key": "A",
-          "label": "No security controls on agent access"
+          "label": "Network firewall rules only, with no controls on agent data access or logging"
         },
         {
           "key": "B",
@@ -1824,7 +1824,7 @@
         },
         {
           "key": "C",
-          "label": "All users have full access"
+          "label": "Shared service account giving every user full access to the agent's data"
         }
       ],
       "correctOption": "B",
@@ -1833,7 +1833,7 @@
       "extraHtml": "Comprehensive security includes RBAC limiting access by role, encryption protecting data at rest and transit, PII detection preventing logging sensitive data, and audit trails tracking access. No controls expose data. Unrestricted access violates least privilege.<br><br>Reference: <a href=\"https://learn.microsoft.com/microsoft-copilot-studio/security-compliance\">Agent security</a>"
     },
     {
-      "id": "ab100-3370de9eb727",
+      "id": "ab100-1a86e9a03baa",
       "examSlug": "ab100",
       "domain": "Deploy",
       "topic": "AgentGovernance",
@@ -1846,7 +1846,7 @@
       "options": [
         {
           "key": "A",
-          "label": "No governance allowing uncontrolled development"
+          "label": "Open maker access in the default environment with no governance controls"
         },
         {
           "key": "B",
@@ -1854,7 +1854,7 @@
         },
         {
           "key": "C",
-          "label": "Single person approving everything"
+          "label": "Single administrator manually approving every agent change"
         }
       ],
       "correctOption": "B",
@@ -1863,7 +1863,7 @@
       "extraHtml": "Agent governance framework establishes approval workflows for agent deployment, environment isolation policies, change management processes, and compliance validation ensuring controlled agent lifecycle. No governance risks unvalidated changes. Single-approver creates bottlenecks.<br><br>Reference: <a href=\"https://learn.microsoft.com/power-platform/guidance/adoption/admin-best-practices\">Governance best practices</a>"
     },
     {
-      "id": "ab100-3b7c68914592",
+      "id": "ab100-cfe871d233d1",
       "examSlug": "ab100",
       "domain": "Deploy",
       "topic": "PromptSecurity",
@@ -1876,7 +1876,7 @@
       "options": [
         {
           "key": "A",
-          "label": "No prompt injection defenses"
+          "label": "Rely on the base model's built-in alignment with no added prompt injection defenses"
         },
         {
           "key": "B",
@@ -1884,7 +1884,7 @@
         },
         {
           "key": "C",
-          "label": "Trust all user inputs"
+          "label": "Trusting all user input that comes from authenticated users"
         }
       ],
       "correctOption": "B",
@@ -1893,7 +1893,7 @@
       "extraHtml": "Layered defenses including input validation, suspicious pattern detection, output filtering, prompt isolation, and safety classifiers detect and prevent prompt manipulation attempts. No defenses allow exploitation. Trusting all input enables attacks.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/ai-services/openai/concepts/red-team-guidance\">Prompt injection mitigation</a>"
     },
     {
-      "id": "ab100-d892f1e61260",
+      "id": "ab100-59ea88c939da",
       "examSlug": "ab100",
       "domain": "Deploy",
       "topic": "DataResidency",
@@ -1906,24 +1906,24 @@
       "options": [
         {
           "key": "A",
-          "label": "No data residency controls"
-        },
-        {
-          "key": "B",
           "label": "Region-locked storage, compute, and network policies preventing cross-border transfer"
         },
         {
+          "key": "B",
+          "label": "Selecting an EU region at deployment, without policies blocking other regions"
+        },
+        {
           "key": "C",
-          "label": "Hope data stays in region"
+          "label": "Contractual commitments from vendors that data will remain in the EU"
         }
       ],
-      "correctOption": "B",
-      "correctLabel": "Region-locked storage, compute, network policies preventing cross-border transfer",
+      "correctOption": "A",
+      "correctLabel": "Region-locked storage, compute, and network policies preventing cross-border transfer",
       "rationaleHtml": "",
       "extraHtml": "Technical enforcement through Azure region policies, storage account location locks, network perimeter controls, and data loss prevention ensures compliance by preventing cross-border data movement. No controls risk violations. Hope isn't a compliance strategy.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/compliance/offerings/offering-gdpr\">Data residency compliance</a>"
     },
     {
-      "id": "ab100-90f096a34b04",
+      "id": "ab100-e9b9f2f6890d",
       "examSlug": "ab100",
       "domain": "Deploy",
       "topic": "ModelSecurity",
@@ -1936,24 +1936,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Public storage of training data and models"
+          "label": "Training data and model artifacts in a blob container with anonymous public read access"
         },
         {
           "key": "B",
-          "label": "Access controls on training data, encrypted model storage, secure training environments, and audit trails"
+          "label": "Default storage settings with no added access restrictions on models or training data"
         },
         {
           "key": "C",
-          "label": "No protection of models or data"
+          "label": "Access controls on training data, encrypted model storage, secure training environments, and audit trails"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "C",
       "correctLabel": "Access controls on training data, encrypted model storage, secure training environments, and audit trails",
       "rationaleHtml": "",
       "extraHtml": "Comprehensive protection includes RBAC on training data access, encrypted model artifact storage, isolated training compute environment, and audit logging of access and changes. Public storage exposes IP and data. No protection allows unauthorized access.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/machine-learning/concept-enterprise-security\">ML security</a>"
     },
     {
-      "id": "ab100-5a72d00175ca",
+      "id": "ab100-eb631fdcd393",
       "examSlug": "ab100",
       "domain": "Deploy",
       "topic": "AuditTrails",
@@ -1966,24 +1966,24 @@
       "options": [
         {
           "key": "A",
-          "label": "No change tracking"
+          "label": "Relying on each tool's default activity logs without consolidating or attributing changes"
         },
         {
           "key": "B",
-          "label": "Integrated audit system logging model changes, data modifications, config updates with attribution"
+          "label": "Manually maintained change log document updated by each team"
         },
         {
           "key": "C",
-          "label": "Manual change log document"
+          "label": "Integrated audit system logging model changes, data modifications, config updates with attribution"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "C",
       "correctLabel": "Integrated audit system logging model changes, data modifications, config updates with attribution",
       "rationaleHtml": "",
       "extraHtml": "Integrated audit trails automatically log all changes to models, data, configurations with user attribution, timestamps, and change description enabling compliance and forensic investigation. No tracking violates audit requirements. Manual logs are incomplete and unverifiable.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/governance/policy/overview\">Governance and audit trails</a>"
     },
     {
-      "id": "ab100-c3ada5bbaa0b",
+      "id": "ab100-a076c1d88079",
       "examSlug": "ab100",
       "domain": "Deploy",
       "topic": "AccuracyValidation",
@@ -1996,24 +1996,24 @@
       "options": [
         {
           "key": "A",
-          "label": "No accuracy validation"
-        },
-        {
-          "key": "B",
           "label": "Automated fact-checking against ground truth, human review, and feedback loops"
         },
         {
+          "key": "B",
+          "label": "Relying on retrieval grounding alone, with no further validation of the generated answers"
+        },
+        {
           "key": "C",
-          "label": "Assume all responses accurate"
+          "label": "Assume responses are accurate whenever the agent cites a source"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "A",
       "correctLabel": "Automated fact-checking against ground truth, human review, and feedback loops",
       "rationaleHtml": "",
       "extraHtml": "Multi-layer validation including automated fact verification, human expert review, user feedback collection, and continuous improvement loops detects and corrects inaccuracies. No validation allows errors. Assumption-based approaches don't verify accuracy.<br><br>Reference: <a href=\"https://learn.microsoft.com/microsoft-copilot-studio/analytics-topic-analysis\">Response quality validation</a>"
     },
     {
-      "id": "ab100-705d42d84085",
+      "id": "ab100-4c2d8b76688f",
       "examSlug": "ab100",
       "domain": "Deploy",
       "topic": "FairnessValidation",
@@ -2026,24 +2026,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Deploy without addressing bias"
+          "label": "Deploy as planned and add a disclaimer that recommendations may contain bias"
         },
         {
           "key": "B",
-          "label": "Bias detection testing, fairness metric evaluation, diverse training data, and human oversight"
+          "label": "Remove demographic fields from resumes and skip any further fairness testing"
         },
         {
           "key": "C",
-          "label": "Ignore fairness considerations"
+          "label": "Bias detection testing, fairness metric evaluation, diverse training data, and human oversight"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "C",
       "correctLabel": "Bias detection testing, fairness metric evaluation, diverse training data, and human oversight",
       "rationaleHtml": "",
       "extraHtml": "Comprehensive fairness approach includes bias testing across demographics, fairness metrics evaluation, dataset diversity improvement, and human reviewer oversight for high-stakes decisions. Ignoring bias risks discrimination. Deploying with known bias violates responsible AI principles.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/machine-learning/concept-fairness-ml\">Fairness in AI</a>"
     },
     {
-      "id": "ab100-486a978bb90b",
+      "id": "ab100-2a86265dc03d",
       "examSlug": "ab100",
       "domain": "Deploy",
       "topic": "PrivacyCompliance",
@@ -2056,24 +2056,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Single global privacy approach ignoring local laws"
+          "label": "Single global privacy policy applied identically, ignoring local legal requirements"
         },
         {
           "key": "B",
-          "label": "Region-specific data handling with applicable privacy control implementation"
+          "label": "Relying on users' acceptance of a generic terms-of-service notice"
         },
         {
           "key": "C",
-          "label": "No privacy controls"
+          "label": "Region-specific data handling with applicable privacy control implementation"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "C",
       "correctLabel": "Region-specific data handling with applicable privacy control implementation",
       "rationaleHtml": "",
       "extraHtml": "Region-specific compliance implements privacy controls matching local regulations (GDPR, CCPA, etc.) including data access, retention, deletion, and consent requirements. Single approach risks non-compliance. No controls violate privacy laws.<br><br>Reference: <a href=\"https://learn.microsoft.com/compliance/regulatory/offering-home\">Regional compliance</a>"
     },
     {
-      "id": "ab100-da236a5770f9",
+      "id": "ab100-674c68b599c4",
       "examSlug": "ab100",
       "domain": "Deploy",
       "topic": "AdvancedAnalysis",
@@ -2086,7 +2086,7 @@
       "options": [
         {
           "key": "A",
-          "label": "No analysis beyond basic metrics"
+          "label": "Basic average latency and error rate dashboards without deeper analysis"
         },
         {
           "key": "B",
@@ -2094,7 +2094,7 @@
         },
         {
           "key": "C",
-          "label": "Random guessing at causes"
+          "label": "Trial-and-error changes to model settings until performance appears to recover"
         }
       ],
       "correctOption": "B",
@@ -2103,7 +2103,7 @@
       "extraHtml": "AI-powered analysis tools detect subtle patterns in telemetry including anomalies, data drift, seasonal effects, and correlations invisible to manual review enabling proactive issue detection. Basic metrics miss complex patterns. Guessing doesn't identify root causes.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/machine-learning/how-to-monitor-model-performance\">Advanced performance analysis</a>"
     },
     {
-      "id": "ab100-4a3855baee31",
+      "id": "ab100-705ed1ebc504",
       "examSlug": "ab100",
       "domain": "Deploy",
       "topic": "UnifiedGovernance",
@@ -2116,24 +2116,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Separate management for each technology"
+          "label": "Separate governance and monitoring tools managed independently by each platform team"
         },
         {
           "key": "B",
-          "label": "Unified governance framework with cross-platform policies, metrics, and controls"
+          "label": "Platform teams applying their own policies with no shared standards"
         },
         {
           "key": "C",
-          "label": "No coordination between platforms"
+          "label": "Unified governance framework with cross-platform policies, metrics, and controls"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "C",
       "correctLabel": "Unified governance framework with cross-platform policies, metrics, and controls",
       "rationaleHtml": "",
       "extraHtml": "Unified framework establishes consistent governance policies, security controls, and monitoring across all agent platforms ensuring enterprise-wide compliance and visibility. Separate management creates gaps and inconsistency. No coordination prevents enterprise governance.<br><br>Reference: <a href=\"https://learn.microsoft.com/power-platform/guidance/adoption/governance-best-practices\">Cross-platform governance</a>"
     },
     {
-      "id": "ab100-03cc3a3a5129",
+      "id": "ab100-1d62ca0cf401",
       "examSlug": "ab100",
       "domain": "Deploy",
       "topic": "RootCauseAnalysis",
@@ -2146,7 +2146,7 @@
       "options": [
         {
           "key": "A",
-          "label": "Restart agent and hope issue resolves"
+          "label": "Restarting the agent whenever timeouts occur and monitoring whether they recur"
         },
         {
           "key": "B",
@@ -2154,7 +2154,7 @@
         },
         {
           "key": "C",
-          "label": "Blame users for issues"
+          "label": "Attributing failures to user network issues without examining server telemetry"
         }
       ],
       "correctOption": "B",
@@ -2163,7 +2163,7 @@
       "extraHtml": "Comprehensive diagnostics correlating application telemetry with infrastructure metrics, API responses, and network performance identifies root causes like capacity limits, network issues, or API problems. Restart masks issues without fixing. User-blaming doesn't identify technical problems.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/azure-monitor/app/troubleshoot-availability\">Diagnostic troubleshooting</a>"
     },
     {
-      "id": "ab100-36ddb9db8618",
+      "id": "ab100-ac18a4282a2d",
       "examSlug": "ab100",
       "domain": "Deploy",
       "topic": "ChangeManagement",
@@ -2176,7 +2176,7 @@
       "options": [
         {
           "key": "A",
-          "label": "Force usage without support"
+          "label": "Mandating agent usage through policy without training or support resources"
         },
         {
           "key": "B",
@@ -2184,7 +2184,7 @@
         },
         {
           "key": "C",
-          "label": "Assume non-users don't need agents"
+          "label": "Treat non-adopters as not needing agents and focus investment on current users"
         }
       ],
       "correctOption": "B",
@@ -2193,7 +2193,7 @@
       "extraHtml": "Structured change management including user training, identifying/supporting champions, collecting adoption barriers feedback, and iteratively addressing concerns drives adoption. Forced usage without support creates resistance. Assumption-based approaches miss barriers.<br><br>Reference: <a href=\"https://learn.microsoft.com/power-platform/guidance/adoption/adoption-best-practices\">Adoption best practices</a>"
     },
     {
-      "id": "ab100-1293f4bff865",
+      "id": "ab100-d84cd9614383",
       "examSlug": "ab100",
       "domain": "Deploy",
       "topic": "A2ATesting",
@@ -2206,7 +2206,7 @@
       "options": [
         {
           "key": "A",
-          "label": "Test agents independently without A2A validation"
+          "label": "Unit testing each agent independently without validating A2A message exchange"
         },
         {
           "key": "B",
@@ -2214,7 +2214,7 @@
         },
         {
           "key": "C",
-          "label": "No testing of agent communication"
+          "label": "Testing agent prompts and responses only, without exercising inter-agent communication"
         }
       ],
       "correctOption": "B",
@@ -2223,7 +2223,7 @@
       "extraHtml": "A2A integration testing validates message serialization, protocol spec compliance, agent handoff logic, and coordination flows ensuring proper multi-agent operation. Independent testing misses integration issues. No communication testing risks coordination failures.<br><br>Reference: <a href=\"https://agent2agent.ai/\">Agent2Agent protocol</a>"
     },
     {
-      "id": "ab100-008d41ef99cc",
+      "id": "ab100-3e5e48356a28",
       "examSlug": "ab100",
       "domain": "Deploy",
       "topic": "UXAnalysis",
@@ -2236,24 +2236,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Ignore satisfaction scores"
+          "label": "Disregarding satisfaction scores because technical metrics remain healthy"
         },
         {
           "key": "B",
-          "label": "Qualitative feedback analysis, conversation mining, and user journey mapping"
+          "label": "Expanding technical monitoring with more latency, uptime, and error-rate alerts"
         },
         {
           "key": "C",
-          "label": "Only monitor technical metrics"
+          "label": "Qualitative feedback analysis, conversation mining, and user journey mapping"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "C",
       "correctLabel": "Qualitative feedback analysis, conversation mining, and user journey mapping",
       "rationaleHtml": "",
       "extraHtml": "User experience analysis examining qualitative feedback, conversation patterns, frustration points, and journey completion reveals usability issues not apparent in technical metrics. Technical-only monitoring misses UX problems. Ignoring satisfaction prevents improvement.<br><br>Reference: <a href=\"https://learn.microsoft.com/microsoft-copilot-studio/analytics-satisfaction\">User satisfaction analysis</a>"
     },
     {
-      "id": "ab100-a0af28321b67",
+      "id": "ab100-daad89660500",
       "examSlug": "ab100",
       "domain": "Deploy",
       "topic": "ValueRealization",
@@ -2266,7 +2266,7 @@
       "options": [
         {
           "key": "A",
-          "label": "Report costs only without value measurement"
+          "label": "Detailed cost reports broken down by licensing, consumption, and infrastructure, without measuring value delivered"
         },
         {
           "key": "B",
@@ -2274,7 +2274,7 @@
         },
         {
           "key": "C",
-          "label": "Anecdotal success stories without data"
+          "label": "Collecting anecdotal success stories from enthusiastic users, presented without supporting data"
         }
       ],
       "correctOption": "B",
@@ -2283,7 +2283,7 @@
       "extraHtml": "Comprehensive value tracking quantifies tangible benefits (productivity, accuracy, revenue) and qualitative improvements (satisfaction, experience) against total investment providing ROI demonstration. Cost-only doesn't show value. Anecdotes lack quantification.<br><br>Reference: <a href=\"https://learn.microsoft.com/power-platform/guidance/adoption/measure-business-value\">Business value measurement</a>"
     },
     {
-      "id": "ab100-bb1affc37f73",
+      "id": "ab100-6c20c0f94be5",
       "examSlug": "ab100",
       "domain": "Deploy",
       "topic": "GlobalScale",
@@ -2296,24 +2296,24 @@
       "options": [
         {
           "key": "A",
-          "label": "Single English agent for all countries"
-        },
-        {
-          "key": "B",
           "label": "Configurable agent framework with localization layers for language, compliance, and business rules"
         },
         {
+          "key": "B",
+          "label": "Single English-language agent deployed to all 50 countries with no localization"
+        },
+        {
           "key": "C",
-          "label": "Completely custom agents per country"
+          "label": "Completely custom agents built and maintained separately for each of the 50 countries"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "A",
       "correctLabel": "Configurable agent framework with localization layers for language, compliance, and business rules",
       "rationaleHtml": "",
       "extraHtml": "Configurable framework with localization layers (language models, compliance rules, regional data) balances global consistency with local customization scaling to 50 countries. English-only excludes markets. Fully custom per country multiplies costs and fragmenting maintenance.<br><br>Reference: <a href=\"https://learn.microsoft.com/power-platform/guidance/adoption/environment-strategy\">Global deployment patterns</a>"
     },
     {
-      "id": "ab100-a94ca4b9ac17",
+      "id": "ab100-231841240f6c",
       "examSlug": "ab100",
       "domain": "Deploy",
       "topic": "ThirdPartyALM",
@@ -2326,7 +2326,7 @@
       "options": [
         {
           "key": "A",
-          "label": "No ALM for third-party components"
+          "label": "ALM pipelines covering only the Microsoft components, with third-party parts managed ad hoc"
         },
         {
           "key": "B",
@@ -2334,7 +2334,7 @@
         },
         {
           "key": "C",
-          "label": "Separate disconnected ALM per vendor"
+          "label": "Separate, disconnected ALM processes maintained independently by each vendor"
         }
       ],
       "correctOption": "B",
@@ -2343,7 +2343,7 @@
       "extraHtml": "Extended ALM includes third-party components in version control, integration testing, coordinated deployment, and change management providing end-to-end lifecycle management. No ALM for third-party creates gaps. Disconnected ALM fragments change management.<br><br>Reference: <a href=\"https://learn.microsoft.com/power-platform/alm/third-party-alm\">Third-party ALM integration</a>"
     },
     {
-      "id": "ab100-3b597924adf3",
+      "id": "ab100-740027826050",
       "examSlug": "ab100",
       "domain": "Deploy",
       "topic": "SecurityTesting",
@@ -2356,7 +2356,7 @@
       "options": [
         {
           "key": "A",
-          "label": "Wait for security incidents to occur"
+          "label": "Monitor for security incidents and respond once an attack is detected"
         },
         {
           "key": "B",
@@ -2364,7 +2364,7 @@
         },
         {
           "key": "C",
-          "label": "Assume agents are secure"
+          "label": "Rely on the platform's default security settings without testing them"
         }
       ],
       "correctOption": "B",
@@ -2373,7 +2373,7 @@
       "extraHtml": "Proactive security through red team attacks, penetration testing, and adversarial testing identifies vulnerabilities before exploitation enabling pre-emptive hardening. Waiting for incidents allows breaches. Assumption-based security doesn't validate defenses.<br><br>Reference: <a href=\"https://learn.microsoft.com/security/engineering/red-team\">Red team security testing</a>"
     },
     {
-      "id": "ab100-1f0c95dc5f3e",
+      "id": "ab100-1da599787862",
       "examSlug": "ab100",
       "domain": "Deploy",
       "topic": "OptimizationStrategy",
@@ -2386,18 +2386,18 @@
       "options": [
         {
           "key": "A",
-          "label": "Maximum capacity at all times"
-        },
-        {
-          "key": "B",
           "label": "Dynamic scaling with load-based compute adjustment, caching, and model selection optimization"
         },
         {
+          "key": "B",
+          "label": "Provisioning maximum compute capacity at all hours to guarantee fast responses"
+        },
+        {
           "key": "C",
-          "label": "Minimum capacity regardless of load"
+          "label": "Fixed minimum capacity at all hours regardless of load to minimize compute spend"
         }
       ],
-      "correctOption": "B",
+      "correctOption": "A",
       "correctLabel": "Dynamic scaling with load-based compute adjustment, caching, and model selection optimization",
       "rationaleHtml": "",
       "extraHtml": "Dynamic optimization includes auto-scaling compute resources, response caching for repeated queries, and intelligent model routing using cost-efficient models for simple queries, optimizing performance and cost. Maximum capacity wastes costs. Minimum capacity degrades performance.<br><br>Reference: <a href=\"https://learn.microsoft.com/azure/architecture/framework/cost/optimize-compute\">Performance-cost optimization</a>"

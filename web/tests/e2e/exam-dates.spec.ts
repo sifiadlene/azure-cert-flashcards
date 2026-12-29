@@ -33,7 +33,7 @@ const ab100Review = {
     code: 'AB-100',
     guideUrl: 'https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-100',
     guideUpdatedOn: '2026-10-21',
-    deckVersion: '2026-04-02',
+    deckVersion: '2026-12-29',
     reviewedOn: '2026-11-16',
     status: 'gaps',
   }],
@@ -222,19 +222,19 @@ test('shows current AI-103 review status in solo and challenge setup in English 
 
   const dates = page.locator('.exam-dates')
   await expect(dates.getByText('Review complete; coverage gaps remain')).toBeVisible()
-  await expect(dates.locator('time').nth(2)).toHaveAttribute('datetime', '2026-11-08')
-  await expect(dates.getByText('Guide revision: Oct 31, 2026. Deck version: Aug 29, 2026.')).toBeVisible()
+  await expect(dates.locator('time').nth(2)).toHaveAttribute('datetime', '2026-12-29')
+  await expect(dates.getByText('Guide revision: Oct 31, 2026. Deck version: Dec 29, 2026.')).toBeVisible()
 
   await page.getByRole('button', { name: 'Switch to French' }).click()
   await expect(dates.getByText('Revue du jeu de cartes terminée ; des lacunes de couverture subsistent')).toBeVisible()
-  await expect(dates.locator('time').nth(2)).toHaveAttribute('datetime', '2026-11-08')
-  await expect(dates.getByText(/Révision du guide : 31.*oct.*2026\. Version du jeu : 29.*août.*2026\./)).toBeVisible()
+  await expect(dates.locator('time').nth(2)).toHaveAttribute('datetime', '2026-12-29')
+  await expect(dates.getByText(/Révision du guide : 31.*oct.*2026\. Version du jeu : 29.*déc.*2026\./)).toBeVisible()
 
   await page.getByRole('button', { name: /Défi en direct/ }).click()
   await page.getByLabel('Examen').selectOption('ai103')
   const challengeDates = page.locator('.exam-dates')
   await expect(challengeDates.getByText('Revue du jeu de cartes terminée ; des lacunes de couverture subsistent')).toBeVisible()
-  await expect(challengeDates.locator('time').nth(2)).toHaveAttribute('datetime', '2026-11-08')
+  await expect(challengeDates.locator('time').nth(2)).toHaveAttribute('datetime', '2026-12-29')
 })
 
 test('shows the current AZ-305 review with gaps in English and French solo and challenge setup', async ({ page }) => {
@@ -283,10 +283,10 @@ test('shows a matching AB-100 review with gaps in English and French solo and ch
 
   const soloDates = page.locator('.exam-dates')
   await expect(soloDates.getByText('Review complete; coverage gaps remain')).toBeVisible()
-  await expect(soloDates.locator('time').nth(0)).toHaveAttribute('datetime', '2026-04-02')
+  await expect(soloDates.locator('time').nth(0)).toHaveAttribute('datetime', '2026-12-29')
   await expect(soloDates.locator('time').nth(1)).toHaveAttribute('datetime', '2026-10-21')
   await expect(soloDates.locator('time').nth(2)).toHaveAttribute('datetime', '2026-11-16')
-  await expect(soloDates.getByText('Guide revision: Oct 21, 2026. Deck version: Apr 2, 2026.')).toBeVisible()
+  await expect(soloDates.getByText('Guide revision: Oct 21, 2026. Deck version: Dec 29, 2026.')).toBeVisible()
 
   await page.getByRole('button', { name: 'Switch to French' }).click()
   await expect(soloDates.getByText('Revue du jeu de cartes terminée ; des lacunes de couverture subsistent')).toBeVisible()
