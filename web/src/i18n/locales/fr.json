@@ -127,7 +127,9 @@
     }
   },
   "setup": {
-    "cardTitle": "Configuration de l'examen",
+    "heroTitle": "Quel examen préparez-vous\u00a0?",
+    "heroLede": "Entraînez-vous à votre rythme ou mettez-vous en conditions d’examen avec un quiz chronométré.",
+    "cardTitle": "Votre séance",
     "loadingExams": "Chargement des examens disponibles...",
     "examLabel": "Examen",
     "examPlaceholder": "Choisissez un examen...",

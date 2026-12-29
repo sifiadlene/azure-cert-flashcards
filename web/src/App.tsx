@@ -757,7 +757,7 @@ function App() {
     return (
       <>
         <div
-          className={`app-shell ${experience === 'challenge' ? 'challenge-shell' : ''}`}
+          className={`app-shell ${experience === 'challenge' ? 'challenge-shell' : 'desk-shell'}`}
           inert={requestDialogOpen}
           aria-hidden={requestDialogOpen || undefined}
         >
@@ -787,8 +787,14 @@ function App() {
         ) : experience === 'challenge' ? (
           !manifestError && <div className="loading-state card" role="status">{t('setup.loadingExams')}</div>
         ) : (
+        <div className="study-desk">
+        <div className="study-desk-intro">
+          <h2 className="study-desk-title">{t('setup.heroTitle')}</h2>
+          <p className="study-desk-lede">{t('setup.heroLede')}</p>
+        </div>
+        <div className="study-card">
         <div className="card setup-card">
-          <h2 className="card-title">{t('setup.cardTitle')}</h2>
+          <h3 className="card-title">{t('setup.cardTitle')}</h3>
 
           {!manifest && !manifestError ? (
             <div className="loading-state" role="status">{t('setup.loadingExams')}</div>
@@ -947,6 +953,8 @@ function App() {
               {setupError && <div className="alert error" style={{ marginTop: 12 }}>{setupError}</div>}
             </>
           )}
+        </div>
+        </div>
         </div>
         )}
       </div>
