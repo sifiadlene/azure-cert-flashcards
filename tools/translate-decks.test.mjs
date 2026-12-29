@@ -4,7 +4,7 @@ import { tmpdir } from 'node:os';
 import path from 'node:path';
 import test from 'node:test';
 import { translateDeck } from './translate-decks.mjs';
-import { checkTranslatedDeck, missingLiterals, protectLiterals } from './translation-literals.mjs';
+import { checkTranslatedDeck, missingLiterals, protectLiterals, restoreLiterals } from './translation-literals.mjs';
 
 const englishDeck = {
   exam: { slug: 'dp800', title: 'SQL AI Developer' },
@@ -94,6 +94,14 @@ test('checkTranslatedDeck reports lost literals and mismatched answers, and acce
   assert.deepEqual(checkTranslatedDeck(englishDeck, englishDeck), []);
   assert.deepEqual(missingLiterals('Call the REST API', 'Appelez l’API REST'), []);
   assert.deepEqual(missingLiterals('Grant least privilege', 'Appliquez le moindre privilège'), []);
+});
+
+test('restoreLiterals restores a word break the translator drops next to a protected literal', () => {
+  assert.equal(
+    restoreLiterals('les <span class="notranslate">YAML</span>composants et l’<span class="notranslate">API</span>'),
+    'les YAML composants et l’API',
+  );
+  assert.equal(restoreLiterals('le<span class="notranslate">SDK</span>, puis'), 'le SDK, puis');
 });
 
 test('protects complete SQL clauses and rejects missing, translated or reordered short words', () => {

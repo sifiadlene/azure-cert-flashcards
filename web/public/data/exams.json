@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T17:00:20.856Z",
+  "generatedAt": "2026-12-29T19:04:09.975Z",
   "exams": [
     {
       "slug": "ab100",
@@ -422,9 +422,9 @@
       "slug": "ai300",
       "code": "AI-300",
       "title": "AI-300",
-      "sourceFile": "ai300_flashcards_2026-08-29.csv",
-      "deckVersion": "2026-08-29",
-      "updatedOn": "2026-08-29",
+      "sourceFile": "ai300_flashcards_2026-12-29.csv",
+      "deckVersion": "2026-12-29",
+      "updatedOn": "2026-12-29",
       "questionCount": 106,
       "domains": [
         "GenAIOpsInfrastructure",

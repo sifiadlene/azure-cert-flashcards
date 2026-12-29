@@ -90,9 +90,12 @@ export function protectLiterals(html) {
   )))
 }
 
-/** Removes the protection spans added by `protectLiterals`. */
+/** Removes the protection spans added by `protectLiterals`, restoring a word break the translator dropped. */
 export function restoreLiterals(html) {
-  return html.replace(/<span class="notranslate">([\s\S]*?)<\/span>/g, '$1')
+  return html
+    .replace(/([\p{L}\p{N}])(<span class="notranslate">)/gu, '$1 $2')
+    .replace(/(<span class="notranslate">[\s\S]*?<\/span>)([\p{L}\p{N}])/gu, '$1 $2')
+    .replace(/<span class="notranslate">([\s\S]*?)<\/span>/g, '$1')
 }
 
 /**
